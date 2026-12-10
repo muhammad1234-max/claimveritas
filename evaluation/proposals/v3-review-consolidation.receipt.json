@@ -1,0 +1,38 @@
+{
+  "status": "actual_reviews_validated_owner_adjudication_pending",
+  "date": "2026-12-04",
+  "candidate_sha256": "2087dc155f92c8830c10a7d3499814918d7a022e5f0bf4d7e2ff84d228fc5b10",
+  "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+  "historical_judgments": 34,
+  "fresh_judgments": 6,
+  "raw_submissions": [
+    {
+      "path": "ReviewJsonAI_V3\\ai_reviewer_a_v3.json",
+      "sha256": "f66406dd07935c89aaa014204231cad4033724e3cfa3cd0b8160a8ad937940f1",
+      "bytes": 16269
+    },
+    {
+      "path": "ReviewJsonAI_V3\\ai_reviewer_b_v3.json",
+      "sha256": "cc3bb273d416f414f2d8becdebbefc84530e9bd53134d4bbfd4dbb57696f9c76",
+      "bytes": 10340
+    }
+  ],
+  "bundles": [
+    {
+      "role": "ai_reviewer_a",
+      "path": "artifacts/ai-review-v3-consolidated/ai_reviewer_a.consolidated.json",
+      "canonical_sha256": "a9c152bf673064397ec4f0d200f9e4766428df1af7b866ebfdb38c3d3601bb3a"
+    },
+    {
+      "role": "ai_reviewer_b",
+      "path": "artifacts/ai-review-v3-consolidated/ai_reviewer_b.consolidated.json",
+      "canonical_sha256": "bc0cfb5d1b6360f9abca6371b9248886fc5702d8baa75ac22e6ba07bf6a5e2e2"
+    }
+  ],
+  "verdict_agreements": 20,
+  "structured_agreements": 8,
+  "owner_source_approvals": 0,
+  "dataset_adopted": false,
+  "frozen": false,
+  "provider_calls": 0
+}

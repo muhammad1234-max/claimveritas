@@ -1,0 +1,26 @@
+{
+  "dataset_sha256": "2087dc155f92c8830c10a7d3499814918d7a022e5f0bf4d7e2ff84d228fc5b10",
+  "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+  "form_kind": "three_case_fragment_not_complete_review",
+  "packets": [
+    {
+      "role": "ai_reviewer_a",
+      "path": "artifacts/ai-review-v3-delta/ai_reviewer_a-three-case-blind.zip",
+      "sha256": "6972936061d6e6af8c6626820e8ef5bf2aeeaaed55751b9b49964a39732e8e7f",
+      "prompt_utf8_sha256": "b70a9ff1a2ad8a900ede0f209196a0772c2d40095b4bca23749c8506a442c145",
+      "cases": 3
+    },
+    {
+      "role": "ai_reviewer_b",
+      "path": "artifacts/ai-review-v3-delta/ai_reviewer_b-three-case-blind.zip",
+      "sha256": "e26fb3a4659179b413a589985dc4834207921ee8a3909b306628449196540262",
+      "prompt_utf8_sha256": "5847044d8c49c768ffcd6c02bbaf20615c10733a0eee41c3338c379a05121390",
+      "cases": 3
+    }
+  ],
+  "new_ai_judgments": 0,
+  "owner_inspections": 0,
+  "final_reference_approvals": 0,
+  "frozen": false,
+  "provider_calls": 0
+}

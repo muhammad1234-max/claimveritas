@@ -1,0 +1,59 @@
+{
+  "evaluation_version": "exploratory-admission-v3",
+  "benchmark_cohort_id": "15ebfd7e-6e4e-4a49-b3a4-c4b77cb88d98",
+  "implementation_commit": "9a4b3108a358abee33b897f88423fc8f3f053b8e",
+  "reference_dataset": "evaluation/frozen-ai-exploratory-v1.json",
+  "reference_provenance": "ai_annotated_exploratory_not_human_validated",
+  "benchmark_sha256": "2f702fc238a068539d5d65eab9419b53e93d876be24b2f15c4eec4e8c4789c53",
+  "frozen_payload_sha256": "cfa7903fc8f57cfddf1d6e4621ab2b10e0e4eecc125541c5f6117c835908048b",
+  "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+  "case_failure_policy": "continue_accounted_case_failures_v1",
+  "development_exposure": "Follows partial pilot, passage-offset correction, partial recovery-v2 and generic admission/transport correction. Never mix prior predictions.",
+  "batches": [
+    {
+      "batch": 1,
+      "cases": [
+        "CV-01",
+        "CV-07",
+        "CV-14",
+        "CV-16"
+      ],
+      "session_id": "a9189bd2-af1c-4f23-b039-7c036905224b",
+      "manifest_sha256": "214d9188d8174e9e2507867fcb92812188ae8e0ed10c2d3f505ed2e338284bfe"
+    },
+    {
+      "batch": 2,
+      "cases": [
+        "CV-02",
+        "CV-03",
+        "CV-08",
+        "CV-11",
+        "CV-12",
+        "CV-17",
+        "CV-18",
+        "CV-19"
+      ],
+      "session_id": "5d479153-35f1-4030-bdd8-7ec33389e05a",
+      "manifest_sha256": "7793c5f3842da403acd35cd96214a5b1910d0f716b2f868e3778558a22fea781"
+    },
+    {
+      "batch": 3,
+      "cases": [
+        "CV-04",
+        "CV-05",
+        "CV-06",
+        "CV-09",
+        "CV-10",
+        "CV-13",
+        "CV-15",
+        "CV-20"
+      ],
+      "session_id": "42d8d7de-a0fb-462c-99f0-89cacd9322f9",
+      "manifest_sha256": "d21804358b464a7a36770b0ecb59fb4c6e86dba01724ba8ff119e556224478fe"
+    }
+  ],
+  "owner_grants": 0,
+  "provider_requests": 0,
+  "permission_to_dispatch": false,
+  "driver_sha256": "c400763d3c3b52e18b1130230bc97e3e6ff083488ad23366fd550ba9143304d2"
+}

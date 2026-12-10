@@ -1,0 +1,18 @@
+{
+  "cohort": "15ebfd7e-6e4e-4a49-b3a4-c4b77cb88d98",
+  "code": "9a4b3108a358abee33b897f88423fc8f3f053b8e",
+  "checkpoint": "0dc0fa636c4d64c0c3fcf7fa41546a4649a191f1",
+  "readback_verified": 20,
+  "mock_restored": true,
+  "all_closed": true,
+  "driver_seconds": 808.2576768398285,
+  "accounting": {
+    "slots_consumed": 64,
+    "conservative_usage_micro_usd": 352600,
+    "standard_estimated_micro_usd": 180826,
+    "outstanding_micro_usd": 0,
+    "committed_micro_usd": 352600,
+    "tokens_used_or_reserved": 63889,
+    "unknown_usage_requests": 0
+  }
+}

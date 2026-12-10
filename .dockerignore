@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+**/.venv
+**/node_modules
+**/.next
+**/__pycache__
+artifacts
+tmp/
+.cache
+data/raw

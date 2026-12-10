@@ -1,0 +1,3 @@
+id,status,verdict,failure_reasons,provider_failure,budget_stop,latency_seconds
+CV-01,completed,SUPPORTED,[],False,False,37.048
+CV-07,failed,,"['decomposition_offsets_invalid', 'incomplete_run']",False,False,15.191

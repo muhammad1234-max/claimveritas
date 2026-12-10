@@ -1,0 +1,12 @@
+{
+  "rpm": 30,
+  "rpd": 1000,
+  "tpm": 8000,
+  "tpd": 200000,
+  "split_status": "unknown",
+  "input_tpm": null,
+  "output_tpm": null,
+  "available_requests_today": null,
+  "available_tokens_today": null,
+  "exclusive_quota_window_confirmed": false
+}

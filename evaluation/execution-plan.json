@@ -1,0 +1,1156 @@
+{
+  "mode": "offline_planning_not_authorization",
+  "permission_to_dispatch": false,
+  "dataset_sha256": "60541a51bc04a5f85de98e457db36e2ea1ca5e63559edddfbe4d2ec202530309",
+  "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+  "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+  "targets": {
+    "verdict_accuracy_percent": 70,
+    "retrieval_case_hit_at_5_percent": 75,
+    "insufficient_recall_percent": 80,
+    "quote_integrity_percent": 100,
+    "tool_success_percent": 90
+  },
+  "provider": "openai",
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "low",
+  "max_completion_tokens_per_call": 1024,
+  "pricing": {
+    "checked_on": "2026-12-02",
+    "source": "https://developers.openai.com/api/docs/pricing",
+    "standard_input_usd_per_million": 2,
+    "standard_output_usd_per_million": 10,
+    "conservative_input_usd_per_million": 5,
+    "conservative_output_usd_per_million": 10
+  },
+  "http_seconds": 45,
+  "response_end_spacing_seconds": 65,
+  "concurrency": 1,
+  "http_retries": 0,
+  "proposed_query_reformulations": 1,
+  "no_reform_scenario": "diagnostic_comparison_only_not_the_silent_final_MVP_policy",
+  "configured_limits": {
+    "tpm": 1000000,
+    "rpm": 5000,
+    "tpd": 1350000
+  },
+  "remaining_credit_and_daily_headroom": "fresh_owner_confirmation_required",
+  "separate_limits_and_rpd": "not_shown_not_unlimited",
+  "cases": [
+    {
+      "id": "CV-01",
+      "bucket": "supported",
+      "claim_sha256": "89e9cea3eebf8a34eb20eb23f820829ade5e8a972b3f1f6fdc1dca626012e0dc",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 0,
+        "requests": 3,
+        "input_allocation_units": 33280,
+        "completion_cap_tokens": 3072,
+        "conservative_micro_usd": 197120,
+        "standard_uncached_micro_usd": 97280,
+        "proposed_worker_seconds": 360
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 1,
+        "requests": 6,
+        "input_allocation_units": 66560,
+        "completion_cap_tokens": 6144,
+        "conservative_micro_usd": 394240,
+        "standard_uncached_micro_usd": 194560,
+        "proposed_worker_seconds": 690
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 894,
+        "input_byte_framing_bound": 1406,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Single-assertion reading estimate; actual decomposition unmeasured.",
+      "multi_hop_qualification": "not_in_multihop_selection_bucket",
+      "compatible_with_three_request_profile": true
+    },
+    {
+      "id": "CV-02",
+      "bucket": "supported",
+      "claim_sha256": "9e10be20b8b6331ae4909391a2eda444b30b142a5df93a5fba7cddb5c1eb8ec2",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 2,
+        "max_reformulations_per_atom": 0,
+        "requests": 5,
+        "input_allocation_units": 64512,
+        "completion_cap_tokens": 5120,
+        "conservative_micro_usd": 373760,
+        "standard_uncached_micro_usd": 180224,
+        "proposed_worker_seconds": 580
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 2,
+        "max_reformulations_per_atom": 1,
+        "requests": 11,
+        "input_allocation_units": 131072,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 768000,
+        "standard_uncached_micro_usd": 374784,
+        "proposed_worker_seconds": 1240
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 930,
+        "input_byte_framing_bound": 1442,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Continuous/iterative/lifecycle qualifications may be split; review granularity.",
+      "multi_hop_qualification": "not_in_multihop_selection_bucket",
+      "compatible_with_three_request_profile": false
+    },
+    {
+      "id": "CV-03",
+      "bucket": "supported",
+      "claim_sha256": "2c5aa392bab4b4e3ad6a82546ea2ba860b0eb107a5f3681788f3c347c1e5a1ab",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 3,
+        "max_reformulations_per_atom": 0,
+        "requests": 7,
+        "input_allocation_units": 95744,
+        "completion_cap_tokens": 7168,
+        "conservative_micro_usd": 550400,
+        "standard_uncached_micro_usd": 263168,
+        "proposed_worker_seconds": 800
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 3,
+        "max_reformulations_per_atom": 1,
+        "requests": 16,
+        "input_allocation_units": 195584,
+        "completion_cap_tokens": 16384,
+        "conservative_micro_usd": 1141760,
+        "standard_uncached_micro_usd": 555008,
+        "proposed_worker_seconds": 1790
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 926,
+        "input_byte_framing_bound": 1438,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Training, validation and testing are separately checkable dataset requirements.",
+      "multi_hop_qualification": "not_in_multihop_selection_bucket",
+      "compatible_with_three_request_profile": false
+    },
+    {
+      "id": "CV-04",
+      "bucket": "supported",
+      "claim_sha256": "048f4f9d1c18540bac1b8e6492d36e992b1f2b7d5fba64657be39c88f53e0dce",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 0,
+        "requests": 3,
+        "input_allocation_units": 33280,
+        "completion_cap_tokens": 3072,
+        "conservative_micro_usd": 197120,
+        "standard_uncached_micro_usd": 97280,
+        "proposed_worker_seconds": 360
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 1,
+        "requests": 6,
+        "input_allocation_units": 66560,
+        "completion_cap_tokens": 6144,
+        "conservative_micro_usd": 394240,
+        "standard_uncached_micro_usd": 194560,
+        "proposed_worker_seconds": 690
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 872,
+        "input_byte_framing_bound": 1384,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Single-assertion reading estimate; actual decomposition unmeasured.",
+      "multi_hop_qualification": "not_in_multihop_selection_bucket",
+      "compatible_with_three_request_profile": true
+    },
+    {
+      "id": "CV-05",
+      "bucket": "supported",
+      "claim_sha256": "2b23c1cd9385f36f329b66a2e4ea635673b104a2e1194d0aa466222b1eb6f881",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 3,
+        "max_reformulations_per_atom": 0,
+        "requests": 7,
+        "input_allocation_units": 95744,
+        "completion_cap_tokens": 7168,
+        "conservative_micro_usd": 550400,
+        "standard_uncached_micro_usd": 263168,
+        "proposed_worker_seconds": 800
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 3,
+        "max_reformulations_per_atom": 1,
+        "requests": 16,
+        "input_allocation_units": 195584,
+        "completion_cap_tokens": 16384,
+        "conservative_micro_usd": 1141760,
+        "standard_uncached_micro_usd": 555008,
+        "proposed_worker_seconds": 1790
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 900,
+        "input_byte_framing_bound": 1412,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Accuracy, robustness and cybersecurity are separately checkable dimensions.",
+      "multi_hop_qualification": "not_in_multihop_selection_bucket",
+      "compatible_with_three_request_profile": false
+    },
+    {
+      "id": "CV-06",
+      "bucket": "supported",
+      "claim_sha256": "0682b655433577ecc69ec1551c51a0b2dc12d6009cf4e3e2de352de7bf9c03ad",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 0,
+        "requests": 3,
+        "input_allocation_units": 33280,
+        "completion_cap_tokens": 3072,
+        "conservative_micro_usd": 197120,
+        "standard_uncached_micro_usd": 97280,
+        "proposed_worker_seconds": 360
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 1,
+        "requests": 6,
+        "input_allocation_units": 66560,
+        "completion_cap_tokens": 6144,
+        "conservative_micro_usd": 394240,
+        "standard_uncached_micro_usd": 194560,
+        "proposed_worker_seconds": 690
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 890,
+        "input_byte_framing_bound": 1402,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Single-assertion reading estimate; actual decomposition unmeasured.",
+      "multi_hop_qualification": "not_in_multihop_selection_bucket",
+      "compatible_with_three_request_profile": true
+    },
+    {
+      "id": "CV-07",
+      "bucket": "contradicted",
+      "claim_sha256": "adcd72b1786c15f8c6b5a44685dd0783c947f7c7f54d03680c1cc62866ec498b",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 0,
+        "requests": 3,
+        "input_allocation_units": 33280,
+        "completion_cap_tokens": 3072,
+        "conservative_micro_usd": 197120,
+        "standard_uncached_micro_usd": 97280,
+        "proposed_worker_seconds": 360
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 1,
+        "requests": 6,
+        "input_allocation_units": 66560,
+        "completion_cap_tokens": 6144,
+        "conservative_micro_usd": 394240,
+        "standard_uncached_micro_usd": 194560,
+        "proposed_worker_seconds": 690
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 852,
+        "input_byte_framing_bound": 1364,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Single-assertion reading estimate; actual decomposition unmeasured.",
+      "multi_hop_qualification": "not_in_multihop_selection_bucket",
+      "compatible_with_three_request_profile": true
+    },
+    {
+      "id": "CV-08",
+      "bucket": "contradicted",
+      "claim_sha256": "235b7b2e0e103166b637330722e8447895f624a3fa6633824c8e6c3e593fea3b",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 0,
+        "requests": 3,
+        "input_allocation_units": 33280,
+        "completion_cap_tokens": 3072,
+        "conservative_micro_usd": 197120,
+        "standard_uncached_micro_usd": 97280,
+        "proposed_worker_seconds": 360
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 1,
+        "requests": 6,
+        "input_allocation_units": 66560,
+        "completion_cap_tokens": 6144,
+        "conservative_micro_usd": 394240,
+        "standard_uncached_micro_usd": 194560,
+        "proposed_worker_seconds": 690
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 838,
+        "input_byte_framing_bound": 1350,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Single-assertion reading estimate; actual decomposition unmeasured.",
+      "multi_hop_qualification": "not_in_multihop_selection_bucket",
+      "compatible_with_three_request_profile": true
+    },
+    {
+      "id": "CV-09",
+      "bucket": "contradicted",
+      "claim_sha256": "f0de140193adab1c99536b789ca40775b128feb3e40b6a75bf04875481df6eae",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 0,
+        "requests": 3,
+        "input_allocation_units": 33280,
+        "completion_cap_tokens": 3072,
+        "conservative_micro_usd": 197120,
+        "standard_uncached_micro_usd": 97280,
+        "proposed_worker_seconds": 360
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 1,
+        "requests": 6,
+        "input_allocation_units": 66560,
+        "completion_cap_tokens": 6144,
+        "conservative_micro_usd": 394240,
+        "standard_uncached_micro_usd": 194560,
+        "proposed_worker_seconds": 690
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 886,
+        "input_byte_framing_bound": 1398,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Single-assertion reading estimate; actual decomposition unmeasured.",
+      "multi_hop_qualification": "not_in_multihop_selection_bucket",
+      "compatible_with_three_request_profile": true
+    },
+    {
+      "id": "CV-10",
+      "bucket": "contradicted",
+      "claim_sha256": "881bcef383f81071955680e33605af1e42616294f8023f5cda3e04171b588ee5",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 2,
+        "max_reformulations_per_atom": 0,
+        "requests": 5,
+        "input_allocation_units": 64512,
+        "completion_cap_tokens": 5120,
+        "conservative_micro_usd": 373760,
+        "standard_uncached_micro_usd": 180224,
+        "proposed_worker_seconds": 580
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 2,
+        "max_reformulations_per_atom": 1,
+        "requests": 11,
+        "input_allocation_units": 131072,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 768000,
+        "standard_uncached_micro_usd": 374784,
+        "proposed_worker_seconds": 1240
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 910,
+        "input_byte_framing_bound": 1422,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "One-time process and ending before deployment are separate assertions.",
+      "multi_hop_qualification": "not_in_multihop_selection_bucket",
+      "compatible_with_three_request_profile": false
+    },
+    {
+      "id": "CV-11",
+      "bucket": "multi_hop",
+      "claim_sha256": "74599f409b48c7c63c50f780bbeba9b77cc193b31fdd56056d3d978ddf597dc5",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 0,
+        "requests": 3,
+        "input_allocation_units": 33280,
+        "completion_cap_tokens": 3072,
+        "conservative_micro_usd": 197120,
+        "standard_uncached_micro_usd": 97280,
+        "proposed_worker_seconds": 360
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 1,
+        "requests": 6,
+        "input_allocation_units": 66560,
+        "completion_cap_tokens": 6144,
+        "conservative_micro_usd": 394240,
+        "standard_uncached_micro_usd": 194560,
+        "proposed_worker_seconds": 690
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 934,
+        "input_byte_framing_bound": 1446,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Single-assertion reading estimate; actual decomposition unmeasured.",
+      "multi_hop_qualification": "human_necessity_review_required",
+      "compatible_with_three_request_profile": true
+    },
+    {
+      "id": "CV-12",
+      "bucket": "multi_hop",
+      "claim_sha256": "d1d4fc3a17a96866c6c36da299e042ca2ca51c11fccb880c82722742d0f474ba",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 0,
+        "requests": 3,
+        "input_allocation_units": 33280,
+        "completion_cap_tokens": 3072,
+        "conservative_micro_usd": 197120,
+        "standard_uncached_micro_usd": 97280,
+        "proposed_worker_seconds": 360
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 1,
+        "requests": 6,
+        "input_allocation_units": 66560,
+        "completion_cap_tokens": 6144,
+        "conservative_micro_usd": 394240,
+        "standard_uncached_micro_usd": 194560,
+        "proposed_worker_seconds": 690
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 912,
+        "input_byte_framing_bound": 1424,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Single-assertion reading estimate; actual decomposition unmeasured.",
+      "multi_hop_qualification": "human_necessity_review_required",
+      "compatible_with_three_request_profile": true
+    },
+    {
+      "id": "CV-13",
+      "bucket": "multi_hop",
+      "claim_sha256": "62666facd4c380324ac927a4a8b4dec0a9cdc74164d6225469e39e89f3d41b7f",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 0,
+        "requests": 3,
+        "input_allocation_units": 33280,
+        "completion_cap_tokens": 3072,
+        "conservative_micro_usd": 197120,
+        "standard_uncached_micro_usd": 97280,
+        "proposed_worker_seconds": 360
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 1,
+        "requests": 6,
+        "input_allocation_units": 66560,
+        "completion_cap_tokens": 6144,
+        "conservative_micro_usd": 394240,
+        "standard_uncached_micro_usd": 194560,
+        "proposed_worker_seconds": 690
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 948,
+        "input_byte_framing_bound": 1460,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Single-assertion reading estimate; actual decomposition unmeasured.",
+      "multi_hop_qualification": "human_necessity_review_required",
+      "compatible_with_three_request_profile": true
+    },
+    {
+      "id": "CV-14",
+      "bucket": "multi_hop",
+      "claim_sha256": "e238f8b0991285dcf10dcf30f9e0cc2e60aad1888bb33d10f0044939129ac679",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 0,
+        "requests": 3,
+        "input_allocation_units": 33280,
+        "completion_cap_tokens": 3072,
+        "conservative_micro_usd": 197120,
+        "standard_uncached_micro_usd": 97280,
+        "proposed_worker_seconds": 360
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 1,
+        "requests": 6,
+        "input_allocation_units": 66560,
+        "completion_cap_tokens": 6144,
+        "conservative_micro_usd": 394240,
+        "standard_uncached_micro_usd": 194560,
+        "proposed_worker_seconds": 690
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 908,
+        "input_byte_framing_bound": 1420,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Single-assertion reading estimate; actual decomposition unmeasured.",
+      "multi_hop_qualification": "human_necessity_review_required",
+      "compatible_with_three_request_profile": true
+    },
+    {
+      "id": "CV-15",
+      "bucket": "multi_hop",
+      "claim_sha256": "ed7f7078b55090bd918c258c98285ed59e881e2fbe50df35969c76f70922eb32",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 0,
+        "requests": 3,
+        "input_allocation_units": 33280,
+        "completion_cap_tokens": 3072,
+        "conservative_micro_usd": 197120,
+        "standard_uncached_micro_usd": 97280,
+        "proposed_worker_seconds": 360
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 1,
+        "requests": 6,
+        "input_allocation_units": 66560,
+        "completion_cap_tokens": 6144,
+        "conservative_micro_usd": 394240,
+        "standard_uncached_micro_usd": 194560,
+        "proposed_worker_seconds": 690
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 940,
+        "input_byte_framing_bound": 1452,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Single-assertion reading estimate; actual decomposition unmeasured.",
+      "multi_hop_qualification": "human_necessity_review_required",
+      "compatible_with_three_request_profile": true
+    },
+    {
+      "id": "CV-16",
+      "bucket": "insufficient",
+      "claim_sha256": "ae2efd7e3186a41c59a91b3d325dc1c988921bcc1aa2064ded3e27d32d851276",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 0,
+        "requests": 3,
+        "input_allocation_units": 33280,
+        "completion_cap_tokens": 3072,
+        "conservative_micro_usd": 197120,
+        "standard_uncached_micro_usd": 97280,
+        "proposed_worker_seconds": 360
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 1,
+        "requests": 6,
+        "input_allocation_units": 66560,
+        "completion_cap_tokens": 6144,
+        "conservative_micro_usd": 394240,
+        "standard_uncached_micro_usd": 194560,
+        "proposed_worker_seconds": 690
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 878,
+        "input_byte_framing_bound": 1390,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Single-assertion reading estimate; actual decomposition unmeasured.",
+      "multi_hop_qualification": "not_in_multihop_selection_bucket",
+      "compatible_with_three_request_profile": true
+    },
+    {
+      "id": "CV-17",
+      "bucket": "insufficient",
+      "claim_sha256": "5c7faaa64b9073aa2fda87c62aef634157eb3dee2701530bd4d7c7b6976b6b0c",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 0,
+        "requests": 3,
+        "input_allocation_units": 33280,
+        "completion_cap_tokens": 3072,
+        "conservative_micro_usd": 197120,
+        "standard_uncached_micro_usd": 97280,
+        "proposed_worker_seconds": 360
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 1,
+        "requests": 6,
+        "input_allocation_units": 66560,
+        "completion_cap_tokens": 6144,
+        "conservative_micro_usd": 394240,
+        "standard_uncached_micro_usd": 194560,
+        "proposed_worker_seconds": 690
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 876,
+        "input_byte_framing_bound": 1388,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Single-assertion reading estimate; actual decomposition unmeasured.",
+      "multi_hop_qualification": "not_in_multihop_selection_bucket",
+      "compatible_with_three_request_profile": true
+    },
+    {
+      "id": "CV-18",
+      "bucket": "insufficient",
+      "claim_sha256": "9598ab2049956e9c57762bbf352a0df2d50ce090930eafcd31a47a728f877bef",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 0,
+        "requests": 3,
+        "input_allocation_units": 33280,
+        "completion_cap_tokens": 3072,
+        "conservative_micro_usd": 197120,
+        "standard_uncached_micro_usd": 97280,
+        "proposed_worker_seconds": 360
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 1,
+        "requests": 6,
+        "input_allocation_units": 66560,
+        "completion_cap_tokens": 6144,
+        "conservative_micro_usd": 394240,
+        "standard_uncached_micro_usd": 194560,
+        "proposed_worker_seconds": 690
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 870,
+        "input_byte_framing_bound": 1382,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Single-assertion reading estimate; actual decomposition unmeasured.",
+      "multi_hop_qualification": "not_in_multihop_selection_bucket",
+      "compatible_with_three_request_profile": true
+    },
+    {
+      "id": "CV-19",
+      "bucket": "insufficient",
+      "claim_sha256": "8509656cfe443c45a27689235ce59a0bc79dd59b4015910105f8929c234e4114",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 0,
+        "requests": 3,
+        "input_allocation_units": 33280,
+        "completion_cap_tokens": 3072,
+        "conservative_micro_usd": 197120,
+        "standard_uncached_micro_usd": 97280,
+        "proposed_worker_seconds": 360
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 1,
+        "requests": 6,
+        "input_allocation_units": 66560,
+        "completion_cap_tokens": 6144,
+        "conservative_micro_usd": 394240,
+        "standard_uncached_micro_usd": 194560,
+        "proposed_worker_seconds": 690
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 862,
+        "input_byte_framing_bound": 1374,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Single-assertion reading estimate; actual decomposition unmeasured.",
+      "multi_hop_qualification": "not_in_multihop_selection_bucket",
+      "compatible_with_three_request_profile": true
+    },
+    {
+      "id": "CV-20",
+      "bucket": "insufficient",
+      "claim_sha256": "ba8d2e367d0d035f84231ff4bdc682f467c929ec7fb6f6339e07686a1d1055db",
+      "human_gold_ready": false,
+      "reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 0,
+        "requests": 3,
+        "input_allocation_units": 33280,
+        "completion_cap_tokens": 3072,
+        "conservative_micro_usd": 197120,
+        "standard_uncached_micro_usd": 97280,
+        "proposed_worker_seconds": 360
+      },
+      "mvp_reading_estimate": {
+        "planning_atoms": 1,
+        "max_reformulations_per_atom": 1,
+        "requests": 6,
+        "input_allocation_units": 66560,
+        "completion_cap_tokens": 6144,
+        "conservative_micro_usd": 394240,
+        "standard_uncached_micro_usd": 194560,
+        "proposed_worker_seconds": 690
+      },
+      "reformulation_measurement": {
+        "wire_bytes": 880,
+        "input_byte_framing_bound": 1392,
+        "input_ceiling": 2048
+      },
+      "hard_five_atom_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 0,
+        "requests": 11,
+        "input_allocation_units": 158208,
+        "completion_cap_tokens": 11264,
+        "conservative_micro_usd": 903680,
+        "standard_uncached_micro_usd": 429056,
+        "proposed_worker_seconds": 1240
+      },
+      "hard_five_atom_mvp_envelope": {
+        "planning_atoms": 5,
+        "max_reformulations_per_atom": 1,
+        "requests": 26,
+        "input_allocation_units": 324608,
+        "completion_cap_tokens": 26624,
+        "conservative_micro_usd": 1889280,
+        "standard_uncached_micro_usd": 915456,
+        "proposed_worker_seconds": 2890
+      },
+      "decomposition_risk": "Single-assertion reading estimate; actual decomposition unmeasured.",
+      "multi_hop_qualification": "not_in_multihop_selection_bucket",
+      "compatible_with_three_request_profile": true
+    }
+  ],
+  "estimated_reading_envelope": {
+    "requests": 72,
+    "conservative_micro_usd": 5002240,
+    "standard_uncached_micro_usd": 2443264
+  },
+  "mvp_reading_envelope": {
+    "requests": 150,
+    "conservative_micro_usd": 10127360,
+    "standard_uncached_micro_usd": 4972544,
+    "input_allocation_units": 1718272,
+    "completion_cap_tokens": 153600,
+    "conservative_planning_units": 1871872,
+    "minimum_planning_days_at_90_percent_configured_tpd": 2
+  },
+  "universal_five_atom_envelope": {
+    "requests": 220,
+    "conservative_micro_usd": 18073600,
+    "standard_uncached_micro_usd": 8581120
+  },
+  "proposed_first_batch": [
+    "CV-01",
+    "CV-08",
+    "CV-16"
+  ],
+  "first_batch_conservative_micro_usd": 591360,
+  "first_batch_mvp_conservative_micro_usd": 1182720,
+  "first_batch_mvp_max_requests": 18,
+  "first_batch_mvp_planning_units": 218112,
+  "blockers": [
+    "complete_independent_human_annotations_and_adjudication",
+    "qualify_five_genuine_multihop_cases_without_silent_rewriting",
+    "general_benchmark_case_runner_not_implemented_or_authorized",
+    "multi_atomic_request_and_worker_budgets_need_separate_review",
+    "fresh_credit_quota_and_exact_single_use_owner_authorization"
+  ]
+}

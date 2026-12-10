@@ -1,0 +1,45 @@
+{
+  "dataset_sha256": "cfa7903fc8f57cfddf1d6e4621ab2b10e0e4eecc125541c5f6117c835908048b",
+  "cases": [
+    {
+      "id": "CV-02",
+      "run_id": "af6338cc-f038-4156-8090-e922dc6c11ad",
+      "claim_sha256": "9e10be20b8b6331ae4909391a2eda444b30b142a5df93a5fba7cddb5c1eb8ec2"
+    },
+    {
+      "id": "CV-03",
+      "run_id": "6cb76510-2621-4203-a7ec-950440208906",
+      "claim_sha256": "690a5838709a80aebbd2d3764e1c567478941e816a6ef64d8e5c8beabcf578ae"
+    },
+    {
+      "id": "CV-08",
+      "run_id": "306a633d-055b-4b74-8e0b-2fafacec2390",
+      "claim_sha256": "235b7b2e0e103166b637330722e8447895f624a3fa6633824c8e6c3e593fea3b"
+    },
+    {
+      "id": "CV-11",
+      "run_id": "a004010a-5647-4611-80cb-7fbbc5e1a504",
+      "claim_sha256": "95429d7e4c197f0f76e4de944b54486c1845c5a111ac04003c373335f2c78201"
+    },
+    {
+      "id": "CV-12",
+      "run_id": "0eaf81e1-74de-4db5-b922-184ddbf6f924",
+      "claim_sha256": "441d3c08fd000159c7fb68ca9190b4ffcf899864d763989ecb9906fddb185fb6"
+    },
+    {
+      "id": "CV-17",
+      "run_id": "aad7dbfa-b8f0-4bea-a51e-42ae32a58f37",
+      "claim_sha256": "5c7faaa64b9073aa2fda87c62aef634157eb3dee2701530bd4d7c7b6976b6b0c"
+    },
+    {
+      "id": "CV-18",
+      "run_id": "238274f4-cda9-474e-9803-f7254e1905bc",
+      "claim_sha256": "9598ab2049956e9c57762bbf352a0df2d50ce090930eafcd31a47a728f877bef"
+    },
+    {
+      "id": "CV-19",
+      "run_id": "0a1bd822-65c8-4067-b67f-0932b22770a3",
+      "claim_sha256": "8509656cfe443c45a27689235ce59a0bc79dd59b4015910105f8929c234e4114"
+    }
+  ]
+}

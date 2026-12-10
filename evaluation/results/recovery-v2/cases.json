@@ -1,0 +1,705 @@
+[
+  {
+    "id": "CV-01",
+    "status": "completed",
+    "persisted_status": "completed",
+    "needs_review": false,
+    "quote_checks": [
+      true
+    ],
+    "evidence": [
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_12",
+        "relation": "supports",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      }
+    ],
+    "initial_top5": [
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P1",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_E",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_12",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P1",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P1"
+    ],
+    "atomic_initial_top5": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_E",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_12",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P1"
+      ]
+    ],
+    "provider_usage": {
+      "input_tokens": 1714,
+      "output_tokens": 248,
+      "total_tokens": 1962,
+      "reasoning_tokens": 105
+    },
+    "known_provider_usage": {
+      "input_tokens": 1714,
+      "output_tokens": 248,
+      "total_tokens": 1962,
+      "reasoning_tokens": 105
+    },
+    "source_run_id": "5df3bd51-5f41-42af-a8e6-bb48ec9d3a9d",
+    "source_result_sha256": "36de1da2e5e22caf118dc54c61b3ab74c15c56ebe64071fbafea87367e1867cb",
+    "execution_mode": "hosted",
+    "retrieval_measurement_available": true,
+    "tool_checks": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "latency_seconds": 19.245,
+    "dispatch_count": 3,
+    "verdict": "SUPPORTED",
+    "failure_reasons": [],
+    "provider_failure": false,
+    "budget_stop": false,
+    "authorization_or_budget_stop": false
+  },
+  {
+    "id": "CV-07",
+    "status": "completed",
+    "persisted_status": "completed",
+    "needs_review": false,
+    "quote_checks": [
+      true
+    ],
+    "evidence": [
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_12",
+        "relation": "contradicts",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      }
+    ],
+    "initial_top5": [
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P1",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_12",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_E",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_B",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P4_POINT_D"
+    ],
+    "atomic_initial_top5": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_12",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_E",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_B",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P4_POINT_D"
+      ]
+    ],
+    "provider_usage": {
+      "input_tokens": 1697,
+      "output_tokens": 235,
+      "total_tokens": 1932,
+      "reasoning_tokens": 86
+    },
+    "known_provider_usage": {
+      "input_tokens": 1697,
+      "output_tokens": 235,
+      "total_tokens": 1932,
+      "reasoning_tokens": 86
+    },
+    "source_run_id": "2759a995-544f-4f03-b614-fbff15c013f8",
+    "source_result_sha256": "fc79b5ffb421588b6eeaad45b1d0f4250bd588a007be81ea96248597bb30048c",
+    "execution_mode": "hosted",
+    "retrieval_measurement_available": true,
+    "tool_checks": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "latency_seconds": 16.5,
+    "dispatch_count": 3,
+    "verdict": "CONTRADICTED",
+    "failure_reasons": [],
+    "provider_failure": false,
+    "budget_stop": false,
+    "authorization_or_budget_stop": false
+  },
+  {
+    "id": "CV-14",
+    "status": "completed",
+    "persisted_status": "completed",
+    "needs_review": true,
+    "quote_checks": [
+      true,
+      true
+    ],
+    "evidence": [
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+        "relation": "supports",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII",
+        "relation": "context",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      }
+    ],
+    "initial_top5": [
+      "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P3",
+      "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII"
+    ],
+    "atomic_initial_top5": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P3",
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII"
+      ]
+    ],
+    "provider_usage": {
+      "input_tokens": 4508,
+      "output_tokens": 429,
+      "total_tokens": 4937,
+      "reasoning_tokens": 150
+    },
+    "known_provider_usage": {
+      "input_tokens": 4508,
+      "output_tokens": 429,
+      "total_tokens": 4937,
+      "reasoning_tokens": 150
+    },
+    "source_run_id": "9fb25e22-be38-47e9-add0-e545b92633cf",
+    "source_result_sha256": "10db2e86f3f939131e7468c3e5623264ef7385894ab905407e700471a07fa924",
+    "execution_mode": "hosted",
+    "retrieval_measurement_available": true,
+    "tool_checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "latency_seconds": 21.273,
+    "dispatch_count": 3,
+    "verdict": "NEEDS_REVIEW",
+    "failure_reasons": [],
+    "provider_failure": false,
+    "budget_stop": false,
+    "authorization_or_budget_stop": false
+  },
+  {
+    "id": "CV-16",
+    "status": "completed",
+    "persisted_status": "completed",
+    "needs_review": false,
+    "quote_checks": [
+      true,
+      true
+    ],
+    "evidence": [
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_15",
+        "relation": "contradicts",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P8",
+        "relation": "context",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      }
+    ],
+    "initial_top5": [
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_15",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B_POINT_II",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P8"
+    ],
+    "atomic_initial_top5": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B_POINT_II",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P8"
+      ]
+    ],
+    "provider_usage": {
+      "input_tokens": 2760,
+      "output_tokens": 406,
+      "total_tokens": 3166,
+      "reasoning_tokens": 139
+    },
+    "known_provider_usage": {
+      "input_tokens": 2760,
+      "output_tokens": 406,
+      "total_tokens": 3166,
+      "reasoning_tokens": 139
+    },
+    "source_run_id": "6e5d3dc5-884d-4a6e-a6f6-ba207af39c79",
+    "source_result_sha256": "c6e016437f5a232819684fe81a177e75660da2b0e0c26a81e7f217c0677be768",
+    "execution_mode": "hosted",
+    "retrieval_measurement_available": true,
+    "tool_checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "latency_seconds": 20.988,
+    "dispatch_count": 3,
+    "verdict": "CONTRADICTED",
+    "failure_reasons": [],
+    "provider_failure": false,
+    "budget_stop": false,
+    "authorization_or_budget_stop": false
+  },
+  {
+    "id": "CV-02",
+    "status": "completed",
+    "persisted_status": "completed",
+    "needs_review": false,
+    "quote_checks": [
+      true
+    ],
+    "evidence": [
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2",
+        "relation": "supports",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      }
+    ],
+    "initial_top5": [
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_9",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P1",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P1",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P4"
+    ],
+    "atomic_initial_top5": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P4"
+      ]
+    ],
+    "provider_usage": {
+      "input_tokens": 2124,
+      "output_tokens": 446,
+      "total_tokens": 2570,
+      "reasoning_tokens": 286
+    },
+    "known_provider_usage": {
+      "input_tokens": 2124,
+      "output_tokens": 446,
+      "total_tokens": 2570,
+      "reasoning_tokens": 286
+    },
+    "source_run_id": "af6338cc-f038-4156-8090-e922dc6c11ad",
+    "source_result_sha256": "0c2c20736331fb6d6f7fdafb3c14445db0cfbaffca9867d80068a629034115fb",
+    "execution_mode": "hosted",
+    "retrieval_measurement_available": true,
+    "tool_checks": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "latency_seconds": 18.011,
+    "dispatch_count": 3,
+    "verdict": "SUPPORTED",
+    "failure_reasons": [],
+    "provider_failure": false,
+    "budget_stop": false,
+    "authorization_or_budget_stop": false
+  },
+  {
+    "id": "CV-03",
+    "status": "completed",
+    "persisted_status": "completed",
+    "needs_review": false,
+    "quote_checks": [
+      true
+    ],
+    "evidence": [
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_10",
+        "relation": "supports",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      }
+    ],
+    "initial_top5": [
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_10_P1",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_10",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_10_P2",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_10_P3",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B_POINT_VI"
+    ],
+    "atomic_initial_top5": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_10_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_10",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_10_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_10_P3",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B_POINT_VI"
+      ]
+    ],
+    "provider_usage": {
+      "input_tokens": 2198,
+      "output_tokens": 270,
+      "total_tokens": 2468,
+      "reasoning_tokens": 82
+    },
+    "known_provider_usage": {
+      "input_tokens": 2198,
+      "output_tokens": 270,
+      "total_tokens": 2468,
+      "reasoning_tokens": 82
+    },
+    "source_run_id": "6cb76510-2621-4203-a7ec-950440208906",
+    "source_result_sha256": "7d42cd62b478b68a4513e2ecf1ec789790bcbadc5682be897ffa9fb82a1f2fee",
+    "execution_mode": "hosted",
+    "retrieval_measurement_available": true,
+    "tool_checks": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "latency_seconds": 16.433,
+    "dispatch_count": 3,
+    "verdict": "SUPPORTED",
+    "failure_reasons": [],
+    "provider_failure": false,
+    "budget_stop": false,
+    "authorization_or_budget_stop": false
+  },
+  {
+    "id": "CV-08",
+    "status": "completed",
+    "persisted_status": "completed",
+    "needs_review": false,
+    "quote_checks": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "evidence": [
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_14",
+        "relation": "contradicts",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_14",
+        "relation": "contradicts",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_14",
+        "relation": "contradicts",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_14",
+        "relation": "contradicts",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      }
+    ],
+    "initial_top5": [
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_14",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P2",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_B",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P1",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_2_P12"
+    ],
+    "atomic_initial_top5": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_B",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_2_P12"
+      ]
+    ],
+    "provider_usage": {
+      "input_tokens": 2091,
+      "output_tokens": 354,
+      "total_tokens": 2445,
+      "reasoning_tokens": 0
+    },
+    "known_provider_usage": {
+      "input_tokens": 2091,
+      "output_tokens": 354,
+      "total_tokens": 2445,
+      "reasoning_tokens": 0
+    },
+    "source_run_id": "306a633d-055b-4b74-8e0b-2fafacec2390",
+    "source_result_sha256": "32594ad8dfe575d46a859887d21f94600bb1c37b47eca96bdcaed49f64befdd9",
+    "execution_mode": "hosted",
+    "retrieval_measurement_available": true,
+    "tool_checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "latency_seconds": 16.332,
+    "dispatch_count": 3,
+    "verdict": "CONTRADICTED",
+    "failure_reasons": [],
+    "provider_failure": false,
+    "budget_stop": false,
+    "authorization_or_budget_stop": false
+  },
+  {
+    "id": "CV-11",
+    "status": "completed",
+    "persisted_status": "completed",
+    "needs_review": false,
+    "quote_checks": [
+      true,
+      true
+    ],
+    "evidence": [
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+        "relation": "supports",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV",
+        "relation": "supports",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": [
+          "a38e7bfaa12d24e5807409b681dc80b9b869a2f94f72fe2bac9fab11198dcdc2"
+        ]
+      }
+    ],
+    "initial_top5": [
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P2",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P3_POINT_A",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P4"
+    ],
+    "atomic_initial_top5": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P3_POINT_A",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P4"
+      ]
+    ],
+    "provider_usage": {
+      "input_tokens": 3499,
+      "output_tokens": 457,
+      "total_tokens": 3956,
+      "reasoning_tokens": 208
+    },
+    "known_provider_usage": {
+      "input_tokens": 3499,
+      "output_tokens": 457,
+      "total_tokens": 3956,
+      "reasoning_tokens": 208
+    },
+    "source_run_id": "a004010a-5647-4611-80cb-7fbbc5e1a504",
+    "source_result_sha256": "aa8e9486ab20d58c4e4773a8d6aa8b722316dcac65d319e05a248c3334cb8651",
+    "execution_mode": "hosted",
+    "retrieval_measurement_available": true,
+    "tool_checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "latency_seconds": 22.725,
+    "dispatch_count": 3,
+    "verdict": "SUPPORTED",
+    "failure_reasons": [],
+    "provider_failure": false,
+    "budget_stop": false,
+    "authorization_or_budget_stop": false
+  },
+  {
+    "id": "CV-12",
+    "status": "completed",
+    "persisted_status": "completed",
+    "needs_review": false,
+    "quote_checks": [
+      true,
+      true,
+      true
+    ],
+    "evidence": [
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+        "relation": "supports",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV",
+        "relation": "supports",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": [
+          "a38e7bfaa12d24e5807409b681dc80b9b869a2f94f72fe2bac9fab11198dcdc2"
+        ]
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2",
+        "relation": "supports",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      }
+    ],
+    "initial_top5": [
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_9",
+      "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_5",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P1"
+    ],
+    "atomic_initial_top5": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9",
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_5",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P1"
+      ]
+    ],
+    "provider_usage": {
+      "input_tokens": 3325,
+      "output_tokens": 777,
+      "total_tokens": 4102,
+      "reasoning_tokens": 447
+    },
+    "known_provider_usage": {
+      "input_tokens": 3325,
+      "output_tokens": 777,
+      "total_tokens": 4102,
+      "reasoning_tokens": 447
+    },
+    "source_run_id": "0eaf81e1-74de-4db5-b922-184ddbf6f924",
+    "source_result_sha256": "69fd6ef8d63dbba56856dac38ce154c97c93c43d09acca490d244857553a889f",
+    "execution_mode": "hosted",
+    "retrieval_measurement_available": true,
+    "tool_checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "latency_seconds": 29.049,
+    "dispatch_count": 3,
+    "verdict": "SUPPORTED",
+    "failure_reasons": [],
+    "provider_failure": false,
+    "budget_stop": false,
+    "authorization_or_budget_stop": false
+  },
+  {
+    "id": "CV-17",
+    "status": "failed",
+    "persisted_status": "completed",
+    "needs_review": true,
+    "quote_checks": [],
+    "evidence": [],
+    "initial_top5": [
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P3",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_13",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_43",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P3"
+    ],
+    "atomic_initial_top5": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P3",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_13",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P3"
+      ]
+    ],
+    "provider_usage": {
+      "input_tokens": 210,
+      "output_tokens": 38,
+      "total_tokens": 248,
+      "reasoning_tokens": 0
+    },
+    "known_provider_usage": {
+      "input_tokens": 210,
+      "output_tokens": 38,
+      "total_tokens": 248,
+      "reasoning_tokens": 0
+    },
+    "source_run_id": "aad7dbfa-b8f0-4bea-a51e-42ae32a58f37",
+    "source_result_sha256": "86eb021b823d107fa4bceb85c4c26e52e2cb45f2cd03c16e4ebaa2e97e1b5996",
+    "execution_mode": "hosted",
+    "retrieval_measurement_available": true,
+    "tool_checks": [
+      true,
+      true
+    ],
+    "latency_seconds": 8.323,
+    "dispatch_count": 1,
+    "failure_reasons": [
+      "request_authorization_or_budget_failure"
+    ],
+    "provider_failure": false,
+    "budget_stop": false,
+    "authorization_or_budget_stop": true
+  }
+]

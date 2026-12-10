@@ -1,0 +1,30 @@
+{
+  "Decomposition": {
+    "requests": 20,
+    "input_tokens": 4378,
+    "output_tokens": 938,
+    "reasoning_tokens": 0,
+    "api_latency_ms": 70194.35818996863
+  },
+  "Selection": {
+    "requests": 23,
+    "input_tokens": 40761,
+    "output_tokens": 3824,
+    "reasoning_tokens": 2471,
+    "api_latency_ms": 140225.36011904594
+  },
+  "Assessment": {
+    "requests": 18,
+    "input_tokens": 11741,
+    "output_tokens": 1787,
+    "reasoning_tokens": 33,
+    "api_latency_ms": 77239.55008602934
+  },
+  "Reformulation": {
+    "requests": 3,
+    "input_tokens": 378,
+    "output_tokens": 82,
+    "reasoning_tokens": 0,
+    "api_latency_ms": 12119.987009005854
+  }
+}

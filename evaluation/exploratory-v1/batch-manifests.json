@@ -1,0 +1,73 @@
+{
+  "protocol": "dual-model-ai-exploratory-v1",
+  "reference_provenance": "ai_annotated_exploratory_not_human_validated",
+  "benchmark_sha256": "2f702fc238a068539d5d65eab9419b53e93d876be24b2f15c4eec4e8c4789c53",
+  "frozen_payload_sha256": "cfa7903fc8f57cfddf1d6e4621ab2b10e0e4eecc125541c5f6117c835908048b",
+  "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+  "batches": [
+    {
+      "batch": 1,
+      "session_id": "9cedee8e-56f7-45b9-a056-9a16ee41fb7e",
+      "manifest_sha256": "85e16b984e37103ff0163e7aaf8b2af80db133cb145851211b24561497e7106c",
+      "cases": [
+        "CV-01",
+        "CV-07",
+        "CV-14",
+        "CV-16"
+      ],
+      "max_micro_usd": 1000000,
+      "max_requests": 104,
+      "max_tokens": 200000,
+      "manifest_path": "artifacts\\openai-sessions\\9cedee8e-56f7-45b9-a056-9a16ee41fb7e\\manifest.json",
+      "permission_to_dispatch": false
+    },
+    {
+      "batch": 2,
+      "session_id": "179a7737-b666-4590-85e7-d39a0282444b",
+      "manifest_sha256": "a1c3758ffc6a468917b339527ee671239c77d518a7b5e39a1857b5ba5d157f46",
+      "cases": [
+        "CV-02",
+        "CV-03",
+        "CV-08",
+        "CV-11",
+        "CV-12",
+        "CV-17",
+        "CV-18",
+        "CV-19"
+      ],
+      "max_micro_usd": 1000000,
+      "max_requests": 208,
+      "max_tokens": 200000,
+      "manifest_path": "artifacts\\openai-sessions\\179a7737-b666-4590-85e7-d39a0282444b\\manifest.json",
+      "permission_to_dispatch": false
+    },
+    {
+      "batch": 3,
+      "session_id": "4181740c-0605-4281-92c8-e3258fdc26b7",
+      "manifest_sha256": "40ac1f11f2001aeab600a668bdb28338cea159c4d8886e0acf9477f097bd1b1b",
+      "cases": [
+        "CV-04",
+        "CV-05",
+        "CV-06",
+        "CV-09",
+        "CV-10",
+        "CV-13",
+        "CV-15",
+        "CV-20"
+      ],
+      "max_micro_usd": 1000000,
+      "max_requests": 208,
+      "max_tokens": 200000,
+      "manifest_path": "artifacts\\openai-sessions\\4181740c-0605-4281-92c8-e3258fdc26b7\\manifest.json",
+      "permission_to_dispatch": false
+    }
+  ],
+  "overall_max_micro_usd": 3000000,
+  "overall_max_requests": 520,
+  "overall_max_allocation_units": 600000,
+  "contingency_micro_usd_not_authorized": 2000000,
+  "openai_key_configured": true,
+  "main_live_enabled": false,
+  "owner_execution_grants": 0,
+  "provider_requests": 0
+}

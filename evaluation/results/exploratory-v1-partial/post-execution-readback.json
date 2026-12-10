@@ -1,0 +1,18 @@
+[
+  {
+    "id": "CV-01",
+    "run_id": "7dee9b8b-3fa7-47c6-b132-a37bbc677739",
+    "http": 200,
+    "saved_result_matches": true,
+    "verified_quotes": 1,
+    "model_id": "openai:gpt-6.1-sol"
+  },
+  {
+    "id": "CV-07",
+    "run_id": "7e3715e6-2eda-483e-b854-9ccd390e2510",
+    "http": 200,
+    "saved_result_matches": true,
+    "verified_quotes": 0,
+    "model_id": "openai:gpt-6.1-sol"
+  }
+]

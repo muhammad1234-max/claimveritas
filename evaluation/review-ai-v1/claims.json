@@ -1,0 +1,87 @@
+{
+  "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+  "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+  "dataset_sha256": "2093c4b759c135f7e5b3421807f5b862d44f84c839f735c6c71e25f49727fccf",
+  "cases": [
+    {
+      "id": "CV-01",
+      "claim": "High-risk AI systems must allow automatic recording of events over their lifetime."
+    },
+    {
+      "id": "CV-02",
+      "claim": "Risk management is a continuous iterative process throughout the lifecycle of a high-risk AI system."
+    },
+    {
+      "id": "CV-03",
+      "claim": "Training, validation and testing datasets are required for high-risk AI systems trained with data."
+    },
+    {
+      "id": "CV-04",
+      "claim": "Human oversight must be possible while a high-risk AI system is in use."
+    },
+    {
+      "id": "CV-05",
+      "claim": "High-risk AI systems must achieve appropriate accuracy, robustness and cybersecurity."
+    },
+    {
+      "id": "CV-06",
+      "claim": "Providers of high-risk AI systems must put a quality management system in place."
+    },
+    {
+      "id": "CV-07",
+      "claim": "High-risk AI systems are exempt from automatic event logging."
+    },
+    {
+      "id": "CV-08",
+      "claim": "Human oversight is forbidden for high-risk AI systems."
+    },
+    {
+      "id": "CV-09",
+      "claim": "A high-risk AI system need not achieve any appropriate level of cybersecurity."
+    },
+    {
+      "id": "CV-10",
+      "claim": "Risk management is a one-time exercise that ends before a high-risk AI system is deployed."
+    },
+    {
+      "id": "CV-11",
+      "claim": "The technical documentation that must be drawn up before a high-risk AI system is placed on the market or put into service must include its intended purpose among the minimum documentation elements."
+    },
+    {
+      "id": "CV-12",
+      "claim": "The detailed risk-management-system description required in the technical documentation under Article 11 concerns a process that must run iteratively throughout the high-risk system\u2019s lifecycle, with regular systematic review and updating."
+    },
+    {
+      "id": "CV-13",
+      "claim": "For high-risk AI systems referred to in points 2 to 8 of Annex III, the internal-control conformity assessment checks a quality management system that must include systems and procedures for record-keeping of all relevant documentation and information."
+    },
+    {
+      "id": "CV-14",
+      "claim": "An AI system intended to analyse and filter job applications that performs profiling of natural persons is always considered high-risk under Article 6, notwithstanding the derogation in Article 6(3)."
+    },
+    {
+      "id": "CV-15",
+      "claim": "For high-risk AI systems referred to in points 2 to 8 of Annex III, the conformity assessment without a notified body includes the provider examining the technical documentation to assess compliance with the relevant essential requirements in Chapter III, Section 2."
+    },
+    {
+      "id": "CV-16",
+      "claim": "The Act requires every company in the world to pay a seven percent AI tax."
+    },
+    {
+      "id": "CV-17",
+      "claim": "The Act specifies a universal minimum GPU clock speed of three gigahertz."
+    },
+    {
+      "id": "CV-18",
+      "claim": "The Act guarantees that every compliant AI company will earn a profit."
+    },
+    {
+      "id": "CV-19",
+      "claim": "The Act establishes the exact annual salary of all AI researchers."
+    },
+    {
+      "id": "CV-20",
+      "claim": "The Act mandates that all AI software must be written in the Rust language."
+    }
+  ]
+}

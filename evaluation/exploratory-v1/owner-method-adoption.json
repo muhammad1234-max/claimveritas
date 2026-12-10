@@ -1,0 +1,9 @@
+{
+  "protocol": "dual-model-ai-exploratory-v1",
+  "dataset_sha256": "2087dc155f92c8830c10a7d3499814918d7a022e5f0bf4d7e2ff84d228fc5b10",
+  "authority": "project_owner_explicit_chat_instruction",
+  "recorded_at": "2026-12-04T17:57:27.885668+00:00",
+  "owner_authorized_method_and_candidate": true,
+  "human_source_inspection_attested": false,
+  "paid_execution_authorized": false
+}

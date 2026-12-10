@@ -1,0 +1,19 @@
+{
+  "source": "owner_console",
+  "account_limits_confirmed": true,
+  "quota": {
+    "rpm": 30,
+    "rpd": 1000,
+    "tpm": 8000,
+    "tpd": 200000,
+    "split_status": "unknown",
+    "input_tpm": null,
+    "output_tpm": null,
+    "available_requests_today": null,
+    "available_tokens_today": null,
+    "exclusive_quota_window_confirmed": false
+  },
+  "headroom_checked_at": null,
+  "available_tokens_this_minute": null,
+  "free_plan_no_paid_overage_confirmed": false
+}

@@ -1,0 +1,14 @@
+# Optional local hosted mode. Do not use until an owner-approved session exists.
+# The normal compose.yaml remains mock-only and never receives provider keys.
+services:
+  backend:
+    environment:
+      APP_INFERENCE_MODE: openai
+      LIVE_LLM_ENABLED: ${LIVE_LLM_ENABLED:-false}
+      LLM_PROVIDER: openai
+      LLM_MODEL: gpt-6.1-sol
+      OPENAI_SESSION_ID: ${OPENAI_SESSION_ID:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+    volumes:
+      - ./artifacts/openai-sessions:/app/artifacts/openai-sessions
+      - ./.cache/groq:/app/.cache/groq:ro

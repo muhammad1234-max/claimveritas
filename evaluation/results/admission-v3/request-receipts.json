@@ -1,0 +1,1090 @@
+[
+  {
+    "id": "CV-01",
+    "run_id": "1c35b0b6-bcf2-4d99-a113-b470c363dd10",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 209,
+      "output_tokens": 37,
+      "total_tokens": 246,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 5403.993895990425,
+    "error": null,
+    "reserved_micro_usd": 19250
+  },
+  {
+    "id": "CV-01",
+    "run_id": "1c35b0b6-bcf2-4d99-a113-b470c363dd10",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 1049,
+      "output_tokens": 183,
+      "total_tokens": 1232,
+      "reasoning_tokens": 135,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 6213.292646003538,
+    "error": null,
+    "reserved_micro_usd": 44055
+  },
+  {
+    "id": "CV-01",
+    "run_id": "1c35b0b6-bcf2-4d99-a113-b470c363dd10",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 463,
+      "output_tokens": 58,
+      "total_tokens": 521,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 2814.100898001925,
+    "error": null,
+    "reserved_micro_usd": 24430
+  },
+  {
+    "id": "CV-07",
+    "run_id": "d2dda76c-4791-431d-bded-2b23942ce78f",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 206,
+      "output_tokens": 34,
+      "total_tokens": 240,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 2330.6624539982295,
+    "error": null,
+    "reserved_micro_usd": 19145
+  },
+  {
+    "id": "CV-07",
+    "run_id": "d2dda76c-4791-431d-bded-2b23942ce78f",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 1031,
+      "output_tokens": 135,
+      "total_tokens": 1166,
+      "reasoning_tokens": 87,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 5105.192111004726,
+    "error": null,
+    "reserved_micro_usd": 44605
+  },
+  {
+    "id": "CV-07",
+    "run_id": "d2dda76c-4791-431d-bded-2b23942ce78f",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 460,
+      "output_tokens": 67,
+      "total_tokens": 527,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3392.021024003043,
+    "error": null,
+    "reserved_micro_usd": 24325
+  },
+  {
+    "id": "CV-14",
+    "run_id": "3f15078c-f0e0-4908-9122-8d801a92f59b",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 248,
+      "output_tokens": 76,
+      "total_tokens": 324,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3039.096801003325,
+    "error": null,
+    "reserved_micro_usd": 20400
+  },
+  {
+    "id": "CV-14",
+    "run_id": "3f15078c-f0e0-4908-9122-8d801a92f59b",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 3169,
+      "output_tokens": 198,
+      "total_tokens": 3367,
+      "reasoning_tokens": 113,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 6151.595518007525,
+    "error": null,
+    "reserved_micro_usd": 108715
+  },
+  {
+    "id": "CV-14",
+    "run_id": "3f15078c-f0e0-4908-9122-8d801a92f59b",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 1027,
+      "output_tokens": 124,
+      "total_tokens": 1151,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 4454.762109002331,
+    "error": null,
+    "reserved_micro_usd": 42510
+  },
+  {
+    "id": "CV-16",
+    "run_id": "bf3bbdd4-758a-425f-b133-96d2d7a48d1c",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 228,
+      "output_tokens": 56,
+      "total_tokens": 284,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3388.6271880037384,
+    "error": null,
+    "reserved_micro_usd": 19505
+  },
+  {
+    "id": "CV-16",
+    "run_id": "bf3bbdd4-758a-425f-b133-96d2d7a48d1c",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 1431,
+      "output_tokens": 261,
+      "total_tokens": 1692,
+      "reasoning_tokens": 177,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 8496.838062012102,
+    "error": null,
+    "reserved_micro_usd": 58490
+  },
+  {
+    "id": "CV-16",
+    "run_id": "bf3bbdd4-758a-425f-b133-96d2d7a48d1c",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 1101,
+      "output_tokens": 125,
+      "total_tokens": 1226,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 5501.071815000614,
+    "error": null,
+    "reserved_micro_usd": 42335
+  },
+  {
+    "id": "CV-02",
+    "run_id": "58051d6b-d9ea-400f-a03a-905002cbc642",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 212,
+      "output_tokens": 40,
+      "total_tokens": 252,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 2390.7214850041782,
+    "error": null,
+    "reserved_micro_usd": 19340
+  },
+  {
+    "id": "CV-02",
+    "run_id": "58051d6b-d9ea-400f-a03a-905002cbc642",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 1441,
+      "output_tokens": 364,
+      "total_tokens": 1805,
+      "reasoning_tokens": 314,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 7290.479672999936,
+    "error": null,
+    "reserved_micro_usd": 59875
+  },
+  {
+    "id": "CV-02",
+    "run_id": "58051d6b-d9ea-400f-a03a-905002cbc642",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 471,
+      "output_tokens": 70,
+      "total_tokens": 541,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3161.7963169992436,
+    "error": null,
+    "reserved_micro_usd": 24660
+  },
+  {
+    "id": "CV-03",
+    "run_id": "17a17bf4-9842-4d7e-bcdb-18902cfc8e78",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 240,
+      "output_tokens": 68,
+      "total_tokens": 308,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3269.389291002881,
+    "error": null,
+    "reserved_micro_usd": 19905
+  },
+  {
+    "id": "CV-03",
+    "run_id": "17a17bf4-9842-4d7e-bcdb-18902cfc8e78",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 1434,
+      "output_tokens": 120,
+      "total_tokens": 1554,
+      "reasoning_tokens": 72,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 4632.635545000085,
+    "error": null,
+    "reserved_micro_usd": 61445
+  },
+  {
+    "id": "CV-03",
+    "run_id": "17a17bf4-9842-4d7e-bcdb-18902cfc8e78",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 524,
+      "output_tokens": 80,
+      "total_tokens": 604,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3344.9927940091584,
+    "error": null,
+    "reserved_micro_usd": 25835
+  },
+  {
+    "id": "CV-08",
+    "run_id": "6161ad57-32c1-48fd-a011-a7e44bc0013f",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 205,
+      "output_tokens": 33,
+      "total_tokens": 238,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 2788.001909008017,
+    "error": null,
+    "reserved_micro_usd": 19110
+  },
+  {
+    "id": "CV-08",
+    "run_id": "6161ad57-32c1-48fd-a011-a7e44bc0013f",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 1035,
+      "output_tokens": 113,
+      "total_tokens": 1148,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3876.458348997403,
+    "error": null,
+    "reserved_micro_usd": 41830
+  },
+  {
+    "id": "CV-08",
+    "run_id": "6161ad57-32c1-48fd-a011-a7e44bc0013f",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 733,
+      "output_tokens": 156,
+      "total_tokens": 889,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 5127.694156006328,
+    "error": null,
+    "reserved_micro_usd": 30130
+  },
+  {
+    "id": "CV-11",
+    "run_id": "d0f958cc-51be-4225-91b4-3c031a1dd96d",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 229,
+      "output_tokens": 57,
+      "total_tokens": 286,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3386.2766020029085,
+    "error": null,
+    "reserved_micro_usd": 19830
+  },
+  {
+    "id": "CV-11",
+    "run_id": "d0f958cc-51be-4225-91b4-3c031a1dd96d",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 2370,
+      "output_tokens": 173,
+      "total_tokens": 2543,
+      "reasoning_tokens": 90,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 7070.764204996522,
+    "error": null,
+    "reserved_micro_usd": 82800
+  },
+  {
+    "id": "CV-11",
+    "run_id": "d0f958cc-51be-4225-91b4-3c031a1dd96d",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 906,
+      "output_tokens": 113,
+      "total_tokens": 1019,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 5537.147703013034,
+    "error": null,
+    "reserved_micro_usd": 36705
+  },
+  {
+    "id": "CV-12",
+    "run_id": "5f5b3dac-9e47-479d-a839-139c80cf8b5e",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 233,
+      "output_tokens": 61,
+      "total_tokens": 294,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 4657.8813059895765,
+    "error": null,
+    "reserved_micro_usd": 20045
+  },
+  {
+    "id": "CV-12",
+    "run_id": "5f5b3dac-9e47-479d-a839-139c80cf8b5e",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 2155,
+      "output_tokens": 634,
+      "total_tokens": 2789,
+      "reasoning_tokens": 516,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 13445.163416006835,
+    "error": null,
+    "reserved_micro_usd": 78540
+  },
+  {
+    "id": "CV-12",
+    "run_id": "5f5b3dac-9e47-479d-a839-139c80cf8b5e",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 798,
+      "output_tokens": 143,
+      "total_tokens": 941,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 5243.817923008464,
+    "error": null,
+    "reserved_micro_usd": 32470
+  },
+  {
+    "id": "CV-17",
+    "run_id": "9259bf8c-adeb-402c-8634-ba8937be02cb",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 210,
+      "output_tokens": 38,
+      "total_tokens": 248,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3457.7438670094125,
+    "error": null,
+    "reserved_micro_usd": 19205
+  },
+  {
+    "id": "CV-17",
+    "run_id": "9259bf8c-adeb-402c-8634-ba8937be02cb",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 3876,
+      "output_tokens": 13,
+      "total_tokens": 3889,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3225.7913399953395,
+    "error": null,
+    "reserved_micro_usd": 135050
+  },
+  {
+    "id": "CV-17",
+    "run_id": "9259bf8c-adeb-402c-8634-ba8937be02cb",
+    "operation": "Reformulation",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 128,
+      "output_tokens": 30,
+      "total_tokens": 158,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3505.7134789967677,
+    "error": null,
+    "reserved_micro_usd": 17180
+  },
+  {
+    "id": "CV-17",
+    "run_id": "9259bf8c-adeb-402c-8634-ba8937be02cb",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 3398,
+      "output_tokens": 47,
+      "total_tokens": 3445,
+      "reasoning_tokens": 33,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 4640.776498999912,
+    "error": null,
+    "reserved_micro_usd": 111300
+  },
+  {
+    "id": "CV-18",
+    "run_id": "1eb6511a-cee8-4a59-a019-229b36de38cd",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 208,
+      "output_tokens": 36,
+      "total_tokens": 244,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3780.5227560020285,
+    "error": null,
+    "reserved_micro_usd": 19190
+  },
+  {
+    "id": "CV-18",
+    "run_id": "1eb6511a-cee8-4a59-a019-229b36de38cd",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 1140,
+      "output_tokens": 134,
+      "total_tokens": 1274,
+      "reasoning_tokens": 84,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 5861.750199997914,
+    "error": null,
+    "reserved_micro_usd": 46310
+  },
+  {
+    "id": "CV-18",
+    "run_id": "1eb6511a-cee8-4a59-a019-229b36de38cd",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 507,
+      "output_tokens": 68,
+      "total_tokens": 575,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 4489.746416002163,
+    "error": null,
+    "reserved_micro_usd": 25605
+  },
+  {
+    "id": "CV-19",
+    "run_id": "a00a9e8f-5ef2-43c0-89a0-0cdbf71e492d",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 207,
+      "output_tokens": 35,
+      "total_tokens": 242,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 4730.520113997045,
+    "error": null,
+    "reserved_micro_usd": 19170
+  },
+  {
+    "id": "CV-19",
+    "run_id": "a00a9e8f-5ef2-43c0-89a0-0cdbf71e492d",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 994,
+      "output_tokens": 12,
+      "total_tokens": 1006,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 4747.973636011011,
+    "error": null,
+    "reserved_micro_usd": 46650
+  },
+  {
+    "id": "CV-19",
+    "run_id": "a00a9e8f-5ef2-43c0-89a0-0cdbf71e492d",
+    "operation": "Reformulation",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 122,
+      "output_tokens": 26,
+      "total_tokens": 148,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 4450.275866998709,
+    "error": null,
+    "reserved_micro_usd": 17110
+  },
+  {
+    "id": "CV-19",
+    "run_id": "a00a9e8f-5ef2-43c0-89a0-0cdbf71e492d",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 1502,
+      "output_tokens": 12,
+      "total_tokens": 1514,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3892.237047999515,
+    "error": null,
+    "reserved_micro_usd": 63780
+  },
+  {
+    "id": "CV-04",
+    "run_id": "7d6953fd-0a51-4c93-ad74-28171e4c205c",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 210,
+      "output_tokens": 38,
+      "total_tokens": 248,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 2226.642740992247,
+    "error": null,
+    "reserved_micro_usd": 19195
+  },
+  {
+    "id": "CV-04",
+    "run_id": "7d6953fd-0a51-4c93-ad74-28171e4c205c",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 1392,
+      "output_tokens": 110,
+      "total_tokens": 1502,
+      "reasoning_tokens": 62,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 4073.2648799894378,
+    "error": null,
+    "reserved_micro_usd": 56500
+  },
+  {
+    "id": "CV-04",
+    "run_id": "7d6953fd-0a51-4c93-ad74-28171e4c205c",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 484,
+      "output_tokens": 62,
+      "total_tokens": 546,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 2988.5626359900925,
+    "error": null,
+    "reserved_micro_usd": 24900
+  },
+  {
+    "id": "CV-05",
+    "run_id": "5ba4a859-5502-406a-a14b-30fbb135ebbb",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 208,
+      "output_tokens": 36,
+      "total_tokens": 244,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 2581.6094579931814,
+    "error": null,
+    "reserved_micro_usd": 19265
+  },
+  {
+    "id": "CV-05",
+    "run_id": "5ba4a859-5502-406a-a14b-30fbb135ebbb",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 1135,
+      "output_tokens": 154,
+      "total_tokens": 1289,
+      "reasoning_tokens": 106,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 6420.530410003266,
+    "error": null,
+    "reserved_micro_usd": 43605
+  },
+  {
+    "id": "CV-05",
+    "run_id": "5ba4a859-5502-406a-a14b-30fbb135ebbb",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 479,
+      "output_tokens": 65,
+      "total_tokens": 544,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3114.7108299919637,
+    "error": null,
+    "reserved_micro_usd": 24990
+  },
+  {
+    "id": "CV-06",
+    "run_id": "c77dbec3-7518-48cf-8f59-8dacae82256d",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 210,
+      "output_tokens": 38,
+      "total_tokens": 248,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 2718.711681998684,
+    "error": null,
+    "reserved_micro_usd": 19240
+  },
+  {
+    "id": "CV-06",
+    "run_id": "c77dbec3-7518-48cf-8f59-8dacae82256d",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 1011,
+      "output_tokens": 250,
+      "total_tokens": 1261,
+      "reasoning_tokens": 200,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 6181.820922007319,
+    "error": null,
+    "reserved_micro_usd": 44935
+  },
+  {
+    "id": "CV-06",
+    "run_id": "c77dbec3-7518-48cf-8f59-8dacae82256d",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 456,
+      "output_tokens": 61,
+      "total_tokens": 517,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 4027.309482989949,
+    "error": null,
+    "reserved_micro_usd": 24170
+  },
+  {
+    "id": "CV-09",
+    "run_id": "1f67d981-228d-408d-bf0f-63cc335382a2",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 209,
+      "output_tokens": 37,
+      "total_tokens": 246,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3043.0481779912952,
+    "error": null,
+    "reserved_micro_usd": 19230
+  },
+  {
+    "id": "CV-09",
+    "run_id": "1f67d981-228d-408d-bf0f-63cc335382a2",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 1515,
+      "output_tokens": 81,
+      "total_tokens": 1596,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 4007.7610540029127,
+    "error": null,
+    "reserved_micro_usd": 58420
+  },
+  {
+    "id": "CV-09",
+    "run_id": "1f67d981-228d-408d-bf0f-63cc335382a2",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 690,
+      "output_tokens": 111,
+      "total_tokens": 801,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 4265.532863995759,
+    "error": null,
+    "reserved_micro_usd": 30170
+  },
+  {
+    "id": "CV-10",
+    "run_id": "0296956d-07ec-4c1e-aeda-5014d95b1afe",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 213,
+      "output_tokens": 41,
+      "total_tokens": 254,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3461.2843219947536,
+    "error": null,
+    "reserved_micro_usd": 19290
+  },
+  {
+    "id": "CV-10",
+    "run_id": "0296956d-07ec-4c1e-aeda-5014d95b1afe",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 1855,
+      "output_tokens": 236,
+      "total_tokens": 2091,
+      "reasoning_tokens": 186,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 9531.585921009537,
+    "error": null,
+    "reserved_micro_usd": 73520
+  },
+  {
+    "id": "CV-10",
+    "run_id": "0296956d-07ec-4c1e-aeda-5014d95b1afe",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 489,
+      "output_tokens": 72,
+      "total_tokens": 561,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3971.77594799723,
+    "error": null,
+    "reserved_micro_usd": 24995
+  },
+  {
+    "id": "CV-13",
+    "run_id": "fb16a33e-54b2-4562-93c1-593868d7a7a3",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 240,
+      "output_tokens": 68,
+      "total_tokens": 308,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3955.244415003108,
+    "error": null,
+    "reserved_micro_usd": 20100
+  },
+  {
+    "id": "CV-13",
+    "run_id": "fb16a33e-54b2-4562-93c1-593868d7a7a3",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 2935,
+      "output_tokens": 296,
+      "total_tokens": 3231,
+      "reasoning_tokens": 179,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 9323.454554003547,
+    "error": null,
+    "reserved_micro_usd": 103165
+  },
+  {
+    "id": "CV-13",
+    "run_id": "fb16a33e-54b2-4562-93c1-593868d7a7a3",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 859,
+      "output_tokens": 139,
+      "total_tokens": 998,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 4720.097737998003,
+    "error": null,
+    "reserved_micro_usd": 33835
+  },
+  {
+    "id": "CV-15",
+    "run_id": "167f242a-148b-43f9-a363-1670ea4e9707",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 243,
+      "output_tokens": 71,
+      "total_tokens": 314,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 5973.475348990178,
+    "error": null,
+    "reserved_micro_usd": 20170
+  },
+  {
+    "id": "CV-15",
+    "run_id": "167f242a-148b-43f9-a363-1670ea4e9707",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 3065,
+      "output_tokens": 141,
+      "total_tokens": 3206,
+      "reasoning_tokens": 57,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 6136.295656004222,
+    "error": null,
+    "reserved_micro_usd": 104585
+  },
+  {
+    "id": "CV-15",
+    "run_id": "167f242a-148b-43f9-a363-1670ea4e9707",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 659,
+      "output_tokens": 113,
+      "total_tokens": 772,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 4940.030421013944,
+    "error": null,
+    "reserved_micro_usd": 28820
+  },
+  {
+    "id": "CV-20",
+    "run_id": "30370fbd-4a3b-4e9c-88a5-f52436ba8fd6",
+    "operation": "Decomposition",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 210,
+      "output_tokens": 38,
+      "total_tokens": 248,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3610.904375993414,
+    "error": null,
+    "reserved_micro_usd": 19215
+  },
+  {
+    "id": "CV-20",
+    "run_id": "30370fbd-4a3b-4e9c-88a5-f52436ba8fd6",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 1006,
+      "output_tokens": 12,
+      "total_tokens": 1018,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 3794.8654560022987,
+    "error": null,
+    "reserved_micro_usd": 46685
+  },
+  {
+    "id": "CV-20",
+    "run_id": "30370fbd-4a3b-4e9c-88a5-f52436ba8fd6",
+    "operation": "Reformulation",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 128,
+      "output_tokens": 26,
+      "total_tokens": 154,
+      "reasoning_tokens": 0,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 4163.997663010377,
+    "error": null,
+    "reserved_micro_usd": 17200
+  },
+  {
+    "id": "CV-20",
+    "run_id": "30370fbd-4a3b-4e9c-88a5-f52436ba8fd6",
+    "operation": "Selection",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 822,
+      "output_tokens": 145,
+      "total_tokens": 967,
+      "reasoning_tokens": 60,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 6104.833017991041,
+    "error": null,
+    "reserved_micro_usd": 34435
+  },
+  {
+    "id": "CV-20",
+    "run_id": "30370fbd-4a3b-4e9c-88a5-f52436ba8fd6",
+    "operation": "Assessment",
+    "http": 200,
+    "status": "validated",
+    "usage": {
+      "input_tokens": 635,
+      "output_tokens": 160,
+      "total_tokens": 795,
+      "reasoning_tokens": 33,
+      "cached_input_tokens": 0
+    },
+    "latency_ms": 6144.3790110060945,
+    "error": null,
+    "reserved_micro_usd": 28095
+  }
+]

@@ -1,0 +1,2087 @@
+{
+  "result": {
+    "run_id": "9259bf8c-adeb-402c-8634-ba8937be02cb",
+    "input_text": "The Act specifies a universal minimum GPU clock speed of three gigahertz.",
+    "status": "completed",
+    "document_version": "EU_2024_1689_OJ_2024_07_12_EN",
+    "corpus_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+    "model_id": "openai:gpt-6.1-sol",
+    "started_at": "2026-12-05T07:40:43.534028Z",
+    "completed_at": "2026-12-05T07:41:14.866821Z",
+    "duration_ms": 31332,
+    "atomic_results": [
+      {
+        "result_id": "835fa3d2-96bc-4528-9b54-4564fb9d390b",
+        "ordinal": 0,
+        "atomic_claim": "The Act specifies a universal minimum GPU clock speed of three gigahertz.",
+        "machine_verdict": "INSUFFICIENT_EVIDENCE",
+        "needs_review": false,
+        "reasoning": "OpenAI assessment. assessment_complete",
+        "retry_count": 1,
+        "evidence": [],
+        "review_decision": null,
+        "review_history": [],
+        "workflow_metadata": {
+          "claim": {
+            "end": 73,
+            "text": "The Act specifies a universal minimum GPU clock speed of three gigahertz.",
+            "start": 0
+          },
+          "errors": [],
+          "reason": "assessment_complete",
+          "queries": [
+            "The Act specifies a universal minimum GPU clock speed of three gigahertz.",
+            "Does the Act require all GPUs to have a minimum clock speed of 3 GHz?"
+          ],
+          "attempts": [
+            {
+              "query": "The Act specifies a universal minimum GPU clock speed of three gigahertz.",
+              "initial": [
+                {
+                  "path": [],
+                  "rank": 1,
+                  "chunk": {
+                    "end": 2279,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "343c2d2650f4c5e7cd9bd621f5ee5eeac61659553dbe074ca59477739743589e"
+                  },
+                  "ranks": {
+                    "semantic": 1
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.6067945776344986
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.01639344262295082,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P3"
+                },
+                {
+                  "path": [],
+                  "rank": 2,
+                  "chunk": {
+                    "end": 9099,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "bd65dc95df9f2c86ce8a976f4ce36dd8d8012b5790314debb05d04db8ef98b7a"
+                  },
+                  "ranks": {
+                    "semantic": 2
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.592980998545319
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.016129032258064516,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3"
+                },
+                {
+                  "path": [],
+                  "rank": 3,
+                  "chunk": {
+                    "end": 8070,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "ef8656204ee01fd7e4846af35cab4d19d9e11417167d87b945a6b646ec60d6c2"
+                  },
+                  "ranks": {
+                    "semantic": 3
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.586811142766808
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.015873015873015872,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_13"
+                },
+                {
+                  "path": [],
+                  "rank": 4,
+                  "chunk": {
+                    "end": 8032,
+                    "start": 5294,
+                    "ordinal": 1,
+                    "raw_sha256": "805779b508929d5ab7e8d8ed5c26427e672d31be58601d3b86e1025b93765788"
+                  },
+                  "ranks": {
+                    "semantic": 4
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.5792162590985378
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.015625,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                },
+                {
+                  "path": [],
+                  "rank": 5,
+                  "chunk": {
+                    "end": 1425,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "a41bdd9012d3e7f2cc57f965a77bc23d0df1fa65ddeddfa6a1a191c83182cb96"
+                  },
+                  "ranks": {
+                    "semantic": 5
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.5775800095546251
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.015384615384615385,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P3"
+                }
+              ],
+              "references": {
+                "results": [
+                  {
+                    "path": [
+                      {
+                        "kind": "containment",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                      },
+                      {
+                        "id": "4778069883d5557c7f60305da93e4879df54db76ab17c68f3c3d64c32af56e2a",
+                        "kind": "reference",
+                        "mention": "Annex VII",
+                        "verified": true,
+                        "end_offset": 1397,
+                        "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+                        "reference_id": "4778069883d5557c7f60305da93e4879df54db76ab17c68f3c3d64c32af56e2a",
+                        "start_offset": 1388,
+                        "target_label": "ANNEX_VII",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII",
+                        "classification": "verified",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+                        "review_metadata": {
+                          "reviewer": "Codex source inspection; independent team legal review pending",
+                          "review_note": "The alternative named procedure uses Annex VII.",
+                          "review_method": "source_inspection"
+                        },
+                        "extraction_method": "explicit_text_v1.0.1"
+                      }
+                    ],
+                    "rank": 1,
+                    "chunk": {
+                      "end": 12262,
+                      "start": 6855,
+                      "ordinal": 1,
+                      "raw_sha256": "45e8fc083d4591cd74b148db41083d0bf5185730885b298dd5c38af50395fc48"
+                    },
+                    "origin": "reference_hop",
+                    "hop_depth": 1,
+                    "relevance": {
+                      "cosine": 0.5594248675785843,
+                      "lexical": 0.0
+                    },
+                    "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII",
+                    "seed_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                  },
+                  {
+                    "path": [
+                      {
+                        "kind": "containment",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                      },
+                      {
+                        "id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+                        "kind": "reference",
+                        "mention": "Annex VI",
+                        "verified": true,
+                        "end_offset": 209,
+                        "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+                        "reference_id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+                        "start_offset": 201,
+                        "target_label": "ANNEX_VI",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+                        "classification": "verified",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+                        "review_metadata": {
+                          "reviewer": "Codex source inspection; independent team legal review pending",
+                          "review_note": "Internal-control procedure points to Annex VI.",
+                          "review_method": "source_inspection"
+                        },
+                        "extraction_method": "explicit_text_v1.0.1"
+                      }
+                    ],
+                    "rank": 2,
+                    "chunk": {
+                      "end": 1139,
+                      "start": 0,
+                      "ordinal": 0,
+                      "raw_sha256": "757afa98ff15ccb57b60eef0e08b8a7d0782ba546c27a8135fa8388491bd393d"
+                    },
+                    "origin": "reference_hop",
+                    "hop_depth": 1,
+                    "relevance": {
+                      "cosine": 0.49543990181207387,
+                      "lexical": 0.0
+                    },
+                    "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+                    "seed_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                  },
+                  {
+                    "path": [
+                      {
+                        "kind": "containment",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                      },
+                      {
+                        "id": "2635be51e1f1b61a51e82a308c6274783b4504ed490ae6901fef0a1522ecc5d7",
+                        "kind": "reference",
+                        "mention": "Annex III",
+                        "verified": true,
+                        "end_offset": 85,
+                        "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+                        "reference_id": "2635be51e1f1b61a51e82a308c6274783b4504ed490ae6901fef0a1522ecc5d7",
+                        "start_offset": 76,
+                        "target_label": "ANNEX_III_ITEM_1",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III_ITEM_1",
+                        "classification": "verified",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+                        "review_metadata": {
+                          "reviewer": "Codex source inspection; independent team legal review pending",
+                          "review_note": "Biometrics classification points to numbered item 1 of Annex III.",
+                          "review_method": "source_inspection"
+                        },
+                        "extraction_method": "explicit_text_v1.0.1"
+                      }
+                    ],
+                    "rank": 3,
+                    "chunk": {
+                      "end": 2065,
+                      "start": 0,
+                      "ordinal": 0,
+                      "raw_sha256": "006eada2476075305c3481a9940e016beba76fc736784722bdc96d472c6a7b98"
+                    },
+                    "origin": "reference_hop",
+                    "hop_depth": 1,
+                    "relevance": {
+                      "cosine": 0.47236379816316354,
+                      "lexical": 0.0
+                    },
+                    "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III_ITEM_1",
+                    "seed_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                  },
+                  {
+                    "path": [
+                      {
+                        "kind": "containment",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                      },
+                      {
+                        "id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+                        "kind": "reference",
+                        "mention": "Annex VI",
+                        "verified": true,
+                        "end_offset": 209,
+                        "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+                        "reference_id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+                        "start_offset": 201,
+                        "target_label": "ANNEX_VI",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+                        "classification": "verified",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+                        "review_metadata": {
+                          "reviewer": "Codex source inspection; independent team legal review pending",
+                          "review_note": "Internal-control procedure points to Annex VI.",
+                          "review_method": "source_inspection"
+                        },
+                        "extraction_method": "explicit_text_v1.0.1"
+                      },
+                      {
+                        "kind": "containment",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_2",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI"
+                      },
+                      {
+                        "id": "24ce4cbe7e1d31d87523cd52ff199d137a1ffc061cae6b7d5b2195afb9bf866d",
+                        "kind": "reference",
+                        "mention": "Article 17",
+                        "verified": true,
+                        "end_offset": 177,
+                        "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+                        "reference_id": "24ce4cbe7e1d31d87523cd52ff199d137a1ffc061cae6b7d5b2195afb9bf866d",
+                        "start_offset": 167,
+                        "target_label": "ART_17",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_17",
+                        "classification": "verified",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_2",
+                        "review_metadata": {
+                          "reviewer": "Codex source inspection; independent team legal review pending",
+                          "review_note": "Internal-control quality-management check points to Article 17.",
+                          "review_method": "source_inspection"
+                        },
+                        "extraction_method": "explicit_text_v1.0.1"
+                      }
+                    ],
+                    "rank": 4,
+                    "chunk": {
+                      "end": 9652,
+                      "start": 8333,
+                      "ordinal": 1,
+                      "raw_sha256": "7da141b8008244b122693bd0875faea130d5f7d8fa08c78cd56aa93d4e69b4c5"
+                    },
+                    "origin": "reference_hop",
+                    "hop_depth": 2,
+                    "relevance": {
+                      "cosine": 0.5422116679612302,
+                      "lexical": 0.0
+                    },
+                    "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_17",
+                    "seed_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                  }
+                ],
+                "max_depth": 2,
+                "diagnostics": {
+                  "cycles_or_duplicate_targets": 1
+                },
+                "max_additional": 10,
+                "trusted_occurrences": 12,
+                "excluded_unresolved_diagnostics": 57,
+                "excluded_unreviewed_occurrences": 112
+              },
+              "retry_count": 0,
+              "retrieval_diagnostics": {
+                "dense_only": true,
+                "empty_results": false,
+                "coverage_warning": "Relevance is not proof of coverage, entailment or applicability.",
+                "empty_lexical_hits": true,
+                "duplicate_method_hits": 0,
+                "explicit_outside_subset": [],
+                "overlapping_initial_sections": [
+                  [
+                    "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3",
+                    "EU_2024_1689_OJ_2024_07_12_EN:ART_13"
+                  ],
+                  [
+                    "EU_2024_1689_OJ_2024_07_12_EN:ART_43",
+                    "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P3"
+                  ]
+                ]
+              }
+            },
+            {
+              "query": "Does the Act require all GPUs to have a minimum clock speed of 3 GHz?",
+              "initial": [
+                {
+                  "path": [],
+                  "rank": 1,
+                  "chunk": {
+                    "end": 1425,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "a41bdd9012d3e7f2cc57f965a77bc23d0df1fa65ddeddfa6a1a191c83182cb96"
+                  },
+                  "ranks": {
+                    "semantic": 1
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.6060096206071862
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.01639344262295082,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P3"
+                },
+                {
+                  "path": [],
+                  "rank": 2,
+                  "chunk": {
+                    "end": 318,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "0585c3190036cda1fcaba1e123ae91c18fca0697dc02ae437b029421ee7f53ac"
+                  },
+                  "ranks": {
+                    "semantic": 2
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.5910024046897888
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.016129032258064516,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_1_POINT_E"
+                },
+                {
+                  "path": [],
+                  "rank": 3,
+                  "chunk": {
+                    "end": 8032,
+                    "start": 5294,
+                    "ordinal": 1,
+                    "raw_sha256": "805779b508929d5ab7e8d8ed5c26427e672d31be58601d3b86e1025b93765788"
+                  },
+                  "ranks": {
+                    "semantic": 3
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.5812951922416687
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.015873015873015872,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                },
+                {
+                  "path": [],
+                  "rank": 4,
+                  "chunk": {
+                    "end": 8070,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "ef8656204ee01fd7e4846af35cab4d19d9e11417167d87b945a6b646ec60d6c2"
+                  },
+                  "ranks": {
+                    "semantic": 4
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.5788964629173279
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.015625,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_13"
+                },
+                {
+                  "path": [],
+                  "rank": 5,
+                  "chunk": {
+                    "end": 430,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "7f3af5dcc7cd78760f8279931808b9b93b6f4540203afddc6ac2187e8d82bb46"
+                  },
+                  "ranks": {
+                    "semantic": 5
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.578719973564148
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.015384615384615385,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P4"
+                }
+              ],
+              "references": {
+                "results": [
+                  {
+                    "path": [
+                      {
+                        "kind": "containment",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                      },
+                      {
+                        "id": "4778069883d5557c7f60305da93e4879df54db76ab17c68f3c3d64c32af56e2a",
+                        "kind": "reference",
+                        "mention": "Annex VII",
+                        "verified": true,
+                        "end_offset": 1397,
+                        "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+                        "reference_id": "4778069883d5557c7f60305da93e4879df54db76ab17c68f3c3d64c32af56e2a",
+                        "start_offset": 1388,
+                        "target_label": "ANNEX_VII",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII",
+                        "classification": "verified",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+                        "review_metadata": {
+                          "reviewer": "Codex source inspection; independent team legal review pending",
+                          "review_note": "The alternative named procedure uses Annex VII.",
+                          "review_method": "source_inspection"
+                        },
+                        "extraction_method": "explicit_text_v1.0.1"
+                      }
+                    ],
+                    "rank": 1,
+                    "chunk": {
+                      "end": 12262,
+                      "start": 6855,
+                      "ordinal": 1,
+                      "raw_sha256": "45e8fc083d4591cd74b148db41083d0bf5185730885b298dd5c38af50395fc48"
+                    },
+                    "origin": "reference_hop",
+                    "hop_depth": 1,
+                    "relevance": {
+                      "cosine": 0.564715836329213,
+                      "lexical": 0.0
+                    },
+                    "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII",
+                    "seed_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                  },
+                  {
+                    "path": [
+                      {
+                        "kind": "containment",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                      },
+                      {
+                        "id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+                        "kind": "reference",
+                        "mention": "Annex VI",
+                        "verified": true,
+                        "end_offset": 209,
+                        "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+                        "reference_id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+                        "start_offset": 201,
+                        "target_label": "ANNEX_VI",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+                        "classification": "verified",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+                        "review_metadata": {
+                          "reviewer": "Codex source inspection; independent team legal review pending",
+                          "review_note": "Internal-control procedure points to Annex VI.",
+                          "review_method": "source_inspection"
+                        },
+                        "extraction_method": "explicit_text_v1.0.1"
+                      }
+                    ],
+                    "rank": 2,
+                    "chunk": {
+                      "end": 1139,
+                      "start": 0,
+                      "ordinal": 0,
+                      "raw_sha256": "757afa98ff15ccb57b60eef0e08b8a7d0782ba546c27a8135fa8388491bd393d"
+                    },
+                    "origin": "reference_hop",
+                    "hop_depth": 1,
+                    "relevance": {
+                      "cosine": 0.5176001787185669,
+                      "lexical": 0.0
+                    },
+                    "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+                    "seed_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                  },
+                  {
+                    "path": [
+                      {
+                        "kind": "containment",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                      },
+                      {
+                        "id": "2635be51e1f1b61a51e82a308c6274783b4504ed490ae6901fef0a1522ecc5d7",
+                        "kind": "reference",
+                        "mention": "Annex III",
+                        "verified": true,
+                        "end_offset": 85,
+                        "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+                        "reference_id": "2635be51e1f1b61a51e82a308c6274783b4504ed490ae6901fef0a1522ecc5d7",
+                        "start_offset": 76,
+                        "target_label": "ANNEX_III_ITEM_1",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III_ITEM_1",
+                        "classification": "verified",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+                        "review_metadata": {
+                          "reviewer": "Codex source inspection; independent team legal review pending",
+                          "review_note": "Biometrics classification points to numbered item 1 of Annex III.",
+                          "review_method": "source_inspection"
+                        },
+                        "extraction_method": "explicit_text_v1.0.1"
+                      }
+                    ],
+                    "rank": 3,
+                    "chunk": {
+                      "end": 2065,
+                      "start": 0,
+                      "ordinal": 0,
+                      "raw_sha256": "006eada2476075305c3481a9940e016beba76fc736784722bdc96d472c6a7b98"
+                    },
+                    "origin": "reference_hop",
+                    "hop_depth": 1,
+                    "relevance": {
+                      "cosine": 0.4745145879541217,
+                      "lexical": 0.0
+                    },
+                    "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III_ITEM_1",
+                    "seed_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                  },
+                  {
+                    "path": [
+                      {
+                        "kind": "containment",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                      },
+                      {
+                        "id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+                        "kind": "reference",
+                        "mention": "Annex VI",
+                        "verified": true,
+                        "end_offset": 209,
+                        "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+                        "reference_id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+                        "start_offset": 201,
+                        "target_label": "ANNEX_VI",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+                        "classification": "verified",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+                        "review_metadata": {
+                          "reviewer": "Codex source inspection; independent team legal review pending",
+                          "review_note": "Internal-control procedure points to Annex VI.",
+                          "review_method": "source_inspection"
+                        },
+                        "extraction_method": "explicit_text_v1.0.1"
+                      },
+                      {
+                        "kind": "containment",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_2",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI"
+                      },
+                      {
+                        "id": "24ce4cbe7e1d31d87523cd52ff199d137a1ffc061cae6b7d5b2195afb9bf866d",
+                        "kind": "reference",
+                        "mention": "Article 17",
+                        "verified": true,
+                        "end_offset": 177,
+                        "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+                        "reference_id": "24ce4cbe7e1d31d87523cd52ff199d137a1ffc061cae6b7d5b2195afb9bf866d",
+                        "start_offset": 167,
+                        "target_label": "ART_17",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_17",
+                        "classification": "verified",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_2",
+                        "review_metadata": {
+                          "reviewer": "Codex source inspection; independent team legal review pending",
+                          "review_note": "Internal-control quality-management check points to Article 17.",
+                          "review_method": "source_inspection"
+                        },
+                        "extraction_method": "explicit_text_v1.0.1"
+                      }
+                    ],
+                    "rank": 4,
+                    "chunk": {
+                      "end": 9652,
+                      "start": 8333,
+                      "ordinal": 1,
+                      "raw_sha256": "7da141b8008244b122693bd0875faea130d5f7d8fa08c78cd56aa93d4e69b4c5"
+                    },
+                    "origin": "reference_hop",
+                    "hop_depth": 2,
+                    "relevance": {
+                      "cosine": 0.5728409290313721,
+                      "lexical": 0.0
+                    },
+                    "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_17",
+                    "seed_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                  }
+                ],
+                "max_depth": 2,
+                "diagnostics": {
+                  "cycles_or_duplicate_targets": 1
+                },
+                "max_additional": 10,
+                "trusted_occurrences": 12,
+                "excluded_unresolved_diagnostics": 57,
+                "excluded_unreviewed_occurrences": 112
+              },
+              "retry_count": 1,
+              "retrieval_diagnostics": {
+                "dense_only": true,
+                "empty_results": false,
+                "coverage_warning": "Relevance is not proof of coverage, entailment or applicability.",
+                "empty_lexical_hits": true,
+                "duplicate_method_hits": 0,
+                "explicit_outside_subset": [],
+                "overlapping_initial_sections": [
+                  [
+                    "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P3",
+                    "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+                  ]
+                ]
+              }
+            }
+          ],
+          "assessment": {
+            "judgments": [],
+            "conclusion": "insufficient",
+            "confidence": "adequate"
+          },
+          "retry_count": 1,
+          "provider_audit": {
+            "calls": [
+              {
+                "usage": {
+                  "input_tokens": 210,
+                  "total_tokens": 248,
+                  "output_tokens": 38,
+                  "reasoning_tokens": 0,
+                  "cached_input_tokens": 0
+                },
+                "status": "validated",
+                "operation": "Decomposition",
+                "latency_ms": 3457.7438670094125,
+                "diagnostics": {
+                  "stage": "complete",
+                  "ambiguous": false,
+                  "schema_accepted": true,
+                  "failure_category": null,
+                  "offsets_verified": true,
+                  "profile_violation": null,
+                  "pydantic_accepted": true,
+                  "atomic_claim_count": 1,
+                  "provider_completion_status": "completed"
+                },
+                "http_status": 200,
+                "input_bound": 1793,
+                "reserved_micro_usd": 19205,
+                "accounted_micro_usd": 1430
+              },
+              {
+                "usage": {
+                  "input_tokens": 3876,
+                  "total_tokens": 3889,
+                  "output_tokens": 13,
+                  "reasoning_tokens": 0,
+                  "cached_input_tokens": 0
+                },
+                "status": "validated",
+                "operation": "Selection",
+                "latency_ms": 3225.7913399953395,
+                "diagnostics": {
+                  "stage": "complete",
+                  "ambiguous": null,
+                  "schema_accepted": true,
+                  "failure_category": null,
+                  "offsets_verified": null,
+                  "profile_violation": null,
+                  "pydantic_accepted": true,
+                  "atomic_claim_count": null,
+                  "provider_completion_status": "completed"
+                },
+                "http_status": 200,
+                "input_bound": 24962,
+                "reserved_micro_usd": 135050,
+                "accounted_micro_usd": 19510
+              },
+              {
+                "usage": {
+                  "input_tokens": 128,
+                  "total_tokens": 158,
+                  "output_tokens": 30,
+                  "reasoning_tokens": 0,
+                  "cached_input_tokens": 0
+                },
+                "status": "validated",
+                "operation": "Reformulation",
+                "latency_ms": 3505.7134789967677,
+                "diagnostics": {
+                  "stage": "complete",
+                  "ambiguous": null,
+                  "schema_accepted": true,
+                  "failure_category": null,
+                  "offsets_verified": null,
+                  "profile_violation": null,
+                  "pydantic_accepted": true,
+                  "atomic_claim_count": null,
+                  "provider_completion_status": "completed"
+                },
+                "http_status": 200,
+                "input_bound": 1388,
+                "reserved_micro_usd": 17180,
+                "accounted_micro_usd": 940
+              },
+              {
+                "usage": {
+                  "input_tokens": 3398,
+                  "total_tokens": 3445,
+                  "output_tokens": 47,
+                  "reasoning_tokens": 33,
+                  "cached_input_tokens": 0
+                },
+                "status": "validated",
+                "operation": "Selection",
+                "latency_ms": 4640.776498999912,
+                "diagnostics": {
+                  "stage": "complete",
+                  "ambiguous": null,
+                  "schema_accepted": true,
+                  "failure_category": null,
+                  "offsets_verified": null,
+                  "profile_violation": null,
+                  "pydantic_accepted": true,
+                  "atomic_claim_count": null,
+                  "provider_completion_status": "completed"
+                },
+                "http_status": 200,
+                "input_bound": 20212,
+                "reserved_micro_usd": 111300,
+                "accounted_micro_usd": 17460
+              }
+            ],
+            "model": "gpt-6.1-sol",
+            "protocol": "openai-application-v1",
+            "provider": "openai",
+            "session_id": "5d479153-35f1-4030-bdd8-7ec33389e05a",
+            "measurements": [
+              {
+                "operation": "Decomposition",
+                "wire_bytes": 1281,
+                "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer",
+                "proxy_input_tokens": 801,
+                "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+                "input_byte_framing_bound": 1793
+              },
+              {
+                "operation": "Selection",
+                "wire_bytes": 24450,
+                "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer",
+                "proxy_input_tokens": 4583,
+                "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+                "input_byte_framing_bound": 24962
+              },
+              {
+                "operation": "Reformulation",
+                "wire_bytes": 876,
+                "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer",
+                "proxy_input_tokens": 707,
+                "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+                "input_byte_framing_bound": 1388
+              },
+              {
+                "operation": "Selection",
+                "wire_bytes": 19700,
+                "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer",
+                "proxy_input_tokens": 4092,
+                "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+                "input_byte_framing_bound": 20212
+              }
+            ],
+            "execution_mode": "hosted"
+          }
+        }
+      }
+    ],
+    "assessment_mode": "hosted",
+    "trace": [
+      {
+        "code": null,
+        "node": "decompose",
+        "paths": [],
+        "status": "started",
+        "sequence": 0,
+        "operation": "decompose",
+        "timestamp": "2026-12-05T07:40:54.223838+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decompose",
+        "paths": [],
+        "status": "started",
+        "sequence": 1,
+        "operation": "Decomposition",
+        "timestamp": "2026-12-05T07:40:54.228878+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decompose",
+        "paths": [],
+        "status": "ok",
+        "sequence": 2,
+        "operation": "Decomposition",
+        "timestamp": "2026-12-05T07:40:57.731089+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decompose",
+        "paths": [],
+        "status": "ok",
+        "sequence": 3,
+        "operation": "decompose",
+        "timestamp": "2026-12-05T07:40:57.731695+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "started",
+        "sequence": 4,
+        "operation": "retrieve",
+        "timestamp": "2026-12-05T07:40:57.734326+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "started",
+        "sequence": 5,
+        "operation": "hybrid_search",
+        "timestamp": "2026-12-05T07:40:57.734606+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 6,
+        "operation": "hybrid_search",
+        "timestamp": "2026-12-05T07:40:57.788884+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 7,
+        "operation": "retrieved_sections",
+        "timestamp": "2026-12-05T07:40:57.789400+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P3",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_13",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_43",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P3"
+        ]
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 8,
+        "operation": "retrieve",
+        "timestamp": "2026-12-05T07:40:57.790063+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "started",
+        "sequence": 9,
+        "operation": "follow_references",
+        "timestamp": "2026-12-05T07:40:57.792787+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "started",
+        "sequence": 10,
+        "operation": "verified_references",
+        "timestamp": "2026-12-05T07:40:57.793298+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "ok",
+        "sequence": 11,
+        "operation": "verified_references",
+        "timestamp": "2026-12-05T07:40:57.819166+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [
+          [
+            {
+              "kind": "containment",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+            },
+            {
+              "id": "4778069883d5557c7f60305da93e4879df54db76ab17c68f3c3d64c32af56e2a",
+              "kind": "reference",
+              "mention": "Annex VII",
+              "verified": true,
+              "end_offset": 1397,
+              "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+              "reference_id": "4778069883d5557c7f60305da93e4879df54db76ab17c68f3c3d64c32af56e2a",
+              "start_offset": 1388,
+              "target_label": "ANNEX_VII",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII",
+              "classification": "verified",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+              "review_metadata": {
+                "reviewer": "Codex source inspection; independent team legal review pending",
+                "review_note": "The alternative named procedure uses Annex VII.",
+                "review_method": "source_inspection"
+              },
+              "extraction_method": "explicit_text_v1.0.1"
+            }
+          ],
+          [
+            {
+              "kind": "containment",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+            },
+            {
+              "id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+              "kind": "reference",
+              "mention": "Annex VI",
+              "verified": true,
+              "end_offset": 209,
+              "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+              "reference_id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+              "start_offset": 201,
+              "target_label": "ANNEX_VI",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+              "classification": "verified",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+              "review_metadata": {
+                "reviewer": "Codex source inspection; independent team legal review pending",
+                "review_note": "Internal-control procedure points to Annex VI.",
+                "review_method": "source_inspection"
+              },
+              "extraction_method": "explicit_text_v1.0.1"
+            }
+          ],
+          [
+            {
+              "kind": "containment",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+            },
+            {
+              "id": "2635be51e1f1b61a51e82a308c6274783b4504ed490ae6901fef0a1522ecc5d7",
+              "kind": "reference",
+              "mention": "Annex III",
+              "verified": true,
+              "end_offset": 85,
+              "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+              "reference_id": "2635be51e1f1b61a51e82a308c6274783b4504ed490ae6901fef0a1522ecc5d7",
+              "start_offset": 76,
+              "target_label": "ANNEX_III_ITEM_1",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III_ITEM_1",
+              "classification": "verified",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+              "review_metadata": {
+                "reviewer": "Codex source inspection; independent team legal review pending",
+                "review_note": "Biometrics classification points to numbered item 1 of Annex III.",
+                "review_method": "source_inspection"
+              },
+              "extraction_method": "explicit_text_v1.0.1"
+            }
+          ],
+          [
+            {
+              "kind": "containment",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+            },
+            {
+              "id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+              "kind": "reference",
+              "mention": "Annex VI",
+              "verified": true,
+              "end_offset": 209,
+              "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+              "reference_id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+              "start_offset": 201,
+              "target_label": "ANNEX_VI",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+              "classification": "verified",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+              "review_metadata": {
+                "reviewer": "Codex source inspection; independent team legal review pending",
+                "review_note": "Internal-control procedure points to Annex VI.",
+                "review_method": "source_inspection"
+              },
+              "extraction_method": "explicit_text_v1.0.1"
+            },
+            {
+              "kind": "containment",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_2",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI"
+            },
+            {
+              "id": "24ce4cbe7e1d31d87523cd52ff199d137a1ffc061cae6b7d5b2195afb9bf866d",
+              "kind": "reference",
+              "mention": "Article 17",
+              "verified": true,
+              "end_offset": 177,
+              "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+              "reference_id": "24ce4cbe7e1d31d87523cd52ff199d137a1ffc061cae6b7d5b2195afb9bf866d",
+              "start_offset": 167,
+              "target_label": "ART_17",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_17",
+              "classification": "verified",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_2",
+              "review_metadata": {
+                "reviewer": "Codex source inspection; independent team legal review pending",
+                "review_note": "Internal-control quality-management check points to Article 17.",
+                "review_method": "source_inspection"
+              },
+              "extraction_method": "explicit_text_v1.0.1"
+            }
+          ]
+        ],
+        "status": "ok",
+        "sequence": 12,
+        "operation": "linked_sections",
+        "timestamp": "2026-12-05T07:40:57.820279+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII",
+          "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+          "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III_ITEM_1",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_17"
+        ]
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "ok",
+        "sequence": 13,
+        "operation": "follow_references",
+        "timestamp": "2026-12-05T07:40:57.821528+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 14,
+        "operation": "select_and_verify_spans",
+        "timestamp": "2026-12-05T07:40:57.826320+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 15,
+        "operation": "Selection",
+        "timestamp": "2026-12-05T07:40:57.829380+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 16,
+        "operation": "Selection",
+        "timestamp": "2026-12-05T07:41:01.093903+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 17,
+        "operation": "select_and_verify_spans",
+        "timestamp": "2026-12-05T07:41:01.096718+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "started",
+        "sequence": 18,
+        "operation": "assess_evidence",
+        "timestamp": "2026-12-05T07:41:01.107592+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "ok",
+        "sequence": 19,
+        "operation": "assess_evidence",
+        "timestamp": "2026-12-05T07:41:01.109207+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decide",
+        "paths": [],
+        "status": "started",
+        "sequence": 20,
+        "operation": "decide",
+        "timestamp": "2026-12-05T07:41:01.116172+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decide",
+        "paths": [],
+        "status": "ok",
+        "sequence": 21,
+        "operation": "decide",
+        "timestamp": "2026-12-05T07:41:01.117927+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "reformulate",
+        "paths": [],
+        "status": "started",
+        "sequence": 22,
+        "operation": "reformulate",
+        "timestamp": "2026-12-05T07:41:01.124370+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "reformulate",
+        "paths": [],
+        "status": "started",
+        "sequence": 23,
+        "operation": "Reformulation",
+        "timestamp": "2026-12-05T07:41:01.127266+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "reformulate",
+        "paths": [],
+        "status": "ok",
+        "sequence": 24,
+        "operation": "Reformulation",
+        "timestamp": "2026-12-05T07:41:04.672380+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "reformulate",
+        "paths": [],
+        "status": "ok",
+        "sequence": 25,
+        "operation": "reformulate",
+        "timestamp": "2026-12-05T07:41:04.674232+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "started",
+        "sequence": 26,
+        "operation": "retrieve",
+        "timestamp": "2026-12-05T07:41:04.679893+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "started",
+        "sequence": 27,
+        "operation": "hybrid_search",
+        "timestamp": "2026-12-05T07:41:04.680873+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 28,
+        "operation": "hybrid_search",
+        "timestamp": "2026-12-05T07:41:04.722554+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 29,
+        "operation": "retrieved_sections",
+        "timestamp": "2026-12-05T07:41:04.724940+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P3",
+          "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_1_POINT_E",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_43",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_13",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P4"
+        ]
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 30,
+        "operation": "retrieve",
+        "timestamp": "2026-12-05T07:41:04.727479+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "started",
+        "sequence": 31,
+        "operation": "follow_references",
+        "timestamp": "2026-12-05T07:41:04.732735+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "started",
+        "sequence": 32,
+        "operation": "verified_references",
+        "timestamp": "2026-12-05T07:41:04.734749+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "ok",
+        "sequence": 33,
+        "operation": "verified_references",
+        "timestamp": "2026-12-05T07:41:04.769974+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [
+          [
+            {
+              "kind": "containment",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+            },
+            {
+              "id": "4778069883d5557c7f60305da93e4879df54db76ab17c68f3c3d64c32af56e2a",
+              "kind": "reference",
+              "mention": "Annex VII",
+              "verified": true,
+              "end_offset": 1397,
+              "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+              "reference_id": "4778069883d5557c7f60305da93e4879df54db76ab17c68f3c3d64c32af56e2a",
+              "start_offset": 1388,
+              "target_label": "ANNEX_VII",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII",
+              "classification": "verified",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+              "review_metadata": {
+                "reviewer": "Codex source inspection; independent team legal review pending",
+                "review_note": "The alternative named procedure uses Annex VII.",
+                "review_method": "source_inspection"
+              },
+              "extraction_method": "explicit_text_v1.0.1"
+            }
+          ],
+          [
+            {
+              "kind": "containment",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+            },
+            {
+              "id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+              "kind": "reference",
+              "mention": "Annex VI",
+              "verified": true,
+              "end_offset": 209,
+              "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+              "reference_id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+              "start_offset": 201,
+              "target_label": "ANNEX_VI",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+              "classification": "verified",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+              "review_metadata": {
+                "reviewer": "Codex source inspection; independent team legal review pending",
+                "review_note": "Internal-control procedure points to Annex VI.",
+                "review_method": "source_inspection"
+              },
+              "extraction_method": "explicit_text_v1.0.1"
+            }
+          ],
+          [
+            {
+              "kind": "containment",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+            },
+            {
+              "id": "2635be51e1f1b61a51e82a308c6274783b4504ed490ae6901fef0a1522ecc5d7",
+              "kind": "reference",
+              "mention": "Annex III",
+              "verified": true,
+              "end_offset": 85,
+              "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+              "reference_id": "2635be51e1f1b61a51e82a308c6274783b4504ed490ae6901fef0a1522ecc5d7",
+              "start_offset": 76,
+              "target_label": "ANNEX_III_ITEM_1",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III_ITEM_1",
+              "classification": "verified",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+              "review_metadata": {
+                "reviewer": "Codex source inspection; independent team legal review pending",
+                "review_note": "Biometrics classification points to numbered item 1 of Annex III.",
+                "review_method": "source_inspection"
+              },
+              "extraction_method": "explicit_text_v1.0.1"
+            }
+          ],
+          [
+            {
+              "kind": "containment",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43"
+            },
+            {
+              "id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+              "kind": "reference",
+              "mention": "Annex VI",
+              "verified": true,
+              "end_offset": 209,
+              "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+              "reference_id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+              "start_offset": 201,
+              "target_label": "ANNEX_VI",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+              "classification": "verified",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+              "review_metadata": {
+                "reviewer": "Codex source inspection; independent team legal review pending",
+                "review_note": "Internal-control procedure points to Annex VI.",
+                "review_method": "source_inspection"
+              },
+              "extraction_method": "explicit_text_v1.0.1"
+            },
+            {
+              "kind": "containment",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_2",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI"
+            },
+            {
+              "id": "24ce4cbe7e1d31d87523cd52ff199d137a1ffc061cae6b7d5b2195afb9bf866d",
+              "kind": "reference",
+              "mention": "Article 17",
+              "verified": true,
+              "end_offset": 177,
+              "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+              "reference_id": "24ce4cbe7e1d31d87523cd52ff199d137a1ffc061cae6b7d5b2195afb9bf866d",
+              "start_offset": 167,
+              "target_label": "ART_17",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_17",
+              "classification": "verified",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_2",
+              "review_metadata": {
+                "reviewer": "Codex source inspection; independent team legal review pending",
+                "review_note": "Internal-control quality-management check points to Article 17.",
+                "review_method": "source_inspection"
+              },
+              "extraction_method": "explicit_text_v1.0.1"
+            }
+          ]
+        ],
+        "status": "ok",
+        "sequence": 34,
+        "operation": "linked_sections",
+        "timestamp": "2026-12-05T07:41:04.772169+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII",
+          "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+          "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III_ITEM_1",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_17"
+        ]
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "ok",
+        "sequence": 35,
+        "operation": "follow_references",
+        "timestamp": "2026-12-05T07:41:04.774301+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 36,
+        "operation": "select_and_verify_spans",
+        "timestamp": "2026-12-05T07:41:04.784004+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 37,
+        "operation": "Selection",
+        "timestamp": "2026-12-05T07:41:04.800656+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 38,
+        "operation": "Selection",
+        "timestamp": "2026-12-05T07:41:09.496271+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 39,
+        "operation": "select_and_verify_spans",
+        "timestamp": "2026-12-05T07:41:09.499156+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "started",
+        "sequence": 40,
+        "operation": "assess_evidence",
+        "timestamp": "2026-12-05T07:41:09.510010+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "ok",
+        "sequence": 41,
+        "operation": "assess_evidence",
+        "timestamp": "2026-12-05T07:41:09.514264+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decide",
+        "paths": [],
+        "status": "started",
+        "sequence": 42,
+        "operation": "decide",
+        "timestamp": "2026-12-05T07:41:09.546926+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decide",
+        "paths": [],
+        "status": "ok",
+        "sequence": 43,
+        "operation": "decide",
+        "timestamp": "2026-12-05T07:41:09.549817+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finish_claim",
+        "paths": [],
+        "status": "started",
+        "sequence": 44,
+        "operation": "finish_claim",
+        "timestamp": "2026-12-05T07:41:09.569113+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finish_claim",
+        "paths": [],
+        "status": "ok",
+        "sequence": 45,
+        "operation": "finish_claim",
+        "timestamp": "2026-12-05T07:41:09.572354+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "started",
+        "sequence": 46,
+        "operation": "finalize",
+        "timestamp": "2026-12-05T07:41:09.588274+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "ok",
+        "sequence": 47,
+        "operation": "finalize",
+        "timestamp": "2026-12-05T07:41:09.590666+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      }
+    ],
+    "usage": {
+      "steps": 14,
+      "tool_calls": 4,
+      "model_calls": 4,
+      "reserved_token_bound": 85867
+    },
+    "errors": []
+  },
+  "receipt": {
+    "ledger": {
+      "slots_consumed": 4,
+      "conservative_usage_micro_usd": 39340,
+      "standard_estimated_micro_usd": 16504,
+      "outstanding_micro_usd": 0,
+      "committed_micro_usd": 39340,
+      "tokens_used_or_reserved": 7740,
+      "unknown_usage_requests": 0,
+      "calls": [
+        {
+          "operation": "Decomposition",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 1793,
+          "reserved_micro_usd": 19205,
+          "usage": {
+            "input_tokens": 210,
+            "output_tokens": 38,
+            "total_tokens": 248,
+            "reasoning_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 1430,
+          "latency_ms": 3457.7438670094125,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": 1,
+            "ambiguous": false,
+            "offsets_verified": true,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Selection",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 24962,
+          "reserved_micro_usd": 135050,
+          "usage": {
+            "input_tokens": 3876,
+            "output_tokens": 13,
+            "total_tokens": 3889,
+            "reasoning_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 19510,
+          "latency_ms": 3225.7913399953395,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Reformulation",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 1388,
+          "reserved_micro_usd": 17180,
+          "usage": {
+            "input_tokens": 128,
+            "output_tokens": 30,
+            "total_tokens": 158,
+            "reasoning_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 940,
+          "latency_ms": 3505.7134789967677,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Selection",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 20212,
+          "reserved_micro_usd": 111300,
+          "usage": {
+            "input_tokens": 3398,
+            "output_tokens": 47,
+            "total_tokens": 3445,
+            "reasoning_tokens": 33,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 17460,
+          "latency_ms": 4640.776498999912,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        }
+      ]
+    },
+    "provider_audit": {
+      "protocol": "openai-application-v1",
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "execution_mode": "hosted",
+      "session_id": "5d479153-35f1-4030-bdd8-7ec33389e05a",
+      "calls": [
+        {
+          "operation": "Decomposition",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 1793,
+          "reserved_micro_usd": 19205,
+          "usage": {
+            "input_tokens": 210,
+            "output_tokens": 38,
+            "total_tokens": 248,
+            "reasoning_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 1430,
+          "latency_ms": 3457.7438670094125,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": 1,
+            "ambiguous": false,
+            "offsets_verified": true,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Selection",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 24962,
+          "reserved_micro_usd": 135050,
+          "usage": {
+            "input_tokens": 3876,
+            "output_tokens": 13,
+            "total_tokens": 3889,
+            "reasoning_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 19510,
+          "latency_ms": 3225.7913399953395,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Reformulation",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 1388,
+          "reserved_micro_usd": 17180,
+          "usage": {
+            "input_tokens": 128,
+            "output_tokens": 30,
+            "total_tokens": 158,
+            "reasoning_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 940,
+          "latency_ms": 3505.7134789967677,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Selection",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 20212,
+          "reserved_micro_usd": 111300,
+          "usage": {
+            "input_tokens": 3398,
+            "output_tokens": 47,
+            "total_tokens": 3445,
+            "reasoning_tokens": 33,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 17460,
+          "latency_ms": 4640.776498999912,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "operation": "Decomposition",
+          "wire_bytes": 1281,
+          "input_byte_framing_bound": 1793,
+          "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+          "proxy_input_tokens": 801,
+          "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer"
+        },
+        {
+          "operation": "Selection",
+          "wire_bytes": 24450,
+          "input_byte_framing_bound": 24962,
+          "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+          "proxy_input_tokens": 4583,
+          "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer"
+        },
+        {
+          "operation": "Reformulation",
+          "wire_bytes": 876,
+          "input_byte_framing_bound": 1388,
+          "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+          "proxy_input_tokens": 707,
+          "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer"
+        },
+        {
+          "operation": "Selection",
+          "wire_bytes": 19700,
+          "input_byte_framing_bound": 20212,
+          "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+          "proxy_input_tokens": 4092,
+          "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer"
+        }
+      ]
+    },
+    "execution_finished": true,
+    "ready_for_next": true
+  },
+  "retrieval_probe": {
+    "query": "The Act specifies a universal minimum GPU clock speed of three gigahertz.",
+    "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+    "initial_top5": [
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P3",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_13",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_43",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P3"
+    ]
+  },
+  "scoring_record": {
+    "id": "CV-17",
+    "status": "completed",
+    "persisted_status": "completed",
+    "needs_review": false,
+    "quote_checks": [],
+    "evidence": [],
+    "initial_top5": [
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P3",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_13",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_43",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P3"
+    ],
+    "atomic_initial_top5": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P3",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_13",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P3"
+      ]
+    ],
+    "provider_usage": {
+      "input_tokens": 7612,
+      "output_tokens": 128,
+      "total_tokens": 7740,
+      "reasoning_tokens": 33
+    },
+    "known_provider_usage": {
+      "input_tokens": 7612,
+      "output_tokens": 128,
+      "total_tokens": 7740,
+      "reasoning_tokens": 33
+    },
+    "source_run_id": "9259bf8c-adeb-402c-8634-ba8937be02cb",
+    "source_result_sha256": "cfc7793699ef3c09175fb062c86d487371b693bf86c8e497fdfcc25331cacdb9",
+    "execution_mode": "hosted",
+    "retrieval_measurement_available": true,
+    "tool_checks": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "latency_seconds": 31.332,
+    "dispatch_count": 4,
+    "verdict": "INSUFFICIENT_EVIDENCE",
+    "failure_reasons": [],
+    "provider_failure": false,
+    "budget_stop": false,
+    "authorization_or_budget_stop": false
+  },
+  "readback_verified": true,
+  "mode": "hosted",
+  "failure_disposition": "none",
+  "benchmark_cohort_id": "15ebfd7e-6e4e-4a49-b3a4-c4b77cb88d98"
+}

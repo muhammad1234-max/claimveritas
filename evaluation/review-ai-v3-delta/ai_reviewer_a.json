@@ -1,0 +1,70 @@
+{
+  "protocol": "ai-assisted-human-validated-v1",
+  "role": "ai_reviewer_a",
+  "dataset_sha256": "2087dc155f92c8830c10a7d3499814918d7a022e5f0bf4d7e2ff84d228fc5b10",
+  "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+  "completed_at": null,
+  "cases": [
+    {
+      "id": "CV-03",
+      "claim": "Whenever training, validation or testing data sets are used to develop a high-risk AI system using techniques that train AI models with data, those data sets must meet the quality criteria in Article 10(2) to (5).",
+      "verdict": null,
+      "logical_form": null,
+      "source_evidence": [],
+      "evidence_groups": [],
+      "requires_cross_reference": null,
+      "genuine_multi_hop": null,
+      "reference_ids": [],
+      "why_single_provision_insufficient": "",
+      "note": "",
+      "adjudication_action": null,
+      "adjudication_note": "",
+      "uncertainty": ""
+    },
+    {
+      "id": "CV-14",
+      "claim": "For high-risk AI systems listed in point 1 of Annex III, where harmonised standards do not exist and common specifications are not available, the required conformity assessment procedure includes periodic audits by the notified body to check that the provider maintains and applies its quality management system.",
+      "verdict": null,
+      "logical_form": null,
+      "source_evidence": [],
+      "evidence_groups": [],
+      "requires_cross_reference": null,
+      "genuine_multi_hop": null,
+      "reference_ids": [],
+      "why_single_provision_insufficient": "",
+      "note": "",
+      "adjudication_action": null,
+      "adjudication_note": "",
+      "uncertainty": ""
+    },
+    {
+      "id": "CV-16",
+      "claim": "The Act specifies a minimum score of 95 out of 100 on a benchmark named 'RegulaBench' for high-risk AI systems subject to Article 15.",
+      "verdict": null,
+      "logical_form": null,
+      "source_evidence": [],
+      "evidence_groups": [],
+      "requires_cross_reference": null,
+      "genuine_multi_hop": null,
+      "reference_ids": [],
+      "why_single_provision_insufficient": "",
+      "note": "",
+      "adjudication_action": null,
+      "adjudication_note": "",
+      "uncertainty": ""
+    }
+  ],
+  "annotation_origin": "ai_generated_candidate_not_human_gold",
+  "reviewer_identity": {
+    "provider": null,
+    "model": null,
+    "model_family": null,
+    "context_id": null
+  },
+  "separate_context_confirmed": null,
+  "blind_to_other_review": null,
+  "blind_to_application_predictions": null,
+  "frozen_sources_supplied": null,
+  "prompt_sha256": null,
+  "raw_submission_sha256": null
+}

@@ -1,0 +1,166 @@
+{
+  "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+  "reviewed_on": "2026-11-11",
+  "reviewer": "Codex source inspection; independent team legal review pending",
+  "method": "Inspected original XHTML element labels, source contexts and target headings; mechanical reference validation, not legal entailment.",
+  "references": [
+    {
+      "from": "ART_6_P1_POINT_A",
+      "to": "ANNEX_I",
+      "mention": "Annex I",
+      "start": 347,
+      "note": "Product safety classification refers to the harmonisation legislation list."
+    },
+    {
+      "from": "ART_6_P2",
+      "to": "ANNEX_III",
+      "mention": "Annex III",
+      "start": 124,
+      "note": "High-risk classification explicitly refers to Annex III."
+    },
+    {
+      "from": "ART_16_POINT_C",
+      "to": "ART_17",
+      "mention": "Article 17",
+      "start": 226,
+      "note": "Provider quality-management obligation points to Article 17."
+    },
+    {
+      "from": "ART_16_POINT_F",
+      "to": "ART_43",
+      "mention": "Article 43",
+      "start": 273,
+      "note": "Provider conformity-assessment obligation points to Article 43."
+    },
+    {
+      "from": "ART_43_P2",
+      "to": "ANNEX_VI",
+      "mention": "Annex VI",
+      "start": 201,
+      "note": "Internal-control procedure points to Annex VI."
+    },
+    {
+      "from": "ANNEX_VI_ITEM_2",
+      "to": "ART_17",
+      "mention": "Article 17",
+      "start": 167,
+      "note": "Internal-control quality-management check points to Article 17."
+    },
+    {
+      "from": "ANNEX_IV_ITEM_5",
+      "to": "ART_9",
+      "mention": "Article 9",
+      "start": 190,
+      "note": "Technical-documentation risk-management item points to Article 9."
+    },
+    {
+      "from": "ART_43_P1",
+      "to": "ANNEX_III_ITEM_1",
+      "mention": "Annex III",
+      "start": 76,
+      "note": "Biometrics classification points to numbered item 1 of Annex III."
+    },
+    {
+      "from": "ART_43_P1",
+      "to": "ANNEX_VI",
+      "mention": "Annex VI",
+      "start": 784,
+      "note": "One named conformity procedure is internal control in Annex VI."
+    },
+    {
+      "from": "ART_43_P1",
+      "to": "ANNEX_VII",
+      "mention": "Annex VII",
+      "start": 1388,
+      "note": "The alternative named procedure uses Annex VII."
+    },
+    {
+      "from": "ART_11_P1",
+      "to": "ANNEX_IV",
+      "mention": "Annex IV",
+      "start": 634,
+      "note": "Minimum technical-documentation elements point to Annex IV."
+    },
+    {
+      "from": "ANNEX_III",
+      "to": "ART_6_P2",
+      "mention": "Article 6(2)",
+      "start": 71,
+      "note": "The annex heading identifies Article 6(2)."
+    }
+  ],
+  "sections": [
+    {
+      "label": "ART_3_POINT_1",
+      "parent": "ART_3",
+      "source_anchor": "art_3",
+      "expected_beginning_for_review_only": "(1) ‘AI system’ means a machine-based system"
+    },
+    {
+      "label": "ART_6_P1",
+      "parent": "ART_6",
+      "source_anchor": "006.001",
+      "expected_beginning_for_review_only": "1. Irrespective of whether an AI system"
+    },
+    {
+      "label": "ART_6_P2",
+      "parent": "ART_6",
+      "source_anchor": "006.002",
+      "expected_beginning_for_review_only": "2. In addition to the high-risk AI systems"
+    },
+    {
+      "label": "ART_9_P1",
+      "parent": "ART_9",
+      "source_anchor": "009.001",
+      "expected_beginning_for_review_only": "1. A risk management system shall be established"
+    },
+    {
+      "label": "ART_11_P1",
+      "parent": "ART_11",
+      "source_anchor": "011.001",
+      "expected_beginning_for_review_only": "1. The technical documentation of a high-risk AI system"
+    },
+    {
+      "label": "ART_16_POINT_C",
+      "parent": "ART_16",
+      "source_anchor": "art_16",
+      "expected_beginning_for_review_only": "(c) have a quality management system in place"
+    },
+    {
+      "label": "ART_17_P1",
+      "parent": "ART_17",
+      "source_anchor": "017.001",
+      "expected_beginning_for_review_only": "1. Providers of high-risk AI systems shall put"
+    },
+    {
+      "label": "ART_43_P2",
+      "parent": "ART_43",
+      "source_anchor": "043.002",
+      "expected_beginning_for_review_only": "2. For high-risk AI systems referred to in points 2 to 8"
+    },
+    {
+      "label": "ANNEX_III_ITEM_1",
+      "parent": "ANNEX_III",
+      "source_anchor": "anx_III",
+      "expected_beginning_for_review_only": "1. Biometrics, in so far as their use is permitted"
+    },
+    {
+      "label": "ANNEX_IV_ITEM_5",
+      "parent": "ANNEX_IV",
+      "source_anchor": "anx_IV",
+      "expected_beginning_for_review_only": "5. A detailed description of the risk management system"
+    },
+    {
+      "label": "ANNEX_VI_ITEM_2",
+      "parent": "ANNEX_VI",
+      "source_anchor": "anx_VI",
+      "expected_beginning_for_review_only": "2. The provider verifies that the established quality management system"
+    },
+    {
+      "label": "ANNEX_VII_ITEM_3_1",
+      "parent": "ANNEX_VII",
+      "source_anchor": "anx_VII",
+      "expected_beginning_for_review_only": "3.1. The application of the provider shall include:"
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "CV-01",
+    "run_id": "1c35b0b6-bcf2-4d99-a113-b470c363dd10",
+    "path": "evaluation/results/admission-v3/case-records/CV-01.json",
+    "retrieval_probe": {
+      "query": "High-risk AI systems must allow automatic recording of events over their lifetime.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_E",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_12",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P1"
+      ]
+    }
+  },
+  {
+    "id": "CV-07",
+    "run_id": "d2dda76c-4791-431d-bded-2b23942ce78f",
+    "path": "evaluation/results/admission-v3/case-records/CV-07.json",
+    "retrieval_probe": {
+      "query": "High-risk AI systems are exempt from automatic event logging.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_12",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_E",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_B",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P4_POINT_D"
+      ]
+    }
+  },
+  {
+    "id": "CV-14",
+    "run_id": "3f15078c-f0e0-4908-9122-8d801a92f59b",
+    "path": "evaluation/results/admission-v3/case-records/CV-14.json",
+    "retrieval_probe": {
+      "query": "For high-risk AI systems listed in point 1 of Annex III, where harmonised standards do not exist and common specifications are not available, the required conformity assessment procedure includes periodic audits by the notified body to check that the provider maintains and applies its quality management system.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P3",
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII"
+      ]
+    }
+  },
+  {
+    "id": "CV-16",
+    "run_id": "bf3bbdd4-758a-425f-b133-96d2d7a48d1c",
+    "path": "evaluation/results/admission-v3/case-records/CV-16.json",
+    "retrieval_probe": {
+      "query": "The Act specifies a minimum score of 95 out of 100 on a benchmark named 'RegulaBench' for high-risk AI systems subject to Article 15.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B_POINT_II",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P8"
+      ]
+    }
+  },
+  {
+    "id": "CV-02",
+    "run_id": "58051d6b-d9ea-400f-a03a-905002cbc642",
+    "path": "evaluation/results/admission-v3/case-records/CV-02.json",
+    "retrieval_probe": {
+      "query": "Risk management is a continuous iterative process throughout the lifecycle of a high-risk AI system.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P4"
+      ]
+    }
+  },
+  {
+    "id": "CV-03",
+    "run_id": "17a17bf4-9842-4d7e-bcdb-18902cfc8e78",
+    "path": "evaluation/results/admission-v3/case-records/CV-03.json",
+    "retrieval_probe": {
+      "query": "Whenever training, validation or testing data sets are used to develop a high-risk AI system using techniques that train AI models with data, those data sets must meet the quality criteria in Article 10(2) to (5).",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_10_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_10",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_10_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_10_P3",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B_POINT_VI"
+      ]
+    }
+  },
+  {
+    "id": "CV-08",
+    "run_id": "6161ad57-32c1-48fd-a011-a7e44bc0013f",
+    "path": "evaluation/results/admission-v3/case-records/CV-08.json",
+    "retrieval_probe": {
+      "query": "Human oversight is forbidden for high-risk AI systems.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_B",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_2_P12"
+      ]
+    }
+  },
+  {
+    "id": "CV-11",
+    "run_id": "d0f958cc-51be-4225-91b4-3c031a1dd96d",
+    "path": "evaluation/results/admission-v3/case-records/CV-11.json",
+    "retrieval_probe": {
+      "query": "The technical documentation that must be drawn up before a high-risk AI system is placed on the market or put into service must include its intended purpose among the minimum documentation elements.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P3_POINT_A",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P4"
+      ]
+    }
+  },
+  {
+    "id": "CV-12",
+    "run_id": "5f5b3dac-9e47-479d-a839-139c80cf8b5e",
+    "path": "evaluation/results/admission-v3/case-records/CV-12.json",
+    "retrieval_probe": {
+      "query": "The detailed risk-management-system description required in the technical documentation under Article 11 concerns a process that must run iteratively throughout the high-risk system\u2019s lifecycle, with regular systematic review and updating.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9",
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_5",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P1"
+      ]
+    }
+  },
+  {
+    "id": "CV-17",
+    "run_id": "9259bf8c-adeb-402c-8634-ba8937be02cb",
+    "path": "evaluation/results/admission-v3/case-records/CV-17.json",
+    "retrieval_probe": {
+      "query": "The Act specifies a universal minimum GPU clock speed of three gigahertz.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P3",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_13",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P3"
+      ]
+    }
+  },
+  {
+    "id": "CV-18",
+    "run_id": "1eb6511a-cee8-4a59-a019-229b36de38cd",
+    "path": "evaluation/results/admission-v3/case-records/CV-18.json",
+    "retrieval_probe": {
+      "query": "The Act guarantees that every compliant AI company will earn a profit.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_4",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_3",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_2_P1_POINT_D"
+      ]
+    }
+  },
+  {
+    "id": "CV-19",
+    "run_id": "a00a9e8f-5ef2-43c0-89a0-0cdbf71e492d",
+    "path": "evaluation/results/admission-v3/case-records/CV-19.json",
+    "retrieval_probe": {
+      "query": "The Act establishes the exact annual salary of all AI researchers.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III_ITEM_3_POINT_A",
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII_ITEM_3_1_POINT_C",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_3",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_4"
+      ]
+    }
+  },
+  {
+    "id": "CV-04",
+    "run_id": "7d6953fd-0a51-4c93-ad74-28171e4c205c",
+    "path": "evaluation/results/admission-v3/case-records/CV-04.json",
+    "retrieval_probe": {
+      "query": "Human oversight must be possible while a high-risk AI system is in use.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P4",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A"
+      ]
+    }
+  },
+  {
+    "id": "CV-05",
+    "run_id": "5ba4a859-5502-406a-a14b-30fbb135ebbb",
+    "path": "evaluation/results/admission-v3/case-records/CV-05.json",
+    "retrieval_probe": {
+      "query": "High-risk AI systems must achieve appropriate accuracy, robustness and cybersecurity.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P4",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B_POINT_II"
+      ]
+    }
+  },
+  {
+    "id": "CV-06",
+    "run_id": "c77dbec3-7518-48cf-8f59-8dacae82256d",
+    "path": "evaluation/results/admission-v3/case-records/CV-06.json",
+    "retrieval_probe": {
+      "query": "Providers of high-risk AI systems must put a quality management system in place.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_17_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_C",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P1"
+      ]
+    }
+  },
+  {
+    "id": "CV-09",
+    "run_id": "1f67d981-228d-408d-bf0f-63cc335382a2",
+    "path": "evaluation/results/admission-v3/case-records/CV-09.json",
+    "retrieval_probe": {
+      "query": "A high-risk AI system need not achieve any appropriate level of cybersecurity.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_13",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P5",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P5"
+      ]
+    }
+  },
+  {
+    "id": "CV-10",
+    "run_id": "0296956d-07ec-4c1e-aeda-5014d95b1afe",
+    "path": "evaluation/results/admission-v3/case-records/CV-10.json",
+    "retrieval_probe": {
+      "query": "Risk management is a one-time exercise that ends before a high-risk AI system is deployed.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P6",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P2"
+      ]
+    }
+  },
+  {
+    "id": "CV-13",
+    "run_id": "fb16a33e-54b2-4562-93c1-593868d7a7a3",
+    "path": "evaluation/results/admission-v3/case-records/CV-13.json",
+    "retrieval_probe": {
+      "query": "For high-risk AI systems referred to in points 2 to 8 of Annex III, the internal-control conformity assessment checks a quality management system that must include systems and procedures for record-keeping of all relevant documentation and information.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_3_POINT_20",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1"
+      ]
+    }
+  },
+  {
+    "id": "CV-15",
+    "run_id": "167f242a-148b-43f9-a363-1670ea4e9707",
+    "path": "evaluation/results/admission-v3/case-records/CV-15.json",
+    "retrieval_probe": {
+      "query": "For high-risk AI systems referred to in points 2 to 8 of Annex III, the conformity assessment without a notified body includes the provider examining the technical documentation to assess compliance with the relevant essential requirements in Chapter III, Section 2.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_3_POINT_20",
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_3",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1"
+      ]
+    }
+  },
+  {
+    "id": "CV-20",
+    "run_id": "30370fbd-4a3b-4e9c-88a5-f52436ba8fd6",
+    "path": "evaluation/results/admission-v3/case-records/CV-20.json",
+    "retrieval_probe": {
+      "query": "The Act mandates that all AI software must be written in the Rust language.",
+      "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "initial_top5": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_B",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_3",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P1"
+      ]
+    }
+  }
+]

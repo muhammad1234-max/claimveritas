@@ -1,0 +1,1162 @@
+{
+  "result": {
+    "run_id": "bf3bbdd4-758a-425f-b133-96d2d7a48d1c",
+    "input_text": "The Act specifies a minimum score of 95 out of 100 on a benchmark named 'RegulaBench' for high-risk AI systems subject to Article 15.",
+    "status": "completed",
+    "document_version": "EU_2024_1689_OJ_2024_07_12_EN",
+    "corpus_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+    "model_id": "openai:gpt-6.1-sol",
+    "started_at": "2026-12-05T07:36:29.642699Z",
+    "completed_at": "2026-12-05T07:37:02.719037Z",
+    "duration_ms": 33076,
+    "atomic_results": [
+      {
+        "result_id": "9c29b6f8-429c-4da7-9032-1d284d34d576",
+        "ordinal": 0,
+        "atomic_claim": "The Act specifies a minimum score of 95 out of 100 on a benchmark named 'RegulaBench' for high-risk AI systems subject to Article 15.",
+        "machine_verdict": "CONTRADICTED",
+        "needs_review": false,
+        "reasoning": "OpenAI assessment. Article 15 requires appropriate accuracy, robustness and cybersecurity and encourages development of benchmarks and measurement methodologies. It specifies neither RegulaBench nor a minimum score of 95 out of 100. Testing must use predefined metrics and probabilistic thresholds appropriate to the system’s intended purpose. This passage does not prescribe a named benchmark or a numerical minimum score.",
+        "retry_count": 0,
+        "evidence": [
+          {
+            "document_version": "EU_2024_1689_OJ_2024_07_12_EN",
+            "canonical_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_15",
+            "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#art_15",
+            "quote": "\n                     Article 15\n                     \n                        Accuracy, robustness and cybersecurity\n                     \n                     \n                        1.   High-risk AI systems shall be designed and developed in such a way that they achieve an appropriate level of accuracy, robustness, and cybersecurity, and that they perform consistently in those respects throughout their lifecycle.\n                     \n                     \n                        2.   To address the technical aspects of how to measure the appropriate levels of accuracy and robustness set out in paragraph 1 and any other relevant performance metrics, the Commission shall, in cooperation with relevant stakeholders and organisations such as metrology and benchmarking authorities, encourage, as appropriate, the development of benchmarks and measurement methodologies.\n                     \n                     \n                        3.   The levels of accuracy and the relevant accuracy metrics of high-risk AI systems shall be declared in the accompanying instructions of use.\n                     \n                     \n                        4.   High-risk AI systems shall be as resilient as possible regarding errors, faults or inconsistencies that may occur within the system or the environment in which the system operates, in particular due to their interaction with natural persons or other systems. Technical and organisational measures shall be taken in this regard.\n                        The robustness of high-risk AI systems may be achieved through technical redundancy solutions, which may include backup or fail-safe plans.\n                        High-risk AI systems that continue to learn after being placed on the market or put into service shall be developed in such a way as to eliminate or reduce as far as possible the risk of possibly biased outputs influencing input for future operations (feedback loops), and as to ensure that any such feedback loops are duly addressed with appropriate mitigation measures.\n                     \n                     \n                        5.   High-risk AI systems shall be resilient against attempts by unauthorised third parties to alter their use, outputs or performance by exploiting system vulnerabilities.\n                        The technical solutions aiming to ensure the cybersecurity of high-risk AI systems shall be appropriate to the relevant circumstances and the risks.\n                        The technical solutions to address AI specific vulnerabilities shall include, where appropriate, measures to prevent, detect, respond to, resolve and control for attacks trying to manipulate the training data set (data poisoning), or pre-trained components used in training (model poisoning), inputs designed to cause the AI model to make a mistake (adversarial examples or model evasion), confidentiality attacks or model flaws.\n                     \n                  ",
+            "start": 0,
+            "end": 2963,
+            "verified": true,
+            "role": "contradicts",
+            "retrieval_method": "hybrid",
+            "retrieval_path": [],
+            "retrieval_metadata": {
+              "path": [],
+              "rank": 1,
+              "role": "contradicts",
+              "chunk": {
+                "end": 2963,
+                "start": 0,
+                "ordinal": 0,
+                "raw_sha256": "bf9600ac81bafb532776e5505cf2687b594959a7cfde51b467bbbaaa386d7ce3"
+              },
+              "ranks": {
+                "lexical": 1,
+                "semantic": 4
+              },
+              "origin": "initial_search",
+              "scores": {
+                "lexical": 0.0,
+                "semantic": 0.6532069237951602
+              },
+              "hop_depth": 0,
+              "rrf_score": 0.032018442622950824,
+              "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_15"
+            },
+            "source_provenance": {
+              "verified": true,
+              "document_version": "EU_2024_1689_OJ_2024_07_12_EN",
+              "canonical_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_15",
+              "canonical_label": "ART_15",
+              "section_sha256": "bf9600ac81bafb532776e5505cf2687b594959a7cfde51b467bbbaaa386d7ce3",
+              "corpus_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+              "celex": "32024R1689",
+              "edition_type": "original_official_journal",
+              "publication_date": "2024-07-12",
+              "language": "eng",
+              "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#art_15",
+              "source_anchor": "art_15",
+              "source_locator": [],
+              "root_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_15",
+              "root_start": 0,
+              "root_end": 2963,
+              "start": 0,
+              "end": 2963
+            }
+          },
+          {
+            "document_version": "EU_2024_1689_OJ_2024_07_12_EN",
+            "canonical_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P8",
+            "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#009.008",
+            "quote": "\n                        8.   The testing of high-risk AI systems shall be performed, as appropriate, at any time throughout the development process, and, in any event, prior to their being placed on the market or put into service. Testing shall be carried out against prior defined metrics and probabilistic thresholds that are appropriate to the intended purpose of the high-risk AI system.\n                     ",
+            "start": 0,
+            "end": 414,
+            "verified": true,
+            "role": "context",
+            "retrieval_method": "hybrid",
+            "retrieval_path": [],
+            "retrieval_metadata": {
+              "path": [],
+              "rank": 5,
+              "role": "context",
+              "chunk": {
+                "end": 414,
+                "start": 0,
+                "ordinal": 0,
+                "raw_sha256": "092341f5c1d93ab278f2a7f95ca150a44d21ff8fcef3ce30c5b5e0aaf36d25ec"
+              },
+              "ranks": {
+                "semantic": 5
+              },
+              "origin": "initial_search",
+              "scores": {
+                "semantic": 0.6523186357211265
+              },
+              "hop_depth": 0,
+              "rrf_score": 0.015384615384615385,
+              "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P8"
+            },
+            "source_provenance": {
+              "verified": true,
+              "document_version": "EU_2024_1689_OJ_2024_07_12_EN",
+              "canonical_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P8",
+              "canonical_label": "ART_9_P8",
+              "section_sha256": "092341f5c1d93ab278f2a7f95ca150a44d21ff8fcef3ce30c5b5e0aaf36d25ec",
+              "corpus_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+              "celex": "32024R1689",
+              "edition_type": "original_official_journal",
+              "publication_date": "2024-07-12",
+              "language": "eng",
+              "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#009.008",
+              "source_anchor": "009.008",
+              "source_locator": [],
+              "root_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9",
+              "root_start": 6859,
+              "root_end": 7273,
+              "start": 0,
+              "end": 414
+            }
+          }
+        ],
+        "review_decision": null,
+        "review_history": [],
+        "workflow_metadata": {
+          "claim": {
+            "end": 133,
+            "text": "The Act specifies a minimum score of 95 out of 100 on a benchmark named 'RegulaBench' for high-risk AI systems subject to Article 15.",
+            "start": 0
+          },
+          "errors": [],
+          "reason": "assessment_complete",
+          "queries": [
+            "The Act specifies a minimum score of 95 out of 100 on a benchmark named 'RegulaBench' for high-risk AI systems subject to Article 15."
+          ],
+          "attempts": [
+            {
+              "query": "The Act specifies a minimum score of 95 out of 100 on a benchmark named 'RegulaBench' for high-risk AI systems subject to Article 15.",
+              "initial": [
+                {
+                  "path": [],
+                  "rank": 1,
+                  "chunk": {
+                    "end": 2963,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "bf9600ac81bafb532776e5505cf2687b594959a7cfde51b467bbbaaa386d7ce3"
+                  },
+                  "ranks": {
+                    "lexical": 1,
+                    "semantic": 4
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "lexical": 0.0,
+                    "semantic": 0.6532069237951602
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.032018442622950824,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_15"
+                },
+                {
+                  "path": [],
+                  "rank": 2,
+                  "chunk": {
+                    "end": 658,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "b1a2d042c6d9cb7a13dffcbdded566d7ad2f12e387fe2461b44dea5cd59410f1"
+                  },
+                  "ranks": {
+                    "semantic": 1
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.6933204348874363
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.01639344262295082,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B_POINT_II"
+                },
+                {
+                  "path": [],
+                  "rank": 3,
+                  "chunk": {
+                    "end": 319,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "c2348190de5123eb1ee134d18c048a52b9b99fafb784cded44d76581f9e699d0"
+                  },
+                  "ranks": {
+                    "semantic": 2
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.6558262500659388
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.016129032258064516,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A"
+                },
+                {
+                  "path": [],
+                  "rank": 4,
+                  "chunk": {
+                    "end": 5842,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "05c5ea36b3defb15491ca21e598c35ec160c504e083a1ac9884b1078629280e9"
+                  },
+                  "ranks": {
+                    "semantic": 3
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.653345704078679
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.015873015873015872,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B"
+                },
+                {
+                  "path": [],
+                  "rank": 5,
+                  "chunk": {
+                    "end": 414,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "092341f5c1d93ab278f2a7f95ca150a44d21ff8fcef3ce30c5b5e0aaf36d25ec"
+                  },
+                  "ranks": {
+                    "semantic": 5
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.6523186357211265
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.015384615384615385,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P8"
+                }
+              ],
+              "references": {
+                "results": [],
+                "max_depth": 2,
+                "diagnostics": {},
+                "max_additional": 10,
+                "trusted_occurrences": 12,
+                "excluded_unresolved_diagnostics": 57,
+                "excluded_unreviewed_occurrences": 112
+              },
+              "retry_count": 0,
+              "retrieval_diagnostics": {
+                "dense_only": false,
+                "empty_results": false,
+                "coverage_warning": "Relevance is not proof of coverage, entailment or applicability.",
+                "empty_lexical_hits": false,
+                "duplicate_method_hits": 1,
+                "explicit_outside_subset": [],
+                "overlapping_initial_sections": [
+                  [
+                    "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B_POINT_II",
+                    "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B"
+                  ]
+                ]
+              }
+            }
+          ],
+          "assessment": {
+            "judgments": [
+              {
+                "relation": "contradicts",
+                "evidence_id": "e1",
+                "explanation": "Article 15 requires appropriate accuracy, robustness and cybersecurity and encourages development of benchmarks and measurement methodologies. It specifies neither RegulaBench nor a minimum score of 95 out of 100."
+              },
+              {
+                "relation": "context",
+                "evidence_id": "e2",
+                "explanation": "Testing must use predefined metrics and probabilistic thresholds appropriate to the system’s intended purpose. This passage does not prescribe a named benchmark or a numerical minimum score."
+              }
+            ],
+            "conclusion": "contradicts",
+            "confidence": "adequate"
+          },
+          "retry_count": 0,
+          "provider_audit": {
+            "calls": [
+              {
+                "usage": {
+                  "input_tokens": 228,
+                  "total_tokens": 284,
+                  "output_tokens": 56,
+                  "reasoning_tokens": 0,
+                  "cached_input_tokens": 0
+                },
+                "status": "validated",
+                "operation": "Decomposition",
+                "latency_ms": 3388.6271880037384,
+                "diagnostics": {
+                  "stage": "complete",
+                  "ambiguous": false,
+                  "schema_accepted": true,
+                  "failure_category": null,
+                  "offsets_verified": true,
+                  "profile_violation": null,
+                  "pydantic_accepted": true,
+                  "atomic_claim_count": 1,
+                  "provider_completion_status": "completed"
+                },
+                "http_status": 200,
+                "input_bound": 1853,
+                "reserved_micro_usd": 19505,
+                "accounted_micro_usd": 1700
+              },
+              {
+                "usage": {
+                  "input_tokens": 1431,
+                  "total_tokens": 1692,
+                  "output_tokens": 261,
+                  "reasoning_tokens": 177,
+                  "cached_input_tokens": 0
+                },
+                "status": "validated",
+                "operation": "Selection",
+                "latency_ms": 8496.838062012102,
+                "diagnostics": {
+                  "stage": "complete",
+                  "ambiguous": null,
+                  "schema_accepted": true,
+                  "failure_category": null,
+                  "offsets_verified": null,
+                  "profile_violation": null,
+                  "pydantic_accepted": true,
+                  "atomic_claim_count": null,
+                  "provider_completion_status": "completed"
+                },
+                "http_status": 200,
+                "input_bound": 9650,
+                "reserved_micro_usd": 58490,
+                "accounted_micro_usd": 9765
+              },
+              {
+                "usage": {
+                  "input_tokens": 1101,
+                  "total_tokens": 1226,
+                  "output_tokens": 125,
+                  "reasoning_tokens": 0,
+                  "cached_input_tokens": 0
+                },
+                "status": "validated",
+                "operation": "Assessment",
+                "latency_ms": 5501.071815000614,
+                "diagnostics": {
+                  "stage": "complete",
+                  "ambiguous": null,
+                  "schema_accepted": true,
+                  "failure_category": null,
+                  "offsets_verified": null,
+                  "profile_violation": null,
+                  "pydantic_accepted": true,
+                  "atomic_claim_count": null,
+                  "provider_completion_status": "completed"
+                },
+                "http_status": 200,
+                "input_bound": 6419,
+                "reserved_micro_usd": 42335,
+                "accounted_micro_usd": 6755
+              }
+            ],
+            "model": "gpt-6.1-sol",
+            "protocol": "openai-application-v1",
+            "provider": "openai",
+            "session_id": "a9189bd2-af1c-4f23-b039-7c036905224b",
+            "measurements": [
+              {
+                "operation": "Decomposition",
+                "wire_bytes": 1341,
+                "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer",
+                "proxy_input_tokens": 819,
+                "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+                "input_byte_framing_bound": 1853
+              },
+              {
+                "operation": "Selection",
+                "wire_bytes": 9138,
+                "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer",
+                "proxy_input_tokens": 2069,
+                "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+                "input_byte_framing_bound": 9650
+              },
+              {
+                "operation": "Assessment",
+                "wire_bytes": 5907,
+                "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer",
+                "proxy_input_tokens": 1721,
+                "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+                "input_byte_framing_bound": 6419
+              }
+            ],
+            "execution_mode": "hosted"
+          }
+        }
+      }
+    ],
+    "assessment_mode": "hosted",
+    "trace": [
+      {
+        "code": null,
+        "node": "decompose",
+        "paths": [],
+        "status": "started",
+        "sequence": 0,
+        "operation": "decompose",
+        "timestamp": "2026-12-05T07:36:40.692557+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decompose",
+        "paths": [],
+        "status": "started",
+        "sequence": 1,
+        "operation": "Decomposition",
+        "timestamp": "2026-12-05T07:36:40.695770+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decompose",
+        "paths": [],
+        "status": "ok",
+        "sequence": 2,
+        "operation": "Decomposition",
+        "timestamp": "2026-12-05T07:36:44.152533+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decompose",
+        "paths": [],
+        "status": "ok",
+        "sequence": 3,
+        "operation": "decompose",
+        "timestamp": "2026-12-05T07:36:44.153349+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "started",
+        "sequence": 4,
+        "operation": "retrieve",
+        "timestamp": "2026-12-05T07:36:44.156668+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "started",
+        "sequence": 5,
+        "operation": "hybrid_search",
+        "timestamp": "2026-12-05T07:36:44.157146+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 6,
+        "operation": "hybrid_search",
+        "timestamp": "2026-12-05T07:36:44.237968+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 7,
+        "operation": "retrieved_sections",
+        "timestamp": "2026-12-05T07:36:44.239284+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_15",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B_POINT_II",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P8"
+        ]
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 8,
+        "operation": "retrieve",
+        "timestamp": "2026-12-05T07:36:44.240445+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "started",
+        "sequence": 9,
+        "operation": "follow_references",
+        "timestamp": "2026-12-05T07:36:44.244577+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "started",
+        "sequence": 10,
+        "operation": "verified_references",
+        "timestamp": "2026-12-05T07:36:44.245374+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "ok",
+        "sequence": 11,
+        "operation": "verified_references",
+        "timestamp": "2026-12-05T07:36:44.291441+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "ok",
+        "sequence": 12,
+        "operation": "linked_sections",
+        "timestamp": "2026-12-05T07:36:44.292900+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "ok",
+        "sequence": 13,
+        "operation": "follow_references",
+        "timestamp": "2026-12-05T07:36:44.294068+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 14,
+        "operation": "select_and_verify_spans",
+        "timestamp": "2026-12-05T07:36:44.300511+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 15,
+        "operation": "Selection",
+        "timestamp": "2026-12-05T07:36:44.303413+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 16,
+        "operation": "Selection",
+        "timestamp": "2026-12-05T07:36:52.852381+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 17,
+        "operation": "verify_quote",
+        "timestamp": "2026-12-05T07:36:52.854829+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 18,
+        "operation": "verify_quote",
+        "timestamp": "2026-12-05T07:36:52.859248+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 19,
+        "operation": "verify_quote",
+        "timestamp": "2026-12-05T07:36:52.860658+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 20,
+        "operation": "verify_quote",
+        "timestamp": "2026-12-05T07:36:52.862868+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 21,
+        "operation": "select_and_verify_spans",
+        "timestamp": "2026-12-05T07:36:52.863703+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "started",
+        "sequence": 22,
+        "operation": "assess_evidence",
+        "timestamp": "2026-12-05T07:36:52.867976+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "started",
+        "sequence": 23,
+        "operation": "Assessment",
+        "timestamp": "2026-12-05T07:36:52.872588+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "ok",
+        "sequence": 24,
+        "operation": "Assessment",
+        "timestamp": "2026-12-05T07:36:58.448654+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "ok",
+        "sequence": 25,
+        "operation": "assess_evidence",
+        "timestamp": "2026-12-05T07:36:58.458629+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decide",
+        "paths": [],
+        "status": "started",
+        "sequence": 26,
+        "operation": "decide",
+        "timestamp": "2026-12-05T07:36:58.483057+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decide",
+        "paths": [],
+        "status": "ok",
+        "sequence": 27,
+        "operation": "decide",
+        "timestamp": "2026-12-05T07:36:58.484732+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finish_claim",
+        "paths": [],
+        "status": "started",
+        "sequence": 28,
+        "operation": "finish_claim",
+        "timestamp": "2026-12-05T07:36:58.496955+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finish_claim",
+        "paths": [],
+        "status": "ok",
+        "sequence": 29,
+        "operation": "finish_claim",
+        "timestamp": "2026-12-05T07:36:58.501551+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "started",
+        "sequence": 30,
+        "operation": "finalize",
+        "timestamp": "2026-12-05T07:36:58.511321+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "started",
+        "sequence": 31,
+        "operation": "serialize_quote",
+        "timestamp": "2026-12-05T07:36:58.513173+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "ok",
+        "sequence": 32,
+        "operation": "serialize_quote",
+        "timestamp": "2026-12-05T07:36:58.531252+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "started",
+        "sequence": 33,
+        "operation": "serialize_quote",
+        "timestamp": "2026-12-05T07:36:58.533873+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "ok",
+        "sequence": 34,
+        "operation": "serialize_quote",
+        "timestamp": "2026-12-05T07:36:58.540341+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "ok",
+        "sequence": 35,
+        "operation": "finalize",
+        "timestamp": "2026-12-05T07:36:58.546097+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      }
+    ],
+    "usage": {
+      "steps": 8,
+      "tool_calls": 6,
+      "model_calls": 3,
+      "reserved_token_bound": 42708
+    },
+    "errors": []
+  },
+  "receipt": {
+    "ledger": {
+      "slots_consumed": 3,
+      "conservative_usage_micro_usd": 18220,
+      "standard_estimated_micro_usd": 9940,
+      "outstanding_micro_usd": 0,
+      "committed_micro_usd": 18220,
+      "tokens_used_or_reserved": 3202,
+      "unknown_usage_requests": 0,
+      "calls": [
+        {
+          "operation": "Decomposition",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 1853,
+          "reserved_micro_usd": 19505,
+          "usage": {
+            "input_tokens": 228,
+            "output_tokens": 56,
+            "total_tokens": 284,
+            "reasoning_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 1700,
+          "latency_ms": 3388.6271880037384,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": 1,
+            "ambiguous": false,
+            "offsets_verified": true,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Selection",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 9650,
+          "reserved_micro_usd": 58490,
+          "usage": {
+            "input_tokens": 1431,
+            "output_tokens": 261,
+            "total_tokens": 1692,
+            "reasoning_tokens": 177,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 9765,
+          "latency_ms": 8496.838062012102,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Assessment",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 6419,
+          "reserved_micro_usd": 42335,
+          "usage": {
+            "input_tokens": 1101,
+            "output_tokens": 125,
+            "total_tokens": 1226,
+            "reasoning_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 6755,
+          "latency_ms": 5501.071815000614,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        }
+      ]
+    },
+    "provider_audit": {
+      "protocol": "openai-application-v1",
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "execution_mode": "hosted",
+      "session_id": "a9189bd2-af1c-4f23-b039-7c036905224b",
+      "calls": [
+        {
+          "operation": "Decomposition",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 1853,
+          "reserved_micro_usd": 19505,
+          "usage": {
+            "input_tokens": 228,
+            "output_tokens": 56,
+            "total_tokens": 284,
+            "reasoning_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 1700,
+          "latency_ms": 3388.6271880037384,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": 1,
+            "ambiguous": false,
+            "offsets_verified": true,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Selection",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 9650,
+          "reserved_micro_usd": 58490,
+          "usage": {
+            "input_tokens": 1431,
+            "output_tokens": 261,
+            "total_tokens": 1692,
+            "reasoning_tokens": 177,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 9765,
+          "latency_ms": 8496.838062012102,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Assessment",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 6419,
+          "reserved_micro_usd": 42335,
+          "usage": {
+            "input_tokens": 1101,
+            "output_tokens": 125,
+            "total_tokens": 1226,
+            "reasoning_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 6755,
+          "latency_ms": 5501.071815000614,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "operation": "Decomposition",
+          "wire_bytes": 1341,
+          "input_byte_framing_bound": 1853,
+          "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+          "proxy_input_tokens": 819,
+          "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer"
+        },
+        {
+          "operation": "Selection",
+          "wire_bytes": 9138,
+          "input_byte_framing_bound": 9650,
+          "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+          "proxy_input_tokens": 2069,
+          "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer"
+        },
+        {
+          "operation": "Assessment",
+          "wire_bytes": 5907,
+          "input_byte_framing_bound": 6419,
+          "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+          "proxy_input_tokens": 1721,
+          "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer"
+        }
+      ]
+    },
+    "execution_finished": true,
+    "ready_for_next": true
+  },
+  "retrieval_probe": {
+    "query": "The Act specifies a minimum score of 95 out of 100 on a benchmark named 'RegulaBench' for high-risk AI systems subject to Article 15.",
+    "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+    "initial_top5": [
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_15",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B_POINT_II",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P8"
+    ]
+  },
+  "scoring_record": {
+    "id": "CV-16",
+    "status": "completed",
+    "persisted_status": "completed",
+    "needs_review": false,
+    "quote_checks": [
+      true,
+      true
+    ],
+    "evidence": [
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_15",
+        "relation": "contradicts",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P8",
+        "relation": "context",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      }
+    ],
+    "initial_top5": [
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_15",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B_POINT_II",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P8"
+    ],
+    "atomic_initial_top5": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B_POINT_II",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_13_P3_POINT_B",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P8"
+      ]
+    ],
+    "provider_usage": {
+      "input_tokens": 2760,
+      "output_tokens": 442,
+      "total_tokens": 3202,
+      "reasoning_tokens": 177
+    },
+    "known_provider_usage": {
+      "input_tokens": 2760,
+      "output_tokens": 442,
+      "total_tokens": 3202,
+      "reasoning_tokens": 177
+    },
+    "source_run_id": "bf3bbdd4-758a-425f-b133-96d2d7a48d1c",
+    "source_result_sha256": "9e6a5158205c5e1d56b267ff251874b83257211314d9f740ed1de5411ff11822",
+    "execution_mode": "hosted",
+    "retrieval_measurement_available": true,
+    "tool_checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "latency_seconds": 33.076,
+    "dispatch_count": 3,
+    "verdict": "CONTRADICTED",
+    "failure_reasons": [],
+    "provider_failure": false,
+    "budget_stop": false,
+    "authorization_or_budget_stop": false
+  },
+  "readback_verified": true,
+  "mode": "hosted",
+  "failure_disposition": "none",
+  "benchmark_cohort_id": "15ebfd7e-6e4e-4a49-b3a4-c4b77cb88d98"
+}

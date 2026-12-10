@@ -1,0 +1,143 @@
+[
+  {
+    "id": "CV-11",
+    "unmatched_exact_identifier_groups": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1"
+      ],
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_1_POINT_A"
+      ]
+    ],
+    "required_path_matched": true,
+    "emitted": [
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+        "relation": "supports",
+        "assessed": true,
+        "reference_ids": []
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV",
+        "relation": "supports",
+        "assessed": true,
+        "reference_ids": [
+          "a38e7bfaa12d24e5807409b681dc80b9b869a2f94f72fe2bac9fab11198dcdc2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CV-12",
+    "unmatched_exact_identifier_groups": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_5"
+      ]
+    ],
+    "required_path_matched": false,
+    "emitted": [
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+        "relation": "supports",
+        "assessed": true,
+        "reference_ids": []
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV",
+        "relation": "supports",
+        "assessed": true,
+        "reference_ids": [
+          "a38e7bfaa12d24e5807409b681dc80b9b869a2f94f72fe2bac9fab11198dcdc2"
+        ]
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2",
+        "relation": "supports",
+        "assessed": true,
+        "reference_ids": []
+      }
+    ]
+  },
+  {
+    "id": "CV-13",
+    "unmatched_exact_identifier_groups": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_2"
+      ],
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_17_P1_POINT_K"
+      ]
+    ],
+    "required_path_matched": false,
+    "emitted": [
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+        "relation": "supports",
+        "assessed": true,
+        "reference_ids": []
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+        "relation": "supports",
+        "assessed": true,
+        "reference_ids": []
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_17",
+        "relation": "context",
+        "assessed": true,
+        "reference_ids": [
+          "24ce4cbe7e1d31d87523cd52ff199d137a1ffc061cae6b7d5b2195afb9bf866d"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CV-14",
+    "unmatched_exact_identifier_groups": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII_ITEM_5_3"
+      ]
+    ],
+    "required_path_matched": false,
+    "emitted": [
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+        "relation": "supports",
+        "assessed": true,
+        "reference_ids": []
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII",
+        "relation": "context",
+        "assessed": true,
+        "reference_ids": []
+      }
+    ]
+  },
+  {
+    "id": "CV-15",
+    "unmatched_exact_identifier_groups": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_3"
+      ]
+    ],
+    "required_path_matched": false,
+    "emitted": [
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+        "relation": "supports",
+        "assessed": true,
+        "reference_ids": []
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+        "relation": "supports",
+        "assessed": true,
+        "reference_ids": [
+          "e54657d75e01e44a7996c93bcf04263865189a1e577807f4ec41fab65335cc89"
+        ]
+      }
+    ]
+  }
+]

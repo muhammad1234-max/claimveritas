@@ -1,0 +1,218 @@
+[
+  {
+    "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+    "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III",
+    "target_label": "ART_6_P2",
+    "start_offset": 71,
+    "end_offset": 83,
+    "mention": "Article\u00a06(2)",
+    "extraction_method": "explicit_text_v1.0.1",
+    "verified": true,
+    "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P2",
+    "classification": "verified",
+    "review_metadata": {
+      "reviewer": "Codex source inspection; independent team legal review pending",
+      "review_method": "source_inspection",
+      "review_note": "The annex heading identifies Article 6(2)."
+    },
+    "id": "222ac31b1e22f025377cca17e9d370b538d3580cafe7741cfdd5b9381a1cd62a"
+  },
+  {
+    "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+    "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_5",
+    "target_label": "ART_9",
+    "start_offset": 190,
+    "end_offset": 199,
+    "mention": "Article\u00a09",
+    "extraction_method": "explicit_text_v1.0.1",
+    "verified": true,
+    "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9",
+    "classification": "verified",
+    "review_metadata": {
+      "reviewer": "Codex source inspection; independent team legal review pending",
+      "review_method": "source_inspection",
+      "review_note": "Technical-documentation risk-management item points to Article 9."
+    },
+    "id": "021fe349a2cf582848f04d94be41d1b8c41b4b36f568c636c612143875a8373f"
+  },
+  {
+    "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+    "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_2",
+    "target_label": "ART_17",
+    "start_offset": 167,
+    "end_offset": 177,
+    "mention": "Article\u00a017",
+    "extraction_method": "explicit_text_v1.0.1",
+    "verified": true,
+    "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_17",
+    "classification": "verified",
+    "review_metadata": {
+      "reviewer": "Codex source inspection; independent team legal review pending",
+      "review_method": "source_inspection",
+      "review_note": "Internal-control quality-management check points to Article 17."
+    },
+    "id": "24ce4cbe7e1d31d87523cd52ff199d137a1ffc061cae6b7d5b2195afb9bf866d"
+  },
+  {
+    "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+    "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+    "target_label": "ANNEX_IV",
+    "start_offset": 634,
+    "end_offset": 642,
+    "mention": "Annex\u00a0IV",
+    "extraction_method": "explicit_text_v1.0.1",
+    "verified": true,
+    "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV",
+    "classification": "verified",
+    "review_metadata": {
+      "reviewer": "Codex source inspection; independent team legal review pending",
+      "review_method": "source_inspection",
+      "review_note": "Minimum technical-documentation elements point to Annex IV."
+    },
+    "id": "a38e7bfaa12d24e5807409b681dc80b9b869a2f94f72fe2bac9fab11198dcdc2"
+  },
+  {
+    "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+    "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_C",
+    "target_label": "ART_17",
+    "start_offset": 226,
+    "end_offset": 236,
+    "mention": "Article\u00a017",
+    "extraction_method": "explicit_text_v1.0.1",
+    "verified": true,
+    "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_17",
+    "classification": "verified",
+    "review_metadata": {
+      "reviewer": "Codex source inspection; independent team legal review pending",
+      "review_method": "source_inspection",
+      "review_note": "Provider quality-management obligation points to Article 17."
+    },
+    "id": "56e4e77feac3ac016ad1590d918a5cbec69e1c448a522b8b06cd3e5322822661"
+  },
+  {
+    "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+    "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_F",
+    "target_label": "ART_43",
+    "start_offset": 273,
+    "end_offset": 283,
+    "mention": "Article\u00a043",
+    "extraction_method": "explicit_text_v1.0.1",
+    "verified": true,
+    "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43",
+    "classification": "verified",
+    "review_metadata": {
+      "reviewer": "Codex source inspection; independent team legal review pending",
+      "review_method": "source_inspection",
+      "review_note": "Provider conformity-assessment obligation points to Article 43."
+    },
+    "id": "c7d7c4a0f836c544f3be2b153ba99eb6ace976d9c9da33161a1d671b6db50fe8"
+  },
+  {
+    "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+    "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+    "target_label": "ANNEX_III_ITEM_1",
+    "start_offset": 76,
+    "end_offset": 85,
+    "mention": "Annex\u00a0III",
+    "extraction_method": "explicit_text_v1.0.1",
+    "verified": true,
+    "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III_ITEM_1",
+    "classification": "verified",
+    "review_metadata": {
+      "reviewer": "Codex source inspection; independent team legal review pending",
+      "review_method": "source_inspection",
+      "review_note": "Biometrics classification points to numbered item 1 of Annex III."
+    },
+    "id": "2635be51e1f1b61a51e82a308c6274783b4504ed490ae6901fef0a1522ecc5d7"
+  },
+  {
+    "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+    "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+    "target_label": "ANNEX_VI",
+    "start_offset": 784,
+    "end_offset": 792,
+    "mention": "Annex\u00a0VI",
+    "extraction_method": "explicit_text_v1.0.1",
+    "verified": true,
+    "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+    "classification": "verified",
+    "review_metadata": {
+      "reviewer": "Codex source inspection; independent team legal review pending",
+      "review_method": "source_inspection",
+      "review_note": "One named conformity procedure is internal control in Annex VI."
+    },
+    "id": "e54657d75e01e44a7996c93bcf04263865189a1e577807f4ec41fab65335cc89"
+  },
+  {
+    "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+    "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+    "target_label": "ANNEX_VII",
+    "start_offset": 1388,
+    "end_offset": 1397,
+    "mention": "Annex\u00a0VII",
+    "extraction_method": "explicit_text_v1.0.1",
+    "verified": true,
+    "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII",
+    "classification": "verified",
+    "review_metadata": {
+      "reviewer": "Codex source inspection; independent team legal review pending",
+      "review_method": "source_inspection",
+      "review_note": "The alternative named procedure uses Annex VII."
+    },
+    "id": "4778069883d5557c7f60305da93e4879df54db76ab17c68f3c3d64c32af56e2a"
+  },
+  {
+    "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+    "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+    "target_label": "ANNEX_VI",
+    "start_offset": 201,
+    "end_offset": 209,
+    "mention": "Annex\u00a0VI",
+    "extraction_method": "explicit_text_v1.0.1",
+    "verified": true,
+    "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI",
+    "classification": "verified",
+    "review_metadata": {
+      "reviewer": "Codex source inspection; independent team legal review pending",
+      "review_method": "source_inspection",
+      "review_note": "Internal-control procedure points to Annex VI."
+    },
+    "id": "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197"
+  },
+  {
+    "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+    "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P1_POINT_A",
+    "target_label": "ANNEX_I",
+    "start_offset": 347,
+    "end_offset": 354,
+    "mention": "Annex\u00a0I",
+    "extraction_method": "explicit_text_v1.0.1",
+    "verified": true,
+    "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_I",
+    "classification": "verified",
+    "review_metadata": {
+      "reviewer": "Codex source inspection; independent team legal review pending",
+      "review_method": "source_inspection",
+      "review_note": "Product safety classification refers to the harmonisation legislation list."
+    },
+    "id": "0539461b8819d05c6414bdcde99186ec9dc2efee7048a78d87f2d247facc71ef"
+  },
+  {
+    "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+    "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P2",
+    "target_label": "ANNEX_III",
+    "start_offset": 124,
+    "end_offset": 133,
+    "mention": "Annex\u00a0III",
+    "extraction_method": "explicit_text_v1.0.1",
+    "verified": true,
+    "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III",
+    "classification": "verified",
+    "review_metadata": {
+      "reviewer": "Codex source inspection; independent team legal review pending",
+      "review_method": "source_inspection",
+      "review_note": "High-risk classification explicitly refers to Annex III."
+    },
+    "id": "e19dbf778dcab621d548ce5f752582494daf0fa33824035101133ac1285c33f3"
+  }
+]

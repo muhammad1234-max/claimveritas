@@ -1,0 +1,33 @@
+EXAMPLE ONLY — NOT A GRANT OR OWNER DECLARATION.
+Use only if you genuinely authorize these exact manifests and confirm sufficiency.
+You may instead authorize batch 1 alone using docs/g8-exploratory-execution.md.
+
+I authorize exactly one sequential execution of each of these three manifests:
+
+Batch 1: 9cedee8e-56f7-45b9-a056-9a16ee41fb7e
+SHA-256: 85e16b984e37103ff0163e7aaf8b2af80db133cb145851211b24561497e7106c
+
+Batch 2: 179a7737-b666-4590-85e7-d39a0282444b
+SHA-256: a1c3758ffc6a468917b339527ee671239c77d518a7b5e39a1857b5ba5d157f46
+
+Batch 3: 4181740c-0605-4281-92c8-e3258fdc26b7
+SHA-256: 40ac1f11f2001aeab600a668bdb28338cea159c4d8886e0acf9477f097bd1b1b
+
+Maximum $1.00 each, $3.00 aggregate, 520 total requests and 600,000 allocation units.
+Per case $0.30/26 requests; per request 1,024 output tokens including reasoning.
+Keep gpt-6.1-sol/low, strict schemas, 45/300-second deadlines, one worker,
+zero automatic HTTP retries/fallback and the existing bounded reformulation policy.
+The remaining $2.00 contingency is not authorized.
+
+I freshly confirm at least $3.00 available credit, 666,667 available daily tokens,
+578 available requests, continued model access, unchanged published pricing,
+applicable limits of at least the reported 1,000,000 TPM/5,000 RPM/1,350,000 TPD,
+and the current separate input/output limit status. No other intentional account
+requests will run. Record only genuinely confirmed values in the local evidence.
+
+Stop on a safety/provider/usage/budget failure, preserve every result and do not
+retry failed cases, create replacement allocations or spend contingency.
+Reconcile cumulative known costs plus outstanding/unknown reservations between
+batches. If any prerequisite or authorization expires, stop rather than bypass it.
+
+This example has not been submitted as an actual owner authorization.

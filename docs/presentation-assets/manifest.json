@@ -1,0 +1,45 @@
+{
+  "captured_on": "2026-12-02",
+  "kind": "actual_historical_export_and_browser_captures_not_new_inference",
+  "run_id": "a93313c1-0a16-48d2-ab8a-f2850d89b7a6",
+  "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+  "files": {
+    "accepted-art11.json": {
+      "bytes": 49710,
+      "sha256": "9b69170ddbc4c621be0571375eeecd0f7f33b4622cb535f2c63df156348d7e89"
+    },
+    "historical-openai-full.jpg": {
+      "bytes": 340724,
+      "sha256": "299c3bb2ae9ec023c3ad27462f8b6b4be50cc58fd36be37af04fdebba966f182"
+    },
+    "historical-openai-overview.jpg": {
+      "bytes": 43208,
+      "sha256": "feaa349cc02aa22ee13526115c4c1394319c66b26e853981a719613c7e930d19"
+    },
+    "historical-verdict.jpg": {
+      "bytes": 52822,
+      "sha256": "256d7cccc8bedcf195ad711d19d4768148ad5fb6586387450fb74b30eeca4d74"
+    },
+    "historical-verified-quotation.jpg": {
+      "bytes": 54529,
+      "sha256": "e4aaae20faf68da738a7c35042d23adaf34163e72fb96de714373cfb59c1b0ac"
+    },
+    "offline-mock-review.jpg": {
+      "bytes": 38317,
+      "sha256": "f144785968d5126b700683e5455fba5e4b4934948cebd82e04a49d09829cf85d"
+    },
+    "README.md": {
+      "bytes": 2395,
+      "sha256": "853266bf0d93eae2913bae62746f3ba80e5fadde2e476fcee1deae0bf4150bc1"
+    },
+    "verified-quote-1.txt": {
+      "bytes": 1198,
+      "sha256": "9edf90a1114655cb7570f8ebab6a3929aed878259675e6fe29ebce11e362837e"
+    },
+    "verified-quote-2.txt": {
+      "bytes": 406,
+      "sha256": "d521ee8f79bd941d8fc536335bd7724ff35741217fda12b3f215d27f489e92dd"
+    }
+  },
+  "viewer_commit": "9cff752"
+}

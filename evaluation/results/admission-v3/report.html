@@ -1,0 +1,692 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ClaimVeritas exploratory evaluation</title><style>body{font:16px/1.5 system-ui;margin:24px;color:#18332d}svg{max-width:100%;height:auto}table{border-collapse:collapse}td,th{padding:9px;border:1px solid #ccd5ce;vertical-align:top}pre{white-space:pre-wrap;overflow-wrap:anywhere}.scroll{overflow:auto}</style><p><strong>Admission-v3 evaluation · 20/20 saved · 20 valid completions</strong></p><p>This cohort follows the earlier partial pilot, decomposition correction, partial recovery-v2 run and generic admission/transport corrections. Prior predictions are excluded.</p><h1>Source-grounded dual-model AI-annotated exploratory benchmark</h1><p>No independent human gold or human source validation. Partial batches retain all twenty reference cases; absent results are visibly NOT_EXECUTED.</p><svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img"><title>Exploratory AI reference evaluation</title><rect width="100%" height="100%" fill="white"/><g font-family="sans-serif" font-size="16" fill="#18332d"><text x="25" y="30" font-size="21">Exploratory results — AI references, no human validation</text><text x="25" y="80">AI reference agreement</text><rect x="300" y="60" width="500" height="27" fill="#edf1ed"/><rect x="300" y="60" width="375.00" height="27" fill="#32735b"/><path d="M 650 55 v 37" stroke="#8b4a12" stroke-width="2"/><text x="820" y="80">75.0% (15/20)</text><text x="25" y="144">Initial retrieval hit@5</text><rect x="300" y="124" width="500" height="27" fill="#edf1ed"/><rect x="300" y="124" width="500.00" height="27" fill="#32735b"/><path d="M 675 119 v 37" stroke="#8b4a12" stroke-width="2"/><text x="820" y="144">100.0% (15/15)</text><text x="25" y="208">Insufficient-evidence recall</text><rect x="300" y="188" width="500" height="27" fill="#edf1ed"/><rect x="300" y="188" width="200.00" height="27" fill="#32735b"/><path d="M 700 183 v 37" stroke="#8b4a12" stroke-width="2"/><text x="820" y="208">40.0% (2/5)</text><text x="25" y="272">Quotation integrity</text><rect x="300" y="252" width="500" height="27" fill="#edf1ed"/><rect x="300" y="252" width="500.00" height="27" fill="#32735b"/><path d="M 800 247 v 37" stroke="#8b4a12" stroke-width="2"/><text x="820" y="272">100.0% (30/30)</text><text x="25" y="336">Tool success</text><rect x="300" y="316" width="500" height="27" fill="#edf1ed"/><rect x="300" y="316" width="500.00" height="27" fill="#32735b"/><path d="M 750 311 v 37" stroke="#8b4a12" stroke-width="2"/><text x="820" y="336">100.0% (106/106)</text><text x="25" y="425">Ticks: original proposal targets; reference methodology differs. N/A is not 100%.</text></g></svg><svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img"><title>Exploratory AI reference evaluation</title><rect width="100%" height="100%" fill="white"/><g font-family="sans-serif" font-size="16" fill="#18332d"><text x="25" y="30" font-size="21">Confusion matrix — rows: AI reference; columns: application</text><text x="280" y="65" font-size="12">SUPPORTED</text><text x="420" y="65" font-size="12">CONTRADICTED</text><text x="560" y="65" font-size="12">INSUFFICIENT_EVIDENCE</text><text x="700" y="65" font-size="12">NEEDS_REVIEW</text><text x="840" y="65" font-size="12">FAILED</text><text x="15" y="124" font-size="13">SUPPORTED</text><rect x="280" y="100" width="130" height="48" fill="#e0ece3"/><text x="335" y="130">9</text><rect x="420" y="100" width="130" height="48" fill="#e0ece3"/><text x="475" y="130">0</text><rect x="560" y="100" width="130" height="48" fill="#e0ece3"/><text x="615" y="130">0</text><rect x="700" y="100" width="130" height="48" fill="#e0ece3"/><text x="755" y="130">2</text><rect x="840" y="100" width="130" height="48" fill="#e0ece3"/><text x="895" y="130">0</text><text x="15" y="189" font-size="13">CONTRADICTED</text><rect x="280" y="165" width="130" height="48" fill="#e0ece3"/><text x="335" y="195">0</text><rect x="420" y="165" width="130" height="48" fill="#e0ece3"/><text x="475" y="195">4</text><rect x="560" y="165" width="130" height="48" fill="#e0ece3"/><text x="615" y="195">0</text><rect x="700" y="165" width="130" height="48" fill="#e0ece3"/><text x="755" y="195">0</text><rect x="840" y="165" width="130" height="48" fill="#e0ece3"/><text x="895" y="195">0</text><text x="15" y="254" font-size="13">INSUFFICIENT_EVIDENCE</text><rect x="280" y="230" width="130" height="48" fill="#e0ece3"/><text x="335" y="260">0</text><rect x="420" y="230" width="130" height="48" fill="#e0ece3"/><text x="475" y="260">2</text><rect x="560" y="230" width="130" height="48" fill="#e0ece3"/><text x="615" y="260">2</text><rect x="700" y="230" width="130" height="48" fill="#e0ece3"/><text x="755" y="260">1</text><rect x="840" y="230" width="130" height="48" fill="#e0ece3"/><text x="895" y="260">0</text><text x="15" y="319" font-size="13">NEEDS_REVIEW</text><rect x="280" y="295" width="130" height="48" fill="#e0ece3"/><text x="335" y="325">0</text><rect x="420" y="295" width="130" height="48" fill="#e0ece3"/><text x="475" y="325">0</text><rect x="560" y="295" width="130" height="48" fill="#e0ece3"/><text x="615" y="325">0</text><rect x="700" y="295" width="130" height="48" fill="#e0ece3"/><text x="755" y="325">0</text><rect x="840" y="295" width="130" height="48" fill="#e0ece3"/><text x="895" y="325">0</text><text x="25" y="400">Missing/failed cases remain in the twenty-case denominator.</text></g></svg><svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img"><title>Exploratory AI reference evaluation</title><rect width="100%" height="100%" fill="white"/><g font-family="sans-serif" font-size="16" fill="#18332d"><text x="25" y="30" font-size="21">Category agreement — exploratory AI references</text><text x="25" y="90">supported</text><rect x="250" y="68" width="500" height="30" fill="#edf1ed"/><rect x="250" y="68" width="500.00" height="30" fill="#32735b"/><text x="780" y="90">100.0% (6/6)</text><text x="25" y="155">contradicted</text><rect x="250" y="133" width="500" height="30" fill="#edf1ed"/><rect x="250" y="133" width="500.00" height="30" fill="#32735b"/><text x="780" y="155">100.0% (4/4)</text><text x="25" y="220">multi_hop</text><rect x="250" y="198" width="500" height="30" fill="#edf1ed"/><rect x="250" y="198" width="300.00" height="30" fill="#32735b"/><text x="780" y="220">60.0% (3/5)</text><text x="25" y="285">insufficient</text><rect x="250" y="263" width="500" height="30" fill="#edf1ed"/><rect x="250" y="263" width="200.00" height="30" fill="#32735b"/><text x="780" y="285">40.0% (2/5)</text></g></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 330" role="img"><title>Retrieval and multi-hop evidence coverage</title><rect width="100%" height="100%" fill="white"/><g font-family="sans-serif" fill="#163932"><text x="24" y="35" font-size="22">Retrieval and multi-hop evidence coverage</text><text x="24" y="82">Hit@5</text><rect x="290" y="65" width="420" height="23" fill="#edf1ed"/><rect x="290" y="65" width="420.00" height="23" fill="#246e68"/><text x="730" y="82">100.0% · 15/15 cases</text><text x="24" y="130">Macro recall@5</text><rect x="290" y="113" width="420" height="23" fill="#edf1ed"/><rect x="290" y="113" width="359.33" height="23" fill="#246e68"/><text x="730" y="130">85.6% · 15 eligible cases</text><text x="24" y="178">Micro recall@5</text><rect x="290" y="161" width="420" height="23" fill="#edf1ed"/><rect x="290" y="161" width="324.55" height="23" fill="#246e68"/><text x="730" y="178">77.3% · 17/22 identifiers</text><text x="24" y="226">Multi-hop verdict agreement</text><rect x="290" y="209" width="420" height="23" fill="#edf1ed"/><rect x="290" y="209" width="252.00" height="23" fill="#246e68"/><text x="730" y="226">60.0% · 3/5 cases</text><text x="24" y="274">Strict multi-hop evidence</text><rect x="290" y="257" width="420" height="23" fill="#edf1ed"/><rect x="290" y="257" width="0.00" height="23" fill="#246e68"/><text x="730" y="274">0.0% · 0/5 cases</text></g></svg><div class="scroll"><table><tr><th>ID</th><th>Claim</th><th>AI reference</th><th>Application</th><th>Status</th><th>Failure</th><th>Seconds</th></tr><tr><td>CV-01</td><td>High-risk AI systems must allow automatic recording of events over their lifetime.</td><td>SUPPORTED</td><td>SUPPORTED</td><td>completed</td><td></td><td>24.282</td></tr><tr><td>CV-02</td><td>Risk management is a continuous iterative process throughout the lifecycle of a high-risk AI system.</td><td>SUPPORTED</td><td>SUPPORTED</td><td>completed</td><td></td><td>24.658</td></tr><tr><td>CV-03</td><td>Whenever training, validation or testing data sets are used to develop a high-risk AI system using techniques that train AI models with data, those data sets must meet the quality criteria in Article 10(2) to (5).</td><td>SUPPORTED</td><td>SUPPORTED</td><td>completed</td><td></td><td>22.592</td></tr><tr><td>CV-04</td><td>Human oversight must be possible while a high-risk AI system is in use.</td><td>SUPPORTED</td><td>SUPPORTED</td><td>completed</td><td></td><td>20.466</td></tr><tr><td>CV-05</td><td>High-risk AI systems must achieve appropriate accuracy, robustness and cybersecurity.</td><td>SUPPORTED</td><td>SUPPORTED</td><td>completed</td><td></td><td>23.069</td></tr><tr><td>CV-06</td><td>Providers of high-risk AI systems must put a quality management system in place.</td><td>SUPPORTED</td><td>SUPPORTED</td><td>completed</td><td></td><td>25.371</td></tr><tr><td>CV-07</td><td>High-risk AI systems are exempt from automatic event logging.</td><td>CONTRADICTED</td><td>CONTRADICTED</td><td>completed</td><td></td><td>19.287</td></tr><tr><td>CV-08</td><td>Human oversight is forbidden for high-risk AI systems.</td><td>CONTRADICTED</td><td>CONTRADICTED</td><td>completed</td><td></td><td>24.047</td></tr><tr><td>CV-09</td><td>A high-risk AI system need not achieve any appropriate level of cybersecurity.</td><td>CONTRADICTED</td><td>CONTRADICTED</td><td>completed</td><td></td><td>24.203</td></tr><tr><td>CV-10</td><td>Risk management is a one-time exercise that ends before a high-risk AI system is deployed.</td><td>CONTRADICTED</td><td>CONTRADICTED</td><td>completed</td><td></td><td>31.945</td></tr><tr><td>CV-11</td><td>The technical documentation that must be drawn up before a high-risk AI system is placed on the market or put into service must include its intended purpose among the minimum documentation elements.</td><td>SUPPORTED</td><td>SUPPORTED</td><td>completed</td><td></td><td>28.88</td></tr><tr><td>CV-12</td><td>The detailed risk-management-system description required in the technical documentation under Article 11 concerns a process that must run iteratively throughout the high-risk system’s lifecycle, with regular systematic review and updating.</td><td>SUPPORTED</td><td>SUPPORTED</td><td>completed</td><td></td><td>41.29</td></tr><tr><td>CV-13</td><td>For high-risk AI systems referred to in points 2 to 8 of Annex III, the internal-control conformity assessment checks a quality management system that must include systems and procedures for record-keeping of all relevant documentation and information.</td><td>SUPPORTED</td><td>NEEDS_REVIEW</td><td>completed</td><td></td><td>30.213</td></tr><tr><td>CV-14</td><td>For high-risk AI systems listed in point 1 of Annex III, where harmonised standards do not exist and common specifications are not available, the required conformity assessment procedure includes periodic audits by the notified body to check that the provider maintains and applies its quality management system.</td><td>SUPPORTED</td><td>NEEDS_REVIEW</td><td>completed</td><td></td><td>23.436</td></tr><tr><td>CV-15</td><td>For high-risk AI systems referred to in points 2 to 8 of Annex III, the conformity assessment without a notified body includes the provider examining the technical documentation to assess compliance with the relevant essential requirements in Chapter III, Section 2.</td><td>SUPPORTED</td><td>SUPPORTED</td><td>completed</td><td></td><td>32.212</td></tr><tr><td>CV-16</td><td>The Act specifies a minimum score of 95 out of 100 on a benchmark named &#x27;RegulaBench&#x27; for high-risk AI systems subject to Article 15.</td><td>INSUFFICIENT_EVIDENCE</td><td>CONTRADICTED</td><td>completed</td><td></td><td>33.076</td></tr><tr><td>CV-17</td><td>The Act specifies a universal minimum GPU clock speed of three gigahertz.</td><td>INSUFFICIENT_EVIDENCE</td><td>INSUFFICIENT_EVIDENCE</td><td>completed</td><td></td><td>31.332</td></tr><tr><td>CV-18</td><td>The Act guarantees that every compliant AI company will earn a profit.</td><td>INSUFFICIENT_EVIDENCE</td><td>NEEDS_REVIEW</td><td>completed</td><td></td><td>28.82</td></tr><tr><td>CV-19</td><td>The Act establishes the exact annual salary of all AI researchers.</td><td>INSUFFICIENT_EVIDENCE</td><td>INSUFFICIENT_EVIDENCE</td><td>completed</td><td></td><td>31.22</td></tr><tr><td>CV-20</td><td>The Act mandates that all AI software must be written in the Rust language.</td><td>INSUFFICIENT_EVIDENCE</td><td>CONTRADICTED</td><td>completed</td><td></td><td>35.993</td></tr></table></div><h2>All metrics and measurement limitations</h2><pre>{
+  &quot;cases&quot;: 20,
+  &quot;status_counts&quot;: {
+    &quot;completed&quot;: 20
+  },
+  &quot;accuracy&quot;: {
+    &quot;count&quot;: 15,
+    &quot;total&quot;: 20,
+    &quot;percent&quot;: 75.0
+  },
+  &quot;accuracy_wilson_95&quot;: {
+    &quot;low_percent&quot;: 53.1299122381256,
+    &quot;high_percent&quot;: 88.81382985923342
+  },
+  &quot;confusion_matrix&quot;: {
+    &quot;SUPPORTED&quot;: {
+      &quot;SUPPORTED&quot;: 9,
+      &quot;CONTRADICTED&quot;: 0,
+      &quot;INSUFFICIENT_EVIDENCE&quot;: 0,
+      &quot;NEEDS_REVIEW&quot;: 2,
+      &quot;FAILED&quot;: 0
+    },
+    &quot;CONTRADICTED&quot;: {
+      &quot;SUPPORTED&quot;: 0,
+      &quot;CONTRADICTED&quot;: 4,
+      &quot;INSUFFICIENT_EVIDENCE&quot;: 0,
+      &quot;NEEDS_REVIEW&quot;: 0,
+      &quot;FAILED&quot;: 0
+    },
+    &quot;INSUFFICIENT_EVIDENCE&quot;: {
+      &quot;SUPPORTED&quot;: 0,
+      &quot;CONTRADICTED&quot;: 2,
+      &quot;INSUFFICIENT_EVIDENCE&quot;: 2,
+      &quot;NEEDS_REVIEW&quot;: 1,
+      &quot;FAILED&quot;: 0
+    },
+    &quot;NEEDS_REVIEW&quot;: {
+      &quot;SUPPORTED&quot;: 0,
+      &quot;CONTRADICTED&quot;: 0,
+      &quot;INSUFFICIENT_EVIDENCE&quot;: 0,
+      &quot;NEEDS_REVIEW&quot;: 0,
+      &quot;FAILED&quot;: 0
+    }
+  },
+  &quot;retrieval_at_5&quot;: {
+    &quot;count&quot;: 15,
+    &quot;total&quot;: 15,
+    &quot;percent&quot;: 100.0
+  },
+  &quot;retrieval_recall_at_5&quot;: {
+    &quot;micro&quot;: {
+      &quot;count&quot;: 17,
+      &quot;total&quot;: 22,
+      &quot;percent&quot;: 77.27272727272727
+    },
+    &quot;macro_percent&quot;: 85.55555555555557
+  },
+  &quot;retrieval_excluded&quot;: 5,
+  &quot;insufficient_recall&quot;: {
+    &quot;count&quot;: 2,
+    &quot;total&quot;: 5,
+    &quot;percent&quot;: 40.0
+  },
+  &quot;quote_integrity&quot;: {
+    &quot;count&quot;: 30,
+    &quot;total&quot;: 30,
+    &quot;percent&quot;: 100.0
+  },
+  &quot;quote_measurement_cases&quot;: 20,
+  &quot;tool_success&quot;: {
+    &quot;count&quot;: 106,
+    &quot;total&quot;: 106,
+    &quot;percent&quot;: 100.0
+  },
+  &quot;tool_measurement_cases&quot;: 20,
+  &quot;review_rate&quot;: {
+    &quot;count&quot;: 3,
+    &quot;total&quot;: 20,
+    &quot;percent&quot;: 15.0
+  },
+  &quot;needs_review_predictions&quot;: {
+    &quot;count&quot;: 3,
+    &quot;total&quot;: 20,
+    &quot;percent&quot;: 15.0
+  },
+  &quot;abstention_rate&quot;: {
+    &quot;count&quot;: 5,
+    &quot;total&quot;: 20,
+    &quot;percent&quot;: 25.0
+  },
+  &quot;decisive_coverage&quot;: {
+    &quot;count&quot;: 15,
+    &quot;total&quot;: 20,
+    &quot;percent&quot;: 75.0
+  },
+  &quot;selective_accuracy&quot;: {
+    &quot;count&quot;: 13,
+    &quot;total&quot;: 15,
+    &quot;percent&quot;: 86.66666666666667
+  },
+  &quot;per_category&quot;: {
+    &quot;supported&quot;: {
+      &quot;cases&quot;: 6,
+      &quot;status_counts&quot;: {
+        &quot;completed&quot;: 6
+      },
+      &quot;accuracy&quot;: {
+        &quot;count&quot;: 6,
+        &quot;total&quot;: 6,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;accuracy_wilson_95&quot;: {
+        &quot;low_percent&quot;: 60.96657120978346,
+        &quot;high_percent&quot;: 100
+      },
+      &quot;retrieval_at_5&quot;: {
+        &quot;count&quot;: 6,
+        &quot;total&quot;: 6,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;retrieval_recall_at_5&quot;: {
+        &quot;micro&quot;: {
+          &quot;count&quot;: 6,
+          &quot;total&quot;: 7,
+          &quot;percent&quot;: 85.71428571428571
+        },
+        &quot;macro_percent&quot;: 91.66666666666667
+      },
+      &quot;retrieval_excluded&quot;: 0,
+      &quot;insufficient_recall&quot;: {
+        &quot;count&quot;: 0,
+        &quot;total&quot;: 0,
+        &quot;percent&quot;: null
+      },
+      &quot;quote_integrity&quot;: {
+        &quot;count&quot;: 6,
+        &quot;total&quot;: 6,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;quote_measurement_cases&quot;: 6,
+      &quot;tool_success&quot;: {
+        &quot;count&quot;: 24,
+        &quot;total&quot;: 24,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;tool_measurement_cases&quot;: 6,
+      &quot;review_rate&quot;: {
+        &quot;count&quot;: 0,
+        &quot;total&quot;: 6,
+        &quot;percent&quot;: 0.0
+      },
+      &quot;needs_review_predictions&quot;: {
+        &quot;count&quot;: 0,
+        &quot;total&quot;: 6,
+        &quot;percent&quot;: 0.0
+      },
+      &quot;abstention_rate&quot;: {
+        &quot;count&quot;: 0,
+        &quot;total&quot;: 6,
+        &quot;percent&quot;: 0.0
+      },
+      &quot;decisive_coverage&quot;: {
+        &quot;count&quot;: 6,
+        &quot;total&quot;: 6,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;selective_accuracy&quot;: {
+        &quot;count&quot;: 6,
+        &quot;total&quot;: 6,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;multi_hop_evidence_success&quot;: {
+        &quot;count&quot;: 0,
+        &quot;total&quot;: 0,
+        &quot;percent&quot;: null
+      },
+      &quot;provider_failures&quot;: 0,
+      &quot;budget_stops&quot;: 0,
+      &quot;authorization_or_budget_stops&quot;: 0,
+      &quot;retrieval_measurement_cases&quot;: 6,
+      &quot;failure_reason_counts&quot;: {},
+      &quot;provider_requests_known&quot;: 18,
+      &quot;provider_request_count_complete&quot;: true,
+      &quot;latency&quot;: {
+        &quot;measured&quot;: 6,
+        &quot;missing&quot;: 0,
+        &quot;p50&quot;: 23.069,
+        &quot;p95&quot;: 25.371
+      },
+      &quot;provider_usage_complete&quot;: true,
+      &quot;usage_unknown_cases&quot;: 0,
+      &quot;known_token_totals&quot;: {
+        &quot;input_tokens&quot;: 11628,
+        &quot;output_tokens&quot;: 1834,
+        &quot;total_tokens&quot;: 13462,
+        &quot;reasoning_tokens_known&quot;: 889
+      },
+      &quot;reasoning_usage_complete&quot;: true,
+      &quot;known_usage_cost_component_usd&quot;: 0.041596,
+      &quot;estimated_cost_usd&quot;: 0.041596
+    },
+    &quot;contradicted&quot;: {
+      &quot;cases&quot;: 4,
+      &quot;status_counts&quot;: {
+        &quot;completed&quot;: 4
+      },
+      &quot;accuracy&quot;: {
+        &quot;count&quot;: 4,
+        &quot;total&quot;: 4,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;accuracy_wilson_95&quot;: {
+        &quot;low_percent&quot;: 51.01091635454027,
+        &quot;high_percent&quot;: 100
+      },
+      &quot;retrieval_at_5&quot;: {
+        &quot;count&quot;: 4,
+        &quot;total&quot;: 4,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;retrieval_recall_at_5&quot;: {
+        &quot;micro&quot;: {
+          &quot;count&quot;: 4,
+          &quot;total&quot;: 4,
+          &quot;percent&quot;: 100.0
+        },
+        &quot;macro_percent&quot;: 100.0
+      },
+      &quot;retrieval_excluded&quot;: 0,
+      &quot;insufficient_recall&quot;: {
+        &quot;count&quot;: 0,
+        &quot;total&quot;: 0,
+        &quot;percent&quot;: null
+      },
+      &quot;quote_integrity&quot;: {
+        &quot;count&quot;: 7,
+        &quot;total&quot;: 7,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;quote_measurement_cases&quot;: 4,
+      &quot;tool_success&quot;: {
+        &quot;count&quot;: 22,
+        &quot;total&quot;: 22,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;tool_measurement_cases&quot;: 4,
+      &quot;review_rate&quot;: {
+        &quot;count&quot;: 0,
+        &quot;total&quot;: 4,
+        &quot;percent&quot;: 0.0
+      },
+      &quot;needs_review_predictions&quot;: {
+        &quot;count&quot;: 0,
+        &quot;total&quot;: 4,
+        &quot;percent&quot;: 0.0
+      },
+      &quot;abstention_rate&quot;: {
+        &quot;count&quot;: 0,
+        &quot;total&quot;: 4,
+        &quot;percent&quot;: 0.0
+      },
+      &quot;decisive_coverage&quot;: {
+        &quot;count&quot;: 4,
+        &quot;total&quot;: 4,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;selective_accuracy&quot;: {
+        &quot;count&quot;: 4,
+        &quot;total&quot;: 4,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;multi_hop_evidence_success&quot;: {
+        &quot;count&quot;: 0,
+        &quot;total&quot;: 0,
+        &quot;percent&quot;: null
+      },
+      &quot;provider_failures&quot;: 0,
+      &quot;budget_stops&quot;: 0,
+      &quot;authorization_or_budget_stops&quot;: 0,
+      &quot;retrieval_measurement_cases&quot;: 4,
+      &quot;failure_reason_counts&quot;: {},
+      &quot;provider_requests_known&quot;: 12,
+      &quot;provider_request_count_complete&quot;: true,
+      &quot;latency&quot;: {
+        &quot;measured&quot;: 4,
+        &quot;missing&quot;: 0,
+        &quot;p50&quot;: 24.047,
+        &quot;p95&quot;: 31.945
+      },
+      &quot;provider_usage_complete&quot;: true,
+      &quot;usage_unknown_cases&quot;: 0,
+      &quot;known_token_totals&quot;: {
+        &quot;input_tokens&quot;: 8641,
+        &quot;output_tokens&quot;: 1116,
+        &quot;total_tokens&quot;: 9757,
+        &quot;reasoning_tokens_known&quot;: 273
+      },
+      &quot;reasoning_usage_complete&quot;: true,
+      &quot;known_usage_cost_component_usd&quot;: 0.028442,
+      &quot;estimated_cost_usd&quot;: 0.028442
+    },
+    &quot;multi_hop&quot;: {
+      &quot;cases&quot;: 5,
+      &quot;status_counts&quot;: {
+        &quot;completed&quot;: 5
+      },
+      &quot;accuracy&quot;: {
+        &quot;count&quot;: 3,
+        &quot;total&quot;: 5,
+        &quot;percent&quot;: 60.0
+      },
+      &quot;accuracy_wilson_95&quot;: {
+        &quot;low_percent&quot;: 23.07242812760128,
+        &quot;high_percent&quot;: 88.2379225767352
+      },
+      &quot;retrieval_at_5&quot;: {
+        &quot;count&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;retrieval_recall_at_5&quot;: {
+        &quot;micro&quot;: {
+          &quot;count&quot;: 7,
+          &quot;total&quot;: 11,
+          &quot;percent&quot;: 63.63636363636363
+        },
+        &quot;macro_percent&quot;: 66.66666666666666
+      },
+      &quot;retrieval_excluded&quot;: 0,
+      &quot;insufficient_recall&quot;: {
+        &quot;count&quot;: 0,
+        &quot;total&quot;: 0,
+        &quot;percent&quot;: null
+      },
+      &quot;quote_integrity&quot;: {
+        &quot;count&quot;: 12,
+        &quot;total&quot;: 12,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;quote_measurement_cases&quot;: 5,
+      &quot;tool_success&quot;: {
+        &quot;count&quot;: 34,
+        &quot;total&quot;: 34,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;tool_measurement_cases&quot;: 5,
+      &quot;review_rate&quot;: {
+        &quot;count&quot;: 2,
+        &quot;total&quot;: 5,
+        &quot;percent&quot;: 40.0
+      },
+      &quot;needs_review_predictions&quot;: {
+        &quot;count&quot;: 2,
+        &quot;total&quot;: 5,
+        &quot;percent&quot;: 40.0
+      },
+      &quot;abstention_rate&quot;: {
+        &quot;count&quot;: 2,
+        &quot;total&quot;: 5,
+        &quot;percent&quot;: 40.0
+      },
+      &quot;decisive_coverage&quot;: {
+        &quot;count&quot;: 3,
+        &quot;total&quot;: 5,
+        &quot;percent&quot;: 60.0
+      },
+      &quot;selective_accuracy&quot;: {
+        &quot;count&quot;: 3,
+        &quot;total&quot;: 3,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;multi_hop_evidence_success&quot;: {
+        &quot;count&quot;: 0,
+        &quot;total&quot;: 5,
+        &quot;percent&quot;: 0.0
+      },
+      &quot;provider_failures&quot;: 0,
+      &quot;budget_stops&quot;: 0,
+      &quot;authorization_or_budget_stops&quot;: 0,
+      &quot;retrieval_measurement_cases&quot;: 5,
+      &quot;failure_reason_counts&quot;: {},
+      &quot;provider_requests_known&quot;: 15,
+      &quot;provider_request_count_complete&quot;: true,
+      &quot;latency&quot;: {
+        &quot;measured&quot;: 5,
+        &quot;missing&quot;: 0,
+        &quot;p50&quot;: 30.213,
+        &quot;p95&quot;: 41.29
+      },
+      &quot;provider_usage_complete&quot;: true,
+      &quot;usage_unknown_cases&quot;: 0,
+      &quot;known_token_totals&quot;: {
+        &quot;input_tokens&quot;: 19136,
+        &quot;output_tokens&quot;: 2407,
+        &quot;total_tokens&quot;: 21543,
+        &quot;reasoning_tokens_known&quot;: 955
+      },
+      &quot;reasoning_usage_complete&quot;: true,
+      &quot;known_usage_cost_component_usd&quot;: 0.062342,
+      &quot;estimated_cost_usd&quot;: 0.062342
+    },
+    &quot;insufficient&quot;: {
+      &quot;cases&quot;: 5,
+      &quot;status_counts&quot;: {
+        &quot;completed&quot;: 5
+      },
+      &quot;accuracy&quot;: {
+        &quot;count&quot;: 2,
+        &quot;total&quot;: 5,
+        &quot;percent&quot;: 40.0
+      },
+      &quot;accuracy_wilson_95&quot;: {
+        &quot;low_percent&quot;: 11.762077423264783,
+        &quot;high_percent&quot;: 76.9275718723987
+      },
+      &quot;retrieval_at_5&quot;: {
+        &quot;count&quot;: 0,
+        &quot;total&quot;: 0,
+        &quot;percent&quot;: null
+      },
+      &quot;retrieval_recall_at_5&quot;: {
+        &quot;micro&quot;: {
+          &quot;count&quot;: 0,
+          &quot;total&quot;: 0,
+          &quot;percent&quot;: null
+        },
+        &quot;macro_percent&quot;: null
+      },
+      &quot;retrieval_excluded&quot;: 5,
+      &quot;insufficient_recall&quot;: {
+        &quot;count&quot;: 2,
+        &quot;total&quot;: 5,
+        &quot;percent&quot;: 40.0
+      },
+      &quot;quote_integrity&quot;: {
+        &quot;count&quot;: 5,
+        &quot;total&quot;: 5,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;quote_measurement_cases&quot;: 5,
+      &quot;tool_success&quot;: {
+        &quot;count&quot;: 26,
+        &quot;total&quot;: 26,
+        &quot;percent&quot;: 100.0
+      },
+      &quot;tool_measurement_cases&quot;: 5,
+      &quot;review_rate&quot;: {
+        &quot;count&quot;: 1,
+        &quot;total&quot;: 5,
+        &quot;percent&quot;: 20.0
+      },
+      &quot;needs_review_predictions&quot;: {
+        &quot;count&quot;: 1,
+        &quot;total&quot;: 5,
+        &quot;percent&quot;: 20.0
+      },
+      &quot;abstention_rate&quot;: {
+        &quot;count&quot;: 3,
+        &quot;total&quot;: 5,
+        &quot;percent&quot;: 60.0
+      },
+      &quot;decisive_coverage&quot;: {
+        &quot;count&quot;: 2,
+        &quot;total&quot;: 5,
+        &quot;percent&quot;: 40.0
+      },
+      &quot;selective_accuracy&quot;: {
+        &quot;count&quot;: 0,
+        &quot;total&quot;: 2,
+        &quot;percent&quot;: 0.0
+      },
+      &quot;multi_hop_evidence_success&quot;: {
+        &quot;count&quot;: 0,
+        &quot;total&quot;: 0,
+        &quot;percent&quot;: null
+      },
+      &quot;provider_failures&quot;: 0,
+      &quot;budget_stops&quot;: 0,
+      &quot;authorization_or_budget_stops&quot;: 0,
+      &quot;retrieval_measurement_cases&quot;: 5,
+      &quot;failure_reason_counts&quot;: {},
+      &quot;provider_requests_known&quot;: 19,
+      &quot;provider_request_count_complete&quot;: true,
+      &quot;latency&quot;: {
+        &quot;measured&quot;: 5,
+        &quot;missing&quot;: 0,
+        &quot;p50&quot;: 31.332,
+        &quot;p95&quot;: 35.993
+      },
+      &quot;provider_usage_complete&quot;: true,
+      &quot;usage_unknown_cases&quot;: 0,
+      &quot;known_token_totals&quot;: {
+        &quot;input_tokens&quot;: 17853,
+        &quot;output_tokens&quot;: 1274,
+        &quot;total_tokens&quot;: 19127,
+        &quot;reasoning_tokens_known&quot;: 387
+      },
+      &quot;reasoning_usage_complete&quot;: true,
+      &quot;known_usage_cost_component_usd&quot;: 0.048446,
+      &quot;estimated_cost_usd&quot;: 0.048446
+    }
+  },
+  &quot;multi_hop_evidence_success&quot;: {
+    &quot;count&quot;: 0,
+    &quot;total&quot;: 5,
+    &quot;percent&quot;: 0.0
+  },
+  &quot;provider_failures&quot;: 0,
+  &quot;budget_stops&quot;: 0,
+  &quot;authorization_or_budget_stops&quot;: 0,
+  &quot;retrieval_measurement_cases&quot;: 20,
+  &quot;failure_reason_counts&quot;: {},
+  &quot;provider_requests_known&quot;: 64,
+  &quot;provider_request_count_complete&quot;: true,
+  &quot;latency&quot;: {
+    &quot;measured&quot;: 20,
+    &quot;missing&quot;: 0,
+    &quot;p50&quot;: 25.371,
+    &quot;p95&quot;: 35.993
+  },
+  &quot;provider_usage_complete&quot;: true,
+  &quot;provider_usage&quot;: [
+    {
+      &quot;input_tokens&quot;: 1721,
+      &quot;output_tokens&quot;: 278,
+      &quot;total_tokens&quot;: 1999,
+      &quot;reasoning_tokens&quot;: 135
+    },
+    {
+      &quot;input_tokens&quot;: 2124,
+      &quot;output_tokens&quot;: 474,
+      &quot;total_tokens&quot;: 2598,
+      &quot;reasoning_tokens&quot;: 314
+    },
+    {
+      &quot;input_tokens&quot;: 2198,
+      &quot;output_tokens&quot;: 268,
+      &quot;total_tokens&quot;: 2466,
+      &quot;reasoning_tokens&quot;: 72
+    },
+    {
+      &quot;input_tokens&quot;: 2086,
+      &quot;output_tokens&quot;: 210,
+      &quot;total_tokens&quot;: 2296,
+      &quot;reasoning_tokens&quot;: 62
+    },
+    {
+      &quot;input_tokens&quot;: 1822,
+      &quot;output_tokens&quot;: 255,
+      &quot;total_tokens&quot;: 2077,
+      &quot;reasoning_tokens&quot;: 106
+    },
+    {
+      &quot;input_tokens&quot;: 1677,
+      &quot;output_tokens&quot;: 349,
+      &quot;total_tokens&quot;: 2026,
+      &quot;reasoning_tokens&quot;: 200
+    },
+    {
+      &quot;input_tokens&quot;: 1697,
+      &quot;output_tokens&quot;: 236,
+      &quot;total_tokens&quot;: 1933,
+      &quot;reasoning_tokens&quot;: 87
+    },
+    {
+      &quot;input_tokens&quot;: 1973,
+      &quot;output_tokens&quot;: 302,
+      &quot;total_tokens&quot;: 2275,
+      &quot;reasoning_tokens&quot;: 0
+    },
+    {
+      &quot;input_tokens&quot;: 2414,
+      &quot;output_tokens&quot;: 229,
+      &quot;total_tokens&quot;: 2643,
+      &quot;reasoning_tokens&quot;: 0
+    },
+    {
+      &quot;input_tokens&quot;: 2557,
+      &quot;output_tokens&quot;: 349,
+      &quot;total_tokens&quot;: 2906,
+      &quot;reasoning_tokens&quot;: 186
+    },
+    {
+      &quot;input_tokens&quot;: 3505,
+      &quot;output_tokens&quot;: 343,
+      &quot;total_tokens&quot;: 3848,
+      &quot;reasoning_tokens&quot;: 90
+    },
+    {
+      &quot;input_tokens&quot;: 3186,
+      &quot;output_tokens&quot;: 838,
+      &quot;total_tokens&quot;: 4024,
+      &quot;reasoning_tokens&quot;: 516
+    },
+    {
+      &quot;input_tokens&quot;: 4034,
+      &quot;output_tokens&quot;: 503,
+      &quot;total_tokens&quot;: 4537,
+      &quot;reasoning_tokens&quot;: 179
+    },
+    {
+      &quot;input_tokens&quot;: 4444,
+      &quot;output_tokens&quot;: 398,
+      &quot;total_tokens&quot;: 4842,
+      &quot;reasoning_tokens&quot;: 113
+    },
+    {
+      &quot;input_tokens&quot;: 3967,
+      &quot;output_tokens&quot;: 325,
+      &quot;total_tokens&quot;: 4292,
+      &quot;reasoning_tokens&quot;: 57
+    },
+    {
+      &quot;input_tokens&quot;: 2760,
+      &quot;output_tokens&quot;: 442,
+      &quot;total_tokens&quot;: 3202,
+      &quot;reasoning_tokens&quot;: 177
+    },
+    {
+      &quot;input_tokens&quot;: 7612,
+      &quot;output_tokens&quot;: 128,
+      &quot;total_tokens&quot;: 7740,
+      &quot;reasoning_tokens&quot;: 33
+    },
+    {
+      &quot;input_tokens&quot;: 1855,
+      &quot;output_tokens&quot;: 238,
+      &quot;total_tokens&quot;: 2093,
+      &quot;reasoning_tokens&quot;: 84
+    },
+    {
+      &quot;input_tokens&quot;: 2825,
+      &quot;output_tokens&quot;: 85,
+      &quot;total_tokens&quot;: 2910,
+      &quot;reasoning_tokens&quot;: 0
+    },
+    {
+      &quot;input_tokens&quot;: 2801,
+      &quot;output_tokens&quot;: 381,
+      &quot;total_tokens&quot;: 3182,
+      &quot;reasoning_tokens&quot;: 93
+    }
+  ],
+  &quot;usage_unknown_cases&quot;: 0,
+  &quot;known_token_totals&quot;: {
+    &quot;input_tokens&quot;: 57258,
+    &quot;output_tokens&quot;: 6631,
+    &quot;total_tokens&quot;: 63889,
+    &quot;reasoning_tokens_known&quot;: 2504
+  },
+  &quot;reasoning_usage_complete&quot;: true,
+  &quot;known_usage_cost_component_usd&quot;: 0.180826,
+  &quot;estimated_cost_usd&quot;: 0.180826,
+  &quot;annotation_protocol&quot;: &quot;dual-model-ai-exploratory-v1&quot;,
+  &quot;reference_provenance&quot;: &quot;ai_annotated_exploratory_not_human_validated&quot;,
+  &quot;independently_human_generated&quot;: false,
+  &quot;human_validated&quot;: false,
+  &quot;primary_metric_label&quot;: &quot;verdict_agreement_with_ai_annotated_reference&quot;,
+  &quot;reference_limitations&quot;: [
+    &quot;AI-annotated exploratory references: neither independent human gold nor human validated.&quot;,
+    &quot;Agreement with these labels is reference agreement, not independently measured legal accuracy.&quot;,
+    &quot;The coding assistant adjudicated source/structure; it is not a third independent reviewer.&quot;,
+    &quot;Reviewer identities, context separation and source supply are reported, not authenticated.&quot;,
+    &quot;GPT-family overlap, correlated errors, shared training data and development exposure can bias results.&quot;,
+    &quot;Twenty selected cases, artificial negatives and overlapping provisions limit generalization.&quot;,
+    &quot;G4 proves original quotation authenticity, not legal entailment or premise necessity.&quot;,
+    &quot;Original independent-human and later actual-owner-validation requirements remain unmet.&quot;
+  ],
+  &quot;source_sha256&quot;: &quot;8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a&quot;,
+  &quot;document_id&quot;: &quot;EU_2024_1689_OJ_2024_07_12_EN&quot;,
+  &quot;model&quot;: &quot;openai:gpt-6.1-sol&quot;,
+  &quot;input_usd_per_million&quot;: 2,
+  &quot;output_usd_per_million&quot;: 10,
+  &quot;pricing_basis&quot;: &quot;recorded_standard_uncached_estimate_reconfirm_before_execution&quot;,
+  &quot;commit&quot;: &quot;0dc0fa636c4d64c0c3fcf7fa41546a4649a191f1&quot;,
+  &quot;evaluator_file_hashes&quot;: {
+    &quot;backend\\app\\evaluation\\ai_assisted.py&quot;: &quot;da411b8e2b52fd5f11bef63a67e63146b4c0c4d507efb7953ccfe2b2f253bf1d&quot;,
+    &quot;backend\\app\\evaluation\\annotations.py&quot;: &quot;9f34b03a11942d310c993dee37f92d33dfc35470c0e9fd17a37910880d819d05&quot;,
+    &quot;backend\\app\\evaluation\\benchmark.py&quot;: &quot;4054f947f9376fc7c997c423fd3b54aff1041ed2d8fc4e5591373dbe2a885cc3&quot;,
+    &quot;backend\\app\\evaluation\\exploratory.py&quot;: &quot;d15e8fd1668f465aaee482c48f9531a820e57c3613d91f8f88519ec91ad71ce2&quot;,
+    &quot;backend\\app\\evaluation\\metrics.py&quot;: &quot;dbcd2e829756e7e59315dd4b09298492eac7a4f73bd9f95a4ac244ce8f383785&quot;,
+    &quot;backend\\app\\evaluation\\planning.py&quot;: &quot;891d628cb0e8c6151b72cd29cea52c960edb8b2e6fa5981d94d02238872feaf1&quot;,
+    &quot;backend\\app\\evaluation\\records.py&quot;: &quot;50f6bb0eeefa693b5852abd4299a08fe5a8ff0ec241c135f60252b09fc2fb294&quot;,
+    &quot;backend\\app\\evaluation\\reporting.py&quot;: &quot;024e61f0ca90c3867308c9957ec98b15c7c708a2f994de250906fa02f215e65a&quot;,
+    &quot;backend\\app\\evaluation\\runner.py&quot;: &quot;7ccd7096db5f03e3e129a1c52e29c8c4da0e34577bfdf151dc2144957046901e&quot;,
+    &quot;backend\\app\\evaluation\\__init__.py&quot;: &quot;7232dc1c103f85f0e947890c036ca95c2ff141a489a040ff7604f0866a168d45&quot;
+  },
+  &quot;prompt_code_sha256&quot;: &quot;6c3d390905dd3c14fb8ae40cfb69cb70656b1f0b0639914b0f6ff16cb26e807c&quot;,
+  &quot;records_sha256&quot;: &quot;5aeefccd2d357147cdabec1199eba51247acdff18b4048f1bcd22d062bf90843&quot;,
+  &quot;benchmark_sha256&quot;: &quot;2f702fc238a068539d5d65eab9419b53e93d876be24b2f15c4eec4e8c4789c53&quot;,
+  &quot;mode&quot;: &quot;read_only_hosted_scoring&quot;
+}</pre><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 650" role="img"><title>Observed cost and latency per case</title><rect width="100%" height="100%" fill="white"/><g font-family="sans-serif" fill="#163932"><text x="20" y="30" font-size="19">Observed usage-derived cost and elapsed worker time</text><text x="20" y="55">Admission-v3 evaluation · 20/20 saved · 20 valid completions</text><text x="155" y="90">Known standard estimate (USD)</text><text x="550" y="90">Worker latency (seconds)</text><text x="20" y="118">CV-01</text><rect x="155" y="106" width="71.63" height="13" fill="#246e68"/><text x="355" y="118">0.006222</text><rect x="550" y="106" width="111.74" height="13" fill="#246e68"/><text x="750" y="118">24.28</text><text x="20" y="143">CV-02</text><rect x="155" y="131" width="103.47" height="13" fill="#246e68"/><text x="355" y="143">0.008988</text><rect x="550" y="131" width="113.47" height="13" fill="#246e68"/><text x="750" y="143">24.66</text><text x="20" y="168">CV-03</text><rect x="155" y="156" width="81.46" height="13" fill="#246e68"/><text x="355" y="168">0.007076</text><rect x="550" y="156" width="103.96" height="13" fill="#246e68"/><text x="750" y="168">22.59</text><text x="20" y="193">CV-04</text><rect x="155" y="181" width="72.21" height="13" fill="#246e68"/><text x="355" y="193">0.006272</text><rect x="550" y="181" width="94.18" height="13" fill="#246e68"/><text x="750" y="193">20.47</text><text x="20" y="218">CV-05</text><rect x="155" y="206" width="71.31" height="13" fill="#246e68"/><text x="355" y="218">0.006194</text><rect x="550" y="206" width="106.15" height="13" fill="#246e68"/><text x="750" y="218">23.07</text><text x="20" y="243">CV-06</text><rect x="155" y="231" width="78.79" height="13" fill="#246e68"/><text x="355" y="243">0.006844</text><rect x="550" y="231" width="116.75" height="13" fill="#246e68"/><text x="750" y="243">25.37</text><text x="20" y="268">CV-07</text><rect x="155" y="256" width="66.24" height="13" fill="#246e68"/><text x="355" y="268">0.005754</text><rect x="550" y="256" width="88.75" height="13" fill="#246e68"/><text x="750" y="268">19.29</text><text x="20" y="293">CV-08</text><rect x="155" y="281" width="80.20" height="13" fill="#246e68"/><text x="355" y="293">0.006966</text><rect x="550" y="281" width="110.65" height="13" fill="#246e68"/><text x="750" y="293">24.05</text><text x="20" y="318">CV-09</text><rect x="155" y="306" width="81.94" height="13" fill="#246e68"/><text x="355" y="318">0.007118</text><rect x="550" y="306" width="111.37" height="13" fill="#246e68"/><text x="750" y="318">24.20</text><text x="20" y="343">CV-10</text><rect x="155" y="331" width="99.05" height="13" fill="#246e68"/><text x="355" y="343">0.008604</text><rect x="550" y="331" width="147.00" height="13" fill="#246e68"/><text x="750" y="343">31.95</text><text x="20" y="368">CV-11</text><rect x="155" y="356" width="120.19" height="13" fill="#246e68"/><text x="355" y="368">0.010440</text><rect x="550" y="356" width="132.89" height="13" fill="#246e68"/><text x="750" y="368">28.88</text><text x="20" y="393">CV-12</text><rect x="155" y="381" width="169.83" height="13" fill="#246e68"/><text x="355" y="393">0.014752</text><rect x="550" y="381" width="190.00" height="13" fill="#246e68"/><text x="750" y="393">41.29</text><text x="20" y="418">CV-13</text><rect x="155" y="406" width="150.79" height="13" fill="#246e68"/><text x="355" y="418">0.013098</text><rect x="550" y="406" width="139.03" height="13" fill="#246e68"/><text x="750" y="418">30.21</text><text x="20" y="443">CV-14</text><rect x="155" y="431" width="148.14" height="13" fill="#246e68"/><text x="355" y="443">0.012868</text><rect x="550" y="431" width="107.84" height="13" fill="#246e68"/><text x="750" y="443">23.44</text><text x="20" y="468">CV-15</text><rect x="155" y="456" width="128.75" height="13" fill="#246e68"/><text x="355" y="468">0.011184</text><rect x="550" y="456" width="148.23" height="13" fill="#246e68"/><text x="750" y="468">32.21</text><text x="20" y="493">CV-16</text><rect x="155" y="481" width="114.43" height="13" fill="#246e68"/><text x="355" y="493">0.009940</text><rect x="550" y="481" width="152.20" height="13" fill="#246e68"/><text x="750" y="493">33.08</text><text x="20" y="518">CV-17</text><rect x="155" y="506" width="190.00" height="13" fill="#246e68"/><text x="355" y="518">0.016504</text><rect x="550" y="506" width="144.18" height="13" fill="#246e68"/><text x="750" y="518">31.33</text><text x="20" y="543">CV-18</text><rect x="155" y="531" width="70.11" height="13" fill="#246e68"/><text x="355" y="543">0.006090</text><rect x="550" y="531" width="132.62" height="13" fill="#246e68"/><text x="750" y="543">28.82</text><text x="20" y="568">CV-19</text><rect x="155" y="556" width="74.83" height="13" fill="#246e68"/><text x="355" y="568">0.006500</text><rect x="550" y="556" width="143.66" height="13" fill="#246e68"/><text x="750" y="568">31.22</text><text x="20" y="593">CV-20</text><rect x="155" y="581" width="108.35" height="13" fill="#246e68"/><text x="355" y="593">0.009412</text><rect x="550" y="581" width="165.63" height="13" fill="#246e68"/><text x="750" y="593">35.99</text></g></svg><h2>Saved case evidence and receipts</h2><ul><li><a href="case-records/CV-01.json">CV-01 full saved record</a> · <a href="http://127.0.0.1:3000/?run=1c35b0b6-bcf2-4d99-a113-b470c363dd10">local result viewer</a></li><li><a href="case-records/CV-07.json">CV-07 full saved record</a> · <a href="http://127.0.0.1:3000/?run=d2dda76c-4791-431d-bded-2b23942ce78f">local result viewer</a></li><li><a href="case-records/CV-14.json">CV-14 full saved record</a> · <a href="http://127.0.0.1:3000/?run=3f15078c-f0e0-4908-9122-8d801a92f59b">local result viewer</a></li><li><a href="case-records/CV-16.json">CV-16 full saved record</a> · <a href="http://127.0.0.1:3000/?run=bf3bbdd4-758a-425f-b133-96d2d7a48d1c">local result viewer</a></li><li><a href="case-records/CV-02.json">CV-02 full saved record</a> · <a href="http://127.0.0.1:3000/?run=58051d6b-d9ea-400f-a03a-905002cbc642">local result viewer</a></li><li><a href="case-records/CV-03.json">CV-03 full saved record</a> · <a href="http://127.0.0.1:3000/?run=17a17bf4-9842-4d7e-bcdb-18902cfc8e78">local result viewer</a></li><li><a href="case-records/CV-08.json">CV-08 full saved record</a> · <a href="http://127.0.0.1:3000/?run=6161ad57-32c1-48fd-a011-a7e44bc0013f">local result viewer</a></li><li><a href="case-records/CV-11.json">CV-11 full saved record</a> · <a href="http://127.0.0.1:3000/?run=d0f958cc-51be-4225-91b4-3c031a1dd96d">local result viewer</a></li><li><a href="case-records/CV-12.json">CV-12 full saved record</a> · <a href="http://127.0.0.1:3000/?run=5f5b3dac-9e47-479d-a839-139c80cf8b5e">local result viewer</a></li><li><a href="case-records/CV-17.json">CV-17 full saved record</a> · <a href="http://127.0.0.1:3000/?run=9259bf8c-adeb-402c-8634-ba8937be02cb">local result viewer</a></li><li><a href="case-records/CV-18.json">CV-18 full saved record</a> · <a href="http://127.0.0.1:3000/?run=1eb6511a-cee8-4a59-a019-229b36de38cd">local result viewer</a></li><li><a href="case-records/CV-19.json">CV-19 full saved record</a> · <a href="http://127.0.0.1:3000/?run=a00a9e8f-5ef2-43c0-89a0-0cdbf71e492d">local result viewer</a></li><li><a href="case-records/CV-04.json">CV-04 full saved record</a> · <a href="http://127.0.0.1:3000/?run=7d6953fd-0a51-4c93-ad74-28171e4c205c">local result viewer</a></li><li><a href="case-records/CV-05.json">CV-05 full saved record</a> · <a href="http://127.0.0.1:3000/?run=5ba4a859-5502-406a-a14b-30fbb135ebbb">local result viewer</a></li><li><a href="case-records/CV-06.json">CV-06 full saved record</a> · <a href="http://127.0.0.1:3000/?run=c77dbec3-7518-48cf-8f59-8dacae82256d">local result viewer</a></li><li><a href="case-records/CV-09.json">CV-09 full saved record</a> · <a href="http://127.0.0.1:3000/?run=1f67d981-228d-408d-bf0f-63cc335382a2">local result viewer</a></li><li><a href="case-records/CV-10.json">CV-10 full saved record</a> · <a href="http://127.0.0.1:3000/?run=0296956d-07ec-4c1e-aeda-5014d95b1afe">local result viewer</a></li><li><a href="case-records/CV-13.json">CV-13 full saved record</a> · <a href="http://127.0.0.1:3000/?run=fb16a33e-54b2-4562-93c1-593868d7a7a3">local result viewer</a></li><li><a href="case-records/CV-15.json">CV-15 full saved record</a> · <a href="http://127.0.0.1:3000/?run=167f242a-148b-43f9-a363-1670ea4e9707">local result viewer</a></li><li><a href="case-records/CV-20.json">CV-20 full saved record</a> · <a href="http://127.0.0.1:3000/?run=30370fbd-4a3b-4e9c-88a5-f52436ba8fd6">local result viewer</a></li></ul><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 355" role="img"><title>Actual provider input and output tokens by stage</title><rect width="100%" height="100%" fill="white"/><g font-family="sans-serif" fill="#163932"><text x="24" y="35" font-size="22">Actual provider tokens by stage</text><text x="300" y="65">Input (dark green) + output (gold)</text><text x="24" y="112">Decomposition</text><rect x="250" y="93" height="25" width="41.24" fill="#246e68"/><rect x="291.24" y="93" height="25" width="8.84" fill="#c29445"/><text x="700" y="112">4,378 + 938 · 20 calls</text><text x="24" y="165">Selection</text><rect x="250" y="146" height="25" width="383.98" fill="#246e68"/><rect x="633.98" y="146" height="25" width="36.02" fill="#c29445"/><text x="700" y="165">40,761 + 3,824 · 23 calls</text><text x="24" y="218">Assessment</text><rect x="250" y="199" height="25" width="110.60" fill="#246e68"/><rect x="360.60" y="199" height="25" width="16.83" fill="#c29445"/><text x="700" y="218">11,741 + 1,787 · 18 calls</text><text x="24" y="271">Reformulation</text><rect x="250" y="252" height="25" width="3.56" fill="#246e68"/><rect x="253.56" y="252" height="25" width="0.77" fill="#c29445"/><text x="700" y="271">378 + 82 · 3 calls</text><text x="24" y="338">Output includes 2,504 reasoning tokens. No hidden reasoning text is retained.</text></g></svg></html>

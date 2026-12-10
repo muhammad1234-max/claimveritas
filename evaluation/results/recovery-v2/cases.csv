@@ -1,0 +1,11 @@
+id,status,verdict,failure_reasons,provider_failure,budget_stop,latency_seconds
+CV-01,completed,SUPPORTED,[],False,False,19.245
+CV-07,completed,CONTRADICTED,[],False,False,16.5
+CV-14,completed,NEEDS_REVIEW,[],False,False,21.273
+CV-16,completed,CONTRADICTED,[],False,False,20.988
+CV-02,completed,SUPPORTED,[],False,False,18.011
+CV-03,completed,SUPPORTED,[],False,False,16.433
+CV-08,completed,CONTRADICTED,[],False,False,16.332
+CV-11,completed,SUPPORTED,[],False,False,22.725
+CV-12,completed,SUPPORTED,[],False,False,29.049
+CV-17,failed,,['request_authorization_or_budget_failure'],False,False,8.323

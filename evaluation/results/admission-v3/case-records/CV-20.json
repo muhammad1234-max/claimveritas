@@ -1,0 +1,1744 @@
+{
+  "result": {
+    "run_id": "30370fbd-4a3b-4e9c-88a5-f52436ba8fd6",
+    "input_text": "The Act mandates that all AI software must be written in the Rust language.",
+    "status": "completed",
+    "document_version": "EU_2024_1689_OJ_2024_07_12_EN",
+    "corpus_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+    "model_id": "openai:gpt-6.1-sol",
+    "started_at": "2026-12-05T07:47:17.399313Z",
+    "completed_at": "2026-12-05T07:47:53.392511Z",
+    "duration_ms": 35993,
+    "atomic_results": [
+      {
+        "result_id": "d10a8d4c-b8d5-4cc0-ad21-91bbe8991a1e",
+        "ordinal": 0,
+        "atomic_claim": "The Act mandates that all AI software must be written in the Rust language.",
+        "machine_verdict": "CONTRADICTED",
+        "needs_review": false,
+        "reasoning": "OpenAI assessment. The passage excludes pre-market research, testing and development activities from the Regulation, except real-world testing, contradicting the claim of a mandate covering all AI software. It does not specify a programming language. The passage exempts free and open-source AI systems unless specified exceptions apply, contradicting universal coverage. It establishes no Rust requirement.",
+        "retry_count": 1,
+        "evidence": [
+          {
+            "document_version": "EU_2024_1689_OJ_2024_07_12_EN",
+            "canonical_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_2_P8",
+            "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#002.008",
+            "quote": "\n                     8.   This Regulation does not apply to any research, testing or development activity regarding AI systems or AI models prior to their being placed on the market or put into service. Such activities shall be conducted in accordance with applicable Union law. Testing in real world conditions shall not be covered by that exclusion.\n                  ",
+            "start": 0,
+            "end": 371,
+            "verified": true,
+            "role": "contradicts",
+            "retrieval_method": "hybrid",
+            "retrieval_path": [],
+            "retrieval_metadata": {
+              "path": [],
+              "rank": 3,
+              "role": "contradicts",
+              "chunk": {
+                "end": 371,
+                "start": 0,
+                "ordinal": 0,
+                "raw_sha256": "d808898848f7ce24e2c0e665b90864500ad18a512a657cf55da76c8842f8ef96"
+              },
+              "ranks": {
+                "semantic": 3
+              },
+              "origin": "initial_search",
+              "scores": {
+                "semantic": 0.6808609962463379
+              },
+              "hop_depth": 0,
+              "rrf_score": 0.015873015873015872,
+              "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_2_P8"
+            },
+            "source_provenance": {
+              "verified": true,
+              "document_version": "EU_2024_1689_OJ_2024_07_12_EN",
+              "canonical_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_2_P8",
+              "canonical_label": "ART_2_P8",
+              "section_sha256": "d808898848f7ce24e2c0e665b90864500ad18a512a657cf55da76c8842f8ef96",
+              "corpus_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+              "celex": "32024R1689",
+              "edition_type": "original_official_journal",
+              "publication_date": "2024-07-12",
+              "language": "eng",
+              "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#002.008",
+              "source_anchor": "002.008",
+              "source_locator": [],
+              "root_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_2",
+              "root_start": 6808,
+              "root_end": 7179,
+              "start": 0,
+              "end": 371
+            }
+          },
+          {
+            "document_version": "EU_2024_1689_OJ_2024_07_12_EN",
+            "canonical_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_2_P12",
+            "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#002.012",
+            "quote": "\n                     12.   This Regulation does not apply to AI systems released under free and open-source licences, unless they are placed on the market or put into service as high-risk AI systems or as an AI system that falls under Article 5 or 50.\n                  ",
+            "start": 0,
+            "end": 271,
+            "verified": true,
+            "role": "contradicts",
+            "retrieval_method": "hybrid",
+            "retrieval_path": [],
+            "retrieval_metadata": {
+              "path": [],
+              "rank": 5,
+              "role": "contradicts",
+              "chunk": {
+                "end": 271,
+                "start": 0,
+                "ordinal": 0,
+                "raw_sha256": "6359671ff189bf24a7125a89a118a89869e7ab26f36433213a84c861a2892166"
+              },
+              "ranks": {
+                "semantic": 5
+              },
+              "origin": "initial_search",
+              "scores": {
+                "semantic": 0.6719721555709839
+              },
+              "hop_depth": 0,
+              "rrf_score": 0.015384615384615385,
+              "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_2_P12"
+            },
+            "source_provenance": {
+              "verified": true,
+              "document_version": "EU_2024_1689_OJ_2024_07_12_EN",
+              "canonical_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_2_P12",
+              "canonical_label": "ART_2_P12",
+              "section_sha256": "6359671ff189bf24a7125a89a118a89869e7ab26f36433213a84c861a2892166",
+              "corpus_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+              "celex": "32024R1689",
+              "edition_type": "original_official_journal",
+              "publication_date": "2024-07-12",
+              "language": "eng",
+              "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#002.012",
+              "source_anchor": "002.012",
+              "source_locator": [],
+              "root_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_2",
+              "root_start": 8065,
+              "root_end": 8336,
+              "start": 0,
+              "end": 271
+            }
+          }
+        ],
+        "review_decision": null,
+        "review_history": [],
+        "workflow_metadata": {
+          "claim": {
+            "end": 75,
+            "text": "The Act mandates that all AI software must be written in the Rust language.",
+            "start": 0
+          },
+          "errors": [],
+          "reason": "assessment_complete",
+          "queries": [
+            "The Act mandates that all AI software must be written in the Rust language.",
+            "Does the Act require all AI software to be written in Rust?"
+          ],
+          "attempts": [
+            {
+              "query": "The Act mandates that all AI software must be written in the Rust language.",
+              "initial": [
+                {
+                  "path": [],
+                  "rank": 1,
+                  "chunk": {
+                    "end": 260,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "b7c82aadb2fabd0f96ce4fde347d3218eb226c262e60e732677c4f966627b6f3"
+                  },
+                  "ranks": {
+                    "semantic": 1
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.5967090663351776
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.01639344262295082,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_B"
+                },
+                {
+                  "path": [],
+                  "rank": 2,
+                  "chunk": {
+                    "end": 396,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "d521ee8f79bd941d8fc536335bd7724ff35741217fda12b3f215d27f489e92dd"
+                  },
+                  "ranks": {
+                    "semantic": 2
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.5947360332074197
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.016129032258064516,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P2"
+                },
+                {
+                  "path": [],
+                  "rank": 3,
+                  "chunk": {
+                    "end": 46096,
+                    "start": 38281,
+                    "ordinal": 6,
+                    "raw_sha256": "041a6e8d3fb4aa92da5beec666896140524d2004386052f95879d191a11173cd"
+                  },
+                  "ranks": {
+                    "semantic": 3
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.5869528158846874
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.015873015873015872,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_3"
+                },
+                {
+                  "path": [],
+                  "rank": 4,
+                  "chunk": {
+                    "end": 319,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "c2348190de5123eb1ee134d18c048a52b9b99fafb784cded44d76581f9e699d0"
+                  },
+                  "ranks": {
+                    "semantic": 4
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.5835993637799848
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.015625,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A"
+                },
+                {
+                  "path": [],
+                  "rank": 5,
+                  "chunk": {
+                    "end": 470,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "939b338b75512fa2e262c7ab7afb5de2510d7f7c63ccf74e9392434eb4eb215e"
+                  },
+                  "ranks": {
+                    "semantic": 5
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.5824429913559253
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.015384615384615385,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P1"
+                }
+              ],
+              "references": {
+                "results": [],
+                "max_depth": 2,
+                "diagnostics": {},
+                "max_additional": 10,
+                "trusted_occurrences": 12,
+                "excluded_unresolved_diagnostics": 57,
+                "excluded_unreviewed_occurrences": 112
+              },
+              "retry_count": 0,
+              "retrieval_diagnostics": {
+                "dense_only": true,
+                "empty_results": false,
+                "coverage_warning": "Relevance is not proof of coverage, entailment or applicability.",
+                "empty_lexical_hits": true,
+                "duplicate_method_hits": 0,
+                "explicit_outside_subset": [],
+                "overlapping_initial_sections": []
+              }
+            },
+            {
+              "query": "Does the Act require all AI software to be written in Rust?",
+              "initial": [
+                {
+                  "path": [],
+                  "rank": 1,
+                  "chunk": {
+                    "end": 276,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "0f05afb541429201297f6f96a8fb8004687f098ad040ed42fe9c156cb8b012ad"
+                  },
+                  "ranks": {
+                    "semantic": 1
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.6899412870407104
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.01639344262295082,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_D"
+                },
+                {
+                  "path": [],
+                  "rank": 2,
+                  "chunk": {
+                    "end": 260,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "b7c82aadb2fabd0f96ce4fde347d3218eb226c262e60e732677c4f966627b6f3"
+                  },
+                  "ranks": {
+                    "semantic": 2
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.6851787771337863
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.016129032258064516,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_B"
+                },
+                {
+                  "path": [],
+                  "rank": 3,
+                  "chunk": {
+                    "end": 371,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "d808898848f7ce24e2c0e665b90864500ad18a512a657cf55da76c8842f8ef96"
+                  },
+                  "ranks": {
+                    "semantic": 3
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.6808609962463379
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.015873015873015872,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_2_P8"
+                },
+                {
+                  "path": [],
+                  "rank": 4,
+                  "chunk": {
+                    "end": 938,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "921f1f7ceaf3e31ee649c44ed96216fa2c156d3020b1dd89517f3bc3d6aa810a"
+                  },
+                  "ranks": {
+                    "semantic": 4
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.6801512241363525
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.015625,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_8_P2"
+                },
+                {
+                  "path": [],
+                  "rank": 5,
+                  "chunk": {
+                    "end": 271,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "6359671ff189bf24a7125a89a118a89869e7ab26f36433213a84c861a2892166"
+                  },
+                  "ranks": {
+                    "semantic": 5
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "semantic": 0.6719721555709839
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.015384615384615385,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_2_P12"
+                }
+              ],
+              "references": {
+                "results": [],
+                "max_depth": 2,
+                "diagnostics": {},
+                "max_additional": 10,
+                "trusted_occurrences": 12,
+                "excluded_unresolved_diagnostics": 57,
+                "excluded_unreviewed_occurrences": 112
+              },
+              "retry_count": 1,
+              "retrieval_diagnostics": {
+                "dense_only": true,
+                "empty_results": false,
+                "coverage_warning": "Relevance is not proof of coverage, entailment or applicability.",
+                "empty_lexical_hits": true,
+                "duplicate_method_hits": 0,
+                "explicit_outside_subset": [],
+                "overlapping_initial_sections": []
+              }
+            }
+          ],
+          "assessment": {
+            "judgments": [
+              {
+                "relation": "contradicts",
+                "evidence_id": "e1",
+                "explanation": "The passage excludes pre-market research, testing and development activities from the Regulation, except real-world testing, contradicting the claim of a mandate covering all AI software. It does not specify a programming language."
+              },
+              {
+                "relation": "contradicts",
+                "evidence_id": "e2",
+                "explanation": "The passage exempts free and open-source AI systems unless specified exceptions apply, contradicting universal coverage. It establishes no Rust requirement."
+              }
+            ],
+            "conclusion": "contradicts",
+            "confidence": "adequate"
+          },
+          "retry_count": 1,
+          "provider_audit": {
+            "calls": [
+              {
+                "usage": {
+                  "input_tokens": 210,
+                  "total_tokens": 248,
+                  "output_tokens": 38,
+                  "reasoning_tokens": 0,
+                  "cached_input_tokens": 0
+                },
+                "status": "validated",
+                "operation": "Decomposition",
+                "latency_ms": 3610.904375993414,
+                "diagnostics": {
+                  "stage": "complete",
+                  "ambiguous": false,
+                  "schema_accepted": true,
+                  "failure_category": null,
+                  "offsets_verified": true,
+                  "profile_violation": null,
+                  "pydantic_accepted": true,
+                  "atomic_claim_count": 1,
+                  "provider_completion_status": "completed"
+                },
+                "http_status": 200,
+                "input_bound": 1795,
+                "reserved_micro_usd": 19215,
+                "accounted_micro_usd": 1430
+              },
+              {
+                "usage": {
+                  "input_tokens": 1006,
+                  "total_tokens": 1018,
+                  "output_tokens": 12,
+                  "reasoning_tokens": 0,
+                  "cached_input_tokens": 0
+                },
+                "status": "validated",
+                "operation": "Selection",
+                "latency_ms": 3794.8654560022987,
+                "diagnostics": {
+                  "stage": "complete",
+                  "ambiguous": null,
+                  "schema_accepted": true,
+                  "failure_category": null,
+                  "offsets_verified": null,
+                  "profile_violation": null,
+                  "pydantic_accepted": true,
+                  "atomic_claim_count": null,
+                  "provider_completion_status": "completed"
+                },
+                "http_status": 200,
+                "input_bound": 7289,
+                "reserved_micro_usd": 46685,
+                "accounted_micro_usd": 5150
+              },
+              {
+                "usage": {
+                  "input_tokens": 128,
+                  "total_tokens": 154,
+                  "output_tokens": 26,
+                  "reasoning_tokens": 0,
+                  "cached_input_tokens": 0
+                },
+                "status": "validated",
+                "operation": "Reformulation",
+                "latency_ms": 4163.997663010377,
+                "diagnostics": {
+                  "stage": "complete",
+                  "ambiguous": null,
+                  "schema_accepted": true,
+                  "failure_category": null,
+                  "offsets_verified": null,
+                  "profile_violation": null,
+                  "pydantic_accepted": true,
+                  "atomic_claim_count": null,
+                  "provider_completion_status": "completed"
+                },
+                "http_status": 200,
+                "input_bound": 1392,
+                "reserved_micro_usd": 17200,
+                "accounted_micro_usd": 900
+              },
+              {
+                "usage": {
+                  "input_tokens": 822,
+                  "total_tokens": 967,
+                  "output_tokens": 145,
+                  "reasoning_tokens": 60,
+                  "cached_input_tokens": 0
+                },
+                "status": "validated",
+                "operation": "Selection",
+                "latency_ms": 6104.833017991041,
+                "diagnostics": {
+                  "stage": "complete",
+                  "ambiguous": null,
+                  "schema_accepted": true,
+                  "failure_category": null,
+                  "offsets_verified": null,
+                  "profile_violation": null,
+                  "pydantic_accepted": true,
+                  "atomic_claim_count": null,
+                  "provider_completion_status": "completed"
+                },
+                "http_status": 200,
+                "input_bound": 4839,
+                "reserved_micro_usd": 34435,
+                "accounted_micro_usd": 5560
+              },
+              {
+                "usage": {
+                  "input_tokens": 635,
+                  "total_tokens": 795,
+                  "output_tokens": 160,
+                  "reasoning_tokens": 33,
+                  "cached_input_tokens": 0
+                },
+                "status": "validated",
+                "operation": "Assessment",
+                "latency_ms": 6144.3790110060945,
+                "diagnostics": {
+                  "stage": "complete",
+                  "ambiguous": null,
+                  "schema_accepted": true,
+                  "failure_category": null,
+                  "offsets_verified": null,
+                  "profile_violation": null,
+                  "pydantic_accepted": true,
+                  "atomic_claim_count": null,
+                  "provider_completion_status": "completed"
+                },
+                "http_status": 200,
+                "input_bound": 3571,
+                "reserved_micro_usd": 28095,
+                "accounted_micro_usd": 4775
+              }
+            ],
+            "model": "gpt-6.1-sol",
+            "protocol": "openai-application-v1",
+            "provider": "openai",
+            "session_id": "42d8d7de-a0fb-462c-99f0-89cacd9322f9",
+            "measurements": [
+              {
+                "operation": "Decomposition",
+                "wire_bytes": 1283,
+                "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer",
+                "proxy_input_tokens": 801,
+                "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+                "input_byte_framing_bound": 1795
+              },
+              {
+                "operation": "Selection",
+                "wire_bytes": 6777,
+                "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer",
+                "proxy_input_tokens": 1640,
+                "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+                "input_byte_framing_bound": 7289
+              },
+              {
+                "operation": "Reformulation",
+                "wire_bytes": 880,
+                "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer",
+                "proxy_input_tokens": 707,
+                "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+                "input_byte_framing_bound": 1392
+              },
+              {
+                "operation": "Selection",
+                "wire_bytes": 4327,
+                "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer",
+                "proxy_input_tokens": 1450,
+                "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+                "input_byte_framing_bound": 4839
+              },
+              {
+                "operation": "Assessment",
+                "wire_bytes": 3059,
+                "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer",
+                "proxy_input_tokens": 1245,
+                "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+                "input_byte_framing_bound": 3571
+              }
+            ],
+            "execution_mode": "hosted"
+          }
+        }
+      }
+    ],
+    "assessment_mode": "hosted",
+    "trace": [
+      {
+        "code": null,
+        "node": "decompose",
+        "paths": [],
+        "status": "started",
+        "sequence": 0,
+        "operation": "decompose",
+        "timestamp": "2026-12-05T07:47:24.935208+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decompose",
+        "paths": [],
+        "status": "started",
+        "sequence": 1,
+        "operation": "Decomposition",
+        "timestamp": "2026-12-05T07:47:24.936846+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decompose",
+        "paths": [],
+        "status": "ok",
+        "sequence": 2,
+        "operation": "Decomposition",
+        "timestamp": "2026-12-05T07:47:28.600126+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decompose",
+        "paths": [],
+        "status": "ok",
+        "sequence": 3,
+        "operation": "decompose",
+        "timestamp": "2026-12-05T07:47:28.600836+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "started",
+        "sequence": 4,
+        "operation": "retrieve",
+        "timestamp": "2026-12-05T07:47:28.604392+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "started",
+        "sequence": 5,
+        "operation": "hybrid_search",
+        "timestamp": "2026-12-05T07:47:28.604905+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 6,
+        "operation": "hybrid_search",
+        "timestamp": "2026-12-05T07:47:28.658966+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 7,
+        "operation": "retrieved_sections",
+        "timestamp": "2026-12-05T07:47:28.659742+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_B",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P2",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_3",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P1"
+        ]
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 8,
+        "operation": "retrieve",
+        "timestamp": "2026-12-05T07:47:28.660554+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "started",
+        "sequence": 9,
+        "operation": "follow_references",
+        "timestamp": "2026-12-05T07:47:28.664280+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "started",
+        "sequence": 10,
+        "operation": "verified_references",
+        "timestamp": "2026-12-05T07:47:28.665188+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "ok",
+        "sequence": 11,
+        "operation": "verified_references",
+        "timestamp": "2026-12-05T07:47:28.701448+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "ok",
+        "sequence": 12,
+        "operation": "linked_sections",
+        "timestamp": "2026-12-05T07:47:28.703315+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "ok",
+        "sequence": 13,
+        "operation": "follow_references",
+        "timestamp": "2026-12-05T07:47:28.704732+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 14,
+        "operation": "select_and_verify_spans",
+        "timestamp": "2026-12-05T07:47:28.711896+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 15,
+        "operation": "Selection",
+        "timestamp": "2026-12-05T07:47:28.715129+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 16,
+        "operation": "Selection",
+        "timestamp": "2026-12-05T07:47:32.565467+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 17,
+        "operation": "select_and_verify_spans",
+        "timestamp": "2026-12-05T07:47:32.567480+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "started",
+        "sequence": 18,
+        "operation": "assess_evidence",
+        "timestamp": "2026-12-05T07:47:32.572189+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "ok",
+        "sequence": 19,
+        "operation": "assess_evidence",
+        "timestamp": "2026-12-05T07:47:32.573276+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decide",
+        "paths": [],
+        "status": "started",
+        "sequence": 20,
+        "operation": "decide",
+        "timestamp": "2026-12-05T07:47:32.579952+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decide",
+        "paths": [],
+        "status": "ok",
+        "sequence": 21,
+        "operation": "decide",
+        "timestamp": "2026-12-05T07:47:32.581591+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "reformulate",
+        "paths": [],
+        "status": "started",
+        "sequence": 22,
+        "operation": "reformulate",
+        "timestamp": "2026-12-05T07:47:32.585223+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "reformulate",
+        "paths": [],
+        "status": "started",
+        "sequence": 23,
+        "operation": "Reformulation",
+        "timestamp": "2026-12-05T07:47:32.587017+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "reformulate",
+        "paths": [],
+        "status": "ok",
+        "sequence": 24,
+        "operation": "Reformulation",
+        "timestamp": "2026-12-05T07:47:36.798895+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "reformulate",
+        "paths": [],
+        "status": "ok",
+        "sequence": 25,
+        "operation": "reformulate",
+        "timestamp": "2026-12-05T07:47:36.801130+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "started",
+        "sequence": 26,
+        "operation": "retrieve",
+        "timestamp": "2026-12-05T07:47:36.804820+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "started",
+        "sequence": 27,
+        "operation": "hybrid_search",
+        "timestamp": "2026-12-05T07:47:36.805610+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 28,
+        "operation": "hybrid_search",
+        "timestamp": "2026-12-05T07:47:36.839349+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 29,
+        "operation": "retrieved_sections",
+        "timestamp": "2026-12-05T07:47:36.841195+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_D",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_B",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_2_P8",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_8_P2",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_2_P12"
+        ]
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 30,
+        "operation": "retrieve",
+        "timestamp": "2026-12-05T07:47:36.844068+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "started",
+        "sequence": 31,
+        "operation": "follow_references",
+        "timestamp": "2026-12-05T07:47:36.850339+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "started",
+        "sequence": 32,
+        "operation": "verified_references",
+        "timestamp": "2026-12-05T07:47:36.851808+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "ok",
+        "sequence": 33,
+        "operation": "verified_references",
+        "timestamp": "2026-12-05T07:47:36.879288+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "ok",
+        "sequence": 34,
+        "operation": "linked_sections",
+        "timestamp": "2026-12-05T07:47:36.881383+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "ok",
+        "sequence": 35,
+        "operation": "follow_references",
+        "timestamp": "2026-12-05T07:47:36.883281+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 36,
+        "operation": "select_and_verify_spans",
+        "timestamp": "2026-12-05T07:47:36.888953+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 37,
+        "operation": "Selection",
+        "timestamp": "2026-12-05T07:47:36.891780+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 38,
+        "operation": "Selection",
+        "timestamp": "2026-12-05T07:47:43.037267+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 39,
+        "operation": "verify_quote",
+        "timestamp": "2026-12-05T07:47:43.039716+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 40,
+        "operation": "verify_quote",
+        "timestamp": "2026-12-05T07:47:43.044176+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 41,
+        "operation": "verify_quote",
+        "timestamp": "2026-12-05T07:47:43.046046+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 42,
+        "operation": "verify_quote",
+        "timestamp": "2026-12-05T07:47:43.051193+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 43,
+        "operation": "select_and_verify_spans",
+        "timestamp": "2026-12-05T07:47:43.054924+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "started",
+        "sequence": 44,
+        "operation": "assess_evidence",
+        "timestamp": "2026-12-05T07:47:43.064040+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "started",
+        "sequence": 45,
+        "operation": "Assessment",
+        "timestamp": "2026-12-05T07:47:43.068622+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "ok",
+        "sequence": 46,
+        "operation": "Assessment",
+        "timestamp": "2026-12-05T07:47:49.253109+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "ok",
+        "sequence": 47,
+        "operation": "assess_evidence",
+        "timestamp": "2026-12-05T07:47:49.256423+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decide",
+        "paths": [],
+        "status": "started",
+        "sequence": 48,
+        "operation": "decide",
+        "timestamp": "2026-12-05T07:47:49.270926+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decide",
+        "paths": [],
+        "status": "ok",
+        "sequence": 49,
+        "operation": "decide",
+        "timestamp": "2026-12-05T07:47:49.273844+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finish_claim",
+        "paths": [],
+        "status": "started",
+        "sequence": 50,
+        "operation": "finish_claim",
+        "timestamp": "2026-12-05T07:47:49.284258+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finish_claim",
+        "paths": [],
+        "status": "ok",
+        "sequence": 51,
+        "operation": "finish_claim",
+        "timestamp": "2026-12-05T07:47:49.290035+00:00",
+        "claim_index": 0,
+        "retry_count": 1,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "started",
+        "sequence": 52,
+        "operation": "finalize",
+        "timestamp": "2026-12-05T07:47:49.298197+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "started",
+        "sequence": 53,
+        "operation": "serialize_quote",
+        "timestamp": "2026-12-05T07:47:49.299809+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "ok",
+        "sequence": 54,
+        "operation": "serialize_quote",
+        "timestamp": "2026-12-05T07:47:49.304470+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "started",
+        "sequence": 55,
+        "operation": "serialize_quote",
+        "timestamp": "2026-12-05T07:47:49.307482+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "ok",
+        "sequence": 56,
+        "operation": "serialize_quote",
+        "timestamp": "2026-12-05T07:47:49.312704+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "ok",
+        "sequence": 57,
+        "operation": "finalize",
+        "timestamp": "2026-12-05T07:47:49.314607+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      }
+    ],
+    "usage": {
+      "steps": 14,
+      "tool_calls": 8,
+      "model_calls": 5,
+      "reserved_token_bound": 57988
+    },
+    "errors": []
+  },
+  "receipt": {
+    "ledger": {
+      "slots_consumed": 5,
+      "conservative_usage_micro_usd": 17815,
+      "standard_estimated_micro_usd": 9412,
+      "outstanding_micro_usd": 0,
+      "committed_micro_usd": 17815,
+      "tokens_used_or_reserved": 3182,
+      "unknown_usage_requests": 0,
+      "calls": [
+        {
+          "operation": "Decomposition",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 1795,
+          "reserved_micro_usd": 19215,
+          "usage": {
+            "input_tokens": 210,
+            "output_tokens": 38,
+            "total_tokens": 248,
+            "reasoning_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 1430,
+          "latency_ms": 3610.904375993414,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": 1,
+            "ambiguous": false,
+            "offsets_verified": true,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Selection",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 7289,
+          "reserved_micro_usd": 46685,
+          "usage": {
+            "input_tokens": 1006,
+            "output_tokens": 12,
+            "total_tokens": 1018,
+            "reasoning_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 5150,
+          "latency_ms": 3794.8654560022987,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Reformulation",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 1392,
+          "reserved_micro_usd": 17200,
+          "usage": {
+            "input_tokens": 128,
+            "output_tokens": 26,
+            "total_tokens": 154,
+            "reasoning_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 900,
+          "latency_ms": 4163.997663010377,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Selection",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 4839,
+          "reserved_micro_usd": 34435,
+          "usage": {
+            "input_tokens": 822,
+            "output_tokens": 145,
+            "total_tokens": 967,
+            "reasoning_tokens": 60,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 5560,
+          "latency_ms": 6104.833017991041,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Assessment",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 3571,
+          "reserved_micro_usd": 28095,
+          "usage": {
+            "input_tokens": 635,
+            "output_tokens": 160,
+            "total_tokens": 795,
+            "reasoning_tokens": 33,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 4775,
+          "latency_ms": 6144.3790110060945,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        }
+      ]
+    },
+    "provider_audit": {
+      "protocol": "openai-application-v1",
+      "provider": "openai",
+      "model": "gpt-6.1-sol",
+      "execution_mode": "hosted",
+      "session_id": "42d8d7de-a0fb-462c-99f0-89cacd9322f9",
+      "calls": [
+        {
+          "operation": "Decomposition",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 1795,
+          "reserved_micro_usd": 19215,
+          "usage": {
+            "input_tokens": 210,
+            "output_tokens": 38,
+            "total_tokens": 248,
+            "reasoning_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 1430,
+          "latency_ms": 3610.904375993414,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": 1,
+            "ambiguous": false,
+            "offsets_verified": true,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Selection",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 7289,
+          "reserved_micro_usd": 46685,
+          "usage": {
+            "input_tokens": 1006,
+            "output_tokens": 12,
+            "total_tokens": 1018,
+            "reasoning_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 5150,
+          "latency_ms": 3794.8654560022987,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Reformulation",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 1392,
+          "reserved_micro_usd": 17200,
+          "usage": {
+            "input_tokens": 128,
+            "output_tokens": 26,
+            "total_tokens": 154,
+            "reasoning_tokens": 0,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 900,
+          "latency_ms": 4163.997663010377,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Selection",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 4839,
+          "reserved_micro_usd": 34435,
+          "usage": {
+            "input_tokens": 822,
+            "output_tokens": 145,
+            "total_tokens": 967,
+            "reasoning_tokens": 60,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 5560,
+          "latency_ms": 6104.833017991041,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        },
+        {
+          "operation": "Assessment",
+          "status": "validated",
+          "http_status": 200,
+          "input_bound": 3571,
+          "reserved_micro_usd": 28095,
+          "usage": {
+            "input_tokens": 635,
+            "output_tokens": 160,
+            "total_tokens": 795,
+            "reasoning_tokens": 33,
+            "cached_input_tokens": 0
+          },
+          "accounted_micro_usd": 4775,
+          "latency_ms": 6144.3790110060945,
+          "diagnostics": {
+            "stage": "complete",
+            "failure_category": null,
+            "provider_completion_status": "completed",
+            "schema_accepted": true,
+            "pydantic_accepted": true,
+            "atomic_claim_count": null,
+            "ambiguous": null,
+            "offsets_verified": null,
+            "profile_violation": null
+          }
+        }
+      ],
+      "measurements": [
+        {
+          "operation": "Decomposition",
+          "wire_bytes": 1283,
+          "input_byte_framing_bound": 1795,
+          "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+          "proxy_input_tokens": 801,
+          "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer"
+        },
+        {
+          "operation": "Selection",
+          "wire_bytes": 6777,
+          "input_byte_framing_bound": 7289,
+          "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+          "proxy_input_tokens": 1640,
+          "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer"
+        },
+        {
+          "operation": "Reformulation",
+          "wire_bytes": 880,
+          "input_byte_framing_bound": 1392,
+          "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+          "proxy_input_tokens": 707,
+          "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer"
+        },
+        {
+          "operation": "Selection",
+          "wire_bytes": 4327,
+          "input_byte_framing_bound": 4839,
+          "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+          "proxy_input_tokens": 1450,
+          "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer"
+        },
+        {
+          "operation": "Assessment",
+          "wire_bytes": 3059,
+          "input_byte_framing_bound": 3571,
+          "token_estimate_kind": "conservative_byte_framing_allocation_not_actual_usage",
+          "proxy_input_tokens": 1245,
+          "proxy_tokenizer": "pinned_o200k_ordinary_not_verified_GPT6_tokenizer"
+        }
+      ]
+    },
+    "execution_finished": true,
+    "ready_for_next": true
+  },
+  "retrieval_probe": {
+    "query": "The Act mandates that all AI software must be written in the Rust language.",
+    "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+    "initial_top5": [
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_B",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P2",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_3",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P1"
+    ]
+  },
+  "scoring_record": {
+    "id": "CV-20",
+    "status": "completed",
+    "persisted_status": "completed",
+    "needs_review": false,
+    "quote_checks": [
+      true,
+      true
+    ],
+    "evidence": [
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_2_P8",
+        "relation": "contradicts",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      },
+      {
+        "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_2_P12",
+        "relation": "contradicts",
+        "verified": true,
+        "assessed": true,
+        "reference_ids": []
+      }
+    ],
+    "initial_top5": [
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_B",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P2",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_3",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A",
+      "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P1"
+    ],
+    "atomic_initial_top5": [
+      [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P2_POINT_B",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_3",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_A",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_1_P1"
+      ]
+    ],
+    "provider_usage": {
+      "input_tokens": 2801,
+      "output_tokens": 381,
+      "total_tokens": 3182,
+      "reasoning_tokens": 93
+    },
+    "known_provider_usage": {
+      "input_tokens": 2801,
+      "output_tokens": 381,
+      "total_tokens": 3182,
+      "reasoning_tokens": 93
+    },
+    "source_run_id": "30370fbd-4a3b-4e9c-88a5-f52436ba8fd6",
+    "source_result_sha256": "2f3026e691e560d918c3746e7cbd0c0d328446330a76de91b6526f94a6c713ad",
+    "execution_mode": "hosted",
+    "retrieval_measurement_available": true,
+    "tool_checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "latency_seconds": 35.993,
+    "dispatch_count": 5,
+    "verdict": "CONTRADICTED",
+    "failure_reasons": [],
+    "provider_failure": false,
+    "budget_stop": false,
+    "authorization_or_budget_stop": false
+  },
+  "readback_verified": true,
+  "mode": "hosted",
+  "failure_disposition": "none",
+  "benchmark_cohort_id": "15ebfd7e-6e4e-4a49-b3a4-c4b77cb88d98"
+}

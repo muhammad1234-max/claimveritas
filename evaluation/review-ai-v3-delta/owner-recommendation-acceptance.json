@@ -1,0 +1,28 @@
+{
+  "record_kind": "owner_accepted_ai_recommendations_on_superseded_v2_cases_only",
+  "date": "2026-12-04",
+  "parent_candidate_sha256": "2093c4b759c135f7e5b3421807f5b862d44f84c839f735c6c71e25f49727fccf",
+  "source_inspection_attested": false,
+  "final_reference_approval": false,
+  "new_wording_adopted": false,
+  "paid_execution_authorized": false,
+  "choices": [
+    {
+      "id": "CV-03",
+      "selected_reviewer": "A",
+      "accepted_verdict": "NEEDS_REVIEW"
+    },
+    {
+      "id": "CV-16",
+      "selected_reviewer": "A",
+      "accepted_verdict": "CONTRADICTED"
+    },
+    {
+      "id": "CV-14",
+      "selected_reviewer": "A",
+      "accepted_verdict": "SUPPORTED",
+      "genuine_audited_multi_hop": false
+    }
+  ],
+  "authority": "Owner expressly accepted AI recommendations and authorized preparation, while disclaiming independent inspection of every passage. This is not a READ attestation or a final dataset decision."
+}

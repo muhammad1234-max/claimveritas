@@ -1,0 +1,19 @@
+{
+  "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+  "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+  "dataset_sha256": "2087dc155f92c8830c10a7d3499814918d7a022e5f0bf4d7e2ff84d228fc5b10",
+  "cases": [
+    {
+      "id": "CV-03",
+      "claim": "Whenever training, validation or testing data sets are used to develop a high-risk AI system using techniques that train AI models with data, those data sets must meet the quality criteria in Article 10(2) to (5)."
+    },
+    {
+      "id": "CV-14",
+      "claim": "For high-risk AI systems listed in point 1 of Annex III, where harmonised standards do not exist and common specifications are not available, the required conformity assessment procedure includes periodic audits by the notified body to check that the provider maintains and applies its quality management system."
+    },
+    {
+      "id": "CV-16",
+      "claim": "The Act specifies a minimum score of 95 out of 100 on a benchmark named 'RegulaBench' for high-risk AI systems subject to Article 15."
+    }
+  ]
+}

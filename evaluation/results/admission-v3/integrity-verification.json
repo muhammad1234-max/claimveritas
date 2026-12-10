@@ -1,0 +1,9 @@
+{
+  "independent_postgresql_original_slices": 30,
+  "atomic_results": 20,
+  "saved_cases": 20,
+  "all_http_200_validated": true,
+  "requests": 64,
+  "per_case_budgets_verified": true,
+  "source_and_history": "separate_checkpoint_check"
+}

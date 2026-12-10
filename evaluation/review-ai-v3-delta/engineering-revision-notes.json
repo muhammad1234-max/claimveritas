@@ -1,0 +1,54 @@
+{
+  "not_reviewer_judgments": true,
+  "not_final_gold": true,
+  "dataset_sha256": "2087dc155f92c8830c10a7d3499814918d7a022e5f0bf4d7e2ff84d228fc5b10",
+  "cases": {
+    "CV-03": {
+      "recommendation": "SUPPORTED (provisional engineering recommendation; fresh AI judgments pending)",
+      "explanation": "The revised conditional tests dataset quality only when the relevant datasets are used, and keeps the data-training scope. It no longer asserts that every system must use all three dataset types.",
+      "context": [
+        "ART_10"
+      ],
+      "spans": [
+        "ART_10_P1"
+      ]
+    },
+    "CV-14": {
+      "recommendation": "SUPPORTED with necessary cross-provision groups (provisional; fresh qualification pending)",
+      "explanation": "Article 43(1) gives the point-1 scope and the absence-of-standards/common-specifications trigger requiring Annex VII. Annex VII item 5.3 supplies the periodic-audit duty. Article 43 alone omits that duty; Annex VII alone omits this trigger. The existing audited occurrence is an earlier Annex VII mention in the SAME complete paragraph, not an independently audited second occurrence. Reviewers must judge sufficiency honestly.",
+      "context": [
+        "ART_43",
+        "ANNEX_VII",
+        "ANNEX_III"
+      ],
+      "spans": [
+        "ART_43_P1",
+        "ANNEX_VII_ITEM_5_3"
+      ]
+    },
+    "CV-16": {
+      "recommendation": "INSUFFICIENT_EVIDENCE within this frozen subset (provisional; fresh AI judgments pending)",
+      "explanation": "Article 15 requires appropriate accuracy and encourages benchmarking; it does not specify this named benchmark or score. The exact name has zero matches across the 347 stored sections. Failed search alone is not proof of contradiction or absence from law outside this subset. This intentionally artificial negative may be easier than a natural regulatory claim.",
+      "context": [
+        "ART_15"
+      ],
+      "spans": [
+        "ART_15_P1",
+        "ART_15_P2",
+        "ART_15_P3"
+      ]
+    }
+  },
+  "proposed_cv14_reference_id": "4778069883d5557c7f60305da93e4879df54db76ab17c68f3c3d64c32af56e2a",
+  "cv14_group_roles": [
+    {
+      "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1",
+      "role": "procedural scope and mandatory trigger"
+    },
+    {
+      "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII_ITEM_5_3",
+      "role": "periodic audit requirement"
+    }
+  ],
+  "cv16_literal_name_section_matches": 0
+}

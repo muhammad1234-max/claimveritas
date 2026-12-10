@@ -1,0 +1,455 @@
+{
+  "status": "proposed_revision_pending_owner_and_independent_humans",
+  "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+  "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+  "edition": "Original English Official Journal 12 July 2024",
+  "cases": [
+    {
+      "id": "CV-01",
+      "bucket": "supported",
+      "claim": "High-risk AI systems must allow automatic recording of events over their lifetime.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": "SUPPORTED",
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P1"
+      ],
+      "requires_cross_reference": false,
+      "required_reference_path": [],
+      "source_spans": [
+        {
+          "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P1",
+          "start": 25,
+          "end": 174,
+          "quote": "1.\u00a0\u00a0\u00a0High-risk AI systems shall technically allow for the automatic recording of events (logs) over the lifetime of the system.\n                     "
+        }
+      ],
+      "annotation_status": "machine_proposed_pending_humans",
+      "notes": "Candidate only. Independently verify applicability and exact evidence. Multi-hop cases test explicit dependency paths; direct semantic retrieval may also find their targets. Insufficient cases require checking absence across the subset."
+    },
+    {
+      "id": "CV-02",
+      "bucket": "supported",
+      "claim": "Risk management is a continuous iterative process throughout the lifecycle of a high-risk AI system.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": "SUPPORTED",
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2"
+      ],
+      "requires_cross_reference": false,
+      "required_reference_path": [],
+      "source_spans": [
+        {
+          "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2",
+          "start": 25,
+          "end": 625,
+          "quote": "2.\u00a0\u00a0\u00a0The risk management system shall be understood as a\u00a0continuous iterative process planned and run throughout the entire lifecycle of a\u00a0high-risk AI system, requiring regular systematic review and updating. It shall comprise the following steps:\n                        \n                           \n                           \n                           \n                              \n                                 \n                                    (a)\n                                 \n                                 \n                                    the identification and analysis o"
+        }
+      ],
+      "annotation_status": "machine_proposed_pending_humans",
+      "notes": "Candidate only. Independently verify applicability and exact evidence. Multi-hop cases test explicit dependency paths; direct semantic retrieval may also find their targets. Insufficient cases require checking absence across the subset."
+    },
+    {
+      "id": "CV-03",
+      "bucket": "supported",
+      "claim": "Training, validation and testing datasets are required for high-risk AI systems trained with data.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": "SUPPORTED",
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_10_P1"
+      ],
+      "requires_cross_reference": false,
+      "required_reference_path": [],
+      "source_spans": [
+        {
+          "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_10_P1",
+          "start": 25,
+          "end": 323,
+          "quote": "1.\u00a0\u00a0\u00a0High-risk AI systems which make use of techniques involving the training of AI models with data shall be developed on the basis of training, validation and testing data sets that meet the quality criteria referred to in paragraphs\u00a02 to 5 whenever such data sets are used.\n                     "
+        }
+      ],
+      "annotation_status": "machine_proposed_pending_humans",
+      "notes": "Candidate only. Independently verify applicability and exact evidence. Multi-hop cases test explicit dependency paths; direct semantic retrieval may also find their targets. Insufficient cases require checking absence across the subset."
+    },
+    {
+      "id": "CV-04",
+      "bucket": "supported",
+      "claim": "Human oversight must be possible while a high-risk AI system is in use.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": "SUPPORTED",
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P1"
+      ],
+      "requires_cross_reference": false,
+      "required_reference_path": [],
+      "source_spans": [
+        {
+          "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P1",
+          "start": 25,
+          "end": 278,
+          "quote": "1.\u00a0\u00a0\u00a0High-risk AI systems shall be designed and developed in such a\u00a0way, including with appropriate human-machine interface tools, that they can be effectively overseen by natural persons during the period in which they are in use.\n                     "
+        }
+      ],
+      "annotation_status": "machine_proposed_pending_humans",
+      "notes": "Candidate only. Independently verify applicability and exact evidence. Multi-hop cases test explicit dependency paths; direct semantic retrieval may also find their targets. Insufficient cases require checking absence across the subset."
+    },
+    {
+      "id": "CV-05",
+      "bucket": "supported",
+      "claim": "High-risk AI systems must achieve appropriate accuracy, robustness and cybersecurity.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": "SUPPORTED",
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P1"
+      ],
+      "requires_cross_reference": false,
+      "required_reference_path": [],
+      "source_spans": [
+        {
+          "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P1",
+          "start": 25,
+          "end": 282,
+          "quote": "1.\u00a0\u00a0\u00a0High-risk AI systems shall be designed and developed in such a\u00a0way that they achieve an appropriate level of accuracy, robustness, and cybersecurity, and that they perform consistently in those respects throughout their lifecycle.\n                     "
+        }
+      ],
+      "annotation_status": "machine_proposed_pending_humans",
+      "notes": "Candidate only. Independently verify applicability and exact evidence. Multi-hop cases test explicit dependency paths; direct semantic retrieval may also find their targets. Insufficient cases require checking absence across the subset."
+    },
+    {
+      "id": "CV-06",
+      "bucket": "supported",
+      "claim": "Providers of high-risk AI systems must put a quality management system in place.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": "SUPPORTED",
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_17_P1"
+      ],
+      "requires_cross_reference": false,
+      "required_reference_path": [],
+      "source_spans": [
+        {
+          "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_17_P1",
+          "start": 25,
+          "end": 625,
+          "quote": "1.\u00a0\u00a0\u00a0Providers of high-risk AI systems shall put a\u00a0quality management system in place that ensures compliance with this Regulation. That system shall be documented in a\u00a0systematic and orderly manner in the form of written policies, procedures and instructions, and shall include at least the following aspects:\n                        \n                           \n                           \n                           \n                              \n                                 \n                                    (a)\n                                 \n                                 \n       "
+        }
+      ],
+      "annotation_status": "machine_proposed_pending_humans",
+      "notes": "Candidate only. Independently verify applicability and exact evidence. Multi-hop cases test explicit dependency paths; direct semantic retrieval may also find their targets. Insufficient cases require checking absence across the subset."
+    },
+    {
+      "id": "CV-07",
+      "bucket": "contradicted",
+      "claim": "High-risk AI systems are exempt from automatic event logging.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": "CONTRADICTED",
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P1"
+      ],
+      "requires_cross_reference": false,
+      "required_reference_path": [],
+      "source_spans": [
+        {
+          "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P1",
+          "start": 25,
+          "end": 174,
+          "quote": "1.\u00a0\u00a0\u00a0High-risk AI systems shall technically allow for the automatic recording of events (logs) over the lifetime of the system.\n                     "
+        }
+      ],
+      "annotation_status": "machine_proposed_pending_humans",
+      "notes": "Candidate only. Independently verify applicability and exact evidence. Multi-hop cases test explicit dependency paths; direct semantic retrieval may also find their targets. Insufficient cases require checking absence across the subset."
+    },
+    {
+      "id": "CV-08",
+      "bucket": "contradicted",
+      "claim": "Human oversight is forbidden for high-risk AI systems.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": "CONTRADICTED",
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P1"
+      ],
+      "requires_cross_reference": false,
+      "required_reference_path": [],
+      "source_spans": [
+        {
+          "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P1",
+          "start": 25,
+          "end": 278,
+          "quote": "1.\u00a0\u00a0\u00a0High-risk AI systems shall be designed and developed in such a\u00a0way, including with appropriate human-machine interface tools, that they can be effectively overseen by natural persons during the period in which they are in use.\n                     "
+        }
+      ],
+      "annotation_status": "machine_proposed_pending_humans",
+      "notes": "Candidate only. Independently verify applicability and exact evidence. Multi-hop cases test explicit dependency paths; direct semantic retrieval may also find their targets. Insufficient cases require checking absence across the subset."
+    },
+    {
+      "id": "CV-09",
+      "bucket": "contradicted",
+      "claim": "A high-risk AI system need not achieve any appropriate level of cybersecurity.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": "CONTRADICTED",
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P1"
+      ],
+      "requires_cross_reference": false,
+      "required_reference_path": [],
+      "source_spans": [
+        {
+          "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P1",
+          "start": 25,
+          "end": 282,
+          "quote": "1.\u00a0\u00a0\u00a0High-risk AI systems shall be designed and developed in such a\u00a0way that they achieve an appropriate level of accuracy, robustness, and cybersecurity, and that they perform consistently in those respects throughout their lifecycle.\n                     "
+        }
+      ],
+      "annotation_status": "machine_proposed_pending_humans",
+      "notes": "Candidate only. Independently verify applicability and exact evidence. Multi-hop cases test explicit dependency paths; direct semantic retrieval may also find their targets. Insufficient cases require checking absence across the subset."
+    },
+    {
+      "id": "CV-10",
+      "bucket": "contradicted",
+      "claim": "Risk management is a one-time exercise that ends before a high-risk AI system is deployed.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": "CONTRADICTED",
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2"
+      ],
+      "requires_cross_reference": false,
+      "required_reference_path": [],
+      "source_spans": [
+        {
+          "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2",
+          "start": 25,
+          "end": 625,
+          "quote": "2.\u00a0\u00a0\u00a0The risk management system shall be understood as a\u00a0continuous iterative process planned and run throughout the entire lifecycle of a\u00a0high-risk AI system, requiring regular systematic review and updating. It shall comprise the following steps:\n                        \n                           \n                           \n                           \n                              \n                                 \n                                    (a)\n                                 \n                                 \n                                    the identification and analysis o"
+        }
+      ],
+      "annotation_status": "machine_proposed_pending_humans",
+      "notes": "Candidate only. Independently verify applicability and exact evidence. Multi-hop cases test explicit dependency paths; direct semantic retrieval may also find their targets. Insufficient cases require checking absence across the subset."
+    },
+    {
+      "id": "CV-11",
+      "bucket": "multi_hop",
+      "claim": "The technical documentation that must be drawn up before a high-risk AI system is placed on the market or put into service must include its intended purpose among the minimum documentation elements.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": null,
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_1_POINT_A"
+      ],
+      "requires_cross_reference": true,
+      "required_reference_path": [],
+      "source_spans": [],
+      "annotation_status": "unverified_revision_pending_human_review",
+      "notes": "Engineering wording draft only. Test origin-only and target-only sufficiency; use the separate qualification report. No gold assigned."
+    },
+    {
+      "id": "CV-12",
+      "bucket": "multi_hop",
+      "claim": "The detailed risk-management-system description required in the technical documentation under Article 11 concerns a process that must run iteratively throughout the high-risk system\u2019s lifecycle, with regular systematic review and updating.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": null,
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_5",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2"
+      ],
+      "requires_cross_reference": true,
+      "required_reference_path": [],
+      "source_spans": [],
+      "annotation_status": "unverified_revision_pending_human_review",
+      "notes": "Engineering wording draft only. Test origin-only and target-only sufficiency; use the separate qualification report. No gold assigned."
+    },
+    {
+      "id": "CV-13",
+      "bucket": "multi_hop",
+      "claim": "For high-risk AI systems referred to in points 2 to 8 of Annex III, the internal-control conformity assessment checks a quality management system that must include systems and procedures for record-keeping of all relevant documentation and information.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": null,
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_17_P1_POINT_K"
+      ],
+      "requires_cross_reference": true,
+      "required_reference_path": [],
+      "source_spans": [],
+      "annotation_status": "unverified_revision_pending_human_review",
+      "notes": "Engineering wording draft only. Test origin-only and target-only sufficiency; use the separate qualification report. No gold assigned."
+    },
+    {
+      "id": "CV-14",
+      "bucket": "multi_hop",
+      "claim": "An AI system intended to analyse and filter job applications that performs profiling of natural persons is always considered high-risk under Article 6, notwithstanding the derogation in Article 6(3).",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": null,
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P3",
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_III_ITEM_4_POINT_A"
+      ],
+      "requires_cross_reference": true,
+      "required_reference_path": [],
+      "source_spans": [],
+      "annotation_status": "unverified_revision_pending_human_review",
+      "notes": "Engineering wording draft only. Test origin-only and target-only sufficiency; use the separate qualification report. No gold assigned."
+    },
+    {
+      "id": "CV-15",
+      "bucket": "multi_hop",
+      "claim": "For high-risk AI systems referred to in points 2 to 8 of Annex III, the conformity assessment without a notified body includes the provider examining the technical documentation to assess compliance with the relevant essential requirements in Chapter III, Section 2.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": null,
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [
+        "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2",
+        "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_3"
+      ],
+      "requires_cross_reference": true,
+      "required_reference_path": [],
+      "source_spans": [],
+      "annotation_status": "unverified_revision_pending_human_review",
+      "notes": "Engineering wording draft only. Test origin-only and target-only sufficiency; use the separate qualification report. No gold assigned."
+    },
+    {
+      "id": "CV-16",
+      "bucket": "insufficient",
+      "claim": "The Act requires every company in the world to pay a seven percent AI tax.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": "INSUFFICIENT_EVIDENCE",
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [],
+      "requires_cross_reference": false,
+      "required_reference_path": [],
+      "source_spans": [],
+      "annotation_status": "machine_proposed_pending_humans",
+      "notes": "Candidate only. Independently verify applicability and exact evidence. Multi-hop cases test explicit dependency paths; direct semantic retrieval may also find their targets. Insufficient cases require checking absence across the subset."
+    },
+    {
+      "id": "CV-17",
+      "bucket": "insufficient",
+      "claim": "The Act specifies a universal minimum GPU clock speed of three gigahertz.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": "INSUFFICIENT_EVIDENCE",
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [],
+      "requires_cross_reference": false,
+      "required_reference_path": [],
+      "source_spans": [],
+      "annotation_status": "machine_proposed_pending_humans",
+      "notes": "Candidate only. Independently verify applicability and exact evidence. Multi-hop cases test explicit dependency paths; direct semantic retrieval may also find their targets. Insufficient cases require checking absence across the subset."
+    },
+    {
+      "id": "CV-18",
+      "bucket": "insufficient",
+      "claim": "The Act guarantees that every compliant AI company will earn a profit.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": "INSUFFICIENT_EVIDENCE",
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [],
+      "requires_cross_reference": false,
+      "required_reference_path": [],
+      "source_spans": [],
+      "annotation_status": "machine_proposed_pending_humans",
+      "notes": "Candidate only. Independently verify applicability and exact evidence. Multi-hop cases test explicit dependency paths; direct semantic retrieval may also find their targets. Insufficient cases require checking absence across the subset."
+    },
+    {
+      "id": "CV-19",
+      "bucket": "insufficient",
+      "claim": "The Act establishes the exact annual salary of all AI researchers.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": "INSUFFICIENT_EVIDENCE",
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [],
+      "requires_cross_reference": false,
+      "required_reference_path": [],
+      "source_spans": [],
+      "annotation_status": "machine_proposed_pending_humans",
+      "notes": "Candidate only. Independently verify applicability and exact evidence. Multi-hop cases test explicit dependency paths; direct semantic retrieval may also find their targets. Insufficient cases require checking absence across the subset."
+    },
+    {
+      "id": "CV-20",
+      "bucket": "insufficient",
+      "claim": "The Act mandates that all AI software must be written in the Rust language.",
+      "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+      "proposed_verdict": "INSUFFICIENT_EVIDENCE",
+      "gold_verdict": null,
+      "gold_sections": [],
+      "candidate_sections": [],
+      "requires_cross_reference": false,
+      "required_reference_path": [],
+      "source_spans": [],
+      "annotation_status": "machine_proposed_pending_humans",
+      "notes": "Candidate only. Independently verify applicability and exact evidence. Multi-hop cases test explicit dependency paths; direct semantic retrieval may also find their targets. Insufficient cases require checking absence across the subset."
+    }
+  ],
+  "version": "mh-proposal-v2",
+  "parent_candidate_sha256": "60541a51bc04a5f85de98e457db36e2ea1ca5e63559edddfbe4d2ec202530309",
+  "proposed_changes": [
+    {
+      "id": "CV-11",
+      "old_claim": "The technical documentation provision directs providers to minimum documentation elements in Annex IV.",
+      "proposed_claim": "The technical documentation that must be drawn up before a high-risk AI system is placed on the market or put into service must include its intended purpose among the minimum documentation elements.",
+      "owner_approval": null,
+      "independent_qualification": null
+    },
+    {
+      "id": "CV-12",
+      "old_claim": "The risk management documentation item in Annex IV refers to the requirements in Article 9.",
+      "proposed_claim": "The detailed risk-management-system description required in the technical documentation under Article 11 concerns a process that must run iteratively throughout the high-risk system\u2019s lifecycle, with regular systematic review and updating.",
+      "owner_approval": null,
+      "independent_qualification": null
+    },
+    {
+      "id": "CV-13",
+      "old_claim": "The internal-control conformity procedure requires checking the quality management system against Article 17.",
+      "proposed_claim": "For high-risk AI systems referred to in points 2 to 8 of Annex III, the internal-control conformity assessment checks a quality management system that must include systems and procedures for record-keeping of all relevant documentation and information.",
+      "owner_approval": null,
+      "independent_qualification": null
+    },
+    {
+      "id": "CV-14",
+      "old_claim": "The high-risk classification in Article 6 paragraph 2 points to the systems in Annex III.",
+      "proposed_claim": "An AI system intended to analyse and filter job applications that performs profiling of natural persons is always considered high-risk under Article 6, notwithstanding the derogation in Article 6(3).",
+      "owner_approval": null,
+      "independent_qualification": null
+    },
+    {
+      "id": "CV-15",
+      "old_claim": "Article 43 paragraph 2 directs specified high-risk systems to the internal-control procedure in Annex VI.",
+      "proposed_claim": "For high-risk AI systems referred to in points 2 to 8 of Annex III, the conformity assessment without a notified body includes the provider examining the technical documentation to assess compliance with the relevant essential requirements in Chapter III, Section 2.",
+      "owner_approval": null,
+      "independent_qualification": null
+    }
+  ]
+}

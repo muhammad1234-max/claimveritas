@@ -1,0 +1,41 @@
+{
+  "input_text": "technical documentation prepared before placing a system on the market",
+  "responses": [
+    {
+      "claims": [
+        {
+          "text": "technical documentation prepared before placing a system on the market",
+          "start": 0,
+          "end": 70
+        }
+      ],
+      "ambiguous": false
+    },
+    {
+      "spans": []
+    },
+    {
+      "query": "Article 11(1) technical documentation"
+    },
+    {
+      "spans": [
+        {
+          "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+          "start": 30,
+          "end": 193
+        }
+      ]
+    },
+    {
+      "conclusion": "supports",
+      "confidence": "adequate",
+      "judgments": [
+        {
+          "evidence_id": "e1",
+          "relation": "supports",
+          "explanation": "Scripted test judgment for the timing language in e1."
+        }
+      ]
+    }
+  ]
+}

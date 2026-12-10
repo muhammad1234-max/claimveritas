@@ -1,0 +1,45 @@
+{
+  "input_text": "technical documentation prepared before placing a system on the market",
+  "responses": [
+    {
+      "claims": [
+        {
+          "text": "technical documentation prepared before placing a system on the market",
+          "start": 0,
+          "end": 70
+        }
+      ],
+      "ambiguous": false
+    },
+    {
+      "spans": [
+        {
+          "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+          "start": 30,
+          "end": 193
+        },
+        {
+          "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9",
+          "start": 78,
+          "end": 100
+        }
+      ]
+    },
+    {
+      "conclusion": "supports",
+      "confidence": "uncertain",
+      "judgments": [
+        {
+          "evidence_id": "e1",
+          "relation": "supports",
+          "explanation": "Scripted test judgment for the timing language in e1."
+        },
+        {
+          "evidence_id": "e2",
+          "relation": "context",
+          "explanation": "Scripted test context label for the linked risk-management heading in e2."
+        }
+      ]
+    }
+  ]
+}

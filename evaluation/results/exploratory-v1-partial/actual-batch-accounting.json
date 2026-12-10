@@ -1,0 +1,35 @@
+[
+  {
+    "batch": 1,
+    "session_id": "9cedee8e-56f7-45b9-a056-9a16ee41fb7e",
+    "slots_consumed": 4,
+    "conservative_usage_micro_usd": 13545,
+    "standard_estimated_micro_usd": 7986,
+    "outstanding_micro_usd": 0,
+    "committed_micro_usd": 13545,
+    "tokens_used_or_reserved": 2281,
+    "unknown_usage_requests": 0
+  },
+  {
+    "batch": 2,
+    "session_id": "179a7737-b666-4590-85e7-d39a0282444b",
+    "slots_consumed": 0,
+    "conservative_usage_micro_usd": 0,
+    "standard_estimated_micro_usd": 0,
+    "outstanding_micro_usd": 0,
+    "committed_micro_usd": 0,
+    "tokens_used_or_reserved": 0,
+    "unknown_usage_requests": 0
+  },
+  {
+    "batch": 3,
+    "session_id": "4181740c-0605-4281-92c8-e3258fdc26b7",
+    "slots_consumed": 0,
+    "conservative_usage_micro_usd": 0,
+    "standard_estimated_micro_usd": 0,
+    "outstanding_micro_usd": 0,
+    "committed_micro_usd": 0,
+    "tokens_used_or_reserved": 0,
+    "unknown_usage_requests": 0
+  }
+]

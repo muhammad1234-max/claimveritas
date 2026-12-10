@@ -1,0 +1,53 @@
+{
+  "mode": "offline_simulation_no_benchmark_predictions",
+  "cases": 20,
+  "synthetic_requests": 120,
+  "errors": 0,
+  "stages": {
+    "Decomposition": {
+      "requests": 20,
+      "min_input_bound": 1774,
+      "max_input_bound": 2032,
+      "max_proxy_input_tokens": 839
+    },
+    "Selection": {
+      "requests": 40,
+      "min_input_bound": 6037,
+      "max_input_bound": 24962,
+      "max_proxy_input_tokens": 4583
+    },
+    "Assessment": {
+      "requests": 40,
+      "min_input_bound": 2843,
+      "max_input_bound": 3102,
+      "max_proxy_input_tokens": 1128
+    },
+    "Reformulation": {
+      "requests": 20,
+      "min_input_bound": 1350,
+      "max_input_bound": 1866,
+      "max_proxy_input_tokens": 783
+    }
+  },
+  "proxy_tokenizer": "o200k ordinary; GPT6 tokenizer unverified",
+  "extremes": [
+    {
+      "operation": "Selection",
+      "source_windows": 15,
+      "source_characters": 45000,
+      "wire_bytes": 50460,
+      "input_bound": 50972,
+      "within_v3_ceiling": true,
+      "meaning": "sizing_only_no_model_prediction"
+    },
+    {
+      "operation": "Assessment",
+      "source_windows": 15,
+      "source_characters": 45000,
+      "wire_bytes": 52312,
+      "input_bound": 52824,
+      "within_v3_ceiling": true,
+      "meaning": "sizing_only_no_model_prediction"
+    }
+  ]
+}

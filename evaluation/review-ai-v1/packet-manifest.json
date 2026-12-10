@@ -1,0 +1,23 @@
+{
+  "protocol": "ai-assisted-human-validated-v1",
+  "dataset_sha256": "2093c4b759c135f7e5b3421807f5b862d44f84c839f735c6c71e25f49727fccf",
+  "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+  "source_root_count": 20,
+  "section_count": 347,
+  "packets": [
+    {
+      "role": "ai_reviewer_a",
+      "path": "artifacts\\ai-review-v1\\ai_reviewer_a-blind.zip",
+      "sha256": "59d96463021b03f73d1c8f7a1dd28602c2317512b46c682d7499288a731c85e9",
+      "prompt_sha256": "c4384fec7db75d7f12cda1f05e9d3e9e949de2dc02e844839b6031b2063630cc"
+    },
+    {
+      "role": "ai_reviewer_b",
+      "path": "artifacts\\ai-review-v1\\ai_reviewer_b-blind.zip",
+      "sha256": "f11f0c32df8fc716a831cf674a4d849dbadce41627235330cc815c719807ac61",
+      "prompt_sha256": "98473c37357ceecb362c11a330656d0ba6f5ccbe6289e77a9da82bbfc118d638"
+    }
+  ],
+  "provider_calls": 0,
+  "human_approvals": 0
+}

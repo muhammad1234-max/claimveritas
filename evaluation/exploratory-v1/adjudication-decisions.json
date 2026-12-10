@@ -1,0 +1,359 @@
+[
+  {
+    "id": "CV-01",
+    "original_differences": [],
+    "final_verdict": "SUPPORTED",
+    "logical_form": "single",
+    "final_groups": [
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P1"
+        ],
+        "relation": "supports"
+      }
+    ],
+    "final_reference_ids": [],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-02",
+    "original_differences": [],
+    "final_verdict": "SUPPORTED",
+    "logical_form": "single",
+    "final_groups": [
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2"
+        ],
+        "relation": "supports"
+      }
+    ],
+    "final_reference_ids": [],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-03",
+    "original_differences": [
+      "source_evidence"
+    ],
+    "final_verdict": "SUPPORTED",
+    "logical_form": "single",
+    "final_groups": [
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_10_P1"
+        ],
+        "relation": "supports"
+      }
+    ],
+    "final_reference_ids": [],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-04",
+    "original_differences": [],
+    "final_verdict": "SUPPORTED",
+    "logical_form": "single",
+    "final_groups": [
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P1"
+        ],
+        "relation": "supports"
+      }
+    ],
+    "final_reference_ids": [],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-05",
+    "original_differences": [],
+    "final_verdict": "SUPPORTED",
+    "logical_form": "conjunction",
+    "final_groups": [
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P1"
+        ],
+        "relation": "supports"
+      }
+    ],
+    "final_reference_ids": [],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-06",
+    "original_differences": [
+      "source_evidence"
+    ],
+    "final_verdict": "SUPPORTED",
+    "logical_form": "single",
+    "final_groups": [
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_17_P1",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_16_POINT_C"
+        ],
+        "relation": "supports"
+      }
+    ],
+    "final_reference_ids": [],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-07",
+    "original_differences": [],
+    "final_verdict": "CONTRADICTED",
+    "logical_form": "single",
+    "final_groups": [
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_12_P1"
+        ],
+        "relation": "contradicts"
+      }
+    ],
+    "final_reference_ids": [],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-08",
+    "original_differences": [],
+    "final_verdict": "CONTRADICTED",
+    "logical_form": "single",
+    "final_groups": [
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P1"
+        ],
+        "relation": "contradicts"
+      }
+    ],
+    "final_reference_ids": [],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-09",
+    "original_differences": [],
+    "final_verdict": "CONTRADICTED",
+    "logical_form": "single",
+    "final_groups": [
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_15_P1"
+        ],
+        "relation": "contradicts"
+      }
+    ],
+    "final_reference_ids": [],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-10",
+    "original_differences": [
+      "logical_form"
+    ],
+    "final_verdict": "CONTRADICTED",
+    "logical_form": "conjunction",
+    "final_groups": [
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2"
+        ],
+        "relation": "contradicts"
+      }
+    ],
+    "final_reference_ids": [],
+    "decision": "Select A's conjunction: one-time risk management and termination before deployment are separately falsifiable components. Article 9(2)'s continuous iterative process over the entire lifecycle positively contradicts both. One authentic passage can cover both components; do not invent two different required provisions. B's single reading is preserved."
+  },
+  {
+    "id": "CV-11",
+    "original_differences": [
+      "source_evidence"
+    ],
+    "final_verdict": "SUPPORTED",
+    "logical_form": "conjunction",
+    "final_groups": [
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1"
+        ],
+        "relation": "supports"
+      },
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_1_POINT_A"
+        ],
+        "relation": "supports"
+      }
+    ],
+    "final_reference_ids": [
+      "a38e7bfaa12d24e5807409b681dc80b9b869a2f94f72fe2bac9fab11198dcdc2"
+    ],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-12",
+    "original_differences": [
+      "source_evidence"
+    ],
+    "final_verdict": "SUPPORTED",
+    "logical_form": "conjunction",
+    "final_groups": [
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_5"
+        ],
+        "relation": "supports"
+      },
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_9_P2"
+        ],
+        "relation": "supports"
+      }
+    ],
+    "final_reference_ids": [
+      "021fe349a2cf582848f04d94be41d1b8c41b4b36f568c636c612143875a8373f"
+    ],
+    "decision": "Correct the reviewers' common over-specific three-group proposal after reading the complete Annex IV introduction. It already locates the documentation under Article 11(1), so the Article 11 paragraph is contextual rather than a necessary third premise for this claim. Retain the verified Article 11 passage as context and add the exact Annex IV introduction as context. Keep canonical leaf groups Annex IV item 5 and Article 9(2); do not replace them by easier ancestor IDs. Use their existing one-hop audited dependency. The earlier two-hop/three-group suggestions remain intact in both review bundles. This source-sufficiency decision is made before evaluation; no predicted retrieval or verdict was inspected."
+  },
+  {
+    "id": "CV-13",
+    "original_differences": [
+      "source_evidence"
+    ],
+    "final_verdict": "SUPPORTED",
+    "logical_form": "conjunction",
+    "final_groups": [
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2"
+        ],
+        "relation": "supports"
+      },
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_2"
+        ],
+        "relation": "supports"
+      },
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_17_P1_POINT_K"
+        ],
+        "relation": "supports"
+      }
+    ],
+    "final_reference_ids": [
+      "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197",
+      "24ce4cbe7e1d31d87523cd52ff199d137a1ffc061cae6b7d5b2195afb9bf866d"
+    ],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-14",
+    "original_differences": [
+      "source_evidence"
+    ],
+    "final_verdict": "SUPPORTED",
+    "logical_form": "single",
+    "final_groups": [
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P1"
+        ],
+        "relation": "supports"
+      },
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VII_ITEM_5_3"
+        ],
+        "relation": "supports"
+      }
+    ],
+    "final_reference_ids": [
+      "4778069883d5557c7f60305da93e4879df54db76ab17c68f3c3d64c32af56e2a"
+    ],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-15",
+    "original_differences": [],
+    "final_verdict": "SUPPORTED",
+    "logical_form": "conjunction",
+    "final_groups": [
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_43_P2"
+        ],
+        "relation": "supports"
+      },
+      {
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_VI_ITEM_3"
+        ],
+        "relation": "supports"
+      }
+    ],
+    "final_reference_ids": [
+      "958feec05b8e9a1d214c5cafa3205e1f489fb92255faa4ae254caabf04528197"
+    ],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-16",
+    "original_differences": [
+      "source_evidence"
+    ],
+    "final_verdict": "INSUFFICIENT_EVIDENCE",
+    "logical_form": "single",
+    "final_groups": [],
+    "final_reference_ids": [],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-17",
+    "original_differences": [
+      "source_evidence"
+    ],
+    "final_verdict": "INSUFFICIENT_EVIDENCE",
+    "logical_form": "single",
+    "final_groups": [],
+    "final_reference_ids": [],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-18",
+    "original_differences": [
+      "source_evidence"
+    ],
+    "final_verdict": "INSUFFICIENT_EVIDENCE",
+    "logical_form": "single",
+    "final_groups": [],
+    "final_reference_ids": [],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-19",
+    "original_differences": [
+      "source_evidence"
+    ],
+    "final_verdict": "INSUFFICIENT_EVIDENCE",
+    "logical_form": "single",
+    "final_groups": [],
+    "final_reference_ids": [],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  },
+  {
+    "id": "CV-20",
+    "original_differences": [
+      "source_evidence"
+    ],
+    "final_verdict": "INSUFFICIENT_EVIDENCE",
+    "logical_form": "single",
+    "final_groups": [],
+    "final_reference_ids": [],
+    "decision": "Both reported model families agree on verdict, required groups and audited qualification. Retain A's verified spans and contextual scope rather than unioning extra decisive IDs; B's different boundaries/context remain in the original bundle. No system prediction was consulted."
+  }
+]

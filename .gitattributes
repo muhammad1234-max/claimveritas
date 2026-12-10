@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.md whitespace=-blank-at-eol
+data/raw/*.xhtml -text
+docs/presentation-assets/*.jpg binary
+docs/presentation-assets/verified-quote-*.txt -text whitespace=-blank-at-eol,-blank-at-eof

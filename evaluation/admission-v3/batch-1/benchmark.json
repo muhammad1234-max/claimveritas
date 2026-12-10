@@ -1,0 +1,25 @@
+{
+  "dataset_sha256": "cfa7903fc8f57cfddf1d6e4621ab2b10e0e4eecc125541c5f6117c835908048b",
+  "cases": [
+    {
+      "id": "CV-01",
+      "run_id": "1c35b0b6-bcf2-4d99-a113-b470c363dd10",
+      "claim_sha256": "89e9cea3eebf8a34eb20eb23f820829ade5e8a972b3f1f6fdc1dca626012e0dc"
+    },
+    {
+      "id": "CV-07",
+      "run_id": "d2dda76c-4791-431d-bded-2b23942ce78f",
+      "claim_sha256": "adcd72b1786c15f8c6b5a44685dd0783c947f7c7f54d03680c1cc62866ec498b"
+    },
+    {
+      "id": "CV-14",
+      "run_id": "3f15078c-f0e0-4908-9122-8d801a92f59b",
+      "claim_sha256": "3484a836aeca00c20a025c77ea30184b467c06278cb15fbb0316beef9bb70307"
+    },
+    {
+      "id": "CV-16",
+      "run_id": "bf3bbdd4-758a-425f-b133-96d2d7a48d1c",
+      "claim_sha256": "23df4959e41123082babc9535d8d26078c28151af795ea21e992afa29670a1e1"
+    }
+  ]
+}

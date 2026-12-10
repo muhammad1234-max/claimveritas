@@ -1,0 +1,41 @@
+[
+  {
+    "batch": 1,
+    "stop": {
+      "category": "authorized_batch_finished"
+    },
+    "slots_consumed": 12,
+    "conservative_usage_micro_usd": 66575,
+    "standard_estimated_micro_usd": 34538,
+    "outstanding_micro_usd": 0,
+    "committed_micro_usd": 66575,
+    "tokens_used_or_reserved": 11997,
+    "unknown_usage_requests": 0
+  },
+  {
+    "batch": 2,
+    "stop": {
+      "category": "request_authorization_or_budget_failure"
+    },
+    "slots_consumed": 16,
+    "conservative_usage_micro_usd": 90655,
+    "standard_estimated_micro_usd": 50314,
+    "outstanding_micro_usd": 0,
+    "committed_micro_usd": 90655,
+    "tokens_used_or_reserved": 15789,
+    "unknown_usage_requests": 0
+  },
+  {
+    "batch": 3,
+    "stop": {
+      "category": "authorized_benchmark_stopped"
+    },
+    "slots_consumed": 0,
+    "conservative_usage_micro_usd": 0,
+    "standard_estimated_micro_usd": 0,
+    "outstanding_micro_usd": 0,
+    "committed_micro_usd": 0,
+    "tokens_used_or_reserved": 0,
+    "unknown_usage_requests": 0
+  }
+]

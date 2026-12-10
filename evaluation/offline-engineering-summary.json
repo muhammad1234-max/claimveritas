@@ -1,0 +1,120 @@
+{
+  "cases": 20,
+  "status_counts": {
+    "completed": 20
+  },
+  "accuracy": null,
+  "confusion_matrix": null,
+  "retrieval_at_5": null,
+  "retrieval_excluded": null,
+  "insufficient_recall": null,
+  "quote_integrity": {
+    "count": 40,
+    "total": 40,
+    "percent": 100.0
+  },
+  "tool_success": {
+    "count": 200,
+    "total": 200,
+    "percent": 100.0
+  },
+  "tool_measurement_cases": 20,
+  "review_rate": {
+    "count": 0,
+    "total": 20,
+    "percent": 0.0
+  },
+  "latency": {
+    "measured": 20,
+    "missing": 0,
+    "p50": 3.832468800013885,
+    "p95": 7.161181399947964
+  },
+  "provider_usage_complete": false,
+  "provider_usage": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "estimated_cost_usd": null,
+  "mode": "offline-mock-engineering-only",
+  "dataset_sha256": "60541a51bc04a5f85de98e457db36e2ea1ca5e63559edddfbe4d2ec202530309",
+  "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+  "commit": "99b0c104c21a45cfa46cd9aeef20087bbcfd20ba",
+  "model": "offline-scripted-mock",
+  "scenario": "insufficient",
+  "prompt_sha256": "6734f7f12aad8921894a99a373f19b6878a7a5a15a6ebc607b8e3759f6480e71",
+  "settings": {
+    "max_steps": 80,
+    "max_tool_calls": 500,
+    "max_model_calls": 26,
+    "max_tokens_per_call": 64000,
+    "max_total_tokens": 1500000,
+    "max_output_tokens": 8192,
+    "timeout_seconds": 90.0
+  },
+  "embedding_model": {
+    "model_id": "BAAI/bge-small-en-v1.5",
+    "fastembed_version": "0.9.1",
+    "dimensions": 384,
+    "repository": "Qdrant/bge-small-en-v1.5-onnx-Q",
+    "revision": "aa8f8b060edb00e03bfdd08813a2949946c8ba55",
+    "provider": "CPUExecutionProvider",
+    "max_chunk_tokens": 480,
+    "chunker_version": "token-offset-v1",
+    "aggregation": "normalized-token-weighted-mean-v1",
+    "files": {
+      "config.json": {
+        "sha256": "13582bcf2effc85b7bf3d3f5532e686bc1c9ce86bb009d10f0ec33cbe92299dd",
+        "bytes": 706
+      },
+      "model_optimized.onnx": {
+        "sha256": "51f1bd0addd6e859e42c2c8021a5e5461385bb676a649f4b269aa445449f2431",
+        "bytes": 66465124
+      },
+      "ort_config.json": {
+        "sha256": "99881c45e073696289224931dd48694398bc6bcd1fe7cb7018bca1e0cc00e1fc",
+        "bytes": 1272
+      },
+      "special_tokens_map.json": {
+        "sha256": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+        "bytes": 695
+      },
+      "tokenizer.json": {
+        "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+        "bytes": 711396
+      },
+      "tokenizer_config.json": {
+        "sha256": "0b29c7bfc889e53b36d9dd3e686dd4300f6525110eaa98c76a5dafceb2029f53",
+        "bytes": 1242
+      },
+      "vocab.txt": {
+        "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "bytes": 231508
+      }
+    },
+    "tokenizers_version": "0.23.3",
+    "onnxruntime_version": "1.31.1",
+    "license": "MIT"
+  },
+  "evaluator_sha256": "c44296cbb36ede23c2ff9ccd8700303c77850d66e6a746de83349643c9b413a9",
+  "working_tree_dirty": true,
+  "gold_status": "pending-human-annotation"
+}

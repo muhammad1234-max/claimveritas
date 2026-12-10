@@ -1,0 +1,1301 @@
+{
+  "kind": "historical_live_read_only",
+  "run": {
+    "run_id": "a93313c1-0a16-48d2-ab8a-f2850d89b7a6",
+    "input_text": "The technical documentation of a high-risk AI system shall be drawn up before that system is placed on the market or put into service.",
+    "status": "completed",
+    "document_version": "EU_2024_1689_OJ_2024_07_12_EN",
+    "corpus_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+    "model_id": "openai:gpt-6.1-sol",
+    "started_at": "2026-12-02T10:53:02.564001Z",
+    "completed_at": "2026-12-02T10:55:49.775110Z",
+    "duration_ms": 167211,
+    "atomic_results": [
+      {
+        "result_id": "8cba4ba7-6dda-4cd2-8cd2-20fb0fc87d1b",
+        "ordinal": 0,
+        "atomic_claim": "The technical documentation of a high-risk AI system shall be drawn up before that system is placed on the market or put into service.",
+        "machine_verdict": "SUPPORTED",
+        "needs_review": false,
+        "reasoning": "OpenAI workflow: Directly requires technical documentation to be prepared before a high-risk AI system is placed on the market or put into service. The simplified documentation option for SMEs does not alter that timing requirement. Requires a single documentation set for certain high-risk AI systems related to regulated products, incorporating the information required by the preceding paragraph without providing an exception to its timing requirement.",
+        "retry_count": 0,
+        "evidence": [
+          {
+            "document_version": "EU_2024_1689_OJ_2024_07_12_EN",
+            "canonical_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+            "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#art_11",
+            "quote": "\n                        1.   The technical documentation of a high-risk AI system shall be drawn up before that system is placed on the market or put into service and shall be kept up-to date.\n                        The technical documentation shall be drawn up in such a way as to demonstrate that the high-risk AI system complies with the requirements set out in this Section and to provide national competent authorities and notified bodies with the necessary information in a clear and comprehensive form to assess the compliance of the AI system with those requirements. It shall contain, at a minimum, the elements set out in Annex IV. SMEs, including start-ups, may provide the elements of the technical documentation specified in Annex IV in a simplified manner. To that end, the Commission shall establish a simplified technical documentation form targeted at the needs of small and microenterprises. Where an SME, including a start-up, opts to provide the information required in Annex IV in a simplified manner, it shall use the form referred to in this paragraph. Notified bodies shall accept the form for the purposes of the conformity assessment.\n                     ",
+            "start": 146,
+            "end": 1330,
+            "verified": true,
+            "role": "supports",
+            "retrieval_method": "hybrid",
+            "retrieval_path": [],
+            "retrieval_metadata": {
+              "path": [],
+              "rank": 1,
+              "role": "supports",
+              "chunk": {
+                "end": 2168,
+                "start": 0,
+                "ordinal": 0,
+                "raw_sha256": "32bf2638ea11846fc5f1f56172cba0e07ca1b0dfde4ec21c083f255f6e98fb05"
+              },
+              "ranks": {
+                "lexical": 4,
+                "semantic": 7
+              },
+              "origin": "initial_search",
+              "scores": {
+                "lexical": 0.11062111705541611,
+                "semantic": 0.764419839645616
+              },
+              "hop_depth": 0,
+              "rrf_score": 0.03055037313432836,
+              "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11"
+            },
+            "source_provenance": {
+              "verified": true,
+              "document_version": "EU_2024_1689_OJ_2024_07_12_EN",
+              "canonical_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+              "canonical_label": "ART_11",
+              "section_sha256": "32bf2638ea11846fc5f1f56172cba0e07ca1b0dfde4ec21c083f255f6e98fb05",
+              "corpus_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+              "celex": "32024R1689",
+              "edition_type": "original_official_journal",
+              "publication_date": "2024-07-12",
+              "language": "eng",
+              "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#art_11",
+              "source_anchor": "art_11",
+              "source_locator": [],
+              "root_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+              "root_start": 146,
+              "root_end": 1330,
+              "start": 146,
+              "end": 1330
+            }
+          },
+          {
+            "document_version": "EU_2024_1689_OJ_2024_07_12_EN",
+            "canonical_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+            "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#art_11",
+            "quote": "\n                        2.   Where a high-risk AI system related to a product covered by the Union harmonisation legislation listed in Section A of Annex I is placed on the market or put into service, a single set of technical documentation shall be drawn up containing all the information set out in paragraph 1, as well as the information required under those legal acts.\n                     ",
+            "start": 1352,
+            "end": 1748,
+            "verified": true,
+            "role": "context",
+            "retrieval_method": "hybrid",
+            "retrieval_path": [],
+            "retrieval_metadata": {
+              "path": [],
+              "rank": 1,
+              "role": "context",
+              "chunk": {
+                "end": 2168,
+                "start": 0,
+                "ordinal": 0,
+                "raw_sha256": "32bf2638ea11846fc5f1f56172cba0e07ca1b0dfde4ec21c083f255f6e98fb05"
+              },
+              "ranks": {
+                "lexical": 4,
+                "semantic": 7
+              },
+              "origin": "initial_search",
+              "scores": {
+                "lexical": 0.11062111705541611,
+                "semantic": 0.764419839645616
+              },
+              "hop_depth": 0,
+              "rrf_score": 0.03055037313432836,
+              "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11"
+            },
+            "source_provenance": {
+              "verified": true,
+              "document_version": "EU_2024_1689_OJ_2024_07_12_EN",
+              "canonical_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+              "canonical_label": "ART_11",
+              "section_sha256": "32bf2638ea11846fc5f1f56172cba0e07ca1b0dfde4ec21c083f255f6e98fb05",
+              "corpus_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+              "celex": "32024R1689",
+              "edition_type": "original_official_journal",
+              "publication_date": "2024-07-12",
+              "language": "eng",
+              "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#art_11",
+              "source_anchor": "art_11",
+              "source_locator": [],
+              "root_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+              "root_start": 1352,
+              "root_end": 1748,
+              "start": 1352,
+              "end": 1748
+            }
+          }
+        ],
+        "review_decision": null,
+        "review_history": [],
+        "workflow_metadata": {
+          "claim": {
+            "end": 134,
+            "text": "The technical documentation of a high-risk AI system shall be drawn up before that system is placed on the market or put into service.",
+            "start": 0
+          },
+          "errors": [],
+          "reason": "assessment_complete",
+          "queries": [
+            "The technical documentation of a high-risk AI system shall be drawn up before that system is placed on the market or put into service."
+          ],
+          "attempts": [
+            {
+              "query": "The technical documentation of a high-risk AI system shall be drawn up before that system is placed on the market or put into service.",
+              "initial": [
+                {
+                  "path": [],
+                  "rank": 1,
+                  "chunk": {
+                    "end": 2168,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "32bf2638ea11846fc5f1f56172cba0e07ca1b0dfde4ec21c083f255f6e98fb05"
+                  },
+                  "ranks": {
+                    "lexical": 4,
+                    "semantic": 7
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "lexical": 0.11062111705541611,
+                    "semantic": 0.764419839645616
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.03055037313432836,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11"
+                },
+                {
+                  "path": [],
+                  "rank": 2,
+                  "chunk": {
+                    "end": 401,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "934d135bf83e8519b75b45f18a9bc21a09998f501395f73789309a70a113960a"
+                  },
+                  "ranks": {
+                    "lexical": 20,
+                    "semantic": 1
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "lexical": 0.05000000074505806,
+                    "semantic": 0.8642937202541152
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.02889344262295082,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P3_POINT_A"
+                },
+                {
+                  "path": [],
+                  "rank": 3,
+                  "chunk": {
+                    "end": 1676,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "0fb13ee0c3546af74adda24ed0891553c446a9d6a7f27553eaf00674f21188fb"
+                  },
+                  "ranks": {
+                    "lexical": 7,
+                    "semantic": 14
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "lexical": 0.10108695924282074,
+                    "semantic": 0.7492775171564543
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.028438886647841874,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P1"
+                },
+                {
+                  "path": [],
+                  "rank": 4,
+                  "chunk": {
+                    "end": 396,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "d521ee8f79bd941d8fc536335bd7724ff35741217fda12b3f215d27f489e92dd"
+                  },
+                  "ranks": {
+                    "lexical": 19,
+                    "semantic": 4
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "lexical": 0.05000000074505806,
+                    "semantic": 0.7859381075483
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.028283227848101264,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P2"
+                },
+                {
+                  "path": [],
+                  "rank": 5,
+                  "chunk": {
+                    "end": 1184,
+                    "start": 0,
+                    "ordinal": 0,
+                    "raw_sha256": "9edf90a1114655cb7570f8ebab6a3929aed878259675e6fe29ebce11e362837e"
+                  },
+                  "ranks": {
+                    "lexical": 12,
+                    "semantic": 19
+                  },
+                  "origin": "initial_search",
+                  "scores": {
+                    "lexical": 0.06000000238418579,
+                    "semantic": 0.7437547445297241
+                  },
+                  "hop_depth": 0,
+                  "rrf_score": 0.026547116736990152,
+                  "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1"
+                }
+              ],
+              "references": {
+                "results": [
+                  {
+                    "path": [
+                      {
+                        "kind": "containment",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11"
+                      },
+                      {
+                        "id": "a38e7bfaa12d24e5807409b681dc80b9b869a2f94f72fe2bac9fab11198dcdc2",
+                        "kind": "reference",
+                        "mention": "Annex IV",
+                        "verified": true,
+                        "end_offset": 642,
+                        "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+                        "reference_id": "a38e7bfaa12d24e5807409b681dc80b9b869a2f94f72fe2bac9fab11198dcdc2",
+                        "start_offset": 634,
+                        "target_label": "ANNEX_IV",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV",
+                        "classification": "verified",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+                        "review_metadata": {
+                          "reviewer": "Codex source inspection; independent team legal review pending",
+                          "review_note": "Minimum technical-documentation elements point to Annex IV.",
+                          "review_method": "source_inspection"
+                        },
+                        "extraction_method": "explicit_text_v1.0.1"
+                      }
+                    ],
+                    "rank": 1,
+                    "chunk": {
+                      "end": 7518,
+                      "start": 0,
+                      "ordinal": 0,
+                      "raw_sha256": "1e48226e0605c6ace5f12a6eb321089c49bb601e1e34f552d745b312f04ee32b"
+                    },
+                    "origin": "reference_hop",
+                    "hop_depth": 1,
+                    "relevance": {
+                      "cosine": 0.6599664092063904,
+                      "lexical": 0.05020746961236
+                    },
+                    "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV",
+                    "seed_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11"
+                  },
+                  {
+                    "path": [
+                      {
+                        "kind": "containment",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P1_POINT_A",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P1"
+                      },
+                      {
+                        "id": "0539461b8819d05c6414bdcde99186ec9dc2efee7048a78d87f2d247facc71ef",
+                        "kind": "reference",
+                        "mention": "Annex I",
+                        "verified": true,
+                        "end_offset": 354,
+                        "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+                        "reference_id": "0539461b8819d05c6414bdcde99186ec9dc2efee7048a78d87f2d247facc71ef",
+                        "start_offset": 347,
+                        "target_label": "ANNEX_I",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_I",
+                        "classification": "verified",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P1_POINT_A",
+                        "review_metadata": {
+                          "reviewer": "Codex source inspection; independent team legal review pending",
+                          "review_note": "Product safety classification refers to the harmonisation legislation list.",
+                          "review_method": "source_inspection"
+                        },
+                        "extraction_method": "explicit_text_v1.0.1"
+                      }
+                    ],
+                    "rank": 2,
+                    "chunk": {
+                      "end": 11979,
+                      "start": 11346,
+                      "ordinal": 3,
+                      "raw_sha256": "089955545086673ce86ba4ec3808569199cc97272487c976b1baa15e31134068"
+                    },
+                    "origin": "reference_hop",
+                    "hop_depth": 1,
+                    "relevance": {
+                      "cosine": 0.5721656680107117,
+                      "lexical": 0.0
+                    },
+                    "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_I",
+                    "seed_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P1"
+                  },
+                  {
+                    "path": [
+                      {
+                        "kind": "containment",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11"
+                      },
+                      {
+                        "id": "a38e7bfaa12d24e5807409b681dc80b9b869a2f94f72fe2bac9fab11198dcdc2",
+                        "kind": "reference",
+                        "mention": "Annex IV",
+                        "verified": true,
+                        "end_offset": 642,
+                        "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+                        "reference_id": "a38e7bfaa12d24e5807409b681dc80b9b869a2f94f72fe2bac9fab11198dcdc2",
+                        "start_offset": 634,
+                        "target_label": "ANNEX_IV",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV",
+                        "classification": "verified",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+                        "review_metadata": {
+                          "reviewer": "Codex source inspection; independent team legal review pending",
+                          "review_note": "Minimum technical-documentation elements point to Annex IV.",
+                          "review_method": "source_inspection"
+                        },
+                        "extraction_method": "explicit_text_v1.0.1"
+                      },
+                      {
+                        "kind": "containment",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_5",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV"
+                      },
+                      {
+                        "id": "021fe349a2cf582848f04d94be41d1b8c41b4b36f568c636c612143875a8373f",
+                        "kind": "reference",
+                        "mention": "Article 9",
+                        "verified": true,
+                        "end_offset": 199,
+                        "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+                        "reference_id": "021fe349a2cf582848f04d94be41d1b8c41b4b36f568c636c612143875a8373f",
+                        "start_offset": 190,
+                        "target_label": "ART_9",
+                        "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9",
+                        "classification": "verified",
+                        "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_5",
+                        "review_metadata": {
+                          "reviewer": "Codex source inspection; independent team legal review pending",
+                          "review_note": "Technical-documentation risk-management item points to Article 9.",
+                          "review_method": "source_inspection"
+                        },
+                        "extraction_method": "explicit_text_v1.0.1"
+                      }
+                    ],
+                    "rank": 3,
+                    "chunk": {
+                      "end": 6020,
+                      "start": 0,
+                      "ordinal": 0,
+                      "raw_sha256": "8e8c5a87aa9be368e9ac972cac283909ff8aeaf58bf7eea339a3950649f3a64f"
+                    },
+                    "origin": "reference_hop",
+                    "hop_depth": 2,
+                    "relevance": {
+                      "cosine": 0.7026132763989745,
+                      "lexical": 0.05000000074505806
+                    },
+                    "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9",
+                    "seed_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11"
+                  }
+                ],
+                "max_depth": 2,
+                "diagnostics": {
+                  "cycles_or_duplicate_targets": 1
+                },
+                "max_additional": 10,
+                "trusted_occurrences": 12,
+                "excluded_unresolved_diagnostics": 57,
+                "excluded_unreviewed_occurrences": 112
+              },
+              "retry_count": 0,
+              "retrieval_diagnostics": {
+                "dense_only": false,
+                "empty_results": false,
+                "coverage_warning": "Relevance is not proof of coverage, entailment or applicability.",
+                "empty_lexical_hits": false,
+                "duplicate_method_hits": 5,
+                "explicit_outside_subset": [],
+                "overlapping_initial_sections": [
+                  [
+                    "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+                    "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P2"
+                  ],
+                  [
+                    "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+                    "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1"
+                  ]
+                ]
+              }
+            }
+          ],
+          "assessment": {
+            "judgments": [
+              {
+                "relation": "supports",
+                "evidence_id": "e1",
+                "explanation": "Directly requires technical documentation to be prepared before a high-risk AI system is placed on the market or put into service. The simplified documentation option for SMEs does not alter that timing requirement."
+              },
+              {
+                "relation": "context",
+                "evidence_id": "e2",
+                "explanation": "Requires a single documentation set for certain high-risk AI systems related to regulated products, incorporating the information required by the preceding paragraph without providing an exception to its timing requirement."
+              }
+            ],
+            "conclusion": "supports",
+            "confidence": "adequate"
+          },
+          "retry_count": 0,
+          "provider_audit": {
+            "calls": [
+              {
+                "usage": {
+                  "input_tokens": 184,
+                  "total_tokens": 415,
+                  "output_tokens": 231,
+                  "reasoning_tokens": 175,
+                  "cached_input_tokens": 0
+                },
+                "status": "validated",
+                "operation": "Decomposition",
+                "latency_ms": 8202.9999999977,
+                "diagnostics": {
+                  "stage": "complete",
+                  "ambiguous": false,
+                  "schema_accepted": true,
+                  "failure_category": null,
+                  "offsets_verified": true,
+                  "profile_violation": null,
+                  "pydantic_accepted": true,
+                  "atomic_claim_count": 1,
+                  "provider_completion_status": "completed"
+                },
+                "http_status": 200,
+                "input_bound": 1660,
+                "reserved_micro_usd": 18540,
+                "accounted_micro_usd": 3230
+              },
+              {
+                "usage": {
+                  "input_tokens": 2555,
+                  "total_tokens": 2797,
+                  "output_tokens": 242,
+                  "reasoning_tokens": 158,
+                  "cached_input_tokens": 0
+                },
+                "status": "validated",
+                "operation": "Selection",
+                "latency_ms": 9921.999999998661,
+                "diagnostics": {
+                  "stage": "complete",
+                  "ambiguous": null,
+                  "schema_accepted": true,
+                  "failure_category": null,
+                  "offsets_verified": null,
+                  "profile_violation": null,
+                  "pydantic_accepted": true,
+                  "atomic_claim_count": null,
+                  "provider_completion_status": "completed"
+                },
+                "http_status": 200,
+                "input_bound": 15024,
+                "reserved_micro_usd": 85360,
+                "accounted_micro_usd": 15195
+              },
+              {
+                "usage": {
+                  "input_tokens": 830,
+                  "total_tokens": 953,
+                  "output_tokens": 123,
+                  "reasoning_tokens": 0,
+                  "cached_input_tokens": 0
+                },
+                "status": "validated",
+                "operation": "Assessment",
+                "latency_ms": 6453.000000001339,
+                "diagnostics": {
+                  "stage": "complete",
+                  "ambiguous": null,
+                  "schema_accepted": true,
+                  "failure_category": null,
+                  "offsets_verified": null,
+                  "profile_violation": null,
+                  "pydantic_accepted": true,
+                  "atomic_claim_count": null,
+                  "provider_completion_status": "completed"
+                },
+                "http_status": 200,
+                "input_bound": 4584,
+                "reserved_micro_usd": 33160,
+                "accounted_micro_usd": 5380
+              }
+            ],
+            "model": "gpt-6.1-sol",
+            "provider": "openai",
+            "max_requests": 3,
+            "measurements": [
+              {
+                "operation": "Decomposition",
+                "tokenizer": "pinned_o200k_ordinary_proxy_not_verified_GPT6_tokenizer",
+                "wire_bytes": 1148,
+                "proxy_input_tokens": 778,
+                "input_byte_framing_bound": 1660
+              },
+              {
+                "operation": "Selection",
+                "tokenizer": "pinned_o200k_ordinary_proxy_not_verified_GPT6_tokenizer",
+                "wire_bytes": 14512,
+                "proxy_input_tokens": 3220,
+                "input_byte_framing_bound": 15024
+              },
+              {
+                "operation": "Assessment",
+                "tokenizer": "pinned_o200k_ordinary_proxy_not_verified_GPT6_tokenizer",
+                "wire_bytes": 4072,
+                "proxy_input_tokens": 1441,
+                "input_byte_framing_bound": 4584
+              }
+            ],
+            "context_audit": {
+              "windows_after": 6,
+              "windows_before": 8,
+              "coverage_sha256": "3bf84216e112660b5201dddb5ccbc539749fdc2a9f89038d0a99236c67bf8462",
+              "aliased_section_ids": [
+                "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P2",
+                "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1"
+              ],
+              "partial_section_ids": [
+                "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV",
+                "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_I",
+                "EU_2024_1689_OJ_2024_07_12_EN:ART_9"
+              ],
+              "source_characters_after": 11078,
+              "source_characters_before": 12658
+            },
+            "execution_mode": "hosted"
+          }
+        }
+      }
+    ],
+    "assessment_mode": "hosted",
+    "trace": [
+      {
+        "code": null,
+        "node": "decompose",
+        "paths": [],
+        "status": "started",
+        "sequence": 0,
+        "operation": "decompose",
+        "timestamp": "2026-12-02T10:53:13.033992+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decompose",
+        "paths": [],
+        "status": "started",
+        "sequence": 1,
+        "operation": "Decomposition",
+        "timestamp": "2026-12-02T10:53:13.033992+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decompose",
+        "paths": [],
+        "status": "ok",
+        "sequence": 2,
+        "operation": "Decomposition",
+        "timestamp": "2026-12-02T10:53:21.499488+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decompose",
+        "paths": [],
+        "status": "ok",
+        "sequence": 3,
+        "operation": "decompose",
+        "timestamp": "2026-12-02T10:53:21.499488+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "started",
+        "sequence": 4,
+        "operation": "retrieve",
+        "timestamp": "2026-12-02T10:53:21.499488+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "started",
+        "sequence": 5,
+        "operation": "hybrid_search",
+        "timestamp": "2026-12-02T10:53:21.499488+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 6,
+        "operation": "hybrid_search",
+        "timestamp": "2026-12-02T10:53:21.572165+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 7,
+        "operation": "retrieved_sections",
+        "timestamp": "2026-12-02T10:53:21.572912+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P3_POINT_A",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P1",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P2",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1"
+        ]
+      },
+      {
+        "code": null,
+        "node": "retrieve",
+        "paths": [],
+        "status": "ok",
+        "sequence": 8,
+        "operation": "retrieve",
+        "timestamp": "2026-12-02T10:53:21.574044+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "started",
+        "sequence": 9,
+        "operation": "follow_references",
+        "timestamp": "2026-12-02T10:53:21.580116+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "started",
+        "sequence": 10,
+        "operation": "verified_references",
+        "timestamp": "2026-12-02T10:53:21.580664+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "ok",
+        "sequence": 11,
+        "operation": "verified_references",
+        "timestamp": "2026-12-02T10:53:21.638957+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [
+          [
+            {
+              "kind": "containment",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11"
+            },
+            {
+              "id": "a38e7bfaa12d24e5807409b681dc80b9b869a2f94f72fe2bac9fab11198dcdc2",
+              "kind": "reference",
+              "mention": "Annex IV",
+              "verified": true,
+              "end_offset": 642,
+              "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+              "reference_id": "a38e7bfaa12d24e5807409b681dc80b9b869a2f94f72fe2bac9fab11198dcdc2",
+              "start_offset": 634,
+              "target_label": "ANNEX_IV",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV",
+              "classification": "verified",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+              "review_metadata": {
+                "reviewer": "Codex source inspection; independent team legal review pending",
+                "review_note": "Minimum technical-documentation elements point to Annex IV.",
+                "review_method": "source_inspection"
+              },
+              "extraction_method": "explicit_text_v1.0.1"
+            }
+          ],
+          [
+            {
+              "kind": "containment",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P1_POINT_A",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P1"
+            },
+            {
+              "id": "0539461b8819d05c6414bdcde99186ec9dc2efee7048a78d87f2d247facc71ef",
+              "kind": "reference",
+              "mention": "Annex I",
+              "verified": true,
+              "end_offset": 354,
+              "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+              "reference_id": "0539461b8819d05c6414bdcde99186ec9dc2efee7048a78d87f2d247facc71ef",
+              "start_offset": 347,
+              "target_label": "ANNEX_I",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_I",
+              "classification": "verified",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P1_POINT_A",
+              "review_metadata": {
+                "reviewer": "Codex source inspection; independent team legal review pending",
+                "review_note": "Product safety classification refers to the harmonisation legislation list.",
+                "review_method": "source_inspection"
+              },
+              "extraction_method": "explicit_text_v1.0.1"
+            }
+          ],
+          [
+            {
+              "kind": "containment",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11"
+            },
+            {
+              "id": "a38e7bfaa12d24e5807409b681dc80b9b869a2f94f72fe2bac9fab11198dcdc2",
+              "kind": "reference",
+              "mention": "Annex IV",
+              "verified": true,
+              "end_offset": 642,
+              "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+              "reference_id": "a38e7bfaa12d24e5807409b681dc80b9b869a2f94f72fe2bac9fab11198dcdc2",
+              "start_offset": 634,
+              "target_label": "ANNEX_IV",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV",
+              "classification": "verified",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+              "review_metadata": {
+                "reviewer": "Codex source inspection; independent team legal review pending",
+                "review_note": "Minimum technical-documentation elements point to Annex IV.",
+                "review_method": "source_inspection"
+              },
+              "extraction_method": "explicit_text_v1.0.1"
+            },
+            {
+              "kind": "containment",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_5",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV"
+            },
+            {
+              "id": "021fe349a2cf582848f04d94be41d1b8c41b4b36f568c636c612143875a8373f",
+              "kind": "reference",
+              "mention": "Article 9",
+              "verified": true,
+              "end_offset": 199,
+              "document_id": "EU_2024_1689_OJ_2024_07_12_EN",
+              "reference_id": "021fe349a2cf582848f04d94be41d1b8c41b4b36f568c636c612143875a8373f",
+              "start_offset": 190,
+              "target_label": "ART_9",
+              "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9",
+              "classification": "verified",
+              "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_5",
+              "review_metadata": {
+                "reviewer": "Codex source inspection; independent team legal review pending",
+                "review_note": "Technical-documentation risk-management item points to Article 9.",
+                "review_method": "source_inspection"
+              },
+              "extraction_method": "explicit_text_v1.0.1"
+            }
+          ]
+        ],
+        "status": "ok",
+        "sequence": 12,
+        "operation": "linked_sections",
+        "timestamp": "2026-12-02T10:53:21.643605+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": [
+          "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV",
+          "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_I",
+          "EU_2024_1689_OJ_2024_07_12_EN:ART_9"
+        ]
+      },
+      {
+        "code": null,
+        "node": "follow_references",
+        "paths": [],
+        "status": "ok",
+        "sequence": 13,
+        "operation": "follow_references",
+        "timestamp": "2026-12-02T10:53:21.649160+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 14,
+        "operation": "select_and_verify_spans",
+        "timestamp": "2026-12-02T10:53:21.664546+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 15,
+        "operation": "Selection",
+        "timestamp": "2026-12-02T10:53:21.674020+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 16,
+        "operation": "Selection",
+        "timestamp": "2026-12-02T10:54:36.456004+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 17,
+        "operation": "verify_quote",
+        "timestamp": "2026-12-02T10:54:36.461711+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 18,
+        "operation": "verify_quote",
+        "timestamp": "2026-12-02T10:54:36.472672+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "started",
+        "sequence": 19,
+        "operation": "verify_quote",
+        "timestamp": "2026-12-02T10:54:36.477214+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 20,
+        "operation": "verify_quote",
+        "timestamp": "2026-12-02T10:54:36.486166+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "select_and_verify_spans",
+        "paths": [],
+        "status": "ok",
+        "sequence": 21,
+        "operation": "select_and_verify_spans",
+        "timestamp": "2026-12-02T10:54:36.490218+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "started",
+        "sequence": 22,
+        "operation": "assess_evidence",
+        "timestamp": "2026-12-02T10:54:36.504550+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "started",
+        "sequence": 23,
+        "operation": "Assessment",
+        "timestamp": "2026-12-02T10:54:36.510203+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "ok",
+        "sequence": 24,
+        "operation": "Assessment",
+        "timestamp": "2026-12-02T10:55:47.931794+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "assess_evidence",
+        "paths": [],
+        "status": "ok",
+        "sequence": 25,
+        "operation": "assess_evidence",
+        "timestamp": "2026-12-02T10:55:47.940543+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decide",
+        "paths": [],
+        "status": "started",
+        "sequence": 26,
+        "operation": "decide",
+        "timestamp": "2026-12-02T10:55:47.961827+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "decide",
+        "paths": [],
+        "status": "ok",
+        "sequence": 27,
+        "operation": "decide",
+        "timestamp": "2026-12-02T10:55:47.966984+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finish_claim",
+        "paths": [],
+        "status": "started",
+        "sequence": 28,
+        "operation": "finish_claim",
+        "timestamp": "2026-12-02T10:55:47.987362+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finish_claim",
+        "paths": [],
+        "status": "ok",
+        "sequence": 29,
+        "operation": "finish_claim",
+        "timestamp": "2026-12-02T10:55:47.994868+00:00",
+        "claim_index": 0,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "started",
+        "sequence": 30,
+        "operation": "finalize",
+        "timestamp": "2026-12-02T10:55:48.015112+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "started",
+        "sequence": 31,
+        "operation": "serialize_quote",
+        "timestamp": "2026-12-02T10:55:48.015112+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "ok",
+        "sequence": 32,
+        "operation": "serialize_quote",
+        "timestamp": "2026-12-02T10:55:48.033361+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "started",
+        "sequence": 33,
+        "operation": "serialize_quote",
+        "timestamp": "2026-12-02T10:55:48.033361+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "ok",
+        "sequence": 34,
+        "operation": "serialize_quote",
+        "timestamp": "2026-12-02T10:55:48.047637+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      },
+      {
+        "code": null,
+        "node": "finalize",
+        "paths": [],
+        "status": "ok",
+        "sequence": 35,
+        "operation": "finalize",
+        "timestamp": "2026-12-02T10:55:48.053657+00:00",
+        "claim_index": 1,
+        "retry_count": 0,
+        "section_ids": []
+      }
+    ],
+    "usage": {
+      "steps": 8,
+      "tool_calls": 6,
+      "model_calls": 3,
+      "reserved_token_bound": 28997
+    },
+    "errors": [],
+    "notice": "Quotations require deterministic source verification; not legal advice."
+  },
+  "stages": [
+    {
+      "operation": "Decomposition",
+      "http_status": 200,
+      "input_tokens": 184,
+      "output_tokens": 231,
+      "reasoning_tokens": 175,
+      "latency_ms": 8202.9999999977
+    },
+    {
+      "operation": "Selection",
+      "http_status": 200,
+      "input_tokens": 2555,
+      "output_tokens": 242,
+      "reasoning_tokens": 158,
+      "latency_ms": 9921.999999998661
+    },
+    {
+      "operation": "Assessment",
+      "http_status": 200,
+      "input_tokens": 830,
+      "output_tokens": 123,
+      "reasoning_tokens": 0,
+      "latency_ms": 6453.000000001339
+    }
+  ],
+  "input_tokens": 3569,
+  "output_tokens": 596,
+  "total_tokens": 4165,
+  "reasoning_tokens": 333,
+  "standard_estimated_micro_usd": 13098,
+  "retrieval": [
+    {
+      "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+      "origin": "initial_search",
+      "path": []
+    },
+    {
+      "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_14_P3_POINT_A",
+      "origin": "initial_search",
+      "path": []
+    },
+    {
+      "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P1",
+      "origin": "initial_search",
+      "path": []
+    },
+    {
+      "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P2",
+      "origin": "initial_search",
+      "path": []
+    },
+    {
+      "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+      "origin": "initial_search",
+      "path": []
+    },
+    {
+      "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV",
+      "origin": "reference_hop",
+      "path": [
+        {
+          "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+          "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+          "reference_label": "contains",
+          "verified": true,
+          "kind": "containment",
+          "reference_id": null
+        },
+        {
+          "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+          "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV",
+          "reference_label": "Annex IV",
+          "verified": true,
+          "kind": "reference",
+          "reference_id": "a38e7bfaa12d24e5807409b681dc80b9b869a2f94f72fe2bac9fab11198dcdc2"
+        }
+      ]
+    },
+    {
+      "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_I",
+      "origin": "reference_hop",
+      "path": [
+        {
+          "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P1",
+          "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P1_POINT_A",
+          "reference_label": "contains",
+          "verified": true,
+          "kind": "containment",
+          "reference_id": null
+        },
+        {
+          "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_6_P1_POINT_A",
+          "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_I",
+          "reference_label": "Annex I",
+          "verified": true,
+          "kind": "reference",
+          "reference_id": "0539461b8819d05c6414bdcde99186ec9dc2efee7048a78d87f2d247facc71ef"
+        }
+      ]
+    },
+    {
+      "section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9",
+      "origin": "reference_hop",
+      "path": [
+        {
+          "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11",
+          "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+          "reference_label": "contains",
+          "verified": true,
+          "kind": "containment",
+          "reference_id": null
+        },
+        {
+          "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_11_P1",
+          "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV",
+          "reference_label": "Annex IV",
+          "verified": true,
+          "kind": "reference",
+          "reference_id": "a38e7bfaa12d24e5807409b681dc80b9b869a2f94f72fe2bac9fab11198dcdc2"
+        },
+        {
+          "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV",
+          "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_5",
+          "reference_label": "contains",
+          "verified": true,
+          "kind": "containment",
+          "reference_id": null
+        },
+        {
+          "from_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ANNEX_IV_ITEM_5",
+          "to_section_id": "EU_2024_1689_OJ_2024_07_12_EN:ART_9",
+          "reference_label": "Article 9",
+          "verified": true,
+          "kind": "reference",
+          "reference_id": "021fe349a2cf582848f04d94be41d1b8c41b4b36f568c636c612143875a8373f"
+        }
+      ]
+    }
+  ]
+}

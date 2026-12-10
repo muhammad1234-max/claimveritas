@@ -1,0 +1,81 @@
+{
+  "evaluation_version": "exploratory-recovery-v2",
+  "benchmark_cohort_id": "b4d042b7-8f4a-4506-a0c7-2aead3a2fbf1",
+  "implementation_commit": "bebeba41a0df09cd0eae5fe7f5c44358a8b99c4a",
+  "reference_dataset": "evaluation/frozen-ai-exploratory-v1.json",
+  "reference_provenance": "ai_annotated_exploratory_not_human_validated",
+  "benchmark_sha256": "2f702fc238a068539d5d65eab9419b53e93d876be24b2f15c4eec4e8c4789c53",
+  "frozen_payload_sha256": "cfa7903fc8f57cfddf1d6e4621ab2b10e0e4eecc125541c5f6117c835908048b",
+  "source_sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+  "case_failure_policy": "continue_contained_decomposition_only_v1",
+  "development_exposure": "Generic correction after prior partial benchmark; not untouched held-out evaluation; never combine predictions across cohorts",
+  "batches": [
+    {
+      "batch": 1,
+      "session_id": "72a15b97-331c-42b4-a910-93f290fc7ccb",
+      "manifest_sha256": "5f62e8575b7aeb3aa1c2c39ef5e82f13c883b3cf1919530343a4b3284c0a67f4",
+      "cases": [
+        "CV-01",
+        "CV-07",
+        "CV-14",
+        "CV-16"
+      ],
+      "max_micro_usd": 1000000,
+      "max_requests": 104,
+      "max_tokens": 200000,
+      "manifest_path": "evaluation/recovery-v2/batch-1/manifest.json",
+      "private_session_path": "artifacts/openai-sessions/72a15b97-331c-42b4-a910-93f290fc7ccb",
+      "permission_to_dispatch": false
+    },
+    {
+      "batch": 2,
+      "session_id": "f96bb869-b74c-4947-bd89-736232aa077f",
+      "manifest_sha256": "e47dcd081d45523456a56a3670bfc78defc8b503d67c22a6ee8b51d33195ef6d",
+      "cases": [
+        "CV-02",
+        "CV-03",
+        "CV-08",
+        "CV-11",
+        "CV-12",
+        "CV-17",
+        "CV-18",
+        "CV-19"
+      ],
+      "max_micro_usd": 1000000,
+      "max_requests": 208,
+      "max_tokens": 200000,
+      "manifest_path": "evaluation/recovery-v2/batch-2/manifest.json",
+      "private_session_path": "artifacts/openai-sessions/f96bb869-b74c-4947-bd89-736232aa077f",
+      "permission_to_dispatch": false
+    },
+    {
+      "batch": 3,
+      "session_id": "8d59aaf1-138a-4a01-a5d7-e5286accc018",
+      "manifest_sha256": "ec6efc1bb1299552c48eda8c3d29d407e8c512ead28f025ec5fba70cf52d6684",
+      "cases": [
+        "CV-04",
+        "CV-05",
+        "CV-06",
+        "CV-09",
+        "CV-10",
+        "CV-13",
+        "CV-15",
+        "CV-20"
+      ],
+      "max_micro_usd": 1000000,
+      "max_requests": 208,
+      "max_tokens": 200000,
+      "manifest_path": "evaluation/recovery-v2/batch-3/manifest.json",
+      "private_session_path": "artifacts/openai-sessions/8d59aaf1-138a-4a01-a5d7-e5286accc018",
+      "permission_to_dispatch": false
+    }
+  ],
+  "overall_max_micro_usd": 3000000,
+  "overall_max_requests": 520,
+  "overall_max_allocation_units": 600000,
+  "owner_execution_grants": 0,
+  "provider_requests": 0,
+  "permission_to_dispatch": false,
+  "frozen_payload_digest_algorithm": "existing_evaluator_sorted_ascii_json_with_default_separators",
+  "manifest_digest_algorithm": "existing_journal_sorted_ascii_json_with_compact_separators"
+}

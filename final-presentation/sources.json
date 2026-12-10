@@ -1,0 +1,216 @@
+[
+  {
+    "slide": 1,
+    "title": "ClaimVeritas",
+    "sources": [
+      "docs/ClaimVeritas Revised Proposal.docx, cover and section 8.1",
+      "plan.md, project header and team responsibilities"
+    ]
+  },
+  {
+    "slide": 2,
+    "title": "A regulatory answer needs inspectable evidence",
+    "sources": [
+      "docs/ClaimVeritas Revised Proposal.docx, sections 1.1 and 4.3",
+      "evaluation/results/admission-v3/saved-runs.json, CV-07",
+      "data/parsed/sections.json, ART_12"
+    ]
+  },
+  {
+    "slide": 3,
+    "title": "ClaimVeritas makes the evidence reviewable",
+    "sources": [
+      "docs/final-report-draft.md, Objective and scope",
+      "backend/app/api/schemas.py",
+      "docs/corpus.md"
+    ]
+  },
+  {
+    "slide": 4,
+    "title": "Why an agentic workflow?",
+    "sources": [
+      "docs/ClaimVeritas Revised Proposal.docx, section 5.3",
+      "backend/app/workflow/graph.py",
+      "backend/app/workflow/nodes.py"
+    ]
+  },
+  {
+    "slide": 5,
+    "title": "System architecture",
+    "sources": [
+      "docs/architecture.md",
+      "backend/app/api/application.py",
+      "backend/app/workflow/openai_application.py",
+      "docs/investigation-demo.md"
+    ]
+  },
+  {
+    "slide": 6,
+    "title": "The LangGraph workflow is bounded",
+    "sources": [
+      "backend/app/workflow/graph.py",
+      "backend/app/workflow/nodes.py",
+      "backend/app/workflow/schemas.py",
+      "docs/architecture.md"
+    ]
+  },
+  {
+    "slide": 7,
+    "title": "Hybrid retrieval and audited references",
+    "sources": [
+      "backend/app/retrieval/repository.py",
+      "backend/app/retrieval/ranking.py",
+      "evaluation/results/admission-v3/saved-runs.json, CV-12 initial and reference metadata"
+    ]
+  },
+  {
+    "slide": 8,
+    "title": "Citation integrity is a deterministic boundary",
+    "sources": [
+      "backend/app/verification/quotes.py",
+      "backend/app/verification/service.py",
+      "evaluation/results/admission-v3/saved-runs.json, CV-12 e2",
+      "docs/showcase-assets/investigation-highlight-detail.jpg"
+    ]
+  },
+  {
+    "slide": 9,
+    "title": "Inspect an authentic OpenAI investigation",
+    "sources": [
+      "evaluation/results/admission-v3/saved-runs.json, CV-01",
+      "docs/investigation-demo.md",
+      "docs/showcase-assets/investigation-workspace.jpg"
+    ]
+  },
+  {
+    "slide": 10,
+    "title": "Evaluation uses frozen exploratory AI references",
+    "sources": [
+      "evaluation/exploratory-v1/README.md",
+      "evaluation/frozen-ai-exploratory-v1.json, reviewer_comparison and lineage",
+      "evaluation/results/admission-v3/summary.json"
+    ]
+  },
+  {
+    "slide": 11,
+    "title": "Four of five primary numerical targets were met",
+    "sources": [
+      "evaluation/results/admission-v3/summary.json",
+      "docs/ClaimVeritas Revised Proposal.docx, Table 6",
+      "docs/final-report-draft.md, Admission-v3 measured evaluation"
+    ]
+  },
+  {
+    "slide": 12,
+    "title": "Measured performance and engineering recovery",
+    "sources": [
+      "evaluation/results/admission-v3/summary.json",
+      "evaluation/results/admission-v3/request-receipts.json",
+      "evaluation/results/exploratory-v1-partial/summary.json",
+      "evaluation/results/recovery-v2/summary.json",
+      "docs/g8-decomposition-recovery.md",
+      "docs/g8-admission-recovery.md"
+    ]
+  },
+  {
+    "slide": 13,
+    "title": "The limitations define the next research questions",
+    "sources": [
+      "evaluation/results/admission-v3/multi-hop-analysis.json",
+      "evaluation/results/admission-v3/analysis.md",
+      "docs/final-report-draft.md, Interpretation of errors and evidence coverage",
+      "evaluation/exploratory-v1/README.md"
+    ]
+  },
+  {
+    "slide": 14,
+    "title": "ClaimVeritas makes regulatory decisions inspectable",
+    "sources": [
+      "docs/final-report-draft.md",
+      "docs/investigation-demo.md",
+      "evaluation/results/admission-v3/summary.json"
+    ]
+  },
+  {
+    "slide": 15,
+    "title": "Why LangGraph, and what stops the agent?",
+    "sources": [
+      "backend/app/workflow/graph.py",
+      "backend/app/workflow/schemas.py",
+      "docs/hosted-application.md"
+    ]
+  },
+  {
+    "slide": 16,
+    "title": "RRF combines ranks without mixing score scales",
+    "sources": [
+      "backend/app/retrieval/ranking.py",
+      "evaluation/results/admission-v3/saved-runs.json, CV-12"
+    ]
+  },
+  {
+    "slide": 17,
+    "title": "Why pgvector and FastEmbed?",
+    "sources": [
+      "docs/g2-verification.md",
+      "backend/app/ingestion/embeddings.py",
+      "backend/app/retrieval/repository.py",
+      "docs/architecture.md"
+    ]
+  },
+  {
+    "slide": 18,
+    "title": "G4 returns original Unicode source slices",
+    "sources": [
+      "backend/app/verification/quotes.py",
+      "backend/app/verification/service.py",
+      "docs/g4-verification.md"
+    ]
+  },
+  {
+    "slide": 19,
+    "title": "Reference traversal follows audited occurrences",
+    "sources": [
+      "backend/app/retrieval/traversal.py",
+      "docs/g3-verification.md",
+      "evaluation/results/admission-v3/saved-runs.json, CV-12",
+      "evaluation/results/admission-v3/multi-hop-analysis.json"
+    ]
+  },
+  {
+    "slide": 20,
+    "title": "Structured output and spending fail safely",
+    "sources": [
+      "backend/app/workflow/openai_application.py",
+      "backend/app/core/openai_http.py",
+      "backend/app/core/openai_session.py",
+      "evaluation/results/admission-v3/batch-accounting.json"
+    ]
+  },
+  {
+    "slide": 21,
+    "title": "What does 75% agreement represent?",
+    "sources": [
+      "evaluation/results/admission-v3/summary.json",
+      "evaluation/exploratory-v1/README.md"
+    ]
+  },
+  {
+    "slide": 22,
+    "title": "Why did strict multi-hop coverage remain 0/5?",
+    "sources": [
+      "evaluation/results/admission-v3/multi-hop-analysis.json",
+      "docs/final-report-draft.md, Interpretation of errors and evidence coverage"
+    ]
+  },
+  {
+    "slide": 23,
+    "title": "How can another person reproduce the project?",
+    "sources": [
+      "README.md, committed ClaimVeritas setup",
+      "docs/showcase-handoff.md",
+      "evaluation/results/admission-v3/reproduce.md",
+      "docs/backup-restore.md"
+    ]
+  }
+]

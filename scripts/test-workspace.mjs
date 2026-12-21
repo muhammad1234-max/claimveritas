@@ -29,7 +29,7 @@ registerHooks({
     };
   },
 });
-const { Workspace, ResultCards, ResultArea, parseRun, api, waitForRun } = await import(
+const { Workspace, ResultCards, ResultArea, parseRun, api, checkAvailability, waitForRun } = await import(
   url.href
 );
 const run = structuredClone(fixture);
@@ -150,6 +150,20 @@ assert.ok(
 );
 const originalFetch = globalThis.fetch;
 try {
+  const startup = [
+    new Response("Bad Gateway", { status: 502 }),
+    Response.json({ available: false, authorized: false }),
+    Response.json({ available: true, authorized: true }),
+  ];
+  globalThis.fetch = async (path, options) => {
+    assert.equal(path, "/api/v1/investigate");
+    assert.equal(options.method, "GET");
+    return startup.shift();
+  };
+  const ready = await checkAvailability(undefined, [0, 0]);
+  assert.ok(ready.available && ready.authorized);
+  assert.equal(startup.length, 0);
+  await assert.rejects(checkAvailability(AbortSignal.abort()), { name: "AbortError" });
   for (const status of [404, 500, 503]) {
     globalThis.fetch = async () => new Response("{}", { status });
     await assert.rejects(api("runs/unknown"));

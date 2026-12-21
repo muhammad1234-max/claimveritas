@@ -187,6 +187,30 @@ export async function api(path: string, body?: unknown, timeoutMs = 125000, sign
   return response.status === 204 ? null : response.json();
 }
 
+function transientReadError(error: unknown) {
+  return error instanceof ApiResponseError
+    ? error.status >= 500 || error.status === 408
+    : error instanceof TypeError || (error instanceof DOMException && error.name === "TimeoutError");
+}
+
+export async function checkAvailability(signal?: AbortSignal, delays = [3000, 6000, 12000, 18000, 20000]) {
+  const deadline = Date.now() + 120_000;
+  for (let attempt = 0; ; attempt++) {
+    signal?.throwIfAborted();
+    const remaining = deadline - Date.now();
+    if (remaining <= 0) throw new Error("Service readiness check timed out.");
+    try {
+      const data = await api("investigate", undefined, Math.min(availabilityTimeout, remaining), signal);
+      const status = validAvailability(data);
+      if (status.available || attempt === delays.length) return status;
+    } catch (error) {
+      signal?.throwIfAborted();
+      if (!transientReadError(error) || attempt === delays.length) throw error;
+    }
+    await new Promise(resolve => setTimeout(resolve, Math.min(delays[attempt], deadline - Date.now())));
+  }
+}
+
 export async function waitForRun(
   initial: Run,
   observe: (run: Run) => void,
@@ -223,10 +247,7 @@ export async function waitForRun(
       ));
     } catch (error) {
       options.signal?.throwIfAborted();
-      const transient = error instanceof ApiResponseError
-        ? error.status >= 500 || error.status === 408
-        : error instanceof TypeError || (error instanceof DOMException && error.name === "TimeoutError");
-      if (!transient) throw error;
+      if (!transientReadError(error)) throw error;
       options.progress?.("Reconnecting to check your saved investigation…");
       continue;
     }
@@ -626,9 +647,9 @@ export function Workspace({
     // The server-rendered page uses a short deadline so a cold backend cannot block the UI.
     const frame = requestAnimationFrame(() => {
       setCheckingAvailability(true);
-      void api("investigate", undefined, availabilityTimeout, controller.signal)
-        .then(data => {
-          if (!controller.signal.aborted) setAvailability(validAvailability(data));
+      void checkAvailability(controller.signal)
+        .then(status => {
+          if (!controller.signal.aborted) setAvailability(status);
         })
         .catch(() => {})
         .finally(() => {
@@ -730,7 +751,7 @@ export function Workspace({
     if (!availability.available) {
       setCheckingAvailability(true);
       try {
-        const status = validAvailability(await api("investigate", undefined, availabilityTimeout));
+        const status = await checkAvailability();
         setAvailability(status);
         setError(status.available ? "The service is ready. Select the send button again to continue."
           : "The live investigation service is still unavailable. Your question has been kept.");
@@ -774,7 +795,7 @@ export function Workspace({
       <section className="input-panel">
         <div className="workspace-panel-heading"><h2>Investigation</h2><span>EU AI Act</span></div>
         {!availability.available && <p role="status" className="mode-line">
-          {checkingAvailability ? "Checking whether live investigations are ready…"
+          {checkingAvailability ? "Connecting to the investigation service. Startup can take up to two minutes…"
             : "The live investigation service is temporarily unavailable. Saved investigations remain accessible when the knowledge base is available."}
         </p>}
         {localSubmission && availability.available && !availability.authorized && (

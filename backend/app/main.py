@@ -9,6 +9,7 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from starlette.exceptions import HTTPException
 
+from app.api.dev_retrieval import dev_retrieval_router, explorer_enabled
 from app.api.domain_routes import domain_router
 from app.api.schemas import StatusResponse
 from app.core.database import database_engine, database_target
@@ -27,12 +28,24 @@ DETAILS = {
         "Zoning data unavailable. Start the database, apply migrations "
         "and run scripts/zoning_db.py import."
     ),
+    "RETRIEVAL_UNAVAILABLE": (
+        "The local search index is unavailable. Run scripts/legal_index.py build, "
+        "or choose a search that needs no model."
+    ),
 }
 
 
 @lru_cache
 def zoning_service():
     return get_domain("karachi_property").service("zoning", database_engine())
+
+
+@lru_cache
+def retrieval_explorer():
+    """Loaded on the first request of the local explorer, because the models are large."""
+    from app.domains.karachi_property.retrieval.explorer import Explorer
+
+    return Explorer(database_engine())
 
 
 def error(status, code, message, headers=None) -> JSONResponse:
@@ -43,7 +56,7 @@ def error(status, code, message, headers=None) -> JSONResponse:
     )
 
 
-def create_app(zoning_factory=zoning_service, check_config=None) -> FastAPI:
+def create_app(zoning_factory=zoning_service, check_config=None, explorer_factory=None) -> FastAPI:
     @asynccontextmanager
     async def lifespan(_app: FastAPI):
         # A missing or unsafe database setting stops the server here, with a plain message.
@@ -77,7 +90,12 @@ def create_app(zoning_factory=zoning_service, check_config=None) -> FastAPI:
         return StatusResponse()
 
     app.include_router(domain_router(zoning_factory))
+    if explorer_factory:
+        app.include_router(dev_retrieval_router(explorer_factory))
     return app
 
 
-app = create_app(check_config=database_target)
+app = create_app(
+    check_config=database_target,
+    explorer_factory=retrieval_explorer if explorer_enabled() else None,
+)

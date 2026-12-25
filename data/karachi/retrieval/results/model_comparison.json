@@ -1,0 +1,215 @@
+{
+ "pool": "1,436 chunks of 812 provisions: the labelled ones and the first 6 word-search results of each question",
+ "questions": "167 development questions, English 137, Roman Urdu 20, Urdu 10",
+ "machine": "Intel i7-4810MQ, 4 threads, 8 GB RAM, no usable GPU. Other light work ran at the same time, so speeds are approximate.",
+ "not_measured": {
+  "bge-m3": "2.3 GB of weights do not fit beside PostgreSQL in the 1 to 3 GB that this computer has free"
+ },
+ "models": [
+  {
+   "model": "multilingual-e5-small",
+   "pool": 1436,
+   "units": 812,
+   "dimensions": 384,
+   "file_mb": 487,
+   "load_s": 5.5,
+   "ram_mb": 1108,
+   "process_peak_mb": 1231,
+   "passages_per_s": 9.1,
+   "query_ms_median": 15.6,
+   "query_ms_p95": 22.3,
+   "all": {
+    "n": 167,
+    "hit1": 0.234,
+    "recall5": 0.54,
+    "recall10": 0.6,
+    "mrr": 0.367
+   },
+   "en": {
+    "n": 137,
+    "hit1": 0.263,
+    "recall5": 0.6,
+    "recall10": 0.673,
+    "mrr": 0.409
+   },
+   "roman-ur": {
+    "n": 20,
+    "hit1": 0.1,
+    "recall5": 0.2,
+    "recall10": 0.2,
+    "mrr": 0.149
+   },
+   "ur": {
+    "n": 10,
+    "hit1": 0.1,
+    "recall5": 0.4,
+    "recall10": 0.4,
+    "mrr": 0.22
+   }
+  },
+  {
+   "model": "multilingual-e5-small-int8",
+   "pool": 1436,
+   "units": 812,
+   "dimensions": 384,
+   "file_mb": 135,
+   "load_s": 1.6,
+   "ram_mb": 767,
+   "process_peak_mb": 814,
+   "passages_per_s": 9.0,
+   "query_ms_median": 15.6,
+   "query_ms_p95": 21.2,
+   "all": {
+    "n": 167,
+    "hit1": 0.234,
+    "recall5": 0.522,
+    "recall10": 0.624,
+    "mrr": 0.361
+   },
+   "en": {
+    "n": 137,
+    "hit1": 0.263,
+    "recall5": 0.585,
+    "recall10": 0.702,
+    "mrr": 0.407
+   },
+   "roman-ur": {
+    "n": 20,
+    "hit1": 0.1,
+    "recall5": 0.15,
+    "recall10": 0.2,
+    "mrr": 0.133
+   },
+   "ur": {
+    "n": 10,
+    "hit1": 0.1,
+    "recall5": 0.4,
+    "recall10": 0.4,
+    "mrr": 0.187
+   }
+  },
+  {
+   "model": "multilingual-e5-base",
+   "pool": 1436,
+   "units": 812,
+   "dimensions": 768,
+   "file_mb": 1127,
+   "load_s": 6.8,
+   "ram_mb": 1454,
+   "process_peak_mb": 2254,
+   "passages_per_s": 2.3,
+   "query_ms_median": 51.0,
+   "query_ms_p95": 70.8,
+   "all": {
+    "n": 167,
+    "hit1": 0.263,
+    "recall5": 0.485,
+    "recall10": 0.569,
+    "mrr": 0.37
+   },
+   "en": {
+    "n": 137,
+    "hit1": 0.299,
+    "recall5": 0.562,
+    "recall10": 0.642,
+    "mrr": 0.419
+   },
+   "roman-ur": {
+    "n": 20,
+    "hit1": 0.1,
+    "recall5": 0.1,
+    "recall10": 0.2,
+    "mrr": 0.125
+   },
+   "ur": {
+    "n": 10,
+    "hit1": 0.1,
+    "recall5": 0.2,
+    "recall10": 0.3,
+    "mrr": 0.193
+   }
+  },
+  {
+   "model": "multilingual-e5-base-int8",
+   "pool": 1436,
+   "units": 812,
+   "dimensions": 768,
+   "file_mb": 296,
+   "load_s": 3.1,
+   "ram_mb": 607,
+   "process_peak_mb": 889,
+   "passages_per_s": 3.4,
+   "query_ms_median": 25.2,
+   "query_ms_p95": 45.8,
+   "all": {
+    "n": 167,
+    "hit1": 0.174,
+    "recall5": 0.329,
+    "recall10": 0.371,
+    "mrr": 0.249
+   },
+   "en": {
+    "n": 137,
+    "hit1": 0.204,
+    "recall5": 0.376,
+    "recall10": 0.423,
+    "mrr": 0.285
+   },
+   "roman-ur": {
+    "n": 20,
+    "hit1": 0.05,
+    "recall5": 0.125,
+    "recall10": 0.15,
+    "mrr": 0.101
+   },
+   "ur": {
+    "n": 10,
+    "hit1": 0.0,
+    "recall5": 0.1,
+    "recall10": 0.1,
+    "mrr": 0.054
+   }
+  },
+  {
+   "model": "bge-small-en",
+   "pool": 1436,
+   "units": 812,
+   "dimensions": 384,
+   "file_mb": 67,
+   "load_s": 0.9,
+   "ram_mb": 641,
+   "process_peak_mb": 684,
+   "passages_per_s": 5.8,
+   "query_ms_median": 17.6,
+   "query_ms_p95": 31.4,
+   "all": {
+    "n": 167,
+    "hit1": 0.24,
+    "recall5": 0.442,
+    "recall10": 0.52,
+    "mrr": 0.336
+   },
+   "en": {
+    "n": 137,
+    "hit1": 0.277,
+    "recall5": 0.517,
+    "recall10": 0.597,
+    "mrr": 0.389
+   },
+   "roman-ur": {
+    "n": 20,
+    "hit1": 0.1,
+    "recall5": 0.15,
+    "recall10": 0.25,
+    "mrr": 0.139
+   },
+   "ur": {
+    "n": 10,
+    "hit1": 0.0,
+    "recall5": 0.0,
+    "recall10": 0.0,
+    "mrr": 0.011
+   }
+  }
+ ]
+}

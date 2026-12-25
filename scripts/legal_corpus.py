@@ -30,7 +30,7 @@ from app.domains.karachi_property.legal_corpus import (  # noqa: E402
 from app.domains.karachi_property.legal_corpus.schemas import TextStatus  # noqa: E402
 
 MANIFEST = sources.DATA / "acquisition_manifest.json"
-VERSION = "2026.12.25-1"
+VERSION = "2026.12.25-2"
 # 179 scanned pages. The consolidated Income Tax Ordinance already carries this Act's changes.
 SKIP_OCR = ["finance-act-2026"]
 

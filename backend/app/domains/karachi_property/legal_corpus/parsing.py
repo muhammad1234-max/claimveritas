@@ -24,7 +24,7 @@ NUMBERED = re.compile(
 # An amended regulation starts with a footnote mark: "2[5-1.17." or "*[3-2.18."
 DECIMAL = re.compile(
     r"^[ \t]*(?:(?:\d{1,2}|\*{1,3})?[ \t]*[\[\u201c\"])?[ \t]*"
-    r"(?P<number>\d{1,2}[A-Z]?[-.]\d{1,3}(?:[.-]\d{1,3}){0,4}[A-Za-z]?)"
+    r"(?P<number>\d{1,2}[A-Z]?[-.]\d{1,3}(?:[.-]\d{1,3}){0,4}(?:[ \t]\([a-z]\)(?=\.)|[A-Za-z])?)"
     r"(?:[.:]?[ \t]+(?=[A-Z\u201c\"\[(*\u2018'a-z])"
     # The space after the number is often missing in scans: "1[18-4.2.2.Residential".
     r"|(?<=\d)[.:,]?[ \t]*(?=(?:\d?\[)?[A-Z\u201c\"][a-z\u201c\"A-Z])"
@@ -224,21 +224,28 @@ def _children(text, start, end, base):
     return rows
 
 
+def decimal_key(number: str) -> tuple[tuple[int, str], ...]:
+    """Order of a decimal number. A letter counts, so 2-12, 2-12a and 2-13 follow each other."""
+    parts = re.split(r"[.-]", number)
+    return tuple((int(re.sub(r"\D", "", x) or 0), re.sub(r"[\d\s]", "", x).lower()) for x in parts)
+
+
 def _decimal_units(text: str, start: int, end: int) -> list[tuple[str, int, int]]:
     found = []
     for match in DECIMAL.finditer(text, start, end):
-        number = re.sub(r"-", ".", match.group("number"), count=0)
-        parts = [int(re.sub(r"\D", "", part) or 0) for part in number.split(".")]
+        number = re.sub(r"[ \t()]", "", match.group("number"))
+        key = decimal_key(number)
+        parts = [whole for whole, _ in key]
         if parts[0] == 0 or parts[0] > 40:
             continue
-        found.append((match.group("number"), match.start("number"), match.end(), tuple(parts)))
+        found.append((number, match.start("number"), match.end(), tuple(parts), key))
     # Keep the increasing run, so that dimensions such as "2.5 feet" are not taken as clauses.
     score, back = [], []
     for i, row in enumerate(found):
         size = min((found[i + 1][1] if i + 1 < len(found) else end) - row[1], 300)
         best, previous = 0.0, None
         for j in range(max(0, i - 250), i):
-            if found[j][3] < row[3]:
+            if found[j][4] < row[4]:
                 skipped = abs(row[3][0] - found[j][3][0]) + (
                     len(row[3]) > 1
                     and max(
@@ -260,6 +267,50 @@ def _decimal_units(text: str, start: int, end: int) -> list[tuple[str, int, int]
         chain.append(found[at][:3])
         at = back[at]
     return chain[::-1]
+
+
+# A number at the start of a line that opens a unit: "25-12.4. Three copies", "2-71 (a). "Layout".
+# "25-3 shall be applied" is the end of a sentence that runs on from the line above.
+OUT_OF_ORDER = re.compile(
+    r"^[ \t]*(?:(?:\d{1,2}|\*{1,3})?[ \t]*[\[\u201c\"]{1,2})?[ \t]*(?P<mark>\d)??"
+    r"(?P<number>\d{1,2}[A-Z]?-\d{1,3}(?:\.\d{1,3}){0,4}(?:[A-Za-z]\b|(?P<letter>[ \t]\([a-z]\)))?)"
+    r"(?P<stop>[ \t]*[.:]{0,2})[ \t]*(?=[\[(\u201c\"]*(?P<next>[A-Z][A-Za-z]+|\d+%)|\[)",
+    re.M,
+)
+
+
+def _misplaced_units(text: str, units: list[tuple[str, int, int]]):
+    """Units that the increasing run cannot hold, with the numbers it already uses.
+
+    A scan can hold pages twice or out of order. The 2002 building regulations print 25-12 to
+    25-14 after 25-15, for example. Without this step their text would join the unit before them.
+    Only sources that write numbers with a hyphen are searched, because "2.5" is often a size.
+    """
+    if sum("-" in number for number, _, _ in units) < len(units) * 0.8:
+        return []
+    known = [start for _, start, _ in units]
+    chapters = {decimal_key(number)[0] for number, _, _ in units}
+    extra = []
+    for match in OUT_OF_ORDER.finditer(text, units[0][1]):
+        start = match.start("number")
+        near = bisect.bisect_left(known, start - 3)
+        if near < len(known) and known[near] <= start + 3:
+            continue
+        number = re.sub(r"[ \t()]", "", match.group("number"))
+        before = text[max(0, match.start() - 40) : match.start()].rstrip()
+        finished = not before or before[-1] in ".:;])\"\u201d'*-" or "REGULATIONS" in before[-24:]
+        titled = match["next"] and (match["next"].isupper() or match["stop"].strip())
+        if not (finished or titled) or decimal_key(number)[0] not in chapters:
+            continue
+        if decimal_key(number)[1][0] > 150:  # "120-199" in a table is a range of plot sizes.
+            continue
+        # A footnote mark can be glued to the number: mark 2 and 9-14 read "29-14".
+        here = units[max(0, bisect.bisect_right(known, start) - 1)][0]
+        chapter = decimal_key(here)[0][0]
+        if decimal_key(number)[0][0] != chapter and re.match(rf"\d{chapter}-", number):
+            number, start = number[1:], start + 1
+        extra.append((number, start, match.end()))
+    return extra
 
 
 def _cut_schedules(text, units, contents):
@@ -332,12 +383,12 @@ def parse_document(instrument: Instrument, document_id: str, sha: str, pages: li
     rows: list[dict] = []
     used: dict[str, int] = {}
 
-    def add(kind_, number, start, end, *, parent=None, path=(), heading=None, code=None):
+    def add(kind_, number, start, end, *, parent=None, path=(), heading=None, code=None, suffix=""):
         start, end = trimmed(text, start, end)
         if end <= start:
             return None
         ident = f"{parent}.{number}" if code is None else f"{document_id}:{code}{number}"
-        ident = re.sub(r"\s+", "", ident)
+        ident = re.sub(r"\s+", "", ident) + suffix
         used[ident] = used.get(ident, 0) + 1
         if used[ident] > 1:
             ident += f"~{used[ident]}"
@@ -410,6 +461,15 @@ def parse_document(instrument: Instrument, document_id: str, sha: str, pages: li
             numbers = {number_key(number)[0] for number, _, _ in units}
             if instrument.type != "JUDGMENT" and numbers and len(numbers) < max(numbers) * 0.4:
                 units = []  # Most numbers are lost, for example in Word automatic numbering.
+    suffixes: dict[int, str] = {}
+    if structure == "DECIMAL":
+        # A unit that is in its place keeps the plain id. A second copy gets "~2".
+        times = {number: 1 for number, _, _ in units}
+        moved = _misplaced_units(text, units)
+        for number, start, _ in moved:
+            times[number] = times.get(number, 0) + 1
+            suffixes[start] = f"~{times[number]}" if times[number] > 1 else ""
+        units = sorted([*units, *moved], key=lambda unit: unit[1])
     body_end = None
     if instrument.id == "cpc-1908" and units:
         orders = [m for m in CPC_ORDER.finditer(text)]
@@ -469,6 +529,7 @@ def parse_document(instrument: Instrument, document_id: str, sha: str, pages: li
                 path=chapter(start),
                 heading=_heading(body),
                 code=short,
+                suffix=suffixes.get(start, ""),
             )
             continue
         label = clean_number(number)
@@ -552,6 +613,7 @@ def parse_document(instrument: Instrument, document_id: str, sha: str, pages: li
     report = {
         "structure": structure,
         "units": len(units),
+        **({"units_out_of_order": len(suffixes)} if structure == "DECIMAL" else {}),
         "missing_numbers": missing,
         "contents_entries": len(contents),
         "contents_not_found": sorted(

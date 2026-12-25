@@ -30,14 +30,14 @@
    "ocr": 881,
    "unread": 179
   },
-  "provisions": 40840,
+  "provisions": 40964,
   "provisions_by_kind": {
    "ARTICLE": 609,
    "CLAUSE": 8853,
    "ORDER": 52,
    "PAGE": 527,
    "PARAGRAPH": 1431,
-   "REGULATION": 8045,
+   "REGULATION": 8169,
    "RULE": 896,
    "SCHEDULE": 91,
    "SCHEDULE_ITEM": 1437,
@@ -45,8 +45,8 @@
    "SUBSECTION": 11047
   },
   "text_status": {
-   "NATIVE_TEXT": 36367,
-   "OCR_UNVERIFIED": 3612,
+   "NATIVE_TEXT": 36377,
+   "OCR_UNVERIFIED": 3726,
    "PARTIALLY_VERIFIED": 8,
    "REQUIRES_REVIEW": 610,
    "UNREADABLE": 179,
@@ -54,9 +54,9 @@
   },
   "visually_verified": 64,
   "references": {
-   "INSTRUMENT_ONLY": 558,
-   "RESOLVED": 8952,
-   "UNRESOLVED": 9810
+   "INSTRUMENT_ONLY": 1135,
+   "RESOLVED": 9020,
+   "UNRESOLVED": 9261
   },
   "applicability": {
    "AMENDMENT_CHAIN_INCOMPLETE": 27,
@@ -106,13 +106,13 @@
     "native": 1701,
     "ocr": 687
    },
-   "provisions": 12010,
+   "provisions": 12134,
    "provisions_by_kind": {
     "ARTICLE": 113,
     "CLAUSE": 1029,
     "PAGE": 91,
     "PARAGRAPH": 184,
-    "REGULATION": 7857,
+    "REGULATION": 7981,
     "RULE": 5,
     "SCHEDULE": 25,
     "SCHEDULE_ITEM": 314,
@@ -120,17 +120,17 @@
     "SUBSECTION": 1335
    },
    "text_status": {
-    "NATIVE_TEXT": 9879,
-    "OCR_UNVERIFIED": 1766,
+    "NATIVE_TEXT": 9889,
+    "OCR_UNVERIFIED": 1880,
     "PARTIALLY_VERIFIED": 3,
     "REQUIRES_REVIEW": 344,
     "VISUALLY_VERIFIED": 18
    },
    "visually_verified": 18,
    "references": {
-    "INSTRUMENT_ONLY": 136,
-    "RESOLVED": 984,
-    "UNRESOLVED": 908
+    "INSTRUMENT_ONLY": 143,
+    "RESOLVED": 1194,
+    "UNRESOLVED": 693
    },
    "applicability": {
     "AMENDMENT_CHAIN_INCOMPLETE": 5,
@@ -175,13 +175,13 @@
     "native": 1485,
     "ocr": 683
    },
-   "provisions": 10855,
+   "provisions": 10969,
    "provisions_by_kind": {
     "ARTICLE": 113,
     "CLAUSE": 885,
     "PAGE": 81,
     "PARAGRAPH": 266,
-    "REGULATION": 6765,
+    "REGULATION": 6879,
     "RULE": 15,
     "SCHEDULE": 14,
     "SCHEDULE_ITEM": 243,
@@ -190,16 +190,16 @@
    },
    "text_status": {
     "NATIVE_TEXT": 8567,
-    "OCR_UNVERIFIED": 1815,
+    "OCR_UNVERIFIED": 1929,
     "PARTIALLY_VERIFIED": 2,
     "REQUIRES_REVIEW": 455,
     "VISUALLY_VERIFIED": 16
    },
    "visually_verified": 16,
    "references": {
-    "INSTRUMENT_ONLY": 116,
-    "RESOLVED": 911,
-    "UNRESOLVED": 1016
+    "INSTRUMENT_ONLY": 139,
+    "RESOLVED": 1046,
+    "UNRESOLVED": 880
    },
    "applicability": {
     "AMENDMENT_CHAIN_INCOMPLETE": 7,
@@ -257,9 +257,9 @@
    },
    "visually_verified": 10,
    "references": {
-    "INSTRUMENT_ONLY": 11,
-    "RESOLVED": 314,
-    "UNRESOLVED": 430
+    "INSTRUMENT_ONLY": 15,
+    "RESOLVED": 461,
+    "UNRESOLVED": 280
    },
    "applicability": {
     "CURRENT_UNCONFIRMED": 25,
@@ -321,9 +321,9 @@
    },
    "visually_verified": 8,
    "references": {
-    "INSTRUMENT_ONLY": 39,
-    "RESOLVED": 728,
-    "UNRESOLVED": 705
+    "INSTRUMENT_ONLY": 72,
+    "RESOLVED": 774,
+    "UNRESOLVED": 654
    },
    "applicability": {
     "AMENDMENT_CHAIN_INCOMPLETE": 2,
@@ -388,9 +388,9 @@
    },
    "visually_verified": 13,
    "references": {
-    "INSTRUMENT_ONLY": 48,
-    "RESOLVED": 1223,
-    "UNRESOLVED": 753
+    "INSTRUMENT_ONLY": 387,
+    "RESOLVED": 984,
+    "UNRESOLVED": 668
    },
    "applicability": {
     "AMENDMENT_CHAIN_INCOMPLETE": 3,
@@ -454,9 +454,9 @@
    },
    "visually_verified": 12,
    "references": {
-    "INSTRUMENT_ONLY": 38,
-    "RESOLVED": 801,
-    "UNRESOLVED": 471
+    "INSTRUMENT_ONLY": 71,
+    "RESOLVED": 858,
+    "UNRESOLVED": 408
    },
    "applicability": {
     "AMENDMENT_CHAIN_INCOMPLETE": 3,
@@ -520,9 +520,9 @@
    },
    "visually_verified": 13,
    "references": {
-    "INSTRUMENT_ONLY": 68,
-    "RESOLVED": 1160,
-    "UNRESOLVED": 587
+    "INSTRUMENT_ONLY": 385,
+    "RESOLVED": 874,
+    "UNRESOLVED": 555
    },
    "applicability": {
     "AMENDMENT_CHAIN_INCOMPLETE": 3,
@@ -563,12 +563,12 @@
     "native": 420,
     "ocr": 633
    },
-   "provisions": 4418,
+   "provisions": 4532,
    "provisions_by_kind": {
     "CLAUSE": 995,
     "PAGE": 107,
     "PARAGRAPH": 20,
-    "REGULATION": 1345,
+    "REGULATION": 1459,
     "SCHEDULE": 5,
     "SCHEDULE_ITEM": 35,
     "SECTION": 1056,
@@ -576,15 +576,15 @@
    },
    "text_status": {
     "NATIVE_TEXT": 2595,
-    "OCR_UNVERIFIED": 1759,
+    "OCR_UNVERIFIED": 1873,
     "REQUIRES_REVIEW": 45,
     "VISUALLY_VERIFIED": 19
    },
    "visually_verified": 19,
    "references": {
-    "INSTRUMENT_ONLY": 74,
-    "RESOLVED": 348,
-    "UNRESOLVED": 150
+    "INSTRUMENT_ONLY": 78,
+    "RESOLVED": 378,
+    "UNRESOLVED": 117
    },
    "applicability": {
     "AMENDMENT_CHAIN_INCOMPLETE": 3,
@@ -637,9 +637,9 @@
    },
    "visually_verified": 2,
    "references": {
-    "INSTRUMENT_ONLY": 33,
-    "RESOLVED": 107,
-    "UNRESOLVED": 28
+    "INSTRUMENT_ONLY": 34,
+    "RESOLVED": 110,
+    "UNRESOLVED": 24
    },
    "applicability": {
     "AMENDMENT_CHAIN_INCOMPLETE": 1,
@@ -698,8 +698,8 @@
    "visually_verified": 4,
    "references": {
     "INSTRUMENT_ONLY": 11,
-    "RESOLVED": 301,
-    "UNRESOLVED": 128
+    "RESOLVED": 304,
+    "UNRESOLVED": 125
    },
    "applicability": {
     "AMENDMENT_CHAIN_INCOMPLETE": 2,
@@ -761,9 +761,9 @@
    },
    "visually_verified": 6,
    "references": {
-    "INSTRUMENT_ONLY": 73,
-    "RESOLVED": 814,
-    "UNRESOLVED": 356
+    "INSTRUMENT_ONLY": 76,
+    "RESOLVED": 822,
+    "UNRESOLVED": 345
    },
    "applicability": {
     "CURRENT_UNCONFIRMED": 26,
@@ -827,9 +827,9 @@
    },
    "visually_verified": 2,
    "references": {
-    "INSTRUMENT_ONLY": 221,
-    "RESOLVED": 4492,
-    "UNRESOLVED": 5962
+    "INSTRUMENT_ONLY": 356,
+    "RESOLVED": 4369,
+    "UNRESOLVED": 5950
    },
    "applicability": {
     "AMENDMENT_CHAIN_INCOMPLETE": 5,
@@ -889,9 +889,9 @@
    },
    "visually_verified": 3,
    "references": {
-    "INSTRUMENT_ONLY": 13,
-    "RESOLVED": 595,
-    "UNRESOLVED": 77
+    "INSTRUMENT_ONLY": 337,
+    "RESOLVED": 281,
+    "UNRESOLVED": 73
    },
    "applicability": {
     "CURRENT_UNCONFIRMED": 7
@@ -950,9 +950,9 @@
    },
    "visually_verified": 16,
    "references": {
-    "INSTRUMENT_ONLY": 97,
-    "RESOLVED": 1186,
-    "UNRESOLVED": 1002
+    "INSTRUMENT_ONLY": 121,
+    "RESOLVED": 1262,
+    "UNRESOLVED": 922
    },
    "applicability": {
     "AMENDMENT_CHAIN_INCOMPLETE": 11,

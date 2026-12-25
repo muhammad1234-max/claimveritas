@@ -1,24 +1,24 @@
 {
  "problems": [],
- "provisions": 40840,
+ "provisions": 40964,
  "kinds": {
   "ARTICLE": 609,
   "CLAUSE": 8853,
   "ORDER": 52,
   "PAGE": 527,
   "PARAGRAPH": 1431,
-  "REGULATION": 8045,
+  "REGULATION": 8169,
   "RULE": 896,
   "SCHEDULE": 91,
   "SCHEDULE_ITEM": 1437,
   "SECTION": 7852,
   "SUBSECTION": 11047
  },
- "citations_checked": 40661,
+ "citations_checked": 40785,
  "citations_failed": [],
  "text_status": {
-  "NATIVE_TEXT": 36367,
-  "OCR_UNVERIFIED": 3612,
+  "NATIVE_TEXT": 36377,
+  "OCR_UNVERIFIED": 3726,
   "PARTIALLY_VERIFIED": 8,
   "REQUIRES_REVIEW": 610,
   "UNREADABLE": 179,
@@ -27,9 +27,9 @@
  "ai_use": {
   "EXACT_QUOTATION": 27568,
   "HISTORICAL_ONLY": 5433,
-  "QUALIFIED_RETRIEVAL": 4902,
+  "QUALIFIED_RETRIEVAL": 5016,
   "QUARANTINED": 952,
-  "REFERENCE_ONLY": 1985
+  "REFERENCE_ONLY": 1995
  },
  "duplicate_files": {
   "285efdf1256266144a23223ebcfbe266ccddc52df97e515b33120c011da3f696": [

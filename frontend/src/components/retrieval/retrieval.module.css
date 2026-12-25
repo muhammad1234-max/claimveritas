@@ -1,0 +1,56 @@
+.page { padding-block: 32px 80px; }
+.page h1 { margin: 0; font-size: 1.9rem; letter-spacing: -.03em; }
+.lead { max-width: 65ch; margin: 8px 0 18px; color: var(--soft); }
+.form { display: grid; gap: 14px; padding: 20px; border: 1px solid var(--line); background: var(--sheet); }
+.form label { display: grid; gap: 4px; font-size: .88rem; font-weight: 550; }
+.form textarea, .form select, .form input[type="number"] { min-height: 44px; padding: 8px 10px; border: 1px solid var(--line-strong); background: #fff; font: inherit; font-weight: 400; }
+.form textarea { width: 100%; font-size: 1rem; }
+.row { display: flex; flex-wrap: wrap; align-items: end; gap: 12px 18px; }
+.row input[type="number"] { width: 110px; }
+.form .check { display: flex; align-items: center; gap: 8px; min-height: 44px; }
+.check input { width: 18px; height: 18px; accent-color: var(--green); }
+.form button { min-height: 44px; margin-inline-start: auto; padding: 0 26px; border: 0; background: var(--green); color: #fff; font: inherit; font-weight: 600; }
+.form button:disabled { opacity: .6; }
+.examples { display: flex; flex-wrap: wrap; gap: 8px 20px; padding: 0; list-style: none; }
+.examples button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--green); font: inherit; text-align: start; text-decoration: underline; text-underline-offset: 4px; }
+.status { min-height: 1.5em; margin: 8px 0 0; }
+.error { color: var(--brick); }
+.page h2 { margin: 30px 0 12px; font-size: 1.35rem; overflow-wrap: anywhere; }
+.page h2:focus { outline: none; }
+.page h3 { margin: 28px 0 10px; font-size: 1.05rem; }
+.page .mode { margin-top: 12px; font-size: 1.2rem; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.column { min-width: 0; }
+.coverage { padding: 4px 18px; border: 1px solid var(--line-strong); background: var(--sheet); }
+.coverage ul, .warnings { padding-inline-start: 20px; font-size: .9rem; list-style: disc; }
+.small { color: var(--soft); font-size: .82rem; }
+.list { display: grid; gap: 14px; padding: 0; list-style: none; }
+.card { min-width: 0; padding: 16px 18px; border: 1px solid var(--line); background: var(--sheet); }
+.card h4 { margin: 0; font-size: 1rem; }
+.rank { display: inline-block; min-width: 1.7em; margin-inline-end: 8px; background: var(--ink); color: #fff; font-family: var(--mono); font-size: .82rem; text-align: center; }
+.heading { margin: 4px 0 0; color: var(--soft); }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; padding: 0; list-style: none; }
+.badges li { padding: 1px 8px; border: 1px solid currentColor; font-size: .78rem; font-weight: 600; }
+.good { color: var(--green); }
+.warn { color: var(--ochre); }
+.bad { color: var(--brick); }
+.why { margin: 0 0 10px; font-size: .9rem; }
+.text { max-height: 260px; overflow: auto; padding: 4px 12px; border: 1px solid var(--line); background: #fff; font-size: .92rem; overflow-wrap: anywhere; white-space: pre-wrap; }
+.text mark { background: #f3e3b3; color: inherit; }
+.source { font-size: .88rem; }
+.source code, .path code { color: var(--soft); font-family: var(--mono); font-size: .78rem; overflow-wrap: anywhere; }
+.warnings { color: var(--ochre); }
+.page details { margin-top: 6px; }
+.page summary { min-height: 32px; }
+.page details ul { padding-inline-start: 20px; font-size: .88rem; list-style: disc; }
+.facts { display: grid; gap: 4px; margin: 6px 0; font-size: .86rem; }
+.facts div { display: flex; justify-content: space-between; gap: 14px; border-bottom: 1px solid var(--line); }
+.facts dd { margin: 0; font-family: var(--mono); font-size: .8rem; text-align: end; }
+.path { padding-inline-start: 20px; font-size: .84rem; list-style: decimal; }
+.json { max-height: 320px; overflow: auto; padding: 12px; border: 1px solid var(--line); background: #fff; font-family: var(--mono); font-size: .76rem; }
+.scroll { overflow-x: auto; }
+.scroll table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+.scroll caption { padding-block: 6px; color: var(--soft); text-align: start; }
+.scroll th, .scroll td { padding: 6px 10px; border-bottom: 1px solid var(--line); text-align: start; }
+.scroll tbody th { font-weight: 450; }
+@media (max-width: 900px) { .pair { grid-template-columns: minmax(0, 1fr); } }

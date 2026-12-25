@@ -6,6 +6,17 @@ from collections import defaultdict
 
 from .schemas import Edge, Instrument
 
+
+def roman(value: int) -> str:
+    out = ""
+    for size, mark in zip(
+        (100, 90, 50, 40, 10, 9, 5, 4, 1), "C XC L XL X IX V IV I".split(), strict=True
+    ):
+        while value >= size:
+            out, value = out + mark, value - size
+    return out
+
+
 NUMBER = r"\d{1,3}(?!\d)(?:-?[A-Z]{1,2}\b)?"
 INSTRUMENT = re.compile(
     r"(?P<title>(?:[A-Z][\w'\u2019.-]*|\((?:[A-Z][\w&'\u2019 ,-]*)\))"
@@ -52,6 +63,35 @@ BEFORE = (
         ),
     ),
 )
+# "Section 9 of the Specific Relief Act": the title is written out, the year is not.
+UNDATED = re.compile(
+    r"(?P<title>(?:[A-Z][A-Za-z'\u2019-]*(?:[ \n]+|(?=\()))"
+    r"(?:(?:[A-Z][A-Za-z'\u2019-]*|of|and|the|for|to|&|"
+    r"\([A-Za-z ]+\))[ \n]+){0,8}?(?:Act|Ordinance|Order|Code|Rules|Regulations)|"
+    r"(?:Code of (?:Civil|Criminal) Procedure|Limitation Act|Constitution))"
+    r"\b(?!,?[ \n]*(?:of[ \n]+)?\d)"
+)
+SHORT_NAME = re.compile(
+    r"[ \n,]*(?:of[ \n]+(?:the[ \n]+)?|the[ \n]+)?"
+    r"(?P<name>S\.?B\.?C\.?O|S\.?R\.?P\.?O|C\.?P\.?C|P\.?P\.?C|KB ?& ?TPR)\b"
+)
+SHORT_NAMES = {
+    "SBCO": "sbco-1979",
+    "SRPO": "srpo-1979",
+    "CPC": "cpc-1908",
+    "PPC": "ppc-1860",
+    "KBTPR": "kbtpr-2002",
+}
+CPC_RULE = re.compile(
+    r"\bO(?:rder|\.)[ \n]*(?P<order>[IVXL]{1,7}|\d{1,2})(?P<suffix>-?[A-Z])?[ \n,.]*"
+    r"(?:Rules?|R\.|r\.)[ \n]*(?P<rule>\d{1,3}(?:-?[A-Z]\b)?)"
+    r"(?:[ \n]*(?:and|&|,)[ \n]*(?P<second>\d{1,2}))?[ \n,()\w]{0,14}?[ \n,]*(?:of[ \n]+the[ \n]+)?"
+    r"(?:C\.?[ ]?P\.?[ ]?C|Code of Civil Procedure|Civil Procedure Code)"
+)
+# In an amending law these words mean the law that its own title says it changes.
+CHANGED_LAW = re.compile(
+    r"\s*(?:,\s*)?(?:of|to|in)\s+the\s+(?:said|principal)\s+(?:Act|Ordinance|Order|Code)\b", re.I
+)
 NOISE = {"the", "sindh", "sind", "west", "pakistan", "of", "and", "a", "an", "&", "said"}
 
 
@@ -94,6 +134,22 @@ class TitleIndex:
             self.cache[found] = self._find(title_key(title), year, prefer_sindh)
         return self.cache[found]
 
+    def find_undated(self, title: str, prefer_sindh: bool) -> str | None:
+        """A title without its year counts only if exactly one main law can be meant."""
+        key = title_key(title)
+        if len(key) < 2 and key != {"constitution"}:
+            return None
+        rows = {
+            item.id: item
+            for year in self.by_year.values()
+            for words, item in year
+            if item.role in {"PRINCIPAL", "SUBORDINATE"}
+            and (words == key or (key == {"constitution"} and item.type == "CONSTITUTION"))
+        }
+        if len(rows) > 1:
+            rows = {k: i for k, i in rows.items() if (i.territory == "SINDH") == prefer_sindh}
+        return next(iter(rows)) if len(rows) == 1 else None
+
     def _find(self, key, year, prefer_sindh):
         matches = [
             item
@@ -124,7 +180,7 @@ class Owners:
 
 def section_lookup(provisions) -> dict[tuple[str, str], str]:
     """(instrument, number) to provision id. The first registered copy of a law wins."""
-    found = {}
+    found = {"ids": frozenset(item.id for item in provisions)}
     for item in provisions:
         if item.kind in {"SECTION", "ARTICLE", "RULE", "REGULATION"} and item.parent_id is None:
             if "~" not in item.id and ":part" not in item.id:
@@ -137,11 +193,12 @@ def extract_edges(
 ) -> list[Edge]:
     """`notes` are editors' footnotes. They are recorded as amendments, not as references."""
     owners, edges = Owners(provisions), []
+    all_ids = sections.get("ids", frozenset())
     sindh = instrument.territory != "PAKISTAN" or document_id.startswith("shc-")
 
     note_starts = [a for a, _ in notes]
 
-    def add(relation, start, end, target, number, label):
+    def add(relation, start, end, target, number, label, basis="EXPLICIT_TEXT", known=None):
         index = bisect.bisect_right(note_starts, start) - 1
         if index >= 0 and start < notes[index][1]:
             return
@@ -149,6 +206,10 @@ def extract_edges(
         if owner is None:
             return
         provision = sections.get((target, number.replace("-", ""))) if target and number else None
+        if provision and label.startswith("rule ") and ":s" in provision:
+            provision = None  # "Rule 3, CPC" is a rule of an Order and never section 3.
+        if known:
+            provision = known if known in all_ids else None
         if number and provision and provision == owner.id and target == instrument.id:
             return
         resolution = (
@@ -166,7 +227,7 @@ def extract_edges(
                 target_provision=provision,
                 target_label=label[:200],
                 resolution=resolution,
-                basis="EXPLICIT_TEXT",
+                basis=basis,
                 text=re.sub(r"\s+", " ", text[start:end])[:200],
                 start=start,
                 end=end,
@@ -174,6 +235,14 @@ def extract_edges(
                 verification="MACHINE_EXTRACTED",
             )
         )
+
+    for match in CPC_RULE.finditer(text):
+        order = match["order"]
+        order = roman(int(order)) if order.isdigit() else order
+        for rule in filter(None, (match["rule"], match["second"])):
+            found = f"cpc-1908:o{order}{match['suffix'] or ''}.r{rule}"
+            label = f"Order {order}, Rule {rule} of the Code of Civil Procedure"
+            add("REFERENCES", match.start(), match.end(), "cpc-1908", rule, label, known=found)
 
     names = [
         (m.start("title"), m.end(), re.sub(r"\s+", " ", m.group("title")), int(m.group("year")))
@@ -195,13 +264,25 @@ def extract_edges(
         before = text[max(0, match.start() - 90) : match.start()]
         relation = next((name for name, rule in BEFORE if rule.search(before)), "REFERENCES")
         target, label, end = instrument.id, None, match.end()
+        basis = "EXPLICIT_TEXT"
         rest = text[match.end() : match.end() + 60]
-        if not OWN.match(rest) and (link := OTHER_TARGET.match(rest)):
+        if short := SHORT_NAME.match(rest):
+            name = re.sub(r"[^A-Z]", "", short["name"])
+            target, label, basis = SHORT_NAMES[name], name, "SHORT_NAME"
+            end = match.end() + short.end()
+        elif instrument.role == "AMENDING" and instrument.amends and CHANGED_LAW.match(rest):
+            target, label, basis = instrument.amends, "the amended law", "AMENDED_LAW_IN_CONTEXT"
+        elif not OWN.match(rest) and (link := OTHER_TARGET.match(rest)):
             position = match.end() + link.end()
             index = bisect.bisect_left(starts, position)
             if index < len(starts) and starts[index] - position <= 3:
                 end, target, label = at[starts[index]]
                 used.add(starts[index])
+            elif (named := UNDATED.match(text, position)) and (
+                known := titles.find_undated(re.sub(r"\s+", " ", named["title"]), sindh)
+            ):
+                target, label = known, re.sub(r"\s+", " ", named["title"])
+                end, basis = named.end(), "TITLE_WITHOUT_YEAR"
             elif re.match(
                 r"(?:Act|Ordinance|Code|Constitution|Order)\b", text[position : position + 14]
             ):
@@ -227,6 +308,7 @@ def extract_edges(
                 target,
                 number,
                 f"{name} of {label}" if label else name,
+                basis,
             )
     for start in starts:
         if start not in used:

@@ -45,7 +45,9 @@ def test_migration_adds_only_new_tables_and_reverses(database):
     import_dataset(engine, load_dataset(DATA))
     migrate(target, "0004_workflow_runs", down=True)
     before = tables(engine)
-    assert len(after - before) == 11 and before < after
+    added = after - before
+    assert before < after
+    assert len([t for t in added if not t.startswith("corpus_")]) == 11
     assert {"runs", "sections", "documents"} <= before
     migrate(target)
     assert tables(engine) == after

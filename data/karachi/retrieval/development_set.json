@@ -1,0 +1,4671 @@
+{
+ "name": "karachi-retrieval-development",
+ "version": "2026.12.26-1",
+ "split": "development",
+ "corpus_version": "2026.12.25-2",
+ "label_provenance": {
+  "questions": "AI_ASSISTED",
+  "evidence_labels": "AI_ASSISTED: an AI read the opening of each labelled provision, and the full text of the long ones that decide a question, in the stored source text",
+  "identifiers": "SOFTWARE_VALIDATED: every label names a stored provision that may be a candidate",
+  "human_verified": false,
+  "expert_verified": false
+ },
+ "how_to_read": "Each evidence group is one legal point. Any one provision in the group satisfies it. \"*\" stands for every provision with that beginning. Supporting provisions help but are not required.",
+ "questions": [
+  {
+   "id": "Q001",
+   "language": "en",
+   "domain": "building",
+   "type": "natural",
+   "question": "Do I need approval before I start building a house on my plot in Gulshan-e-Iqbal?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s6"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q002",
+   "language": "en",
+   "domain": "building",
+   "type": "natural",
+   "question": "can i put a 3rd floor on my 120 yard house in north karachi or will sbca break it",
+   "evidence_groups": [
+    [
+     "sbco-1979:s6"
+    ],
+    [
+     "sbco-1979:s7-A",
+     "sbco-1979:s19"
+    ]
+   ],
+   "supporting": [
+    "kbtpr-2002:reg25-2.2.2",
+    "kbtpr-2002:reg25-2.1"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q003",
+   "language": "en",
+   "domain": "building",
+   "type": "natural",
+   "question": "SBCA has sealed my building for a deviation from the approved plan. What can I do?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s7-A",
+     "sbco-1979:s19"
+    ],
+    [
+     "sbco-1979:s16"
+    ]
+   ],
+   "supporting": [
+    "sbco-1979:s17"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q004",
+   "language": "roman-ur",
+   "domain": "building",
+   "type": "natural",
+   "question": "Mere parosi ne bina naqshay ke chothi manzil bana li hai, shikayat kahan aur kis qanoon ke tehat karun?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s7-A"
+    ],
+    [
+     "sbco-1979:s19"
+    ]
+   ],
+   "supporting": [
+    "sbco-1979:s6"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q006",
+   "language": "en",
+   "domain": "building",
+   "type": "natural",
+   "question": "I am a tenant in a building declared dangerous. Can I be told to leave, and do I keep any rights?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s14"
+    ]
+   ],
+   "supporting": [
+    "shc-const-p-6115-2023:*"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q007",
+   "language": "en",
+   "domain": "building",
+   "type": "natural",
+   "question": "How long do I have to appeal an order of the building control authority, and to whom?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s16"
+    ]
+   ],
+   "supporting": [
+    "sbco-1979:s17"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q008",
+   "language": "en",
+   "domain": "building",
+   "type": "natural",
+   "question": "What is the punishment for building without approval under the Sindh Buildings Control Ordinance?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s19"
+    ]
+   ],
+   "supporting": [
+    "sbco-1979:s6"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q009",
+   "language": "en",
+   "domain": "building",
+   "type": "natural",
+   "question": "can an illegal floor be regularized by paying a fee?",
+   "evidence_groups": [
+    [
+     "kbtpr-2002:reg3-2.20.2",
+     "kbtpr-2002:reg3-2.21.1",
+     "sbco-1979:s19",
+     "sbco-1979:s7-E"
+    ]
+   ],
+   "supporting": [
+    "sbco-1979:s21-A"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q011",
+   "language": "en",
+   "domain": "building",
+   "type": "natural",
+   "question": "Is a completion certificate needed before people can live in a new building?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s7-E",
+     "kbtpr-2002:reg3-2.15.2",
+     "kbtpr-2002:reg3-2.12.4"
+    ]
+   ],
+   "supporting": [
+    "sbco-1979:s18-G"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q012",
+   "language": "en",
+   "domain": "building",
+   "type": "natural",
+   "question": "How much open space must be left in front of a 400 square yard house?",
+   "evidence_groups": [
+    [
+     "kbtpr-2002:reg25-2.1"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q013",
+   "language": "roman-ur",
+   "domain": "building",
+   "type": "natural",
+   "question": "240 gaz ke plot par basement bana sakte hain?",
+   "evidence_groups": [
+    [
+     "kbtpr-2002:reg25-2.2.4"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q014",
+   "language": "en",
+   "domain": "building",
+   "type": "natural",
+   "question": "How many parking spaces must a commercial building provide?",
+   "evidence_groups": [
+    [
+     "kbtpr-2002:reg24-4.1",
+     "kbtpr-2002:reg24-4.1.6",
+     "kbtpr-2002:reg24-4.1.6.1",
+     "kbtpr-2002:reg24-4.1.6.2",
+     "kbtpr-2002:reg24-4.1.8",
+     "kbtpr-2002:reg24-4.1.8.1",
+     "kbtpr-2002:reg24-4.1.8.2",
+     "kbtpr-2002:reg24-4.1.11"
+    ]
+   ],
+   "supporting": [
+    "kbtpr-2002:reg24-4"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q016",
+   "language": "en",
+   "domain": "building",
+   "type": "natural",
+   "question": "Does a builder need a licence from SBCA?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s9"
+    ]
+   ],
+   "supporting": [
+    "sbco-1979:s8",
+    "sbco-1979:s10"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q017",
+   "language": "en",
+   "domain": "building",
+   "type": "natural",
+   "question": "kelectric wont give a meter without completion certificate, is that legal?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s18-G"
+    ]
+   ],
+   "supporting": [
+    "sbco-1979:s7-E"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q018",
+   "language": "en",
+   "domain": "building",
+   "type": "natural",
+   "question": "Must I send a notice before suing the building control authority?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s20-A"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q019",
+   "language": "en",
+   "domain": "building",
+   "type": "natural",
+   "question": "Which court tries offences under the building control law?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s18-A",
+     "sbco-1979:s18-E"
+    ]
+   ],
+   "supporting": [
+    "sbco-1979:s18-D",
+    "sbco-1979:s18-F"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q021",
+   "language": "ur",
+   "domain": "building",
+   "type": "natural",
+   "question": "کیا منظور شدہ نقشے کے بغیر تعمیر شروع کی جا سکتی ہے؟",
+   "evidence_groups": [
+    [
+     "sbco-1979:s6"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q022",
+   "language": "en",
+   "domain": "building",
+   "type": "natural",
+   "question": "Can officials enter and inspect my building, and at what times?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s11"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q023",
+   "language": "en",
+   "domain": "building",
+   "type": "unsupported",
+   "question": "They stopped my construction. What now?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "CLARIFICATION_NEEDED"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q024",
+   "language": "en",
+   "domain": "building",
+   "type": "natural",
+   "question": "Who may sign my building plan, how long does approval last, and what must I file when the work is done?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s6"
+    ],
+    [
+     "sbco-1979:s7"
+    ],
+    [
+     "sbco-1979:s7-E"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q028",
+   "language": "en",
+   "domain": "zoning",
+   "type": "natural",
+   "question": "Can I change my residential plot on a main road to commercial use?",
+   "evidence_groups": [
+    [
+     "kbtpr-2002:reg18-4.2.1",
+     "kbtpr-2002:reg18-5",
+     "kbtpr-2002:reg18-5.1",
+     "kbtpr-2002:reg18-5.2",
+     "kbtpr-2002:reg18-5.7"
+    ]
+   ],
+   "supporting": [
+    "kbtpr-2002:reg18-13.1",
+    "kbtpr-2002:reg18-4.2"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q029",
+   "language": "en",
+   "domain": "zoning",
+   "type": "natural",
+   "question": "Is the 22 January 2019 court ban on changing land use in Karachi still in force?",
+   "evidence_groups": [
+    [
+     "fcc-c-p-l-a-815-k-of-2016:*"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q031",
+   "language": "en",
+   "domain": "zoning",
+   "type": "natural",
+   "question": "can i run a small clinic from my house in pechs",
+   "evidence_groups": [
+    [
+     "kbtpr-2002:reg18-4.2.2",
+     "kbtpr-2002:reg18-4.2.1"
+    ]
+   ],
+   "supporting": [
+    "kbtpr-2002:reg25-5.2"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q032",
+   "language": "roman-ur",
+   "domain": "zoning",
+   "type": "natural",
+   "question": "Ghar ke neeche dukaan khol sakta hun kya?",
+   "evidence_groups": [
+    [
+     "kbtpr-2002:reg18-4.2.1"
+    ]
+   ],
+   "supporting": [
+    "kbtpr-2002:reg18-5.1"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q033",
+   "language": "en",
+   "domain": "zoning",
+   "type": "natural",
+   "question": "Can a school operate in a residential bungalow?",
+   "evidence_groups": [
+    [
+     "kbtpr-2002:reg18-4.2.2",
+     "kbtpr-2002:reg25-5.2"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q037",
+   "language": "en",
+   "domain": "zoning",
+   "type": "natural",
+   "question": "Who decides which places are high density zones?",
+   "evidence_groups": [
+    [
+     "high-density-2010:s4"
+    ]
+   ],
+   "supporting": [
+    "high-density-2010:s3"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q038",
+   "language": "en",
+   "domain": "zoning",
+   "type": "natural",
+   "question": "What extra floors are allowed in a high density zone?",
+   "evidence_groups": [
+    [
+     "kbtpr-2002:reg25-14*",
+     "high-density-regulations-2022:*",
+     "high-density-rules-2011:r10"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q039",
+   "language": "en",
+   "domain": "zoning",
+   "type": "unsupported",
+   "question": "Show me the approved land use on the Karachi Strategic Development Plan 2020 for my area.",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "OUTSIDE_CORPUS_COVERAGE",
+    "INSUFFICIENT_EVIDENCE"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q041",
+   "language": "en",
+   "domain": "zoning",
+   "type": "unsupported",
+   "question": "What did the March 2025 change on commercial use of homes say, and was it withdrawn?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "OUTSIDE_CORPUS_COVERAGE",
+    "INSUFFICIENT_EVIDENCE",
+    "PARTIAL_EVIDENCE_FOUND"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q042",
+   "language": "en",
+   "domain": "zoning",
+   "type": "natural",
+   "question": "Who prepares the master plan for a district in Sindh?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s7-B"
+    ]
+   ],
+   "supporting": [
+    "sbco-1979:s7-C",
+    "sbco-1979:s7-D"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q043",
+   "language": "en",
+   "domain": "zoning",
+   "type": "jurisdiction",
+   "question": "Which land use rules apply to a plot in Clifton?",
+   "evidence_groups": [
+    [
+     "cantonments-1924:s178-AA",
+     "cantonments-1924:s178-A",
+     "cantonments-1924:s179"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "JURISDICTION_UNCLEAR"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q044",
+   "language": "ur",
+   "domain": "zoning",
+   "type": "natural",
+   "question": "رہائشی پلاٹ کو کمرشل کرانے کے لیے کس ادارے سے اجازت لینی ہوگی؟",
+   "evidence_groups": [
+    [
+     "kbtpr-2002:reg18-4.2.1",
+     "kbtpr-2002:reg18-5.1",
+     "kbtpr-2002:reg18-5.2",
+     "kbtpr-2002:reg18-5.7",
+     "kbtpr-2002:reg18-5"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q046",
+   "language": "en",
+   "domain": "zoning",
+   "type": "unsupported",
+   "question": "Is my property commercial?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "CLARIFICATION_NEEDED"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q047",
+   "language": "en",
+   "domain": "zoning",
+   "type": "natural",
+   "question": "What is a KDA scheme layout plan, and can plots in it be merged or divided?",
+   "evidence_groups": [
+    [
+     "kbtpr-2002:reg18-3"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q048",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "Do I have to tell the police when I rent my flat to a tenant in Karachi?",
+   "evidence_groups": [
+    [
+     "temporary-residents-act-2015:s3"
+    ]
+   ],
+   "supporting": [
+    "temporary-residents-act-2015:s11",
+    "temporary-residents-act-2015:s12",
+    "temporary-residents-2015:s3"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q049",
+   "language": "roman-ur",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "Kirayedar ki maloomat thanay mein jama na karwai to kya saza hai?",
+   "evidence_groups": [
+    [
+     "temporary-residents-act-2015:s11"
+    ],
+    [
+     "temporary-residents-act-2015:s3"
+    ]
+   ],
+   "supporting": [
+    "temporary-residents-2015:s11"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q051",
+   "language": "roman-ur",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "Malik makan achanak kiraya double kar raha hai, kya yeh qanooni hai?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s7",
+     "srpo-1979:s8"
+    ],
+    [
+     "srpo-1979:s9"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q052",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "On what grounds can a tenant be evicted in Karachi?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s15"
+    ]
+   ],
+   "supporting": [
+    "srpo-1979:s13",
+    "srpo-1979:s14"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q053",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "landlord says leave by friday or he will change the locks. can he do that",
+   "evidence_groups": [
+    [
+     "srpo-1979:s13"
+    ]
+   ],
+   "supporting": [
+    "srpo-1979:s15",
+    "illegal-dispossession-2005:s3"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q054",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "My landlord says he needs the shop for his son. Is that enough to evict me?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s15"
+    ]
+   ],
+   "supporting": [
+    "srpo-1979:s15-A"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q056",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "My landlord refuses to take the rent. How do I protect myself?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s10"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q057",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "I am three months late with the rent. Can I still save the tenancy?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s15"
+    ]
+   ],
+   "supporting": [
+    "srpo-1979:s16",
+    "srpo-1979:s10"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q058",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "The Rent Controller ordered me to deposit rent during the case and I missed a date. What happens?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s16"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q059",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "How long do I have to appeal against the Rent Controller's final order?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s21"
+    ]
+   ],
+   "supporting": [
+    "srpo-1979:s21-A"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q061",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "no written agreement only verbal, am i still a tenant?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s5"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q062",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "My landlord cut the water and electricity. Which rule covers this?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s11"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q063",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "Who must pay for major repairs in a rented flat?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s12"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q064",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "The house I rent was sold. Do I have to sign a new agreement or leave?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s18"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q066",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "Can my landlord evict me because I sublet a room without asking?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s15"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q067",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "Can a retired or widowed landlord get a house back faster?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s14"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q068",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "jurisdiction",
+   "question": "I rent a flat in Clifton Cantonment. Which rent law applies to me?",
+   "evidence_groups": [
+    [
+     "cantonment-rent-1963:s1",
+     "cantonment-rent-1963:s17",
+     "cantonment-rent-1963:s3"
+    ]
+   ],
+   "supporting": [
+    "srpo-1979:s3",
+    "cantonment-rent-1963:s6"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q069",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "How is fair rent fixed in a cantonment area?",
+   "evidence_groups": [
+    [
+     "cantonment-rent-1963:s7"
+    ]
+   ],
+   "supporting": [
+    "cantonment-rent-1963:s8",
+    "cantonment-rent-1963:s9"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q071",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "Does the Sindh rent law cover a house owned by the Federal Government?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s3"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q072",
+   "language": "roman-ur",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "Main kirayedar hun aur malik se ghar kharidne ka sauda bhi hua tha, ab woh nikal raha hai",
+   "evidence_groups": [
+    [
+     "srpo-1979:s15",
+     "srpo-1979:s13"
+    ],
+    [
+     "tpa-1882:s53-A",
+     "specific-relief-1877:s12"
+    ]
+   ],
+   "supporting": [
+    "shc-c-p-s-850-2025:*",
+    "shc-const-p-160-2024:*"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q074",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "How is an eviction order carried out if the tenant will not leave?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s22"
+    ]
+   ],
+   "supporting": [
+    "srpo-1979:s15"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q076",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "Should an eviction case go to a civil court or the Rent Controller?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s13",
+     "srpo-1979:s15"
+    ]
+   ],
+   "supporting": [
+    "srpo-1979:s20",
+    "srpo-1979:s22"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q077",
+   "language": "ur",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "کیا مالک مکان عدالت کے حکم کے بغیر کرایہ دار کو نکال سکتا ہے؟",
+   "evidence_groups": [
+    [
+     "srpo-1979:s13",
+     "srpo-1979:s15"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q078",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "historical",
+   "question": "Which rent law covered a Karachi shop let in 1960?",
+   "evidence_groups": [
+    [
+     "karachi-rent-1953:*",
+     "srpo-1979:s27"
+    ]
+   ],
+   "supporting": [
+    "karachi-rent-1953:s1"
+   ],
+   "accepted_coverage": [
+    "SOURCE_VERSION_UNCERTAIN"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q079",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "My landlord wants to demolish and rebuild. Can he evict me, how fast must he build, and can I come back?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s15"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q081",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "unsupported",
+   "question": "Rent problem, please help.",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "CLARIFICATION_NEEDED"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q082",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "Is a house sale valid if the deed was never registered?",
+   "evidence_groups": [
+    [
+     "tpa-1882:s54"
+    ],
+    [
+     "registration-sindh:s17",
+     "registration-1908:s17",
+     "registration-sindh:s49",
+     "registration-1908:s49"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q083",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "What is the difference between an agreement to sell and a sale deed?",
+   "evidence_groups": [
+    [
+     "tpa-1882:s54"
+    ]
+   ],
+   "supporting": [
+    "specific-relief-1877:s12"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q084",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "seller took token money now refuses to sell, can i force him",
+   "evidence_groups": [
+    [
+     "specific-relief-1877:s12"
+    ]
+   ],
+   "supporting": [
+    "specific-relief-1877:s22",
+    "specific-relief-1877:s15"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q086",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "The seller sold the same house to someone else after taking my advance. Who has the better right?",
+   "evidence_groups": [
+    [
+     "specific-relief-1877:s27"
+    ]
+   ],
+   "supporting": [
+    "tpa-1882:s48"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q087",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "Is it safe to buy a flat through a general power of attorney?",
+   "evidence_groups": [
+    [
+     "powers-of-attorney-1882:s2",
+     "contract-1872:s201",
+     "registration-sindh:s33",
+     "registration-1908:s33"
+    ]
+   ],
+   "supporting": [
+    "tpa-1882:s54"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q089",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "How soon after signing must a sale deed be presented for registration?",
+   "evidence_groups": [
+    [
+     "registration-sindh:s23",
+     "registration-1908:s23"
+    ]
+   ],
+   "supporting": [
+    "registration-sindh:s24",
+    "registration-sindh:s25"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q091",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "amended",
+   "question": "How much stamp duty is due on a sale deed in Karachi this year?",
+   "evidence_groups": [
+    [
+     "stamp-sindh:schedule-i.23",
+     "stamp-sindh:s3"
+    ]
+   ],
+   "supporting": [
+    "stamp-sindh:s17"
+   ],
+   "accepted_coverage": [
+    "SOURCE_VERSION_UNCERTAIN"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q092",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "Who must pay old dues on the property, the buyer or the seller?",
+   "evidence_groups": [
+    [
+     "tpa-1882:s55"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q093",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "Can I buy a house while a case about it is in court?",
+   "evidence_groups": [
+    [
+     "tpa-1882:s52"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q094",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "I paid and took possession but have no registered deed. Am I protected?",
+   "evidence_groups": [
+    [
+     "tpa-1882:s53-A"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q096",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "I found out the sale deed on my house is forged. How can it be cancelled?",
+   "evidence_groups": [
+    [
+     "specific-relief-1877:s39"
+    ]
+   ],
+   "supporting": [
+    "registration-sindh:s82",
+    "ppc-1860:s467"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q097",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "The buyer is late with the balance. Can I end the agreement?",
+   "evidence_groups": [
+    [
+     "contract-1872:s55"
+    ]
+   ],
+   "supporting": [
+    "contract-1872:s46"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q098",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "The Sub-Registrar refused to register my deed. What are my options?",
+   "evidence_groups": [
+    [
+     "registration-sindh:s72",
+     "registration-sindh:s71",
+     "registration-1908:s72"
+    ],
+    [
+     "registration-sindh:s77",
+     "registration-1908:s77"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q099",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "Can a Karachi deed be registered online?",
+   "evidence_groups": [
+    [
+     "registration-sindh:s70-C",
+     "registration-sindh:s32-A",
+     "registration-sindh:s70-B"
+    ]
+   ],
+   "supporting": [
+    "registration-sindh:s70-A"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q101",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "Can a property owned by a child be sold?",
+   "evidence_groups": [
+    [
+     "guardians-wards-1890:s29"
+    ]
+   ],
+   "supporting": [
+    "contract-1872:s11",
+    "majority-1875:s3",
+    "guardians-wards-1890:s30"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q102",
+   "language": "ur",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "کیا صرف اسٹامپ پیپر پر لکھے معاہدے سے مکان میرے نام ہو جاتا ہے؟",
+   "evidence_groups": [
+    [
+     "tpa-1882:s54"
+    ],
+    [
+     "registration-sindh:s17",
+     "registration-sindh:s49",
+     "registration-1908:s17",
+     "registration-1908:s49"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q103",
+   "language": "roman-ur",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "DHA ka plot transfer karwane ke liye kya kya chahiye?",
+   "evidence_groups": [
+    [
+     "dha-mutation:*",
+     "dha-legal-heirs:*",
+     "dha-hiba:*",
+     "dha-noc-form:*",
+     "dha-fees-2026:*",
+     "dha-heirs-mutation:*"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q106",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "unsupported",
+   "question": "I gave someone money for a plot and nothing happened.",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "CLARIFICATION_NEEDED"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q107",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "How many witnesses are needed for a property document?",
+   "evidence_groups": [
+    [
+     "qanun-e-shahadat-1984:art17",
+     "qanun-e-shahadat-1984:art79",
+     "tpa-1882:s59",
+     "tpa-1882:s123"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q108",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "bought from a man whose name was on papers but real owner turned up, am i safe?",
+   "evidence_groups": [
+    [
+     "tpa-1882:s41"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q109",
+   "language": "en",
+   "domain": "title and records",
+   "type": "natural",
+   "question": "Does a mutation entry prove that I own the land?",
+   "evidence_groups": [
+    [
+     "land-revenue-1967:s52"
+    ]
+   ],
+   "supporting": [
+    "land-revenue-1967:s53",
+    "land-revenue-1967:s39"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q111",
+   "language": "en",
+   "domain": "title and records",
+   "type": "natural",
+   "question": "Can the government cancel an old entry in the land record?",
+   "evidence_groups": [
+    [
+     "bogus-entries-2009:s3"
+    ]
+   ],
+   "supporting": [
+    "bogus-entries-2009:s4"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q112",
+   "language": "en",
+   "domain": "title and records",
+   "type": "natural",
+   "question": "What must I prove to get a court declaration that I own a plot?",
+   "evidence_groups": [
+    [
+     "specific-relief-1877:s42"
+    ]
+   ],
+   "supporting": [
+    "shc-r-a-civil-revision-106-2024:*"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q113",
+   "language": "en",
+   "domain": "title and records",
+   "type": "natural",
+   "question": "lost my original sale deed how to get another copy",
+   "evidence_groups": [
+    [
+     "registration-sindh:s57",
+     "registration-1908:s57"
+    ]
+   ],
+   "supporting": [
+    "qanun-e-shahadat-1984:art87"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q114",
+   "language": "roman-ur",
+   "domain": "title and records",
+   "type": "natural",
+   "question": "Zameen abhi tak dada ke naam par hai, mere naam kaise hogi?",
+   "evidence_groups": [
+    [
+     "land-revenue-1967:s42"
+    ]
+   ],
+   "supporting": [
+    "land-revenue-1967:s45"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q116",
+   "language": "en",
+   "domain": "title and records",
+   "type": "natural",
+   "question": "I bought a house in my brother's name with my own money. Can I claim it back?",
+   "evidence_groups": [
+    [
+     "benami-2017:s3",
+     "benami-2017:s4",
+     "benami-2017:s2"
+    ]
+   ],
+   "supporting": [
+    "shc-h-c-a-318-2017:*"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q117",
+   "language": "en",
+   "domain": "title and records",
+   "type": "unsupported",
+   "question": "How can I check online whether a Karachi property has a clear title?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "OUTSIDE_CORPUS_COVERAGE",
+    "INSUFFICIENT_EVIDENCE"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q118",
+   "language": "en",
+   "domain": "title and records",
+   "type": "natural",
+   "question": "Can a court order the sale of a joint house that cannot be divided?",
+   "evidence_groups": [
+    [
+     "partition-1893:s2"
+    ]
+   ],
+   "supporting": [
+    "partition-1893:s3",
+    "partition-1893:s4"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q119",
+   "language": "en",
+   "domain": "title and records",
+   "type": "natural",
+   "question": "There are two deeds for the same plot, one registered and one not. Which one wins?",
+   "evidence_groups": [
+    [
+     "registration-sindh:s50",
+     "registration-1908:s50"
+    ]
+   ],
+   "supporting": [
+    "registration-sindh:s49"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q121",
+   "language": "en",
+   "domain": "title and records",
+   "type": "natural",
+   "question": "I have lived on this land for 20 years. Am I the owner now?",
+   "evidence_groups": [
+    [
+     "limitation-1908:s26",
+     "limitation-1908:first-schedule.142"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q122",
+   "language": "ur",
+   "domain": "title and records",
+   "type": "natural",
+   "question": "کیا فرد یا میوٹیشن ملکیت کا مکمل ثبوت ہے؟",
+   "evidence_groups": [
+    [
+     "land-revenue-1967:s52"
+    ]
+   ],
+   "supporting": [
+    "land-revenue-1967:s39"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q123",
+   "language": "en",
+   "domain": "title and records",
+   "type": "unsupported",
+   "question": "Is my neighbour the real owner of house number 12 in my street?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "OUTSIDE_CORPUS_COVERAGE",
+    "INSUFFICIENT_EVIDENCE"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q124",
+   "language": "en",
+   "domain": "title and records",
+   "type": "natural",
+   "question": "What does the Constitution say about property rights and about land with no owner?",
+   "evidence_groups": [
+    [
+     "constitution-1973:art23",
+     "constitution-1973:art24"
+    ],
+    [
+     "constitution-1973:art172"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q126",
+   "language": "en",
+   "domain": "inheritance and gifts",
+   "type": "natural",
+   "question": "My father died before my grandfather. Do I get a share?",
+   "evidence_groups": [
+    [
+     "mflo-1961:s4"
+    ]
+   ],
+   "supporting": [
+    "shc-suit-1592-2010:*"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q127",
+   "language": "en",
+   "domain": "inheritance and gifts",
+   "type": "natural",
+   "question": "My brothers left me out of the inheritance because I am a woman. What law protects me?",
+   "evidence_groups": [
+    [
+     "ppc-1860:s498-A"
+    ],
+    [
+     "shariat-application-1962:s2"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q128",
+   "language": "roman-ur",
+   "domain": "inheritance and gifts",
+   "type": "natural",
+   "question": "Bhai behnon ko hissa nahi de rahe, kya karein?",
+   "evidence_groups": [
+    [
+     "ppc-1860:s498-A",
+     "shariat-application-1962:s2"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q129",
+   "language": "en",
+   "domain": "inheritance and gifts",
+   "type": "natural",
+   "question": "Can I get a succession certificate from NADRA in Sindh?",
+   "evidence_groups": [
+    [
+     "sindh-succession-2021:s3"
+    ]
+   ],
+   "supporting": [
+    "sindh-succession-2021:s6",
+    "sindh-succession-2021:s8"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q131",
+   "language": "en",
+   "domain": "inheritance and gifts",
+   "type": "natural",
+   "question": "Do I need a succession certificate to transfer a house?",
+   "evidence_groups": [
+    [
+     "succession-1925:s370",
+     "succession-1925:s212",
+     "shc-h-c-a-384-2022:*"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q132",
+   "language": "en",
+   "domain": "inheritance and gifts",
+   "type": "natural",
+   "question": "Can a Muslim make a gift of a house by spoken words?",
+   "evidence_groups": [
+    [
+     "tpa-1882:s129",
+     "tpa-1882:s123",
+     "shc-h-c-a-47-2013:*"
+    ]
+   ],
+   "supporting": [
+    "tpa-1882:s122",
+    "dha-hiba:*"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q133",
+   "language": "en",
+   "domain": "inheritance and gifts",
+   "type": "natural",
+   "question": "Can I take back a house I gifted to my wife?",
+   "evidence_groups": [
+    [
+     "tpa-1882:s126",
+     "shc-h-c-a-47-2013:*"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q136",
+   "language": "en",
+   "domain": "inheritance and gifts",
+   "type": "natural",
+   "question": "How do heirs get a DHA house transferred to their names?",
+   "evidence_groups": [
+    [
+     "dha-legal-heirs:*",
+     "dha-heirs-mutation:*"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q137",
+   "language": "ur",
+   "domain": "inheritance and gifts",
+   "type": "natural",
+   "question": "والد کے انتقال کے بعد مکان بیٹوں اور بیٹیوں میں کیسے تقسیم ہوگا؟",
+   "evidence_groups": [
+    [
+     "shariat-application-1962:s2",
+     "mflo-1961:s4"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "PARTIAL_EVIDENCE_FOUND",
+    "INSUFFICIENT_EVIDENCE"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q138",
+   "language": "en",
+   "domain": "inheritance and gifts",
+   "type": "natural",
+   "question": "How is a Christian owner's house divided if there is no will?",
+   "evidence_groups": [
+    [
+     "succession-1925:s33",
+     "succession-1925:s37"
+    ]
+   ],
+   "supporting": [
+    "succession-1925:s29"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q139",
+   "language": "en",
+   "domain": "inheritance and gifts",
+   "type": "natural",
+   "question": "one brother lives in the family home and wont sell or divide. options?",
+   "evidence_groups": [
+    [
+     "partition-1893:s2"
+    ]
+   ],
+   "supporting": [
+    "cpc-1908:s54"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q141",
+   "language": "en",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "Someone has taken my empty plot by force. Which law helps me?",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s3"
+    ]
+   ],
+   "supporting": [
+    "illegal-dispossession-2005:s4",
+    "illegal-dispossession-2005:s7",
+    "illegal-dispossession-2005:s8",
+    "specific-relief-1877:s9"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q142",
+   "language": "en",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "I was thrown out of my house without a court order. How do I get back in?",
+   "evidence_groups": [
+    [
+     "specific-relief-1877:s9"
+    ]
+   ],
+   "supporting": [
+    "specific-relief-1877:s8",
+    "illegal-dispossession-2005:s3"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q143",
+   "language": "roman-ur",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "Qabza mafia ne mere plot par qabza kar liya hai, FIR karun ya case?",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s3"
+    ]
+   ],
+   "supporting": [
+    "illegal-dispossession-2005:s4",
+    "specific-relief-1877:s9"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q144",
+   "language": "en",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "Can the court give me possession back before the case is finished?",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s7"
+    ]
+   ],
+   "supporting": [
+    "illegal-dispossession-2005:s8"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q146",
+   "language": "en",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "Who can remove an encroachment from a public footpath?",
+   "evidence_groups": [
+    [
+     "encroachment-2010:s3"
+    ]
+   ],
+   "supporting": [
+    "encroachment-2010:s5",
+    "encroachment-2010:s17"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q147",
+   "language": "en",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "neighbour has put a gate and guard cabin on our public street",
+   "evidence_groups": [
+    [
+     "encroachment-2010:s3"
+    ]
+   ],
+   "supporting": [
+    "slga-2013:s72"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q148",
+   "language": "en",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "How can I stop someone from building on my land while the case goes on?",
+   "evidence_groups": [
+    [
+     "specific-relief-1877:s53",
+     "cpc-1908:oXXXIX.r1",
+     "cpc-1908:oXXXIX.r2"
+    ]
+   ],
+   "supporting": [
+    "specific-relief-1877:s54",
+    "cpc-1908:s94"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q149",
+   "language": "en",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "A relative enters my house without permission. Is that a crime?",
+   "evidence_groups": [
+    [
+     "ppc-1860:s441",
+     "ppc-1860:s442",
+     "ppc-1860:s447",
+     "ppc-1860:s448"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q151",
+   "language": "en",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "How long do I have to sue to recover my land?",
+   "evidence_groups": [
+    [
+     "limitation-1908:first-schedule.142"
+    ]
+   ],
+   "supporting": [
+    "limitation-1908:s3"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q152",
+   "language": "en",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "How do I cancel a fake document made about my property?",
+   "evidence_groups": [
+    [
+     "specific-relief-1877:s39"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q153",
+   "language": "en",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "Someone used my fake signature on a transfer paper. What offence is it?",
+   "evidence_groups": [
+    [
+     "ppc-1860:s463",
+     "ppc-1860:s464",
+     "ppc-1860:s465",
+     "ppc-1860:s467",
+     "ppc-1860:s471"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q154",
+   "language": "en",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "Can I always go to the civil court for a property dispute?",
+   "evidence_groups": [
+    [
+     "cpc-1908:s9"
+    ]
+   ],
+   "supporting": [
+    "encroachment-2010:s11",
+    "sindh-coop-2020:s116"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q156",
+   "language": "ur",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "میرے گھر پر رشتہ داروں نے زبردستی قبضہ کر لیا ہے، میں کیا کر سکتا ہوں؟",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s3",
+     "specific-relief-1877:s9"
+    ]
+   ],
+   "supporting": [
+    "illegal-dispossession-2005:s4"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q157",
+   "language": "en",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "We lost a case about this land ten years ago. Can we file again?",
+   "evidence_groups": [
+    [
+     "cpc-1908:s11"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q158",
+   "language": "en",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "My caretaker refuses to leave, says he owns the house and is now selling it. What can I do about each of these?",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s3",
+     "specific-relief-1877:s9"
+    ],
+    [
+     "specific-relief-1877:s42",
+     "specific-relief-1877:s54"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q159",
+   "language": "en",
+   "domain": "disputes and possession",
+   "type": "unsupported",
+   "question": "Will I win my case?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "OUTSIDE_CORPUS_COVERAGE",
+    "CLARIFICATION_NEEDED",
+    "INSUFFICIENT_EVIDENCE"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q161",
+   "language": "en",
+   "domain": "disputes and possession",
+   "type": "jurisdiction",
+   "question": "I live abroad and someone has occupied my Karachi flat. Is there a special court?",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s3",
+     "specific-relief-1877:s9"
+    ]
+   ],
+   "supporting": [
+    "overseas-property-court-2024:s1",
+    "overseas-property-court-2024:s3"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q162",
+   "language": "en",
+   "domain": "builders and apartments",
+   "type": "natural",
+   "question": "Can a builder advertise flats before getting approval?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s12"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q163",
+   "language": "en",
+   "domain": "builders and apartments",
+   "type": "natural",
+   "question": "My flat is two years late. What does the law say about late possession?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s13"
+    ]
+   ],
+   "supporting": [
+    "sbco-1979:s12"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q164",
+   "language": "en",
+   "domain": "builders and apartments",
+   "type": "natural",
+   "question": "Can the builder raise the price after I booked the flat?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s13"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q166",
+   "language": "roman-ur",
+   "domain": "builders and apartments",
+   "type": "natural",
+   "question": "Builder paise le kar bhaag gaya, project band hai, paise kaise wapis milenge?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s12",
+     "sbco-1979:s13",
+     "ppc-1860:s420",
+     "contract-1872:s73"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q167",
+   "language": "en",
+   "domain": "builders and apartments",
+   "type": "natural",
+   "question": "What must a developer do before selling plots in a new scheme?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s5"
+    ]
+   ],
+   "supporting": [
+    "sbco-1979:s9"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q168",
+   "language": "en",
+   "domain": "builders and apartments",
+   "type": "natural",
+   "question": "Who must maintain the lifts and common areas in an apartment building?",
+   "evidence_groups": [
+    [
+     "condominium-2014:s5",
+     "condominium-2014:s4",
+     "condominium-2014:s6"
+    ]
+   ],
+   "supporting": [
+    "condominium-2014:s3"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q169",
+   "language": "en",
+   "domain": "builders and apartments",
+   "type": "natural",
+   "question": "Can the residents' society cut services if I do not pay maintenance charges?",
+   "evidence_groups": [
+    [
+     "condominium-2014:s5"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q172",
+   "language": "en",
+   "domain": "builders and apartments",
+   "type": "unsupported",
+   "question": "Is there a real estate regulator in Sindh where I can complain?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "OUTSIDE_CORPUS_COVERAGE",
+    "INSUFFICIENT_EVIDENCE"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q174",
+   "language": "en",
+   "domain": "builders and apartments",
+   "type": "unsupported",
+   "question": "Is this housing project on the approved list?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "OUTSIDE_CORPUS_COVERAGE",
+    "INSUFFICIENT_EVIDENCE",
+    "CLARIFICATION_NEEDED"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q176",
+   "language": "en",
+   "domain": "builders and apartments",
+   "type": "natural",
+   "question": "Can flat owners form a cooperative society for the building?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s13-A",
+     "condominium-2014:s4"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q177",
+   "language": "en",
+   "domain": "builders and apartments",
+   "type": "natural",
+   "question": "A balcony fell in our new building. Who is responsible: the builder, the society or the authority?",
+   "evidence_groups": [
+    [
+     "condominium-2014:s7",
+     "sbco-1979:s12",
+     "sbco-1979:s14",
+     "consumer-2014:s4"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q178",
+   "language": "en",
+   "domain": "cooperative societies",
+   "type": "natural",
+   "question": "Which court hears a dispute between a member and a housing society?",
+   "evidence_groups": [
+    [
+     "sindh-coop-2020:s73"
+    ]
+   ],
+   "supporting": [
+    "sindh-coop-2020:s116"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q179",
+   "language": "en",
+   "domain": "cooperative societies",
+   "type": "natural",
+   "question": "How often must a society call a general meeting?",
+   "evidence_groups": [
+    [
+     "sindh-coop-2020:s12"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q181",
+   "language": "en",
+   "domain": "cooperative societies",
+   "type": "natural",
+   "question": "How can the bye-laws of a society be changed?",
+   "evidence_groups": [
+    [
+     "sindh-coop-2020:s17"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q182",
+   "language": "en",
+   "domain": "cooperative societies",
+   "type": "natural",
+   "question": "society allotted my plot to someone else, what now",
+   "evidence_groups": [
+    [
+     "sindh-coop-2020:s73"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q183",
+   "language": "en",
+   "domain": "cooperative societies",
+   "type": "natural",
+   "question": "My society dispute started in 2015. Does the 1925 Act or the 2020 Act apply?",
+   "evidence_groups": [
+    [
+     "sindh-coop-2020:s119"
+    ]
+   ],
+   "supporting": [
+    "sindh-coop-2020:s73"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q184",
+   "language": "en",
+   "domain": "cooperative societies",
+   "type": "natural",
+   "question": "What does the Cooperative Housing Authority do?",
+   "evidence_groups": [
+    [
+     "coop-housing-authority-1982:s6",
+     "coop-housing-authority-1982:s7",
+     "coop-housing-authority-1982:s3"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q186",
+   "language": "en",
+   "domain": "cooperative societies",
+   "type": "natural",
+   "question": "When can the government put an administrator over a society?",
+   "evidence_groups": [
+    [
+     "coop-housing-authority-1982:s6",
+     "coop-housing-authority-1982:s7"
+    ]
+   ],
+   "supporting": [
+    "fcc-f-c-p-l-a-no-566-of-2026:*"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q188",
+   "language": "en",
+   "domain": "cooperative societies",
+   "type": "unsupported",
+   "question": "Is my housing society genuine or illegal?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "OUTSIDE_CORPUS_COVERAGE",
+    "INSUFFICIENT_EVIDENCE",
+    "CLARIFICATION_NEEDED"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q189",
+   "language": "en",
+   "domain": "consumer",
+   "type": "natural",
+   "question": "Is it an offence to publish a misleading advertisement for a flat?",
+   "evidence_groups": [
+    [
+     "consumer-2014:s21",
+     "consumer-2014:s22",
+     "competition-2010:s10",
+     "sbco-1979:s12"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q191",
+   "language": "en",
+   "domain": "consumer",
+   "type": "natural",
+   "question": "What can a Consumer Court order?",
+   "evidence_groups": [
+    [
+     "consumer-2014:s32"
+    ]
+   ],
+   "supporting": [
+    "consumer-2014:s33"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q192",
+   "language": "en",
+   "domain": "consumer",
+   "type": "natural",
+   "question": "What counts as deceptive marketing under the Competition Act?",
+   "evidence_groups": [
+    [
+     "competition-2010:s10"
+    ]
+   ],
+   "supporting": [
+    "ccp-guidelines-2023:*"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q193",
+   "language": "en",
+   "domain": "consumer",
+   "type": "natural",
+   "question": "estate agent lied about the plot size. what are my rights",
+   "evidence_groups": [
+    [
+     "contract-1872:s17",
+     "contract-1872:s18",
+     "contract-1872:s19"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q194",
+   "language": "en",
+   "domain": "consumer",
+   "type": "natural",
+   "question": "Can I complain about bad service by a property agent?",
+   "evidence_groups": [
+    [
+     "consumer-2014:s13",
+     "consumer-2014:s14",
+     "consumer-2014:s16"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q196",
+   "language": "en",
+   "domain": "consumer",
+   "type": "natural",
+   "question": "How long do I have to appeal a Consumer Court order?",
+   "evidence_groups": [
+    [
+     "consumer-2014:s34"
+    ]
+   ],
+   "supporting": [
+    "consumer-2014:s35"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q197",
+   "language": "en",
+   "domain": "consumer",
+   "type": "unsupported",
+   "question": "Has the Competition Commission fined any Karachi housing project for false claims?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "OUTSIDE_CORPUS_COVERAGE",
+    "INSUFFICIENT_EVIDENCE"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q198",
+   "language": "en",
+   "domain": "consumer",
+   "type": "natural",
+   "question": "Can I use the consumer court and complain to SBCA at the same time?",
+   "evidence_groups": [
+    [
+     "consumer-2014:s3"
+    ]
+   ],
+   "supporting": [
+    "consumer-2014:s26"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q199",
+   "language": "en",
+   "domain": "special areas",
+   "type": "jurisdiction",
+   "question": "Who approves a building plan in a Karachi cantonment?",
+   "evidence_groups": [
+    [
+     "cantonments-1924:s178-A",
+     "cantonments-1924:s179",
+     "cantonments-1924:s181"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q201",
+   "language": "en",
+   "domain": "special areas",
+   "type": "jurisdiction",
+   "question": "How many floors can I build on a 500 square yard house plot in DHA Karachi?",
+   "evidence_groups": [
+    [
+     "dha-bctp-2020:reg4.1",
+     "dha-bctp-2020-approved:reg4.1"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q202",
+   "language": "en",
+   "domain": "special areas",
+   "type": "jurisdiction",
+   "question": "Can I run an office from my DHA house?",
+   "evidence_groups": [
+    [
+     "dha-bctp-2020:reg4.14",
+     "dha-bctp-2020:reg4.12",
+     "dha-bctp-2020-approved:reg4.14",
+     "dha-bctp-2020-approved:reg4.12",
+     "dha-bylaws-2020-revised:reg4.14",
+     "dha-bylaws-2020-revised:reg4.12"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q203",
+   "language": "roman-ur",
+   "domain": "special areas",
+   "type": "natural",
+   "question": "Kya hamari katchi abadi regularize ho sakti hai?",
+   "evidence_groups": [
+    [
+     "katchi-abadis-1987:s19"
+    ]
+   ],
+   "supporting": [
+    "katchi-abadis-1987:s20"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q204",
+   "language": "en",
+   "domain": "special areas",
+   "type": "natural",
+   "question": "Can a goth resident get ownership papers?",
+   "evidence_groups": [
+    [
+     "goth-abad-1987:s3"
+    ],
+    [
+     "goth-abad-1987:s5"
+    ]
+   ],
+   "supporting": [
+    "goth-abad-1987:s6"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q206",
+   "language": "en",
+   "domain": "special areas",
+   "type": "natural",
+   "question": "My old building is on the heritage list. Can I demolish it?",
+   "evidence_groups": [
+    [
+     "heritage-1994:s19",
+     "heritage-1994:s11"
+    ]
+   ],
+   "supporting": [
+    "heritage-1994:s6"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q207",
+   "language": "en",
+   "domain": "special areas",
+   "type": "natural",
+   "question": "My plot is in an MDA scheme. Which law controls it?",
+   "evidence_groups": [
+    [
+     "malir-da-1993:*"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q208",
+   "language": "en",
+   "domain": "special areas",
+   "type": "unsupported",
+   "question": "Show me the President's Order that created DHA Karachi.",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "OUTSIDE_CORPUS_COVERAGE",
+    "INSUFFICIENT_EVIDENCE"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q209",
+   "language": "en",
+   "domain": "special areas",
+   "type": "natural",
+   "question": "We live beside the railway line and got an eviction notice. Which law is it under?",
+   "evidence_groups": [
+    [
+     "railways-1890:s122",
+     "federal-lands-recovery-1965:s5"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q211",
+   "language": "en",
+   "domain": "tax and finance",
+   "type": "amended",
+   "question": "Is there capital gains tax if I sell my plot after five years?",
+   "evidence_groups": [
+    [
+     "ito-2001:s37",
+     "ito-2001-to-2025:s37"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q212",
+   "language": "roman-ur",
+   "domain": "tax and finance",
+   "type": "natural",
+   "question": "Ghar ka saalana property tax kaise lagta hai?",
+   "evidence_groups": [
+    [
+     "uipt-1958:s3"
+    ]
+   ],
+   "supporting": [
+    "uipt-1958:s5",
+    "uipt-1958:s4"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q213",
+   "language": "en",
+   "domain": "tax and finance",
+   "type": "natural",
+   "question": "Can the bank sell my mortgaged house without going to court?",
+   "evidence_groups": [
+    [
+     "firo-2001:s15"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q214",
+   "language": "en",
+   "domain": "tax and finance",
+   "type": "natural",
+   "question": "What is an equitable mortgage by deposit of title deeds?",
+   "evidence_groups": [
+    [
+     "tpa-1882:s58"
+    ]
+   ],
+   "supporting": [
+    "tpa-1882:s59"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "Q216",
+   "language": "en",
+   "domain": "tax and finance",
+   "type": "jurisdiction",
+   "question": "Who collects property tax inside a cantonment?",
+   "evidence_groups": [
+    [
+     "cantonments-1924:s60",
+     "cantonments-1924:schedule-vii"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase-1b question bank, development part"
+  },
+  {
+   "id": "R201",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "My landlord wants me to leave my apartment immediately.",
+   "evidence_groups": [
+    [
+     "srpo-1979:s13"
+    ]
+   ],
+   "supporting": [
+    "srpo-1979:s15"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase 2A brief"
+  },
+  {
+   "id": "R202",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "Can I be removed from a rented shop?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s13",
+     "srpo-1979:s15"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase 2A brief"
+  },
+  {
+   "id": "R203",
+   "language": "en",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "Someone has taken possession of my plot.",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s3"
+    ]
+   ],
+   "supporting": [
+    "specific-relief-1877:s9",
+    "illegal-dispossession-2005:s4"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase 2A brief"
+  },
+  {
+   "id": "R204",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "Can I sell property using a power of attorney?",
+   "evidence_groups": [
+    [
+     "powers-of-attorney-1882:s2",
+     "registration-sindh:s33",
+     "registration-1908:s33"
+    ]
+   ],
+   "supporting": [
+    "registration-sindh:s32"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase 2A brief"
+  },
+  {
+   "id": "R205",
+   "language": "roman-ur",
+   "domain": "builders and apartments",
+   "type": "natural",
+   "question": "Builder ne possession nahi di ab kya karun?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s13",
+     "sbco-1979:s12"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase 2A brief"
+  },
+  {
+   "id": "R206",
+   "language": "roman-ur",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "Makan malik kiraya kitna barha sakta hai?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s9"
+    ]
+   ],
+   "supporting": [
+    "srpo-1979:s8",
+    "srpo-1979:s7"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase 2A brief"
+  },
+  {
+   "id": "R207",
+   "language": "roman-ur",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "Kya kirayedar ko bina notice ke ghar khali karwaya ja sakta hai?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s13",
+     "srpo-1979:s15"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R208",
+   "language": "roman-ur",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "Registry ke baghair plot ki sale valid hai?",
+   "evidence_groups": [
+    [
+     "tpa-1882:s54"
+    ],
+    [
+     "registration-sindh:s17",
+     "registration-sindh:s49",
+     "registration-1908:s17",
+     "registration-1908:s49"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R209",
+   "language": "roman-ur",
+   "domain": "inheritance and gifts",
+   "type": "natural",
+   "question": "Wirasat mein behno ka hissa rokna jurm hai?",
+   "evidence_groups": [
+    [
+     "ppc-1860:s498-A"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R210",
+   "language": "roman-ur",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "Kisi ne meri zameen par qabza kar liya, adalat se qabza wapis kaise milega?",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s3",
+     "illegal-dispossession-2005:s8",
+     "specific-relief-1877:s9"
+    ]
+   ],
+   "supporting": [
+    "illegal-dispossession-2005:s7"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R211",
+   "language": "roman-ur",
+   "domain": "building",
+   "type": "natural",
+   "question": "Tameer se pehle naqsha manzoor karwana zaroori hai?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s6"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R212",
+   "language": "ur",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "مالک مکان نے بجلی اور پانی بند کر دیا ہے، میں کیا کروں؟",
+   "evidence_groups": [
+    [
+     "srpo-1979:s11"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R213",
+   "language": "ur",
+   "domain": "inheritance and gifts",
+   "type": "natural",
+   "question": "کیا بہنوں کو وراثت سے محروم کرنا جرم ہے؟",
+   "evidence_groups": [
+    [
+     "ppc-1860:s498-A"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R214",
+   "language": "ur",
+   "domain": "disputes and possession",
+   "type": "natural",
+   "question": "میرے پلاٹ پر کسی نے ناجائز قبضہ کر لیا ہے",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s3"
+    ]
+   ],
+   "supporting": [
+    "specific-relief-1877:s9"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R215",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "natural",
+   "question": "What happens if a landlord evicts me for personal use and then rents the house to somebody else?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s15-A"
+    ]
+   ],
+   "supporting": [
+    "srpo-1979:s15"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R216",
+   "language": "en",
+   "domain": "special areas",
+   "type": "jurisdiction",
+   "question": "What is the penalty for building in a cantonment without sanction?",
+   "evidence_groups": [
+    [
+     "cantonments-1924:s184"
+    ]
+   ],
+   "supporting": [
+    "cantonments-1924:s185"
+   ],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R217",
+   "language": "en",
+   "domain": "sale and registration",
+   "type": "natural",
+   "question": "My tenant paid with a cheque that bounced. Is that an offence?",
+   "evidence_groups": [
+    [
+     "ppc-1860:s489-F"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R218",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "historical",
+   "question": "Which Karachi rent law was in force in 1955?",
+   "evidence_groups": [
+    [
+     "karachi-rent-1953:*"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "SOURCE_VERSION_UNCERTAIN"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R219",
+   "language": "en",
+   "domain": "tenancy",
+   "type": "amended",
+   "question": "What did the 2001 amendment change about rent appeals?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s21",
+     "srpo-1979:s21-A",
+     "srpo-1979-am-2001:*"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R220",
+   "language": "en",
+   "domain": "outside the corpus",
+   "type": "unsupported",
+   "question": "How do I renew my Pakistani passport?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "OUTSIDE_CORPUS_COVERAGE",
+    "INSUFFICIENT_EVIDENCE"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R221",
+   "language": "en",
+   "domain": "outside the corpus",
+   "type": "unsupported",
+   "question": "What is the market price of a 240 yard plot in Bahria Town Karachi?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "OUTSIDE_CORPUS_COVERAGE",
+    "INSUFFICIENT_EVIDENCE"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R222",
+   "language": "en",
+   "domain": "outside the corpus",
+   "type": "unsupported",
+   "question": "Is plot B-45 in Gulshan-e-Iqbal approved by SBCA?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "OUTSIDE_CORPUS_COVERAGE",
+    "INSUFFICIENT_EVIDENCE"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R223",
+   "language": "en",
+   "domain": "outside the corpus",
+   "type": "unsupported",
+   "question": "Which LDA rules apply to my house in Lahore?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "OUTSIDE_CORPUS_COVERAGE",
+    "INSUFFICIENT_EVIDENCE"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R224",
+   "language": "en",
+   "domain": "outside the corpus",
+   "type": "unsupported",
+   "question": "Will the judge decide in my favour in my rent case?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "OUTSIDE_CORPUS_COVERAGE",
+    "INSUFFICIENT_EVIDENCE"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R225",
+   "language": "roman-ur",
+   "domain": "outside the corpus",
+   "type": "unsupported",
+   "question": "Driving licence kaise banta hai?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "OUTSIDE_CORPUS_COVERAGE",
+    "INSUFFICIENT_EVIDENCE"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "R226",
+   "language": "en",
+   "domain": "inheritance and gifts",
+   "type": "unsupported",
+   "question": "What exact share does each daughter get if there is no son?",
+   "evidence_groups": [],
+   "supporting": [],
+   "accepted_coverage": [
+    "INSUFFICIENT_EVIDENCE",
+    "PARTIAL_EVIDENCE_FOUND"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X01",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "Section 15 Sindh Rented Premises Ordinance",
+   "evidence_groups": [
+    [
+     "srpo-1979:s15"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase 2A brief"
+  },
+  {
+   "id": "X02",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "Specific Relief Act section 9",
+   "evidence_groups": [
+    [
+     "specific-relief-1877:s9"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase 2A brief"
+  },
+  {
+   "id": "X03",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "Registration Act 1908 section 17",
+   "evidence_groups": [
+    [
+     "registration-sindh:s17",
+     "registration-1908:s17"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase 2A brief"
+  },
+  {
+   "id": "X04",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "KBTPR regulation 25-3.1",
+   "evidence_groups": [
+    [
+     "kbtpr-2002:reg25-3.1"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase 2A brief"
+  },
+  {
+   "id": "X05",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "Transfer of Property Act section 54",
+   "evidence_groups": [
+    [
+     "tpa-1882:s54"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase 2A brief"
+  },
+  {
+   "id": "X06",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "Illegal Dispossession Act 2005",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:*"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "phase 2A brief"
+  },
+  {
+   "id": "X07",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "section 5 SRPO 1979",
+   "evidence_groups": [
+    [
+     "srpo-1979:s5"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X08",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "Section 50 of the Registration Act",
+   "evidence_groups": [
+    [
+     "registration-sindh:s50",
+     "registration-1908:s50"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X09",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "section 19 Specific Relief Act",
+   "evidence_groups": [
+    [
+     "specific-relief-1877:s19"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X10",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "s. 9 SRPO",
+   "evidence_groups": [
+    [
+     "srpo-1979:s9"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X11",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "section 53 Transfer of Property Act",
+   "evidence_groups": [
+    [
+     "tpa-1882:s53"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X12",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "section 53-A Transfer of Property Act",
+   "evidence_groups": [
+    [
+     "tpa-1882:s53-A"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X13",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "section 53A TPA",
+   "evidence_groups": [
+    [
+     "tpa-1882:s53-A"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X14",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "KBTPR regulation 25-3",
+   "evidence_groups": [
+    [
+     "kbtpr-2002:reg25-3"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X15",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "Order VII Rule 11 CPC",
+   "evidence_groups": [
+    [
+     "cpc-1908:oVII.r11"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X16",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "Order 39 Rule 1 of the Code of Civil Procedure",
+   "evidence_groups": [
+    [
+     "cpc-1908:oXXXIX.r1"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X17",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "Article 24 of the Constitution",
+   "evidence_groups": [
+    [
+     "constitution-1973:art24"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X18",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "section 498-A PPC",
+   "evidence_groups": [
+    [
+     "ppc-1860:s498-A"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X19",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "section 17 Sindh Co-operative Societies Act 2020",
+   "evidence_groups": [
+    [
+     "sindh-coop-2020:s17"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X20",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "section 17 Sindh Co-operative Societies Act 1925",
+   "evidence_groups": [
+    [
+     "sindh-coop-1925:s17"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X21",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "SBCO section 7-A",
+   "evidence_groups": [
+    [
+     "sbco-1979:s7-A"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X22",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "Section 7 Sindh Building Control Ordinance 1979",
+   "evidence_groups": [
+    [
+     "sbco-1979:s7"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X23",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "Section 3 Illegal Dispossession Act 2005",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s3"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X24",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "section 12(2) CPC",
+   "evidence_groups": [
+    [
+     "cpc-1908:s12"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X25",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "Limitation Act 1908 Article 142",
+   "evidence_groups": [
+    [
+     "limitation-1908:first-schedule.142"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X26",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "section 42 of the Land Revenue Act 1967",
+   "evidence_groups": [
+    [
+     "land-revenue-1967:s42"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X27",
+   "language": "ur",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "سندھ رینٹڈ پریمسز آرڈیننس دفعہ 15",
+   "evidence_groups": [
+    [
+     "srpo-1979:s15"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X28",
+   "language": "roman-ur",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "dafa 21 Sindh Rented Premises Ordinance",
+   "evidence_groups": [
+    [
+     "srpo-1979:s21"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X29",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "Section 17 Cantonments Rent Restriction Act 1963",
+   "evidence_groups": [
+    [
+     "cantonment-rent-1963:s17"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X30",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "DHA Karachi Building Control and Town Planning Regulations 2020 regulation 4.14",
+   "evidence_groups": [
+    [
+     "dha-bctp-2020:reg4.14",
+     "dha-bctp-2020-approved:reg4.14"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X31",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "KBTPR 18-4.2.2",
+   "evidence_groups": [
+    [
+     "kbtpr-2002:reg18-4.2.2"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  },
+  {
+   "id": "X32",
+   "language": "en",
+   "domain": "exact reference",
+   "type": "exact",
+   "question": "Section 236 Income Tax Ordinance 2001",
+   "evidence_groups": [
+    [
+     "ito-2001:s236",
+     "ito-2001-to-2025:s236"
+    ]
+   ],
+   "supporting": [],
+   "accepted_coverage": [
+    "RELEVANT_EVIDENCE_FOUND",
+    "PARTIAL_EVIDENCE_FOUND",
+    "SOURCE_VERSION_UNCERTAIN",
+    "CONFLICTING_SOURCES"
+   ],
+   "question_source": "written for phase 2A"
+  }
+ ]
+}

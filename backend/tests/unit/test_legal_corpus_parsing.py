@@ -221,3 +221,49 @@ def test_an_amended_regulation_with_a_footnote_mark_is_its_own_unit():
     provisions, _ = parse(["\n".join(rows)], role="SUBORDINATE", type="REGULATIONS")
     numbers = {p.number for p in provisions}
     assert {"5-1.16", "5-1.17", "5-1.18", "5-1.19"} <= numbers
+
+
+def test_a_letter_after_a_decimal_number_does_not_join_two_definitions():
+    rows = [f'2-{n}. "Term {n}" means something. {FILLER}' for n in range(1, 40)]
+    rows.insert(12, f'1[2-12a. "Architect" means a registered person. {FILLER}]')
+    rows.insert(20, f'2[2-19 (a). "Layout Plan" as defined elsewhere. {FILLER}]')
+    items = by_id(parse(["\n".join(rows)], role="SUBORDINATE", type="REGULATIONS")[0])
+    assert {"reg2-12", "reg2-12a", "reg2-13", "reg2-19", "reg2-19a", "reg2-20"} <= set(items)
+    assert items["reg2-12"].end <= items["reg2-12a"].start
+
+
+def test_pages_that_were_scanned_twice_or_out_of_order_keep_their_units():
+    rows = [f"5-1.{n}. Rule title {n}\n{FILLER}" for n in range(1, 40)]
+    again = [f"5-1.{n}. Rule title {n}\n{FILLER}" for n in (30, 31)]
+    wrap = "The limits printed in regulation\n5-1.7 shall be applied to every plot.\n1.5 feet."
+    table = "Plot sizes\n120-199 70% G+2 3 ft."
+    text = "\n".join([*rows, *again, wrap, table])
+    provisions, report = parse([text], role="SUBORDINATE", type="REGULATIONS")
+    items = by_id(provisions)
+    assert report["units_out_of_order"] == 2
+    assert items["reg5-1.30"].start < items["reg5-1.30~2"].start
+    assert "Rule title 31" not in text[items["reg5-1.30~2"].start : items["reg5-1.30~2"].end]
+    assert not [name for name in items if "199" in name or name == "reg5-1.7~2"]
+
+
+@pytest.mark.parametrize(
+    "words,target,basis",
+    [
+        ("Section 9 of the Transfer of Property Act applies.", "tpa-1882", "TITLE_WITHOUT_YEAR"),
+        ("Section 9, CPC applies.", "cpc-1908", "SHORT_NAME"),
+        ("Section 9 of the Motor Vehicles Act applies.", None, "EXPLICIT_TEXT"),
+    ],
+)
+def test_a_law_named_without_its_year_is_found_only_if_it_is_clear(words, target, basis):
+    laws = {
+        "tpa-1882": instrument(id="tpa-1882", title="Transfer of Property Act, 1882", year=1882),
+        "test-law": instrument(role="JUDGMENT", type="JUDGMENT"),
+    }
+    text = "1. " + words + " " + FILLER + "\n2. " + FILLER
+    found, _ = parsing.parse_document(laws["test-law"], "test-law", "0" * 64, pages([text]))
+    sections = {("tpa-1882", "9"): "tpa-1882:s9", ("cpc-1908", "9"): "cpc-1908:s9"}
+    edge = references.extract_edges(
+        laws["test-law"], "test-law", text, found, references.TitleIndex(laws), sections
+    )[0]
+    assert (edge.target_instrument, edge.basis) == (target, basis)
+    assert (edge.resolution == "RESOLVED") == bool(target)

@@ -1,0 +1,932 @@
+{
+ "configuration": "332b9e7b88bbd58b",
+ "note": "Development questions without an expected provision in the first five. Category, explanation and remedy were written by an AI after reading each case. Held-out questions are not listed, because nobody has read their cases.",
+ "failures": [
+  {
+   "id": "Q002",
+   "domain": "building",
+   "language": "en",
+   "question": "can i put a 3rd floor on my 120 yard house in north karachi or will sbca break it",
+   "expected": [
+    "sbco-1979:s6",
+    "sbco-1979:s7-A",
+    "sbco-1979:s19"
+   ],
+   "retrieved": [
+    "srpo-1979:s15",
+    "srpo-1979:s15-A",
+    "srpo-1979:s14",
+    "cantonment-rent-1963:s17",
+    "karachi-rent-1953:s10"
+   ],
+   "right_law_in_first_five": false,
+   "place": {
+    "joined": 14,
+    "words": null,
+    "meaning": 5
+   },
+   "score_of_first": 0.1482,
+   "score_of_expected": 0.0648,
+   "category": "TERMS",
+   "explanation": "\"house\" and \"tenant\" words pulled the rent law",
+   "remedy": "Tell building questions from rent questions"
+  },
+  {
+   "id": "Q003",
+   "domain": "building",
+   "language": "en",
+   "question": "SBCA has sealed my building for a deviation from the approved plan. What can I do?",
+   "expected": [
+    "sbco-1979:s7-A",
+    "sbco-1979:s19",
+    "sbco-1979:s16"
+   ],
+   "retrieved": [
+    "sbco-1979:s6",
+    "sbco-1979:s5",
+    "dha-bylaws-2020-revised:reg13.11",
+    "shc-suit-754-2024:para65",
+    "sbco-1979:s6-A"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 14,
+    "words": 4,
+    "meaning": 14
+   },
+   "score_of_first": 0.1764,
+   "score_of_expected": 0.0889,
+   "category": "TERMS",
+   "explanation": "No term for a sealed building and how to answer a sealing order",
+   "remedy": "Add review and appeal terms"
+  },
+  {
+   "id": "Q004",
+   "domain": "building",
+   "language": "roman-ur",
+   "question": "Mere parosi ne bina naqshay ke chothi manzil bana li hai, shikayat kahan aur kis qanoon ke tehat karun?",
+   "expected": [
+    "sbco-1979:s7-A",
+    "sbco-1979:s19"
+   ],
+   "retrieved": [
+    "sbco-1979:s6",
+    "sbco-1979:s5",
+    "kbtpr-2002:reg5-2.6",
+    "kbtpr-2002:reg3-2.6",
+    "sbco-1979:s7-E"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 6,
+    "words": 4,
+    "meaning": null
+   },
+   "score_of_first": 0.1456,
+   "score_of_expected": 0.0993,
+   "category": "RANKING",
+   "explanation": "Approval sections beat the penalty sections",
+   "remedy": "Learn weights from more questions"
+  },
+  {
+   "id": "Q022",
+   "domain": "building",
+   "language": "en",
+   "question": "Can officials enter and inspect my building, and at what times?",
+   "expected": [
+    "sbco-1979:s11"
+   ],
+   "retrieved": [
+    "kbtpr-2002:reg3-2.12.2",
+    "kbtpr-2002:reg3-2.12.1",
+    "kbtpr-2002:reg2-107",
+    "kbtpr-2002:reg3-2.12.4",
+    "kbtpr-2002:reg3-2.12"
+   ],
+   "right_law_in_first_five": false,
+   "place": {
+    "joined": 13,
+    "words": 3,
+    "meaning": null
+   },
+   "score_of_first": 0.1343,
+   "score_of_expected": 0.08,
+   "category": "FUSION",
+   "explanation": "Only word search knew the inspection section",
+   "remedy": "Let one strong list keep its first results"
+  },
+  {
+   "id": "Q028",
+   "domain": "zoning",
+   "language": "en",
+   "question": "Can I change my residential plot on a main road to commercial use?",
+   "expected": [
+    "kbtpr-2002:reg18-4.2.1",
+    "kbtpr-2002:reg18-5",
+    "kbtpr-2002:reg18-5.1",
+    "kbtpr-2002:reg18-5.2",
+    "kbtpr-2002:reg18-5.7"
+   ],
+   "retrieved": [
+    "kbtpr-2002:reg18-4.3.1",
+    "kbtpr-2002:reg18-6.2",
+    "kbtpr-2002:reg18-4.2.2",
+    "kbtpr-2002:reg18-4.2",
+    "kbtpr-2002:reg25-14.2"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 8,
+    "words": 4,
+    "meaning": 18
+   },
+   "score_of_first": 0.2403,
+   "score_of_expected": 0.1674,
+   "category": "RANKING",
+   "explanation": "Several rules on change of use, and the labelled ones came later",
+   "remedy": "Group the rules of one chapter"
+  },
+  {
+   "id": "Q029",
+   "domain": "zoning",
+   "language": "en",
+   "question": "Is the 22 January 2019 court ban on changing land use in Karachi still in force?",
+   "expected": [
+    "fcc-c-p-l-a-815-k-of-2016:*"
+   ],
+   "retrieved": [
+    "kbtpr-2002:reg18-4.2.1",
+    "kbtpr-2002:reg18-4.2",
+    "kbtpr-2002:reg18-4.3.1",
+    "kbtpr-2002:reg25-14.2",
+    "shc-suit-754-2024:para89"
+   ],
+   "right_law_in_first_five": false,
+   "place": {
+    "joined": 17,
+    "words": null,
+    "meaning": 11
+   },
+   "score_of_first": 0.211,
+   "score_of_expected": 0.0914,
+   "category": "SOURCE_TYPE",
+   "explanation": "Judgments are ranked down, but the question is about a court order",
+   "remedy": "Do not rank judgments down when the question names a court"
+  },
+  {
+   "id": "Q043",
+   "domain": "zoning",
+   "language": "en",
+   "question": "Which land use rules apply to a plot in Clifton?",
+   "expected": [
+    "cantonments-1924:s178-AA",
+    "cantonments-1924:s178-A",
+    "cantonments-1924:s179"
+   ],
+   "retrieved": [
+    "kbtpr-2002:reg18-4.3.1",
+    "kbtpr-2002:reg18-4.2",
+    "high-density-rules-2011:r4",
+    "kbtpr-2002:reg25-14.2",
+    "kbtpr-2002:reg18-4.2.2"
+   ],
+   "right_law_in_first_five": false,
+   "place": {
+    "joined": null,
+    "words": null,
+    "meaning": null
+   },
+   "score_of_first": 0.1575,
+   "score_of_expected": null,
+   "category": "AUTHORITY",
+   "explanation": "Clifton has two authorities. The provincial rules came first",
+   "remedy": "Search each possible authority on its own"
+  },
+  {
+   "id": "Q053",
+   "domain": "tenancy",
+   "language": "en",
+   "question": "landlord says leave by friday or he will change the locks. can he do that",
+   "expected": [
+    "srpo-1979:s13"
+   ],
+   "retrieved": [
+    "srpo-1979:s15",
+    "srpo-1979:s14",
+    "srpo-1979:s15-A",
+    "srpo-1979:s17",
+    "srpo-1979:s5"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 14,
+    "words": 8,
+    "meaning": null
+   },
+   "score_of_first": 0.2543,
+   "score_of_expected": 0.1111,
+   "category": "TERMS",
+   "explanation": "No term for changed locks",
+   "remedy": "Add terms for eviction without an order"
+  },
+  {
+   "id": "Q067",
+   "domain": "tenancy",
+   "language": "en",
+   "question": "Can a retired or widowed landlord get a house back faster?",
+   "expected": [
+    "srpo-1979:s14"
+   ],
+   "retrieved": [
+    "specific-relief-1877:s10",
+    "cpc-1908:oII.r4",
+    "specific-relief-1877:s8",
+    "shc-const-p-4725-2015:para17",
+    "srpo-1979:s11"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 6,
+    "words": 14,
+    "meaning": 4
+   },
+   "score_of_first": 0.1807,
+   "score_of_expected": 0.1343,
+   "category": "TERMS",
+   "explanation": "\"Get back\" was read as recovery of possession",
+   "remedy": "Prefer the tenancy reading when a landlord is named"
+  },
+  {
+   "id": "Q074",
+   "domain": "tenancy",
+   "language": "en",
+   "question": "How is an eviction order carried out if the tenant will not leave?",
+   "expected": [
+    "srpo-1979:s22"
+   ],
+   "retrieved": [
+    "srpo-1979:s15",
+    "srpo-1979:s14",
+    "srpo-1979:s13",
+    "karachi-rent-1953:s10",
+    "srpo-1979:s16"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": null,
+    "words": null,
+    "meaning": 16
+   },
+   "score_of_first": 0.2793,
+   "score_of_expected": null,
+   "category": "RANKING",
+   "explanation": "Eviction grounds beat the short section on enforcement",
+   "remedy": "Better model or learned weights"
+  },
+  {
+   "id": "Q084",
+   "domain": "sale and registration",
+   "language": "en",
+   "question": "seller took token money now refuses to sell, can i force him",
+   "expected": [
+    "specific-relief-1877:s12"
+   ],
+   "retrieved": [
+    "tpa-1882:s55",
+    "specific-relief-1877:s25",
+    "tpa-1882:s54",
+    "specific-relief-1877:s27-A",
+    "specific-relief-1877:s14"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 8,
+    "words": 10,
+    "meaning": 9
+   },
+   "score_of_first": 0.2291,
+   "score_of_expected": 0.1201,
+   "category": "RANKING",
+   "explanation": "Sale sections beat specific performance",
+   "remedy": "Learn weights from more questions"
+  },
+  {
+   "id": "Q086",
+   "domain": "sale and registration",
+   "language": "en",
+   "question": "The seller sold the same house to someone else after taking my advance. Who has the better right?",
+   "expected": [
+    "specific-relief-1877:s27"
+   ],
+   "retrieved": [
+    "tpa-1882:s55",
+    "tpa-1882:s54",
+    "ito-2001:s236-C",
+    "tpa-1882:s101",
+    "tpa-1882:s51"
+   ],
+   "right_law_in_first_five": false,
+   "place": {
+    "joined": null,
+    "words": 14,
+    "meaning": null
+   },
+   "score_of_first": 0.2192,
+   "score_of_expected": null,
+   "category": "TERMS",
+   "explanation": "Second sale after an agreement was not recognised",
+   "remedy": "Add the case of a second buyer after an agreement"
+  },
+  {
+   "id": "Q091",
+   "domain": "sale and registration",
+   "language": "en",
+   "question": "How much stamp duty is due on a sale deed in Karachi this year?",
+   "expected": [
+    "stamp-sindh:schedule-i.23",
+    "stamp-sindh:s3"
+   ],
+   "retrieved": [
+    "stamp-1899:s4",
+    "stamp-1899:s28",
+    "stamp-sindh:s4",
+    "stamp-sindh:s28",
+    "stamp-1899:s27"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 14,
+    "words": 9,
+    "meaning": null
+   },
+   "score_of_first": 0.1793,
+   "score_of_expected": 0.1066,
+   "category": "TABLE",
+   "explanation": "The rate is in a schedule row with few words",
+   "remedy": "Index schedule rows with the name of the deed"
+  },
+  {
+   "id": "Q102",
+   "domain": "sale and registration",
+   "language": "ur",
+   "question": "کیا صرف اسٹامپ پیپر پر لکھے معاہدے سے مکان میرے نام ہو جاتا ہے؟",
+   "expected": [
+    "tpa-1882:s54",
+    "registration-sindh:s17",
+    "registration-sindh:s49",
+    "registration-1908:s17",
+    "registration-1908:s49"
+   ],
+   "retrieved": [
+    "specific-relief-1877:s12",
+    "specific-relief-1877:s14",
+    "specific-relief-1877:s16",
+    "specific-relief-1877:s28",
+    "specific-relief-1877:s22"
+   ],
+   "right_law_in_first_five": false,
+   "place": {
+    "joined": null,
+    "words": null,
+    "meaning": null
+   },
+   "score_of_first": 0.1624,
+   "score_of_expected": null,
+   "category": "LANGUAGE",
+   "explanation": "Urdu: only the agreement was recognised, not registration",
+   "remedy": "Larger multilingual model"
+  },
+  {
+   "id": "Q116",
+   "domain": "title and records",
+   "language": "en",
+   "question": "I bought a house in my brother's name with my own money. Can I claim it back?",
+   "expected": [
+    "benami-2017:s3",
+    "benami-2017:s4",
+    "benami-2017:s2"
+   ],
+   "retrieved": [
+    "benami-2017:s5",
+    "benami-2017:s22",
+    "tpa-1882:s55",
+    "tpa-1882:s54",
+    "benami-2017:s24"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 6,
+    "words": 6,
+    "meaning": 14
+   },
+   "score_of_first": 0.1676,
+   "score_of_expected": 0.1309,
+   "category": "RANKING",
+   "explanation": "Neighbouring sections of the same Act came first",
+   "remedy": "Show the whole short Act"
+  },
+  {
+   "id": "Q119",
+   "domain": "title and records",
+   "language": "en",
+   "question": "There are two deeds for the same plot, one registered and one not. Which one wins?",
+   "expected": [
+    "registration-sindh:s50",
+    "registration-1908:s50"
+   ],
+   "retrieved": [
+    "registration-1908:s17",
+    "registration-1908:s48",
+    "registration-sindh:s17",
+    "registration-sindh:s48",
+    "registration-sindh:s19-A"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 6,
+    "words": 1,
+    "meaning": 9
+   },
+   "score_of_first": 0.1891,
+   "score_of_expected": 0.163,
+   "category": "FUSION",
+   "explanation": "Word search had it first, meaning search did not",
+   "remedy": "Let one strong list keep its first results"
+  },
+  {
+   "id": "Q122",
+   "domain": "title and records",
+   "language": "ur",
+   "question": "کیا فرد یا میوٹیشن ملکیت کا مکمل ثبوت ہے؟",
+   "expected": [
+    "land-revenue-1967:s52"
+   ],
+   "retrieved": [
+    "bogus-entries-2009:s2",
+    "land-revenue-1967:s41",
+    "land-revenue-1967:s50",
+    "land-revenue-1967:s40",
+    "land-revenue-1967:s42"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 16,
+    "words": 11,
+    "meaning": null
+   },
+   "score_of_first": 0.1213,
+   "score_of_expected": 0.075,
+   "category": "LANGUAGE",
+   "explanation": "Urdu: evidence value of a record was not recognised",
+   "remedy": "Larger multilingual model"
+  },
+  {
+   "id": "Q126",
+   "domain": "inheritance and gifts",
+   "language": "en",
+   "question": "My father died before my grandfather. Do I get a share?",
+   "expected": [
+    "mflo-1961:s4"
+   ],
+   "retrieved": [
+    "succession-1925:s44",
+    "succession-1925:s53",
+    "succession-1925:s47",
+    "succession-1925:s40",
+    "succession-1925:s45"
+   ],
+   "right_law_in_first_five": false,
+   "place": {
+    "joined": 10,
+    "words": 6,
+    "meaning": null
+   },
+   "score_of_first": 0.1694,
+   "score_of_expected": 0.1023,
+   "category": "TERMS",
+   "explanation": "A grandchild's share was not recognised",
+   "remedy": "Add terms for grandchildren"
+  },
+  {
+   "id": "Q131",
+   "domain": "inheritance and gifts",
+   "language": "en",
+   "question": "Do I need a succession certificate to transfer a house?",
+   "expected": [
+    "succession-1925:s370",
+    "succession-1925:s212",
+    "shc-h-c-a-384-2022:*"
+   ],
+   "retrieved": [
+    "sindh-succession-2021:s3",
+    "sindh-succession-2021:s6",
+    "sindh-succession-2021:s10",
+    "succession-1925:s385",
+    "sindh-succession-rules-2020:part2-r2"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 8,
+    "words": 10,
+    "meaning": 10
+   },
+   "score_of_first": 0.2604,
+   "score_of_expected": 0.1614,
+   "category": "OTHER_LAW",
+   "explanation": "The newer Sindh Act came first. It may be as good an answer",
+   "remedy": "Have a lawyer review the label"
+  },
+  {
+   "id": "Q138",
+   "domain": "inheritance and gifts",
+   "language": "en",
+   "question": "How is a Christian owner's house divided if there is no will?",
+   "expected": [
+    "succession-1925:s33",
+    "succession-1925:s37"
+   ],
+   "retrieved": [
+    "succession-1925:s54",
+    "succession-1925:s41",
+    "succession-1925:s33-A",
+    "succession-1925:s47",
+    "succession-1925:s34"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 6,
+    "words": 3,
+    "meaning": 8
+   },
+   "score_of_first": 0.2184,
+   "score_of_expected": 0.1717,
+   "category": "FUSION",
+   "explanation": "Neighbouring sections on intestate shares came first",
+   "remedy": "Show the whole chapter"
+  },
+  {
+   "id": "Q142",
+   "domain": "disputes and possession",
+   "language": "en",
+   "question": "I was thrown out of my house without a court order. How do I get back in?",
+   "expected": [
+    "specific-relief-1877:s9"
+   ],
+   "retrieved": [
+    "illegal-dispossession-2005:s7",
+    "illegal-dispossession-2005:s3",
+    "illegal-dispossession-2005:s8",
+    "cpc-1908:oLI",
+    "srpo-1979:s15"
+   ],
+   "right_law_in_first_five": false,
+   "place": {
+    "joined": 8,
+    "words": 14,
+    "meaning": null
+   },
+   "score_of_first": 0.2196,
+   "score_of_expected": 0.0971,
+   "category": "OTHER_LAW",
+   "explanation": "The Illegal Dispossession Act came first. It may be as good an answer",
+   "remedy": "Have a lawyer review the label"
+  },
+  {
+   "id": "Q151",
+   "domain": "disputes and possession",
+   "language": "en",
+   "question": "How long do I have to sue to recover my land?",
+   "expected": [
+    "limitation-1908:first-schedule.142"
+   ],
+   "retrieved": [
+    "specific-relief-1877:s10",
+    "cpc-1908:oII.r4",
+    "cpc-1908:oXX.r12",
+    "limitation-1908:first-schedule.3",
+    "cpc-1908:oXX.r9"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 17,
+    "words": null,
+    "meaning": null
+   },
+   "score_of_first": 0.2317,
+   "score_of_expected": 0.0702,
+   "category": "TABLE",
+   "explanation": "The time limit is a table row with few words",
+   "remedy": "Index rows with the kind of case"
+  },
+  {
+   "id": "Q153",
+   "domain": "disputes and possession",
+   "language": "en",
+   "question": "Someone used my fake signature on a transfer paper. What offence is it?",
+   "expected": [
+    "ppc-1860:s463",
+    "ppc-1860:s464",
+    "ppc-1860:s465",
+    "ppc-1860:s467",
+    "ppc-1860:s471"
+   ],
+   "retrieved": [
+    "ppc-1860:s468",
+    "ppc-1860:s469",
+    "ppc-1860:s466",
+    "ppc-1860:s475",
+    "ppc-1860:s474"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 9,
+    "words": 3,
+    "meaning": 2
+   },
+   "score_of_first": 0.1676,
+   "score_of_expected": 0.1048,
+   "category": "RANKING",
+   "explanation": "Neighbouring forgery sections came first",
+   "remedy": "Show neighbouring offences together"
+  },
+  {
+   "id": "Q182",
+   "domain": "cooperative societies",
+   "language": "en",
+   "question": "society allotted my plot to someone else, what now",
+   "expected": [
+    "sindh-coop-2020:s73"
+   ],
+   "retrieved": [
+    "sindh-coop-2020:s32",
+    "sindh-coop-2020:s27",
+    "sindh-coop-1925:s54",
+    "sindh-coop-1925:s55",
+    "sindh-coop-2020:s68"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 8,
+    "words": 4,
+    "meaning": null
+   },
+   "score_of_first": 0.1307,
+   "score_of_expected": 0.1038,
+   "category": "RANKING",
+   "explanation": "Membership sections beat the dispute section",
+   "remedy": "Learn weights from more questions"
+  },
+  {
+   "id": "Q183",
+   "domain": "cooperative societies",
+   "language": "en",
+   "question": "My society dispute started in 2015. Does the 1925 Act or the 2020 Act apply?",
+   "expected": [
+    "sindh-coop-2020:s119"
+   ],
+   "retrieved": [
+    "sindh-coop-1925:s54",
+    "sindh-coop-1925:s55",
+    "sindh-coop-rules-2020:r53",
+    "sindh-coop-2020:s73",
+    "sindh-coop-2020:s68"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 7,
+    "words": null,
+    "meaning": 3
+   },
+   "score_of_first": 0.2365,
+   "score_of_expected": 0.132,
+   "category": "RANKING",
+   "explanation": "The old Act came first, the repeal section seventh",
+   "remedy": "Always add the repeal section when two Acts are named"
+  },
+  {
+   "id": "Q198",
+   "domain": "consumer",
+   "language": "en",
+   "question": "Can I use the consumer court and complain to SBCA at the same time?",
+   "expected": [
+    "consumer-2014:s3"
+   ],
+   "retrieved": [
+    "consumer-2014:s32",
+    "consumer-2014:s21",
+    "consumer-2014:s29",
+    "consumer-2014:s31",
+    "consumer-2014:s23"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": null,
+    "words": null,
+    "meaning": null
+   },
+   "score_of_first": 0.2393,
+   "score_of_expected": null,
+   "category": "TERMS",
+   "explanation": "\"In addition to other law\" was not recognised",
+   "remedy": "Add terms for parallel remedies"
+  },
+  {
+   "id": "Q199",
+   "domain": "special areas",
+   "language": "en",
+   "question": "Who approves a building plan in a Karachi cantonment?",
+   "expected": [
+    "cantonments-1924:s178-A",
+    "cantonments-1924:s179",
+    "cantonments-1924:s181"
+   ],
+   "retrieved": [
+    "sbco-1979:s6",
+    "kbtpr-2002:reg3-2.6",
+    "kbtpr-2002:reg3-2.9",
+    "sbco-1979:s6-A",
+    "sbco-1979:s3"
+   ],
+   "right_law_in_first_five": false,
+   "place": {
+    "joined": null,
+    "words": null,
+    "meaning": null
+   },
+   "score_of_first": 0.1676,
+   "score_of_expected": null,
+   "category": "AUTHORITY",
+   "explanation": "The provincial building law came first for a cantonment",
+   "remedy": "Rank by the authority of the place"
+  },
+  {
+   "id": "Q201",
+   "domain": "special areas",
+   "language": "en",
+   "question": "How many floors can I build on a 500 square yard house plot in DHA Karachi?",
+   "expected": [
+    "dha-bctp-2020:reg4.1",
+    "dha-bctp-2020-approved:reg4.1"
+   ],
+   "retrieved": [
+    "dha-bctp-2020:reg1.1",
+    "dha-bctp-2020:reg2.14",
+    "dha-surrender-deed:p4",
+    "dha-gpa:p5",
+    "dha-hiba:p3"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": null,
+    "words": null,
+    "meaning": null
+   },
+   "score_of_first": 0.2143,
+   "score_of_expected": null,
+   "category": "TABLE",
+   "explanation": "The number of floors is in a table with few words",
+   "remedy": "Index table rows"
+  },
+  {
+   "id": "Q202",
+   "domain": "special areas",
+   "language": "en",
+   "question": "Can I run an office from my DHA house?",
+   "expected": [
+    "dha-bctp-2020:reg4.14",
+    "dha-bctp-2020:reg4.12",
+    "dha-bctp-2020-approved:reg4.14",
+    "dha-bctp-2020-approved:reg4.12",
+    "dha-bylaws-2020-revised:reg4.14",
+    "dha-bylaws-2020-revised:reg4.12"
+   ],
+   "retrieved": [
+    "dha-hiba:p4",
+    "dha-hiba:p6",
+    "dha-bctp-2020:reg18.2.3",
+    "dha-bctp-2020-approved:reg18.2.3",
+    "dha-hiba:p3"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": null,
+    "words": null,
+    "meaning": 6
+   },
+   "score_of_first": 0.1968,
+   "score_of_expected": null,
+   "category": "SOURCE_TYPE",
+   "explanation": "DHA forms beat DHA building rules",
+   "remedy": "Rank forms below rules"
+  },
+  {
+   "id": "Q203",
+   "domain": "special areas",
+   "language": "roman-ur",
+   "question": "Kya hamari katchi abadi regularize ho sakti hai?",
+   "expected": [
+    "katchi-abadis-1987:s19"
+   ],
+   "retrieved": [
+    "katchi-regulations-1993:reg5",
+    "katchi-regulations-1993:reg21",
+    "katchi-abadis-1987:s20",
+    "katchi-regulations-1993:reg33",
+    "katchi-regulations-1993:schedule-a"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 10,
+    "words": 9,
+    "meaning": 16
+   },
+   "score_of_first": 0.1833,
+   "score_of_expected": 0.1173,
+   "category": "RANKING",
+   "explanation": "Regulations beat the section of the Act",
+   "remedy": "Learn weights from more questions"
+  },
+  {
+   "id": "Q204",
+   "domain": "special areas",
+   "language": "en",
+   "question": "Can a goth resident get ownership papers?",
+   "expected": [
+    "goth-abad-1987:s3",
+    "goth-abad-1987:s5"
+   ],
+   "retrieved": [
+    "goth-abad-rules-2008:r7",
+    "goth-abad-rules-2008:r5",
+    "goth-abad-1987:s13",
+    "goth-abad-rules-2008:r1",
+    "goth-abad-1987:s8"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 7,
+    "words": 2,
+    "meaning": null
+   },
+   "score_of_first": 0.156,
+   "score_of_expected": 0.1178,
+   "category": "RANKING",
+   "explanation": "Rules beat the section of the Act",
+   "remedy": "Learn weights from more questions"
+  },
+  {
+   "id": "Q207",
+   "domain": "special areas",
+   "language": "en",
+   "question": "My plot is in an MDA scheme. Which law controls it?",
+   "expected": [
+    "malir-da-1993:*"
+   ],
+   "retrieved": [
+    "cpc-1908:oXXI.r54",
+    "fbr-valuation-karachi-2024:p1",
+    "land-revenue-1967:s90",
+    "local-councils-property-2017:r10",
+    "succession-1925:s169"
+   ],
+   "right_law_in_first_five": false,
+   "place": {
+    "joined": 10,
+    "words": 8,
+    "meaning": null
+   },
+   "score_of_first": 0.0851,
+   "score_of_expected": 0.0488,
+   "category": "TERMS",
+   "explanation": "\"MDA\" is not in the list of short names",
+   "remedy": "Add names of authorities"
+  },
+  {
+   "id": "R201",
+   "domain": "tenancy",
+   "language": "en",
+   "question": "My landlord wants me to leave my apartment immediately.",
+   "expected": [
+    "srpo-1979:s13"
+   ],
+   "retrieved": [
+    "srpo-1979:s15",
+    "srpo-1979:s14",
+    "srpo-1979:s5",
+    "srpo-1979:s15-A",
+    "cantonment-rent-1963:s17-A"
+   ],
+   "right_law_in_first_five": true,
+   "place": {
+    "joined": 12,
+    "words": 10,
+    "meaning": null
+   },
+   "score_of_first": 0.2614,
+   "score_of_expected": 0.1111,
+   "category": "RANKING",
+   "explanation": "Grounds of eviction beat the section that forbids it",
+   "remedy": "Always add section 13 with sections 14 and 15"
+  }
+ ]
+}

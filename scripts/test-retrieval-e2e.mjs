@@ -97,8 +97,9 @@ try {
   await shot("1-exact");
 
   // The highlight only wraps words. The text of the page is the text of the source.
-  await run("document.querySelectorAll('li details')[1].open = true");
-  await until(() => run("/chunks: \\d+/.test(document.querySelectorAll('li details')[1].textContent)"), "the whole provision");
+  const whole = "[...document.querySelectorAll('li details')].find(d => d.innerText.startsWith('Whole provision'))";
+  await run(`${whole}.open = true`);
+  await until(() => run(`/chunks: \\d+/.test(${whole}.textContent)`), "the whole provision");
   assert(await run("document.querySelectorAll('mark').length > 0"), "The matching part is marked");
 
   await search("KBTPR regulation 25-3.1");

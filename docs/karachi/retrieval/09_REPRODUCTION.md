@@ -34,7 +34,7 @@ backend\.venv\Scripts\python scripts/legal_index.py import
 backend\.venv\Scripts\python scripts/legal_index.py build
 ```
 
-@BUILD_TIME@ You can stop it and run it again. `--lexical-only` builds an index without a model in about two minutes.
+On the test laptop the build takes about an hour: 41 s to import, 2.3 minutes to cut, and about 55 minutes to embed at 12.5 chunks a second. Other work at the same time halved that speed. You can stop it and run it again. `--lexical-only` builds an index without a model in about two minutes.
 
 ## Use
 

@@ -2,8 +2,27 @@
  "phase": "2A",
  "branch": "karachi-version",
  "started_from": "868996b",
- "done": ["audit", "corpus repair", "schema", "import", "chunking", "model comparison", "word search", "engine", "evidence package", "explorer page", "unit and database tests"],
- "running": "embedding with multilingual-e5-small (scripts/legal_index.py build, resumable)",
- "next": ["tune on development questions", "freeze", "held-out once", "results and limits documents", "supervisor report", "push"],
- "held_out_questions_read": false
+ "state": "complete, waiting for review",
+ "done": [
+  "audit",
+  "corpus repair",
+  "schema",
+  "import",
+  "chunking",
+  "model comparison",
+  "embedding",
+  "tuning on development questions",
+  "freeze",
+  "experiments A to F",
+  "held-out once",
+  "failure analysis",
+  "explorer page",
+  "tests",
+  "documents",
+  "supervisor report"
+ ],
+ "next": [
+  "Phase 2B, only when asked"
+ ],
+ "held_out_set": "used once on 2026-12-26 after the freeze. Its failures were not read."
 }

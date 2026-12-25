@@ -14,7 +14,31 @@ Five texts are kept apart:
 | Input of the model, by its SHA-256 | Decides whether a vector can be reused |
 | The marked part on the page | Offsets only, so the text is not touched |
 
-@CHUNK_TABLE@
+| In the index | |
+|---|---|
+| Chunks | 40,412, with 40,321 different texts (91 repeated) |
+| Parents | 20,885 sections, regulations or paragraphs |
+| Chunks that are part of a longer parent | 23,615 |
+| Tokens, mean | 157 |
+| Tokens, 10% / half / 90% / 95% / 99% | 68 / 169 / 228 / 235 / 244 |
+| Largest | 255 of 256 allowed. The model reads 512, so nothing is cut off |
+| Provisions left out | 179, all unreadable |
+| Failures | 0 |
+| Time to cut | 140 s |
+
+### Size and shape
+
+The same 167 questions were asked against 453 provisions, cut in five ways and embedded with the chosen model.
+
+| Way | Chunks | Mean tokens | Recall@5 | Recall@10 | MRR |
+|---|---|---|---|---|---|
+| 256 packed | 1,935 | 184 | 0.578 | 0.656 | 0.464 |
+| 384 packed | 1,180 | 257 | 0.574 | 0.658 | 0.457 |
+| 512 packed | 889 | 318 | 0.580 | 0.646 | 0.456 |
+| 256 leaf | 2,431 | 154 | 0.576 | 0.653 | 0.456 |
+| 256 packed, no context line | 1,426 | 171 | 0.494 | 0.611 | 0.405 |
+
+Size makes no measurable difference. 256 tokens were kept, because the matching part is then shorter to show. The context line clearly helps. "Leaf" keeps each clause alone, and "packed" joins short neighbours.
 
 ## Model comparison
 

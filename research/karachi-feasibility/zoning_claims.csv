@@ -1,0 +1,15 @@
+﻿id,example_claim,provision,method,what_the_tool_can_say,abstain_when,priority
+Z01,"This park, school or playground plot can become shops",KB&TPR 18-4.1.1,"Fixed rule, needs plot type",contradicted by the printed rule when the plot is shown to be an amenity plot,Plot type not proven,P0
+Z02,This plot is on a declared commercial road,18-13.1,Exact road list plus limits,match or no match with the printed list,Road limits unclear or a newer list exists,P0
+Z03,A residential plot on a declared road is automatically commercial,"18-4.2.1, 18-8.1",Fixed rule,contradicted: approval is still required,Never,P0
+Z04,A house plot on a small inner road can be made commercial,18-4.8,Road width plus declared list,not considered below 200 ft unless the road is declared open,Width unknown,P0
+Z05,A clinic or school can open in a residential plot,"18-4.2.2, 25-5.2",Rule plus size table,possible only with permission after public objections,Any step not proven,P1
+Z06,N floors are allowed on this commercial plot,25-3.1,Size table lookup,"compare with table, state exceptions","Area falls in 25-9, height limits, allotment terms, or no floor number printed",P0
+Z07,This covered area is allowed (FAR),25-2 to 25-6,Arithmetic,computed value with inputs shown,Plot size row missing,P1
+Z08,A G+2 house is allowed on this plot,25-2.2.2,Size and height rule,second floor needs extra charges up to 399 sq yd,Printed feet and metres disagree,P1
+Z09,The neighbours were asked before the change of use,18-5.3,Public notice in three newspapers,only if the notice is supplied,No notice supplied,P2
+Z10,This residential plot can be divided,18-3 (Karachi text),Size rule,to be read by eye before use,Until the Karachi text is checked,P1
+Z11,A marriage hall can run here,"18-14, 18-15","Road, width and 2000 sq yd rule",rule result with conditions,Existing regularised halls,P2
+Z12,The road will be widened,16-2 and road list,Exact list,listed or not listed in the printed table,Newer schemes,P2
+Z13,This plot's zone is residential or commercial,"KDA Order art. 40, KSDP-2020 map",No plot-level public register found,none,"Always, until an official map or document is supplied",P0 (abstain well)
+Z14,My plot is approved for commercial use today,Permission letter,Ask for the letter and verify with SMPA,none,Always,P0 (abstain well)

@@ -1,0 +1,84 @@
+document,sha256_12,layer,pages,method,fields_found,fields_tried,needs_human_check,verification
+Year-2010__De_Comfort_Villas,6b929dac49b7,legacy .doc,,olefile raw text (Word 97 format),18,40,yes,bytes and source recorded; content not verified
+Year-2011__North_Corner,a5c7d907ee2e,legacy .doc,,olefile raw text (Word 97 format),24,40,yes,bytes and source recorded; content not verified
+Year-2012__Aviation_Enclave,ba64a37cfdea,legacy .doc,,olefile raw text (Word 97 format),19,40,yes,bytes and source recorded; content not verified
+Year-2013__Sarah_Pride,a3d01b0b779b,digital text,2,PyMuPDF text layer,22,40,spot check,bytes and source recorded; content not verified
+Year-2013__Nasla_Tower,d3faf0a2d115,digital text,2,PyMuPDF text layer,23,40,spot check,bytes and source recorded; content not verified
+Year-2014__01_Madina_Residency,8d90006cca72,digital text,2,PyMuPDF text layer,22,40,spot check,bytes and source recorded; content not verified
+Year-2014__55_Amin_Heights,774c14f7f997,digital text,2,PyMuPDF text layer,21,40,spot check,bytes and source recorded; content not verified
+Year-2015__29_Sawera_Excellency,e17cfb7ad0e8,digital text,2,PyMuPDF text layer,23,40,spot check,bytes and source recorded; content not verified
+Year-2015__85_A.T._One_Tower,545544b493a6,digital text,2,PyMuPDF text layer,23,40,spot check,bytes and source recorded; content not verified
+Year-2016__15_Best_Home_Residency,d41b248a2d84,digital text,2,PyMuPDF text layer,23,40,spot check,bytes and source recorded; content not verified
+Year-2016__57_Barkati_Villas,0e6233bd8db3,digital text,2,PyMuPDF text layer,19,40,spot check,bytes and source recorded; content not verified
+Year-2017__42_I-Con_Trade_Centre,a520ad98275a,digital text,2,PyMuPDF text layer,19,40,spot check,bytes and source recorded; content not verified
+Year-2018__01-_MS_Al-Rafay_Heights_Revised_,4f780f909e74,digital text,2,PyMuPDF text layer,23,40,spot check,bytes and source recorded; content not verified
+Year-2018__07-Sand_View,49fdf076f9e3,digital text,2,PyMuPDF text layer,21,40,spot check,bytes and source recorded; content not verified
+Year-2019__Bagh-e-Hasan,b0b3064275c2,image only,2,rapid200 + tess200 + tess300,9,40,yes,bytes and source recorded; content not verified
+Year-2019__Needs_Tower,fed5542a2ed9,image only,2,rapid200 + tess200 + tess300,22,40,yes,bytes and source recorded; content not verified
+Year-2020__Blue_Line-07,75dc7ec9021b,image only,2,rapid200 + tess200 + tess300,24,40,yes,fields verified by eye
+Year-2020__Jafco_Mall_Apartment,b44c429a48df,image only,2,rapid200 + tess200 + tess300,23,40,yes,bytes and source recorded; content not verified
+Year-2021__The_Court_Sky_Tower,80dc613fcd6e,image only,2,rapid200 + tess200 + tess300,26,40,yes,bytes and source recorded; content not verified
+Year-2021__Burj-al-Jinnah,deb1e0020e3d,image only,2,rapid200 + tess200 + tess300,25,40,yes,fields verified by eye
+Year-2022__Sohni_Saiban,0ca8648f730f,image only,2,rapid200 + tess200 + tess300,27,40,yes,bytes and source recorded; content not verified
+Year-2022__Star_Mansion,f8c205a69de1,image only,2,rapid200 + tess200 + tess300,22,40,yes,bytes and source recorded; content not verified
+Year-2023__Burj_Al_Star,35a6fd4a8a1e,image only,2,rapid200 + tess200 + tess300,22,40,yes,bytes and source recorded; content not verified
+Year-2023__Eastern_Royal_Residency,aa97924db11c,image only,2,rapid200 + tess200 + tess300,18,40,yes,bytes and source recorded; content not verified
+Year-2024__Globe_Residency-II,b52b7bd2bf6d,image only,2,rapid200 + tess200 + tess300,26,40,yes,fields verified by eye
+Year-2024__Globe_Residency-I,ce2c4e309708,image only,2,rapid200 + tess200 + tess300,24,40,yes,bytes and source recorded; content not verified
+Year-2024__Armani_Sky_Line,29b2bd19466e,image only,2,rapid200 + tess200 + tess300,28,40,yes,bytes and source recorded; content not verified
+Year-2024__Rubi_Cinema_Shopping_Mall,bf4963480ebb,image only,2,rapid200 + tess200 + tess300,21,40,yes,fields verified by eye
+Year-2024__Sam_Imperial_Corrigendum_New,13efe470692d,image only,1,rapid200 + tess200 + tess300,15,40,yes,fields verified by eye
+Year-2025__Globe_Residency_III,c42dff88f223,image only,2,rapid200 + tess200 + tess300,25,40,yes,bytes and source recorded; content not verified
+Year-2025__Globe_Residency_V,0fb593bc7a29,image only,2,rapid200 + tess200 + tess300,23,40,yes,fields verified by eye
+Year-2025__The_Court_Garden,47e2018c0904,image only,2,rapid200 + tess200,27,40,yes,bytes and source recorded; content not verified
+Year-2026__Silver_Tower,c22d9c8633bb,image only,2,rapid200 + tess200,23,40,yes,fields verified by eye
+Year-2026__Aroma_Heights,8deb3fd3add2,image only,2,rapid200 + tess200,24,40,yes,bytes and source recorded; content not verified
+Year-2026__Amal_Arcade,de96931066ae,"scanner OCR layer, unreliable",2,rapid200 + tess200,22,40,yes,fields verified by eye
+Year-2026__Chapal_Courtyard-III,066b6b19e375,image only,2,rapid200 + tess200,25,40,yes,fields verified by eye
+Year-2026__Al-Wakeel_Plaza,dd71e87ca9f9,image only,2,rapid200 + tess200 + tess300,25,40,yes,bytes and source recorded; content not verified
+Year-2026__Creek_Tower,1d45fcb0aa36,image only,2,rapid200 + tess200,24,40,yes,bytes and source recorded; content not verified
+Year-2026__Diamond_Twin_Tower,b33f89002bbf,image only,2,rapid200 + tess200,25,40,yes,bytes and source recorded; content not verified
+Year-2026__Marina_Residency,20eb06b40210,image only,2,rapid200 + tess200,21,40,yes,bytes and source recorded; content not verified
+Year-2026__One_Victoria,127a1ec3cd90,image only,2,rapid200 + tess200,24,40,yes,fields verified by eye
+Year-2021__Punjabi_Saudagran_Phase-II,a26036bc55a7,image only,2,rapid200 + tess200 + tess300,19,40,yes,bytes and source recorded; content not verified
+Year-2024__Green_Villas,25720378a7aa,image only,2,rapid200 + tess200 + tess300,16,40,yes,bytes and source recorded; content not verified
+Year-2026__Gulshan-E-Shafi_Hakim,e190a674b47c,image only,2,rapid200 + tess200,21,40,yes,fields verified by eye
+Year-2020__Naya_Nazimabad_Apartment-8,64e627970d0e,image only,4,rapid200 + tess200 + tess300,25,40,yes,fields verified by eye
+KB_TPR_full,212af643c77d,image only,390,Tesseract sample or full OCR,,,legal text: yes before citation,bytes and source recorded; content not verified
+SINDH-GOVERNMENT-GAZETTE,8146a35c27c9,image only,27,,,,legal text: yes before citation,bytes and source recorded; content not verified
+RIB_TPR,877ce526a1c3,digital text,190,PyMuPDF text layer,,,legal text: yes before citation,bytes and source recorded; content not verified
+Licensing-Enlistment-of-Professional,8b40c2697f31,image only,2,,,,legal text: yes before citation,bytes and source recorded; content not verified
+R-AM-13-Feb-2014,56d69acae675,digital text,1,PyMuPDF text layer,,,legal text: yes before citation,bytes and source recorded; content not verified
+R-AM-08-Apr-2024,38dd8d358f25,image only,1,Tesseract sample or full OCR,,,legal text: yes before citation,bytes and source recorded; content not verified
+R-AM-25-Sep-2023,ece1055e620e,image only,2,Tesseract sample or full OCR,,,legal text: yes before citation,bytes and source recorded; content not verified
+13072023_The_Sindh_Govt_Gazette,eb4484abe4c6,image only,5,Tesseract sample or full OCR,,,legal text: yes before citation,bytes and source recorded; content not verified
+R-AM-2002-2004,c5b9820b919f,digital text,8,PyMuPDF text layer,,,legal text: yes before citation,bytes and source recorded; content not verified
+R-AM-07-Aug-2025-01,f197aceb780c,image only,1,Tesseract sample or full OCR,,,legal text: yes before citation,bytes and source recorded; content not verified
+R-AM-07-Aug-2025-02,53242dfe0cfc,image only,1,Tesseract sample or full OCR,,,legal text: yes before citation,bytes and source recorded; content not verified
+R-AM-07-Aug-2025-03,88d471bc04a4,image only,2,Tesseract sample or full OCR,,,legal text: yes before citation,bytes and source recorded; content not verified
+R-AM-07-Aug-2025-04,a118f9d2c1a4,image only,1,Tesseract sample or full OCR,,,legal text: yes before citation,bytes and source recorded; content not verified
+R-AM-07-Aug-2025-05,dcfb659df69d,image only,1,Tesseract sample or full OCR,,,legal text: yes before citation,bytes and source recorded; content not verified
+R-AM-07-Aug-2025-06,3782f9496f69,image only,1,Tesseract sample or full OCR,,,legal text: yes before citation,bytes and source recorded; content not verified
+R-AM-07-Aug-2025-07,8a117a47e352,image only,1,Tesseract sample or full OCR,,,legal text: yes before citation,bytes and source recorded; content not verified
+R-AM-07-Aug-2025-08,5bcb614f32b0,image only,3,Tesseract sample or full OCR,,,legal text: yes before citation,bytes and source recorded; content not verified
+R-AM-07-Aug-2025-09,aba4ad1b9d3d,image only,1,Tesseract sample or full OCR,,,legal text: yes before citation,bytes and source recorded; content not verified
+illegal_societies-31-10-2024,d0fa0e28fa1a,image only,3,Tesseract sample or full OCR,,,legal text: yes before citation,bytes and source recorded; content not verified
+List_of_Dangerous_Buildings_30-09-2026,764e6b3a5415,digital text,1,PyMuPDF text layer,,,legal text: yes before citation,bytes and source recorded; content not verified
+Model_Agreement,42de6ff93adf,digital text,5,PyMuPDF text layer,,,legal text: yes before citation,bytes and source recorded; content not verified
+Notification_14-06-23,48382b2d4b55,image only,2,Tesseract sample or full OCR,,,legal text: yes before citation,bytes and source recorded; content not verified
+agp_sbca_performance_audit_2020_21,dd73e7088e86,digital text,51,PyMuPDF text layer,,,legal text: yes before citation,bytes and source recorded; content not verified
+shc_smpa_judgment,0ff98aaf80b1,digital text,6,PyMuPDF text layer,,,legal text: yes before citation,bytes and source recorded; content not verified
+ccp_deceptive_marketing_guidelines,c2c187f1d99a,digital text,21,PyMuPDF text layer,,,legal text: yes before citation,bytes and source recorded; content not verified
+sbco_1979_consolidated_sja,04b258d6d301,digital text,21,PyMuPDF text layer,,,legal text: yes before citation,bytes and source recorded; content not verified
+sindh_consumer_protection_act_sja,700b9e166973,digital text,35,PyMuPDF text layer,,,legal text: yes before citation,bytes and source recorded; content not verified
+sbc_amendment_act_2014,bdab548b4b4c,image only,6,,,,legal text: yes before citation,bytes and source recorded; content not verified
+sbc_amendment_act_2013,0530cfc09131,image only,4,,,,legal text: yes before citation,bytes and source recorded; content not verified
+sindh_consumer_protection_act_gazette,abee57b117f9,image only,23,,,,legal text: yes before citation,bytes and source recorded; content not verified
+sindh_epa_2014,79e525347310,image only,30,,,,legal text: yes before citation,bytes and source recorded; content not verified
+kda_revival_2016,510e6034a618,image only,2,Tesseract sample or full OCR,,,legal text: yes before citation,bytes and source recorded; content not verified
+mda_revival_2013,e8d385e48436,image only,3,,,,legal text: yes before citation,bytes and source recorded; content not verified
+lda_revival_2013,ef8b35fe5e12,image only,3,,,,legal text: yes before citation,bytes and source recorded; content not verified
+registration_amendment_2026,ff70bf36382d,digital text,3,PyMuPDF text layer,,,legal text: yes before citation,bytes and source recorded; content not verified
+sindh_local_gov_amendment_2026,38fe5f69037b,image only,8,,,,legal text: yes before citation,bytes and source recorded; content not verified
+sindh_registration_act_1908_sja,dff8a35b4b92,digital text,41,PyMuPDF text layer,,,legal text: yes before citation,bytes and source recorded; content not verified
+competition_act_2010,4880d4546e11,digital text,32,PyMuPDF text layer,,,legal text: yes before citation,bytes and source recorded; content not verified

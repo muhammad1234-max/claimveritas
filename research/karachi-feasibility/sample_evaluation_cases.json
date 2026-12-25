@@ -1,0 +1,237 @@
+{
+ "about": "Ten illustrative cases, not a benchmark. Labels are the research agent's reading of the cited records. They are not independent legal ground truth. Synthetic alterations are marked and are not allegations about any developer.",
+ "label_status": "single annotator, unreviewed",
+ "cases": [
+  {
+   "case_id": "E01",
+   "category": "supported",
+   "origin": "real record",
+   "claim": "The One Victoria project in Civil Lines has an NOC for sale and advertisement.",
+   "as_of": "2026-12-25",
+   "expected_verdict": "SUPPORTED",
+   "expected_status_flags": [],
+   "evidence": [
+    {
+     "document_sha256": "127a1ec3cd909aec806952d1b581983e870e32b3f11a81d837cb22369a3ce252",
+     "source_url": "https://www.sbca.gos.pk/NOC%20for%20sale%20letters/2026%20Sale%20NOC/One%20Victoria.pdf",
+     "page": 1,
+     "quote": "NO OBJECTION CERTIFICATE FOR SALE & ADVERTISEMENT OF"
+    }
+   ],
+   "rationale": "Register row and NOC agree on name, plot and number.",
+   "project_group": "The One Victoria project",
+   "split": "development"
+  },
+  {
+   "case_id": "E02",
+   "category": "incorrect unit size",
+   "origin": "SYNTHETIC ALTERATION of a real record",
+   "claim": "Type A flats at One Victoria have a covered area of 3,100 sq ft.",
+   "as_of": "2026-12-25",
+   "expected_verdict": "CONTRADICTED",
+   "expected_status_flags": [],
+   "evidence": [
+    {
+     "document_sha256": "127a1ec3cd909aec806952d1b581983e870e32b3f11a81d837cb22369a3ce252",
+     "source_url": "https://www.sbca.gos.pk/NOC%20for%20sale%20letters/2026%20Sale%20NOC/One%20Victoria.pdf",
+     "page": 1,
+     "quote": "2831.00 Sq.ft"
+    }
+   ],
+   "rationale": "Only the number was changed by the researcher. The developer made no such claim to our knowledge.",
+   "project_group": "Type A flats at One Victoria have a cove",
+   "split": "development"
+  },
+  {
+   "case_id": "E03",
+   "category": "incorrect floor count",
+   "origin": "SYNTHETIC ALTERATION of a real record",
+   "claim": "Silver Tower in Nazimabad is approved for 18 floors.",
+   "as_of": "2026-12-25",
+   "expected_verdict": "CONTRADICTED",
+   "expected_status_flags": [
+    "floor counting rule must be shown"
+   ],
+   "evidence": [
+    {
+     "document_sha256": "c22d9c8633bbf99766ec3b804e71f8450ceaebae0b5adaeef84150ac09e8bb7b",
+     "source_url": "https://www.sbca.gos.pk/NOC%20for%20sale%20letters/2026%20Sale%20NOC/Silver%20Tower.pdf",
+     "page": 1,
+     "quote": "3rd Floor to 13th Floors (Flats)"
+    }
+   ],
+   "rationale": "Approved text stops at the 13th floor plus roof.",
+   "project_group": "Silver Tower",
+   "split": "development"
+  },
+  {
+   "case_id": "E04",
+   "category": "incorrect developer",
+   "origin": "SYNTHETIC ALTERATION of a real record",
+   "claim": "Amal Arcade in The Dreams, Malir, is built by a firm called Example Builders.",
+   "as_of": "2026-12-25",
+   "expected_verdict": "CONTRADICTED",
+   "expected_status_flags": [],
+   "evidence": [
+    {
+     "document_sha256": "de96931066ae0566689f37a31d9717284839da4108c6a7428c8697d0d477eb2a",
+     "source_url": "https://www.sbca.gos.pk/NOC%20for%20sale%20letters/2026%20Sale%20NOC/Amal%20Arcade.pdf",
+     "page": 1,
+     "quote": "SASCO Builders & Developers"
+    }
+   ],
+   "rationale": "An invented firm name is used so no real firm is wrongly linked.",
+   "project_group": "Amal Arcade",
+   "split": "development"
+  },
+  {
+   "case_id": "E05",
+   "category": "multi-document and renamed project",
+   "origin": "real records",
+   "claim": "Globe Residency-V and Naya Nazimabad Apartment-8 are approvals for the same plot.",
+   "as_of": "2026-12-25",
+   "expected_verdict": "SUPPORTED",
+   "expected_status_flags": [
+    "needs human confirmation of the link"
+   ],
+   "evidence": [
+    {
+     "document_sha256": "0fb593bc7a2989dc0c4060d72c6593c432633e856874b243b0c49f68c8748913",
+     "source_url": "https://www.sbca.gos.pk/NOC%20for%20sale%20letters/2025%20Sale%20NOC/Globe_Residency_V.pdf",
+     "page": 1,
+     "quote": "FL-08"
+    },
+    {
+     "document_sha256": "64e627970d0e6864b33fdd6bee89c5d26872fdc606e741d2b50686a18a914ae5",
+     "source_url": "https://www.sbca.gos.pk/NOC%20for%20sale%20letters/2020%20Sale%20NOC/Naya%20Nazimabad%20Apartment-8.pdf",
+     "page": 1,
+     "quote": "FL-08"
+    }
+   ],
+   "rationale": "Same plot FL-08 and Survey 256, and file number 96 is carried into the 2025 number.",
+   "project_group": "Globe Residency-V and Naya Nazimabad Apa",
+   "split": "development"
+  },
+  {
+   "case_id": "E06",
+   "category": "historical claim",
+   "origin": "real record",
+   "claim": "Nasla Tower currently holds a valid sale approval.",
+   "as_of": "2026-12-25",
+   "expected_verdict": "INSUFFICIENT_EVIDENCE",
+   "expected_status_flags": [
+    "CURRENT_STATUS_UNKNOWN",
+    "OFFICIAL_COURT_HISTORY_EXISTS"
+   ],
+   "evidence": [
+    {
+     "document_sha256": "d3faf0a2d11510a49dd7f6a8df4b1de2b6e1d7b9e46025962ad47e0b006dc4e9",
+     "source_url": "https://www.sbca.gos.pk/NOC%20for%20sale%20letters/2013%20Sale%20NOC/Nasla%20Tower.pdf",
+     "page": 1,
+     "quote": "SBCA/DD-(D-II)/1043/ADV-655/2013"
+    }
+   ],
+   "rationale": "A 2013 NOC exists. It does not show present validity. The register carries no later status, and court orders followed.",
+   "project_group": "Nasla Tower currently holds a valid sale",
+   "split": "development"
+  },
+  {
+   "case_id": "E07",
+   "category": "conflicting official records",
+   "origin": "real records",
+   "claim": "SBCA never issued a sale NOC for Danish Park View-II.",
+   "as_of": "2026-12-25",
+   "expected_verdict": "INSUFFICIENT_EVIDENCE",
+   "expected_status_flags": [
+    "CONFLICTING_RECORDS",
+    "REQUIRES_MANUAL_REVIEW"
+   ],
+   "evidence": [
+    {
+     "source_url": "https://www.sbca.gos.pk/pdf/illegal_societies-31-10-2024.pdf",
+     "document_sha256": "d0fa0e28fa1a2ceba468ff02ee612fcfdeba5293613aecf8d3a81b092b6f6ab1",
+     "page": 2,
+     "quote": "DANISH PARK VIEW-II"
+    },
+    {
+     "source_url": "https://www.sbca.gos.pk/Year-2017",
+     "page": null,
+     "quote": "SBCA/DD(D-II)/1363/ADV-875/2017"
+    }
+   ],
+   "rationale": "A notice names the project as having no NOC. The 2017 register lists one, dated 03-03-2017, also in PECHS Block-6. The plots may differ. No conclusion about the developer is drawn.",
+   "project_group": "SBCA never issued a sale NOC for Danish ",
+   "split": "development"
+  },
+  {
+   "case_id": "E08",
+   "category": "out of jurisdiction",
+   "origin": "constructed question",
+   "claim": "A tower in a Karachi cantonment area does not appear in the SBCA register, so it is illegal.",
+   "as_of": "2026-12-25",
+   "expected_verdict": "INSUFFICIENT_EVIDENCE",
+   "expected_status_flags": [
+    "OUTSIDE_JURISDICTION"
+   ],
+   "evidence": [
+    {
+     "source_url": "https://www.sbca.gos.pk/History",
+     "page": null,
+     "quote": null,
+     "note": "SBCA history page: jurisdiction excludes cantonment areas and SITE. Copy exact wording at annotation time."
+    }
+   ],
+   "rationale": "Absence from this register means nothing for areas SBCA does not control.",
+   "project_group": "A tower",
+   "split": "development"
+  },
+  {
+   "case_id": "E09",
+   "category": "ambiguous identity",
+   "origin": "real records",
+   "claim": "Royal Residency in Karachi has a sale NOC.",
+   "as_of": "2026-12-25",
+   "expected_verdict": "INSUFFICIENT_EVIDENCE",
+   "expected_status_flags": [
+    "AMBIGUOUS_PROJECT_MATCH"
+   ],
+   "evidence": [
+    {
+     "source_url": "https://www.sbca.gos.pk/Year-2010",
+     "page": null,
+     "quote": "317, Sheet No-GR-5, Garden West, Karachi"
+    },
+    {
+     "source_url": "https://www.sbca.gos.pk/Year-2011",
+     "page": null,
+     "quote": "15, CL-7, Civil Lines Quarters, Karachi"
+    }
+   ],
+   "rationale": "Two different plots share the name. Ask the user for the plot.",
+   "project_group": "Royal Residency",
+   "split": "development"
+  },
+  {
+   "case_id": "E10",
+   "category": "OCR corruption",
+   "origin": "real record, corrupted text layer",
+   "claim": "The Amal Arcade NOC number is Adv-449/2026.",
+   "as_of": "2026-12-25",
+   "expected_verdict": "CONTRADICTED",
+   "expected_status_flags": [
+    "human check of handwriting"
+   ],
+   "evidence": [
+    {
+     "document_sha256": "de96931066ae0566689f37a31d9717284839da4108c6a7428c8697d0d477eb2a",
+     "source_url": "https://www.sbca.gos.pk/NOC%20for%20sale%20letters/2026%20Sale%20NOC/Amal%20Arcade.pdf",
+     "page": 1,
+     "quote": "358/Adv-114/2026"
+    }
+   ],
+   "rationale": "The scanner text layer in the PDF wrongly reads 449. The page image and two register rows say 114.",
+   "project_group": "The Amal Arcade NOC number is Adv-449/20",
+   "split": "development"
+  }
+ ]
+}

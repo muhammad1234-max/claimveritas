@@ -1,0 +1,1837 @@
+{
+ "about": "Six real SBCA sale and advertisement NOC records. Values were read by one annotator from the rendered page; source_text and bbox (PDF points, origin top left) show where OCR found the same value. Personal names and national ID numbers are withheld on purpose.",
+ "records": [
+  {
+   "record_id": "noc-127a1ec3cd90",
+   "document": {
+    "sha256": "127a1ec3cd909aec806952d1b581983e870e32b3f11a81d837cb22369a3ce252",
+    "local_filename": "samples/noc/Year-2026__One_Victoria.pdf",
+    "source_url": "https://www.sbca.gos.pk/NOC%20for%20sale%20letters/2026%20Sale%20NOC/One%20Victoria.pdf",
+    "register_page": "https://www.sbca.gos.pk/Year-2026",
+    "accessed_at": "2026-12-25T10:56:24.407269+00:00"
+   },
+   "record_type": "sale_noc_building",
+   "fields": {
+    "project_name": {
+     "value": "ONE VICTORIA",
+     "page": 1,
+     "bbox": [
+      149.3,
+      321.5,
+      536.7,
+      353.2
+     ],
+     "source_text": "FLATS, PENT HOUSE / DUPLEX FOR PROJECT NAMELY “ONE / VICTORIA\" ON PLOT NO. 01, CL-08, CIVIL LINE QUARTERS, DISTRICT",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "builder": {
+     "value": "Omega Brands (Pvt.) Ltd.",
+     "page": 1,
+     "bbox": [
+      78.2,
+      228.0,
+      278.4,
+      245.3
+     ],
+     "source_text": "M/s Omega Brands (Pvt.) Ltd. (BL-4320),",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "builder_licence": {
+     "value": "BL-4320",
+     "page": 1,
+     "bbox": [
+      78.2,
+      228.0,
+      278.4,
+      245.3
+     ],
+     "source_text": "M/s Omega Brands (Pvt.) Ltd. (BL-4320),",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "plot": {
+     "value": "01, CL-08",
+     "page": 1,
+     "bbox": [
+      149.7,
+      333.7,
+      536.3,
+      353.2
+     ],
+     "source_text": "VICTORIA\" ON PLOT NO. 01, CL-08, CIVIL LINE QUARTERS, DISTRICT",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "district": {
+     "value": "SOUTH",
+     "page": 1,
+     "bbox": [
+      149.7,
+      346.8,
+      247.7,
+      360.8
+     ],
+     "source_text": "SOUTH, KARACHI.",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "noc_file_and_serial": {
+     "value": "file 511 / Adv-103",
+     "page": 1,
+     "handwritten": true,
+     "verified": "human, against rendered page and register row",
+     "source_text": "No. SBCA/DD/(PSA&C)/511/Adv-103/2026",
+     "bbox": [
+      77.4,
+      151.4,
+      292.7,
+      169.6
+     ],
+     "located_by": "rapid200, OCR text as read"
+    },
+    "issue_date": {
+     "value": "04-09-2026",
+     "page": 1,
+     "bbox": [
+      78.7,
+      165.8,
+      169.5,
+      179.3
+     ],
+     "source_text": "Dated:04-09-2026",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page",
+     "handwritten_day": true
+    },
+    "completion_date": {
+     "value": "31-08-2031",
+     "page": 1,
+     "bbox": [
+      345.3,
+      294.4,
+      535.8,
+      309.2
+     ],
+     "source_text": "DATE OF COMPLETION:31-08-2031",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "construction_permit_or_layout_ref": {
+     "value": "CL/PC-3/73/OWC/Arch: & Planning / Construction Permit/2026/120",
+     "page": 1,
+     "verified": "human, against rendered page",
+     "source_text": "CL/PC-3/73/OWC/Arch: & Planning / Construction Permit/2026/120",
+     "located_by": "transcribed by eye as printed",
+     "bbox": null
+    },
+    "construction_permit_or_layout_date": {
+     "value": "25-08-2026",
+     "page": 1,
+     "bbox": [
+      149.3,
+      383.2,
+      317.1,
+      398.4
+     ],
+     "source_text": "Permit/2026/120,Dated:25-08-2026",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "plot_area_sq_yd": {
+     "value": "6052.00",
+     "page": 1,
+     "bbox": [
+      111.0,
+      507.6,
+      263.7,
+      524.9
+     ],
+     "source_text": "(Admeasuring 6052.00 Sq. Yds.).",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "approved_floors": {
+     "value": "Basement-2, Basement-1, Ground, 1st (services), 2nd-7th (parking), 8th (recreation), 9th-37th (flats), 38th-39th (duplex), roof",
+     "page": 1,
+     "verified": "human, against rendered page",
+     "source_text": "Planning Head Quarters, SBCA for Basement-2 (ARS + Services) + Basement-1 (Parking + Services) + Ground Floor (Recreation Area + Services) + 1sº Floor (Services) + 2d to 7th Floors (Parking + Services) + 8th Floor (Recreation Areą + Services) + 9th to 37th Floors (Flats) + 38th to 39h Floor (Duplex) + Roof(Solar Panel + Battery Room + Services) Only",
+     "bbox": [
+      111.0,
+      450.5,
+      535.4,
+      515.6
+     ],
+     "located_by": "rapid200, OCR text as read"
+    },
+    "owner_or_applicant_name": {
+     "value": null,
+     "missing_reason": "personal data withheld"
+    },
+    "national_id": {
+     "value": null,
+     "missing_reason": "personal data withheld; never store"
+    },
+    "occupancy_certificate": {
+     "value": null,
+     "missing_reason": "no public SBCA register found"
+    },
+    "current_noc_status": {
+     "value": null,
+     "missing_reason": "no public register of cancelled, suspended or expired NOCs found"
+    },
+    "units": [
+     {
+      "type": "A",
+      "count": 58,
+      "area": "2831.00",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "4,24,65,000",
+      "price_pkr": 42465000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       304.5,
+       585.8,
+       370.5,
+       602.7
+      ],
+      "source_text": "2831.00 Sq.ft",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "B",
+      "count": 116,
+      "area": "2481.00",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "3,72,15,000",
+      "price_pkr": 37215000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       304.5,
+       612.0,
+       369.7,
+       627.7
+      ],
+      "source_text": "2481.00 Sq.ft",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "C",
+      "count": 58,
+      "area": "2588.00",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "3,88,20,000",
+      "price_pkr": 38820000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       304.5,
+       637.4,
+       369.3,
+       653.9
+      ],
+      "source_text": "2588.00 Sq.ft",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "D",
+      "count": 2,
+      "area": "6027.00",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "9,04,05,000",
+      "price_pkr": 90405000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       304.1,
+       677.2,
+       368.9,
+       692.8
+      ],
+      "source_text": "6027.00 Sq.ft",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "E",
+      "count": 4,
+      "area": "5289.00",
+      "area_unit": "as printed: Sq. Yds.",
+      "price_pkr_printed": "7,93,35,000",
+      "price_pkr": 79335000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       295.3,
+       696.6,
+       375.6,
+       712.3
+      ],
+      "source_text": "5289.00 Sq. Yds.",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "F",
+      "count": 2,
+      "area": "5316.00",
+      "area_unit": "as printed: Sq. Yds.",
+      "price_pkr_printed": "7,97,40,000",
+      "price_pkr": 79740000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       294.8,
+       709.7,
+       376.0,
+       725.8
+      ],
+      "source_text": "5316.00 Sq. Yds.",
+      "located_by": "rapid200"
+     }
+    ]
+   },
+   "register_rows": [
+    {
+     "page": "y2026",
+     "project": "ONE VICTORIA",
+     "builder": "M/S Omega Brands (Pvt.) Ltd.",
+     "noc": "SBCA/DD/(PSA&C)/511/ADV-103/2026",
+     "date": "04.09.2026"
+    }
+   ],
+   "notes": [
+    "The document prints 'Sq. Yds.' for the area of types E and F while other types use 'Sq.ft'. Kept as printed and flagged; not corrected."
+   ]
+  },
+  {
+   "record_id": "noc-de96931066ae",
+   "document": {
+    "sha256": "de96931066ae0566689f37a31d9717284839da4108c6a7428c8697d0d477eb2a",
+    "local_filename": "samples/noc/Year-2026__Amal_Arcade.pdf",
+    "source_url": "https://www.sbca.gos.pk/NOC%20for%20sale%20letters/2026%20Sale%20NOC/Amal%20Arcade.pdf",
+    "register_page": "https://www.sbca.gos.pk/Year-2026",
+    "accessed_at": "2026-12-25T10:55:08.446467+00:00"
+   },
+   "record_type": "sale_noc_building",
+   "fields": {
+    "project_name": {
+     "value": "AMAL ARCADE",
+     "page": 1,
+     "bbox": [
+      121.3,
+      323.3,
+      475.6,
+      338.9
+     ],
+     "source_text": "FLATS & SHOPS FOR PROJECT NAMELY “AMAL ARCADE\" ON",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "builder": {
+     "value": "SASCO Builders & Developers",
+     "page": 1,
+     "bbox": [
+      53.9,
+      231.5,
+      277.2,
+      248.3
+     ],
+     "source_text": "M/s SASCO Builders & Developers (BL-4146)",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "builder_licence": {
+     "value": "BL-4146",
+     "page": 1,
+     "bbox": [
+      53.9,
+      231.5,
+      277.2,
+      248.3
+     ],
+     "source_text": "M/s SASCO Builders & Developers (BL-4146)",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "plot": {
+     "value": "SB-08",
+     "page": 1,
+     "bbox": [
+      120.5,
+      335.3,
+      475.6,
+      352.5
+     ],
+     "source_text": "PLOT NO. SB-08, SECTOR-02, THE DREAMS, DISTRICT MALIR,",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "district": {
+     "value": "MALIR",
+     "page": 1,
+     "bbox": [
+      120.5,
+      335.3,
+      475.6,
+      352.5
+     ],
+     "source_text": "PLOT NO. SB-08, SECTOR-02, THE DREAMS, DISTRICT MALIR,",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "noc_file_and_serial": {
+     "value": "file 358 / Adv-114",
+     "page": 1,
+     "handwritten": true,
+     "verified": "human, against rendered page and register row",
+     "source_text": "No. SBCA/DD/(PSA&C)/358/Adv- 11Y /2026",
+     "bbox": [
+      53.9,
+      151.7,
+      270.1,
+      170.1
+     ],
+     "located_by": "rapid200, OCR text as read"
+    },
+    "issue_date": {
+     "value": "29-10-2026",
+     "page": 1,
+     "bbox": [
+      55.1,
+      167.3,
+      145.7,
+      180.4
+     ],
+     "source_text": "Dated: 29-10-2026",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page",
+     "handwritten_day": true
+    },
+    "completion_date": {
+     "value": "31-12-2029",
+     "page": 1,
+     "bbox": [
+      286.3,
+      287.4,
+      475.6,
+      299.4
+     ],
+     "source_text": "DATE OF COMPLETION: 31-12-2029",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "construction_permit_or_layout_ref": {
+     "value": "Deh/PC-2/OWC/Arch: & Planning / Construction Permit/2024/81",
+     "page": 1,
+     "verified": "human, against rendered page",
+     "source_text": "Deh/PC-2/OWC/Arch: & Planning / Construction Permit/2024/81",
+     "located_by": "transcribed by eye as printed",
+     "bbox": null
+    },
+    "construction_permit_or_layout_date": {
+     "value": "13-03-2024",
+     "page": 1,
+     "bbox": [
+      120.1,
+      387.2,
+      282.7,
+      401.6
+     ],
+     "source_text": "Permit/2024/81, Dated: 13-03-2024",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "plot_area_sq_yd": {
+     "value": "400.00",
+     "page": 1,
+     "bbox": [
+      82.3,
+      503.4,
+      322.9,
+      519.0
+     ],
+     "source_text": "Services) Only. (Plot Admeasuring 400.00 Sq. Yds.)",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "approved_floors": {
+     "value": "Basement, Ground (shops), 1st-5th",
+     "page": 1,
+     "verified": "human, against rendered page",
+     "source_text": "Planning Head Quarters, SBCA for Basement (ARS + Services) + Ground Floor (Shops + Services) + 1st to 5th Floors (Flats) + Roof (Solar Panel + Battery Room +",
+     "bbox": [
+      81.9,
+      472.6,
+      476.8,
+      506.2
+     ],
+     "located_by": "rapid200, OCR text as read"
+    },
+    "owner_or_applicant_name": {
+     "value": null,
+     "missing_reason": "personal data withheld"
+    },
+    "national_id": {
+     "value": null,
+     "missing_reason": "personal data withheld; never store"
+    },
+    "occupancy_certificate": {
+     "value": null,
+     "missing_reason": "no public SBCA register found"
+    },
+    "current_noc_status": {
+     "value": null,
+     "missing_reason": "no public register of cancelled, suspended or expired NOCs found"
+    },
+    "units": [
+     {
+      "type": "A",
+      "count": 10,
+      "area": "689.75",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "69,00,000",
+      "price_pkr": 6900000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       250.0,
+       577.6,
+       312.2,
+       593.2
+      ],
+      "source_text": "689.75 Sq.Ft",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "B",
+      "count": 10,
+      "area": "543.81",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "54,38,000",
+      "price_pkr": 5438000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       250.0,
+       591.6,
+       311.8,
+       606.8
+      ],
+      "source_text": "543.81 Sq.Ft",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "Shops (ground)",
+      "count": 10,
+      "area": "2920.00",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "15,000",
+      "price_pkr": 15000,
+      "price_basis": "per sq ft",
+      "page": 1,
+      "bbox": [
+       246.9,
+       610.8,
+       314.6,
+       626.7
+      ],
+      "source_text": "2920.00 Sq.Ft",
+      "located_by": "rapid200"
+     }
+    ]
+   },
+   "register_rows": [
+    {
+     "page": "y2026",
+     "project": "AMAL ARCADE",
+     "builder": "M/S Sasco Builders & Developers",
+     "noc": "SBCA/DD/(PSA&C)/358/Adv-114/2026",
+     "date": "29-10-2026"
+    },
+    {
+     "page": "y2026",
+     "project": "AMAL ARCADE",
+     "builder": "SASCO Builders & Developers",
+     "noc": "SBCA/DD/(PSA&C)/358/ADV-114/2026",
+     "date": "29/10/2026"
+    }
+   ],
+   "notes": [
+    "The 2026 register lists this NOC twice (rows 3 and 8) with the same number and link. Treated as one approval with two listings.",
+    "The PDF carries a scanner text layer that misreads the NOC number as 449. That layer must not be trusted."
+   ]
+  },
+  {
+   "record_id": "noc-0fb593bc7a29",
+   "document": {
+    "sha256": "0fb593bc7a2989dc0c4060d72c6593c432633e856874b243b0c49f68c8748913",
+    "local_filename": "samples/noc/Year-2025__Globe_Residency_V.pdf",
+    "source_url": "https://www.sbca.gos.pk/NOC%20for%20sale%20letters/2025%20Sale%20NOC/Globe_Residency_V.pdf",
+    "register_page": "https://www.sbca.gos.pk/Year-2025",
+    "accessed_at": "2026-12-25T10:53:43.517994+00:00"
+   },
+   "record_type": "sale_noc_building",
+   "fields": {
+    "project_name": {
+     "value": "GLOBE RESIDENCY-V",
+     "page": 1,
+     "bbox": [
+      149.2,
+      296.4,
+      508.2,
+      324.8
+     ],
+     "source_text": "ADVERTISEMENT OF FLATS FOR PROJECT NAMELY GLOBE / RESIDENCY-V\" PLOT FL-08, NAYA NAZIMABAD, SURVEY NO. 256, DEH",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "builder": {
+     "value": "Arif Habib Dolmen Reit Management Ltd.",
+     "page": 1,
+     "bbox": [
+      77.1,
+      218.8,
+      342.6,
+      236.2
+     ],
+     "source_text": "M/s Arif Habib Dolmen Reit Management Ltd. (BL-3799),",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "builder_licence": {
+     "value": "BL-3799",
+     "page": 1,
+     "bbox": [
+      77.1,
+      218.8,
+      342.6,
+      236.2
+     ],
+     "source_text": "M/s Arif Habib Dolmen Reit Management Ltd. (BL-3799),",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "plot": {
+     "value": "FL-08",
+     "page": 1,
+     "bbox": [
+      149.2,
+      308.3,
+      508.2,
+      324.8
+     ],
+     "source_text": "RESIDENCY-V\" PLOT FL-08, NAYA NAZIMABAD, SURVEY NO. 256, DEH",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "district": {
+     "value": null,
+     "missing_reason": "not stated on the page read"
+    },
+    "noc_file_and_serial": {
+     "value": "file 408 / Adv-18",
+     "page": 1,
+     "handwritten": true,
+     "verified": "human, against rendered page and register row",
+     "source_text": "SBCA/DD/(PSA&C)/408/96/Revised Adv- 18/2025",
+     "bbox": [
+      76.3,
+      133.2,
+      308.9,
+      151.0
+     ],
+     "located_by": "rapid200, OCR text as read"
+    },
+    "issue_date": {
+     "value": "02-06-2025",
+     "page": 1,
+     "bbox": [
+      77.1,
+      147.1,
+      162.2,
+      160.7
+     ],
+     "source_text": "Dated:02-06-2025",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page",
+     "handwritten_day": true
+    },
+    "completion_date": {
+     "value": "30-04-2029",
+     "page": 1,
+     "bbox": [
+      327.8,
+      269.7,
+      508.2,
+      285.0
+     ],
+     "source_text": "DATE OF COMPLETION: 30-04-2029",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "construction_permit_or_layout_ref": {
+     "value": "Sch-43/PC-9/2019/OWC/Arch. & Planning/Construction Permit/2024/2025/27",
+     "page": 1,
+     "verified": "human, against rendered page",
+     "source_text": "Sch-43/PC-9/2019/OWC/Arch. & Planning/Construction Permit/2024/2025/27",
+     "located_by": "transcribed by eye as printed",
+     "bbox": null
+    },
+    "construction_permit_or_layout_date": {
+     "value": "16-04-2025",
+     "page": 1,
+     "bbox": [
+      144.5,
+      356.6,
+      419.7,
+      371.9
+     ],
+     "source_text": "Planning/Construction Permit/2024/2025/27, Dated: 16-04-2025.",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "plot_area_sq_yd": {
+     "value": "8010.00",
+     "page": 1,
+     "bbox": [
+      110.8,
+      460.9,
+      473.2,
+      477.5
+     ],
+     "source_text": "Roof (Solar Panel + Battery Room + Services) only (Admeasuring 8010.00 Sq. Yds.).",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "approved_floors": {
+     "value": "Basement-2, Basement-1, Ground (parking and recreation), 1st-21st (flats), roof",
+     "page": 1,
+     "verified": "human, against rendered page",
+     "source_text": "Head Quarters, SBCA for Basement-2 (ARS + Parking + Services) + Basement-1 (Parking + Services) + Ground Floor (Parking + Recreation Area + Services) + 1st to 21ª Floors (Flats) + Roof (Solar Panel + Battery Room + Services) only (Admeasuring 8010.00 Sq. Yds.).",
+     "bbox": [
+      110.8,
+      424.5,
+      508.2,
+      477.5
+     ],
+     "located_by": "rapid200, OCR text as read"
+    },
+    "owner_or_applicant_name": {
+     "value": null,
+     "missing_reason": "personal data withheld"
+    },
+    "national_id": {
+     "value": null,
+     "missing_reason": "personal data withheld; never store"
+    },
+    "occupancy_certificate": {
+     "value": null,
+     "missing_reason": "no public SBCA register found"
+    },
+    "current_noc_status": {
+     "value": null,
+     "missing_reason": "no public register of cancelled, suspended or expired NOCs found"
+    },
+    "units": [
+     {
+      "type": "A",
+      "count": 64,
+      "area": "1595.91",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "27,130,000",
+      "price_pkr": 27130000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       365.7,
+       537.7,
+       406.2,
+       550.8
+      ],
+      "source_text": "1595.91",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "A1",
+      "count": 74,
+      "area": "1505.98",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "25,601,000",
+      "price_pkr": 25601000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       365.7,
+       551.7,
+       407.0,
+       564.8
+      ],
+      "source_text": "1505.98",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "B",
+      "count": 160,
+      "area": "1055.26",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "17,939,000",
+      "price_pkr": 17939000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       366.2,
+       564.8,
+       406.6,
+       578.4
+      ],
+      "source_text": "1055.26",
+      "located_by": "rapid200"
+     }
+    ]
+   },
+   "register_rows": [
+    {
+     "page": "y2025",
+     "project": "GLOBE RESIDENCY-V",
+     "builder": "M/S. Arif Habib Dolmen Reit Management Ltd.",
+     "noc": "SBCA/DD(PSA&C)/408/96/Revised/Adv-18/2025",
+     "date": "02-06-2025"
+    }
+   ],
+   "notes": [
+    "Same plot (FL-08, Survey 256) and file number 96 as NAYA NAZIMABAD APARTMENT-8, NOC of 24-01-2020. Modelled as a later approval version of one site, linked after human confirmation."
+   ]
+  },
+  {
+   "record_id": "noc-e190a674b47c",
+   "document": {
+    "sha256": "e190a674b47c61803a2606633c39d5d8ba9f934bfa2096407c2e88a172498f0c",
+    "local_filename": "samples/noc/Year-2026__Gulshan-E-Shafi_Hakim.pdf",
+    "source_url": "https://www.sbca.gos.pk/NOC%20for%20sale%20letters/2026%20Sale%20NOC/Gulshan-E-Shafi%20Hakim.pdf",
+    "register_page": "https://www.sbca.gos.pk/housing-Year-2026",
+    "accessed_at": "2026-12-25T10:56:47.278513+00:00"
+   },
+   "record_type": "sale_noc_plots",
+   "fields": {
+    "project_name": {
+     "value": "GULSHAN-E-SHAFI HAKIM",
+     "page": 1,
+     "bbox": [
+      137.5,
+      315.7,
+      521.5,
+      328.8
+     ],
+     "source_text": "PLOTS FOR PROJECT NAMELY “GULSHAN-E-SHAFI HAKIM\" LAND",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "builder": {
+     "value": "Al-Rafi Enterprises",
+     "page": 1,
+     "bbox": [
+      65.0,
+      233.8,
+      175.6,
+      247.6
+     ],
+     "source_text": "M/s Al-Rafi Enterprises",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "builder_licence": {
+     "value": null,
+     "missing_reason": "not stated in the document"
+    },
+    "plot": {
+     "value": "200 & 830",
+     "page": 1,
+     "bbox": [
+      137.9,
+      328.8,
+      522.3,
+      341.4
+     ],
+     "source_text": "MEASURING 07-38 (AC-GH) BEARING SURVEY NOS. 200 & 830 OF DEH",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "district": {
+     "value": "MALIR",
+     "page": 1,
+     "bbox": [
+      137.5,
+      340.1,
+      521.5,
+      354.8
+     ],
+     "source_text": "THANO, TAPO MALIR, TALUKA MURAD MEMON, DISTRICT MALIR,",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "noc_file_and_serial": {
+     "value": "file 386 / Adv-52",
+     "page": 1,
+     "handwritten": true,
+     "verified": "human, against rendered page and register row",
+     "source_text": "No. SBCA/DD/(PSA&C)/386/Adv-52 /2026",
+     "bbox": [
+      64.2,
+      157.2,
+      277.9,
+      172.4
+     ],
+     "located_by": "rapid200, OCR text as read"
+    },
+    "issue_date": {
+     "value": "25-02-2026",
+     "page": 1,
+     "bbox": [
+      65.4,
+      171.1,
+      155.3,
+      183.7
+     ],
+     "source_text": "Dated:25-02-2026",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page",
+     "handwritten_day": true
+    },
+    "completion_date": {
+     "value": "31-12-2028",
+     "page": 1,
+     "bbox": [
+      332.2,
+      285.5,
+      521.5,
+      297.7
+     ],
+     "source_text": "DATE OF COMPLETION: 31-12-2028",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "construction_permit_or_layout_ref": {
+     "value": "MDA/MPD/DEH-527/2024/1226 (layout plan, Malir Development Authority)",
+     "page": 1,
+     "verified": "human, against rendered page",
+     "source_text": "MDA/MPD/DEH-527/2024/1226 (layout plan, Malir Development Authority)",
+     "located_by": "transcribed by eye as printed",
+     "bbox": null
+    },
+    "construction_permit_or_layout_date": {
+     "value": "07-06-2024",
+     "page": 1,
+     "bbox": [
+      136.3,
+      377.1,
+      521.9,
+      392.7
+     ],
+     "source_text": "Layout Plan No. MDA/MPD/DEH-527/2024/1226, Dated: 07-06-2024 & duly",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "plot_area_sq_yd": {
+     "value": null,
+     "missing_reason": "not transcribed for this sample; check the document"
+    },
+    "approved_floors": {
+     "value": null,
+     "missing_reason": "not stated: plots scheme or corrigendum"
+    },
+    "owner_or_applicant_name": {
+     "value": null,
+     "missing_reason": "personal data withheld"
+    },
+    "national_id": {
+     "value": null,
+     "missing_reason": "personal data withheld; never store"
+    },
+    "occupancy_certificate": {
+     "value": null,
+     "missing_reason": "no public SBCA register found"
+    },
+    "current_noc_status": {
+     "value": null,
+     "missing_reason": "no public register of cancelled, suspended or expired NOCs found"
+    },
+    "units": [
+     {
+      "type": "R",
+      "count": 108,
+      "area": "120.00",
+      "area_unit": "sq yd plot",
+      "price_pkr_printed": "12,00,000",
+      "price_pkr": 1200000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       196.3,
+       554.5,
+       231.5,
+       569.3
+      ],
+      "source_text": "120.00",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "R1",
+      "count": 20,
+      "area": "100.00",
+      "area_unit": "sq yd plot",
+      "price_pkr_printed": "10,00,000",
+      "price_pkr": 1000000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       197.2,
+       577.2,
+       231.5,
+       590.7
+      ],
+      "source_text": "100.00",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "L",
+      "count": 41,
+      "area": "80.00",
+      "area_unit": "sq yd plot",
+      "price_pkr_printed": "8,00,000",
+      "price_pkr": 800000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       199.6,
+       599.1,
+       229.1,
+       613.0
+      ],
+      "source_text": "80.00",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "S",
+      "count": 18,
+      "area": "100.00",
+      "area_unit": "sq yd plot",
+      "price_pkr_printed": "20,00,000",
+      "price_pkr": 2000000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       197.2,
+       577.2,
+       231.5,
+       590.7
+      ],
+      "source_text": "100.00",
+      "located_by": "rapid200"
+     }
+    ]
+   },
+   "register_rows": [
+    {
+     "page": "h2026",
+     "project": "GULSH-E-SHAFI HAKIM",
+     "builder": "M/S Al-Rafi Enterprises",
+     "noc": "SBCA/DD(PSA&C)/386/Adv-52/2026",
+     "date": "25-02-2026"
+    }
+   ],
+   "notes": [
+    "The document cites a verification letter dated 31-02-2025, an impossible date. Kept as printed and flagged.",
+    "Layout approval came from the Malir Development Authority, so SBCA is not the only authority behind this record.",
+    "Register spelling is GULSH-E-SHAFI HAKIM."
+   ]
+  },
+  {
+   "record_id": "noc-c22d9c8633bb",
+   "document": {
+    "sha256": "c22d9c8633bbf99766ec3b804e71f8450ceaebae0b5adaeef84150ac09e8bb7b",
+    "local_filename": "samples/noc/Year-2026__Silver_Tower.pdf",
+    "source_url": "https://www.sbca.gos.pk/NOC%20for%20sale%20letters/2026%20Sale%20NOC/Silver%20Tower.pdf",
+    "register_page": "https://www.sbca.gos.pk/Year-2026",
+    "accessed_at": "2026-12-25T10:54:05.497474+00:00"
+   },
+   "record_type": "sale_noc_building",
+   "fields": {
+    "project_name": {
+     "value": "SILVER TOWER",
+     "page": 1,
+     "bbox": [
+      140.3,
+      306.4,
+      517.3,
+      319.6
+     ],
+     "source_text": "& SHOPS FOR PROJECT NAMELY“SILVER TOWER\" ON PLOT NO. 09,",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "builder": {
+     "value": "Silver Builders",
+     "page": 1,
+     "bbox": [
+      68.9,
+      227.5,
+      214.3,
+      240.2
+     ],
+     "source_text": "M/s. Silver Builders (BL-4251)",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "builder_licence": {
+     "value": "BL-4251",
+     "page": 1,
+     "bbox": [
+      68.9,
+      227.5,
+      214.3,
+      240.2
+     ],
+     "source_text": "M/s. Silver Builders (BL-4251)",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "plot": {
+     "value": "09, BLOCK-II",
+     "page": 1,
+     "bbox": [
+      68.9,
+      239.8,
+      221.5,
+      252.1
+     ],
+     "source_text": "Plot # 09, Block-II-B, Nazimabad,",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "district": {
+     "value": "CENTRAL",
+     "page": 1,
+     "bbox": [
+      139.9,
+      318.7,
+      517.3,
+      332.7
+     ],
+     "source_text": "BLOCK-II, SUB-BLOCK-B, OLD NAZIMABAD, DISTRICT CENTRAL,",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "noc_file_and_serial": {
+     "value": "file 480 / Adv-67",
+     "page": 1,
+     "handwritten": true,
+     "verified": "human, against rendered page and register row",
+     "source_text": "No. SBCA/DD/(PSA&C)/480/Adv- 67 /2026",
+     "bbox": [
+      65.5,
+      136.2,
+      278.5,
+      154.9
+     ],
+     "located_by": "rapid200, OCR text as read"
+    },
+    "issue_date": {
+     "value": "16-04-2026",
+     "page": 1,
+     "bbox": [
+      67.6,
+      151.9,
+      156.8,
+      165.9
+     ],
+     "source_text": "Dated: 16-04-2026",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page",
+     "handwritten_day": true
+    },
+    "completion_date": {
+     "value": "31-03-2031",
+     "page": 1,
+     "bbox": [
+      331.4,
+      276.3,
+      516.9,
+      289.0
+     ],
+     "source_text": "DATE OF COMPLETION:31-03-2031",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "construction_permit_or_layout_ref": {
+     "value": "ND/PC-3/OWC/Arch: & Planning / 2025/2026/03",
+     "page": 1,
+     "verified": "human, against rendered page",
+     "source_text": "ND/PC-3/OWC/Arch: & Planning / 2025/2026/03",
+     "located_by": "transcribed by eye as printed",
+     "bbox": null
+    },
+    "construction_permit_or_layout_date": {
+     "value": "23-01-2026",
+     "page": 1,
+     "bbox": [
+      140.3,
+      367.5,
+      195.3,
+      380.7
+     ],
+     "source_text": "23-01-2026",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "plot_area_sq_yd": {
+     "value": "996.00",
+     "page": 1,
+     "bbox": [
+      104.4,
+      490.2,
+      390.9,
+      504.6
+     ],
+     "source_text": "Battery Room + Services) Only. (Admeasuring 996.00 Sq. Yds.).",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "approved_floors": {
+     "value": "Basement-3 to Basement-1, Ground-1st (shops), 2nd (recreation and flats), 3rd-13th (flats), roof",
+     "page": 1,
+     "verified": "human, against rendered page",
+     "source_text": "Planning Head Quarters, SBCA for Basement-3 to Basment-2 (Parking + Services) + Basement-1 (ARS + Parking) + Ground Floor to 1st Floor (Shops + Services) + 2nd Floor (Recreation Area + Flats + Services) + 3rd Floor to 13th Floors (Flats) + Roof (Solar Panel +",
+     "bbox": [
+      104.0,
+      446.9,
+      519.4,
+      490.6
+     ],
+     "located_by": "rapid200, OCR text as read"
+    },
+    "owner_or_applicant_name": {
+     "value": null,
+     "missing_reason": "personal data withheld"
+    },
+    "national_id": {
+     "value": null,
+     "missing_reason": "personal data withheld; never store"
+    },
+    "occupancy_certificate": {
+     "value": null,
+     "missing_reason": "no public SBCA register found"
+    },
+    "current_noc_status": {
+     "value": null,
+     "missing_reason": "no public register of cancelled, suspended or expired NOCs found"
+    },
+    "units": [
+     {
+      "type": "A",
+      "count": 20,
+      "area": "588.59",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "67,00,000",
+      "price_pkr": 6700000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       314.4,
+       550.5,
+       364.7,
+       561.9
+      ],
+      "source_text": "588.59 sq. ft.",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "B",
+      "count": 10,
+      "area": "696.86",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "79,40,000",
+      "price_pkr": 7940000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       314.0,
+       560.7,
+       364.3,
+       572.1
+      ],
+      "source_text": "696.86 sq. ft.",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "C",
+      "count": 10,
+      "area": "695.63",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "79,30,000",
+      "price_pkr": 7930000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       314.4,
+       571.7,
+       364.7,
+       583.1
+      ],
+      "source_text": "695.63 sq. ft.",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "D",
+      "count": 10,
+      "area": "486.19",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "55,40,000",
+      "price_pkr": 5540000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       314.9,
+       581.9,
+       364.3,
+       593.3
+      ],
+      "source_text": "486.19 sq. ft.",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "E",
+      "count": 7,
+      "area": "527.06",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "60,00,000",
+      "price_pkr": 6000000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       314.4,
+       592.5,
+       365.2,
+       603.9
+      ],
+      "source_text": "527.06 sq. ft.",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "F",
+      "count": 7,
+      "area": "472.71",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "53,80,000",
+      "price_pkr": 5380000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       314.4,
+       603.1,
+       365.2,
+       614.6
+      ],
+      "source_text": "472.71 sq. ft.",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "G",
+      "count": 7,
+      "area": "573.12",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "65,30,000",
+      "price_pkr": 6530000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       314.9,
+       613.7,
+       364.7,
+       625.2
+      ],
+      "source_text": "573.12 sq. ft.",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "H",
+      "count": 1,
+      "area": "629.28",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "71,70,000",
+      "price_pkr": 7170000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       314.9,
+       624.3,
+       364.7,
+       635.8
+      ],
+      "source_text": "629.28 sq. ft.",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "I",
+      "count": 2,
+      "area": "516.97",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "58,90,000",
+      "price_pkr": 5890000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       314.0,
+       634.1,
+       364.7,
+       646.8
+      ],
+      "source_text": "516.97 sq. ft.",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "J",
+      "count": 1,
+      "area": "606.85",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "69,10,000",
+      "price_pkr": 6910000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       314.9,
+       645.1,
+       365.2,
+       657.8
+      ],
+      "source_text": "606.85 sq. ft.",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "K",
+      "count": 1,
+      "area": "351.24",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "40,00,000",
+      "price_pkr": 4000000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       314.9,
+       656.1,
+       365.2,
+       667.6
+      ],
+      "source_text": "351.24 sq. ft.",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "L",
+      "count": 1,
+      "area": "489.798",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "55,80,000",
+      "price_pkr": 5580000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       312.8,
+       666.8,
+       366.9,
+       678.2
+      ],
+      "source_text": "489.798 sq. ft.",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "M",
+      "count": 1,
+      "area": "392.17",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "44,70,000",
+      "price_pkr": 4470000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       314.4,
+       676.9,
+       366.0,
+       689.7
+      ],
+      "source_text": "392.17 sq. ft.",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "N",
+      "count": 1,
+      "area": "428.80",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "48,80,000",
+      "price_pkr": 4880000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       314.9,
+       688.0,
+       365.6,
+       699.4
+      ],
+      "source_text": "428.80 sq. ft.",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "Shops (1st floor)",
+      "count": 26,
+      "area": "4804.36",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "30,000",
+      "price_pkr": 30000,
+      "price_basis": "per sq ft",
+      "page": 1,
+      "bbox": [
+       312.8,
+       698.2,
+       367.3,
+       710.9
+      ],
+      "source_text": "4804.36 sq. ft.",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "Shops (ground floor)",
+      "count": 26,
+      "area": "3249.01",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "35,000",
+      "price_pkr": 35000,
+      "price_basis": "per sq ft",
+      "page": 1,
+      "bbox": [
+       312.8,
+       709.6,
+       366.9,
+       721.1
+      ],
+      "source_text": "3249.01 sq. fl.",
+      "located_by": "rapid200"
+     }
+    ]
+   },
+   "register_rows": [
+    {
+     "page": "y2026",
+     "project": "SILVER TOWER",
+     "builder": "M/S Silver Builders",
+     "noc": "SBCA/DD/(PSA&C)/480/Adv-67/2026",
+     "date": "16-04-2026"
+    }
+   ],
+   "notes": [
+    "Adv number and day are handwritten; Tesseract read 67 as '6 F'."
+   ]
+  },
+  {
+   "record_id": "noc-13efe470692d",
+   "document": {
+    "sha256": "13efe470692d6aa18c398aeb790ee4f00b8d47767ae4ab761c1e2f24f0902e0b",
+    "local_filename": "samples/noc/Year-2024__Sam_Imperial_Corrigendum_New.pdf",
+    "source_url": "https://www.sbca.gos.pk/NOC%20for%20sale%20letters/2024%20Sale%20NOC/Sam%20Imperial%20Corrigendum%20New.pdf",
+    "register_page": "https://www.sbca.gos.pk/Year-2024",
+    "accessed_at": "2026-12-25T10:53:26.693269+00:00"
+   },
+   "record_type": "corrigendum",
+   "fields": {
+    "project_name": {
+     "value": "SAM IMPERIAL",
+     "page": 1,
+     "bbox": [
+      130.4,
+      271.0,
+      521.0,
+      285.0
+     ],
+     "source_text": "\"SAM IMPERIAL\"LOCATED ON PLOT NO. COM 8/4, SECTOR Y-IV, SCHEME",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "builder": {
+     "value": "SAM BUILDERS & DEVELOPERS",
+     "page": 1,
+     "bbox": [
+      63.3,
+      207.8,
+      266.2,
+      220.5
+     ],
+     "source_text": "M/s. SAM BUILDERS & DEVELOPERS",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "builder_licence": {
+     "value": null,
+     "missing_reason": "not stated in the document"
+    },
+    "plot": {
+     "value": "COM 8/4",
+     "page": 1,
+     "bbox": [
+      130.4,
+      271.0,
+      521.0,
+      285.0
+     ],
+     "source_text": "\"SAM IMPERIAL\"LOCATED ON PLOT NO. COM 8/4, SECTOR Y-IV, SCHEME",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "district": {
+     "value": null,
+     "missing_reason": "not stated on the page read"
+    },
+    "noc_file_and_serial": {
+     "value": "file 2024 / letter 46",
+     "page": 1,
+     "handwritten": true,
+     "verified": "human, against rendered page and register row",
+     "source_text": "SBCA/DD (PSA&C)/2024/46",
+     "bbox": [
+      62.9,
+      138.7,
+      210.1,
+      154.8
+     ],
+     "located_by": "rapid200, OCR text as read"
+    },
+    "issue_date": {
+     "value": "25/01/2024",
+     "page": 1,
+     "bbox": [
+      62.0,
+      151.0,
+      181.8,
+      168.8
+     ],
+     "source_text": "Dated: 2510112024",
+     "located_by": "rapid200, OCR text as read",
+     "verified": "human, against rendered page",
+     "handwritten_day": true
+    },
+    "completion_date": {
+     "value": null,
+     "missing_reason": "not stated in this corrigendum"
+    },
+    "construction_permit_or_layout_ref": {
+     "value": "SBCA/DD (District West)/Prop/2021/2622/605/575",
+     "page": 1,
+     "verified": "human, against rendered page",
+     "source_text": "SBCA/DD (District West)/Prop/2021/2622/605/575",
+     "located_by": "transcribed by eye as printed",
+     "bbox": null
+    },
+    "construction_permit_or_layout_date": {
+     "value": "05.05.2021",
+     "page": 1,
+     "bbox": [
+      63.7,
+      403.7,
+      451.4,
+      419.0
+     ],
+     "source_text": "605/ 575, dated: 05.05.2021, the corrected summary of the project may read as under:",
+     "located_by": "rapid200",
+     "verified": "human, against rendered page"
+    },
+    "plot_area_sq_yd": {
+     "value": null,
+     "missing_reason": "not transcribed for this sample; check the document"
+    },
+    "approved_floors": {
+     "value": null,
+     "missing_reason": "not stated: plots scheme or corrigendum"
+    },
+    "owner_or_applicant_name": {
+     "value": null,
+     "missing_reason": "personal data withheld"
+    },
+    "national_id": {
+     "value": null,
+     "missing_reason": "personal data withheld; never store"
+    },
+    "occupancy_certificate": {
+     "value": null,
+     "missing_reason": "no public SBCA register found"
+    },
+    "current_noc_status": {
+     "value": null,
+     "missing_reason": "no public register of cancelled, suspended or expired NOCs found"
+    },
+    "units": [
+     {
+      "type": "A",
+      "count": 5,
+      "area": "722.10",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "30,00,000",
+      "price_pkr": 3000000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       232.9,
+       463.9,
+       267.5,
+       477.5
+      ],
+      "source_text": "722.10",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "B",
+      "count": 5,
+      "area": "805.07",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "35,00,000",
+      "price_pkr": 3500000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       231.6,
+       482.6,
+       267.0,
+       497.4
+      ],
+      "source_text": "805.07",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "C",
+      "count": 5,
+      "area": "937.12",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "40,00,000",
+      "price_pkr": 4000000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       232.9,
+       503.8,
+       267.5,
+       516.9
+      ],
+      "source_text": "937.12",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "D",
+      "count": 4,
+      "area": "550.32",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "25,00,000",
+      "price_pkr": 2500000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       232.5,
+       523.3,
+       267.9,
+       538.1
+      ],
+      "source_text": "550.32",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "E",
+      "count": 6,
+      "area": "445.15",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "20,00,000",
+      "price_pkr": 2000000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       232.9,
+       543.6,
+       267.9,
+       557.2
+      ],
+      "source_text": "445.15",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "F",
+      "count": 5,
+      "area": "584.62",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "25,00,000",
+      "price_pkr": 2500000,
+      "price_basis": "per unit",
+      "page": 1,
+      "bbox": [
+       232.5,
+       564.0,
+       267.0,
+       577.6
+      ],
+      "source_text": "584.62",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "Offices (1st floor)",
+      "count": 2,
+      "area": "2995.55",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "10,000",
+      "price_pkr": 10000,
+      "price_basis": "per sq ft",
+      "page": 1,
+      "bbox": [
+       230.3,
+       583.5,
+       270.4,
+       596.6
+      ],
+      "source_text": "2995.55",
+      "located_by": "rapid200"
+     },
+     {
+      "type": "Shops (ground floor)",
+      "count": 8,
+      "area": "4380.86",
+      "area_unit": "sq ft",
+      "price_pkr_printed": "8,000",
+      "price_pkr": 8000,
+      "price_basis": "per sq ft",
+      "page": 1,
+      "bbox": [
+       229.9,
+       603.4,
+       270.8,
+       616.6
+      ],
+      "source_text": "4380.86",
+      "located_by": "rapid200"
+     }
+    ]
+   },
+   "register_rows": [
+    {
+     "page": "psp",
+     "project": "SAM IMPERIAL",
+     "builder": "M/S Sam Builders & Developers",
+     "noc": "SBCA/DD(PSA&C)/2024/46",
+     "date": "25-01-2024"
+    },
+    {
+     "page": "y2024",
+     "project": "SAM IMPERIAL",
+     "builder": "M/S Sam Builders & Developers",
+     "noc": "SBCA/DD(PSA&C)/2024/46",
+     "date": "25-01-2024"
+    }
+   ],
+   "notes": [
+    "This is a corrigendum to NOC 48/Adv-57/2022 of 07.04.2022. It must be stored as an amendment of that NOC, not a new project."
+   ]
+  }
+ ]
+}

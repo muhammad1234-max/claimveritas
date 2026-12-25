@@ -1,0 +1,61 @@
+{
+ "questions": 167,
+ "pool": "453 provisions: 273 labelled ones and a third of the other word-search results",
+ "settings": [
+  {
+   "name": "256 packed",
+   "provisions": 453,
+   "chunks": 1935,
+   "mean_tokens": 184,
+   "max_tokens": 251,
+   "seconds": 182.4,
+   "recall5": 0.578,
+   "recall10": 0.656,
+   "mrr": 0.464
+  },
+  {
+   "name": "384 packed",
+   "provisions": 453,
+   "chunks": 1180,
+   "mean_tokens": 257,
+   "max_tokens": 376,
+   "seconds": 170.5,
+   "recall5": 0.574,
+   "recall10": 0.658,
+   "mrr": 0.457
+  },
+  {
+   "name": "512 packed",
+   "provisions": 453,
+   "chunks": 889,
+   "mean_tokens": 318,
+   "max_tokens": 508,
+   "seconds": 172.6,
+   "recall5": 0.58,
+   "recall10": 0.646,
+   "mrr": 0.456
+  },
+  {
+   "name": "256 leaf",
+   "provisions": 453,
+   "chunks": 2431,
+   "mean_tokens": 154,
+   "max_tokens": 249,
+   "seconds": 179.3,
+   "recall5": 0.576,
+   "recall10": 0.653,
+   "mrr": 0.456
+  },
+  {
+   "name": "256 packed, no context line",
+   "provisions": 453,
+   "chunks": 1426,
+   "mean_tokens": 171,
+   "max_tokens": 252,
+   "seconds": 118.1,
+   "recall5": 0.494,
+   "recall10": 0.611,
+   "mrr": 0.405
+  }
+ ]
+}

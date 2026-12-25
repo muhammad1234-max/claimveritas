@@ -1,0 +1,9 @@
+{
+ "phase": "2A",
+ "branch": "karachi-version",
+ "started_from": "868996b",
+ "done": ["audit", "corpus repair", "schema", "import", "chunking", "model comparison", "word search", "engine", "evidence package", "explorer page", "unit and database tests"],
+ "running": "embedding with multilingual-e5-small (scripts/legal_index.py build, resumable)",
+ "next": ["tune on development questions", "freeze", "held-out once", "results and limits documents", "supervisor report", "push"],
+ "held_out_questions_read": false
+}

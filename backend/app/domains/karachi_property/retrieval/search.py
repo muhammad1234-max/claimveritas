@@ -60,15 +60,15 @@ class RetrievalConfig:
     weak_text_factor: float = 0.9
     named_factor: float = 3.0
     rerank: bool = False
-    rerank_pool: int = 20
-    rerank_weight: float = 0.5  # Share of the final order that the reranker decides.
+    rerank_pool: int = 10
+    rerank_weight: float = 0.25  # Share of the final order that the reranker decides.
     references: bool = True
     reference_hops: int = 1
     reference_seeds: int = 5
     reference_limit: int = 12
     amendments: bool = True
-    exact_vectors: bool = False
-    ef_search: int = 200
+    exact_vectors: bool = True
+    ef_search: int = 400
 
     def __post_init__(self):
         if self.mode not in MODES:

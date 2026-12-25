@@ -20,6 +20,8 @@ Phase 1B collected the law that an assistant on Karachi property would need, and
 | Cross-references resolved | 8,952 |
 | Benchmark questions | 216 |
 
+**Changed in Phase 2A.** These documents describe dataset `2026.12.25-1`. Dataset `2026.12.25-2` separates 124 regulations that were merged and corrects references. It has 40,964 provisions, 19,416 references (9,020 resolved) and 40,785 checked citations, 0 failed. See [corpus readiness](../retrieval/03_CORPUS_READINESS.md).
+
 No provision is marked as confirmed current law, and no lawyer has reviewed the corpus.
 
 ## Findings that change answers

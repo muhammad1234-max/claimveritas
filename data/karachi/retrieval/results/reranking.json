@@ -1,0 +1,130 @@
+{
+ "model": "mmarco-minilm-l12",
+ "without_reranking": {
+  "provision_hit1": 0.539,
+  "provision_hit5": 0.802,
+  "recall10": 0.888,
+  "mrr": 0.661
+ },
+ "latency_of_whole_search": [
+  {
+   "pool": 10,
+   "questions": 19,
+   "median_ms": 1288,
+   "p95_ms": 1601,
+   "peak_process_mb": 1489
+  },
+  {
+   "pool": 20,
+   "questions": 19,
+   "median_ms": 2222,
+   "p95_ms": 2474,
+   "peak_process_mb": 1489
+  },
+  {
+   "pool": 30,
+   "questions": 19,
+   "median_ms": 3131,
+   "p95_ms": 3708,
+   "peak_process_mb": 1489
+  }
+ ],
+ "quality": [
+  {
+   "pool": 30,
+   "weight": 0.25,
+   "provision_hit1": 0.509,
+   "provision_hit5": 0.814,
+   "recall10": 0.867,
+   "mrr": 0.648
+  },
+  {
+   "pool": 30,
+   "weight": 0.5,
+   "provision_hit1": 0.401,
+   "provision_hit5": 0.784,
+   "recall10": 0.837,
+   "mrr": 0.55
+  },
+  {
+   "pool": 30,
+   "weight": 0.75,
+   "provision_hit1": 0.347,
+   "provision_hit5": 0.605,
+   "recall10": 0.762,
+   "mrr": 0.461
+  },
+  {
+   "pool": 30,
+   "weight": 1.0,
+   "provision_hit1": 0.269,
+   "provision_hit5": 0.509,
+   "recall10": 0.647,
+   "mrr": 0.392
+  },
+  {
+   "pool": 20,
+   "weight": 0.25,
+   "provision_hit1": 0.521,
+   "provision_hit5": 0.814,
+   "recall10": 0.876,
+   "mrr": 0.657
+  },
+  {
+   "pool": 20,
+   "weight": 0.5,
+   "provision_hit1": 0.425,
+   "provision_hit5": 0.802,
+   "recall10": 0.846,
+   "mrr": 0.574
+  },
+  {
+   "pool": 20,
+   "weight": 0.75,
+   "provision_hit1": 0.341,
+   "provision_hit5": 0.629,
+   "recall10": 0.834,
+   "mrr": 0.473
+  },
+  {
+   "pool": 20,
+   "weight": 1.0,
+   "provision_hit1": 0.275,
+   "provision_hit5": 0.551,
+   "recall10": 0.749,
+   "mrr": 0.414
+  },
+  {
+   "pool": 10,
+   "weight": 0.25,
+   "provision_hit1": 0.533,
+   "provision_hit5": 0.808,
+   "recall10": 0.888,
+   "mrr": 0.661
+  },
+  {
+   "pool": 10,
+   "weight": 0.5,
+   "provision_hit1": 0.413,
+   "provision_hit5": 0.814,
+   "recall10": 0.888,
+   "mrr": 0.584
+  },
+  {
+   "pool": 10,
+   "weight": 0.75,
+   "provision_hit1": 0.353,
+   "provision_hit5": 0.749,
+   "recall10": 0.888,
+   "mrr": 0.517
+  },
+  {
+   "pool": 10,
+   "weight": 1.0,
+   "provision_hit1": 0.323,
+   "provision_hit5": 0.707,
+   "recall10": 0.888,
+   "mrr": 0.482
+  }
+ ]
+}

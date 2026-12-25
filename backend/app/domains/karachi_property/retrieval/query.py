@@ -32,6 +32,10 @@ ORDER = re.compile(
 )
 BARE_DECIMAL = re.compile(r"(?<![\w.-])(\d{1,2}-\d{1,2}(?:\.\d{1,2}){0,4})(?![\w-]|\.\d)")
 YEAR = re.compile(r"\b(1[89]\d\d|20\d\d)\b")
+# A short question about a rule needs no facts: "What can a Consumer Court order?"
+GENERAL = re.compile(
+    r"(?:what|who|which|how|does (?:a|an|the)|can (?:a|an|the)|must (?:a|an|the))\b"
+)
 PAST = re.compile(
     r"\b(?:in|during|since|before|until|as of|on|dated?|from)\s+(?:\w+\s+){0,2}(1[89]\d\d|20\d\d)\b"
     r"|\b(?:in force|applied|covered)\b.{0,30}\b(1[89]\d\d|20\d\d)\b",
@@ -287,5 +291,9 @@ def analyse(query: str, titles: TitleBook) -> QueryAnalysis:
         expansion="; ".join(dict.fromkeys(c.law for c in precise or concepts)),
         limits=tuple(limits_for(normalized)),
         content_words=tuple(dict.fromkeys(words)),
-        vague=not named and not units and len(set(words)) <= 3 and len(topics) <= 2,
+        vague=not named
+        and not units
+        and len(set(words)) <= 3
+        and len(topics) <= 2
+        and not (topics and GENERAL.match(normalized)),
     )

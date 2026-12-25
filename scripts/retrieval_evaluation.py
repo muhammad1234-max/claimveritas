@@ -2,6 +2,7 @@
 
     retrieval_evaluation.py benchmark                    experiments A to F, development questions
     retrieval_evaluation.py compare                      one setting changed at a time
+    retrieval_evaluation.py vectors                      vector index against a full scan
     retrieval_evaluation.py leakage                      questions close to held-out ones
     retrieval_evaluation.py benchmark --split held_out   once, with the frozen settings
 
@@ -36,6 +37,7 @@ from app.domains.karachi_property.retrieval.search import (  # noqa: E402
     open_retriever,
     with_changes,
 )
+from app.domains.karachi_property.retrieval.semantic import vector_search  # noqa: E402
 from legal_index import local_engine, memory  # noqa: E402
 from sqlalchemy import text  # noqa: E402
 
@@ -188,7 +190,8 @@ def compare(args) -> int:
     plan = json.loads(args.settings) if args.settings else PLAN
     for name, changes in {"base": {}, **plan}.items():
         config = with_changes(base, changes)
-        summary, _ = evaluation.run(builder, development(), config, packages=False)
+        follows = any(k.startswith("reference") for k in changes)
+        summary, _ = evaluation.run(builder, development(), config, packages=follows)
         found[name] = {"changes": changes, "summary": summary}
         print(line(name, summary), flush=True)
     if args.save:
@@ -200,13 +203,16 @@ PLAN = {
     "PostgreSQL ranking": {"lexical_method": "postgres"},
     "no expansion": {"expansion": False},
     "no adjustments": {"priors": False},
-    "k=20": {"rrf_k": 20},
-    "k=40": {"rrf_k": 40},
-    "k=100": {"rrf_k": 100},
+    "k=10": {"rrf_k": 10},
+    "k=60": {"rrf_k": 60},
     "30 candidates": {"lexical_limit": 30, "semantic_limit": 30},
     "100 candidates": {"lexical_limit": 100, "semantic_limit": 100},
     "words 0.5": {"lexical_weight": 0.5},
     "meaning 0.5": {"semantic_weight": 0.5},
+    "HNSW index": {"exact_vectors": False},
+    "references, 1 step": {"reference_hops": 1},
+    "references, 2 steps": {"reference_hops": 2},
+    "references, 6 added": {"reference_limit": 6},
 }
 
 
@@ -232,6 +238,48 @@ def leakage(args) -> int:
     )
     print(json.dumps(close[:20], indent=1))
     return 0
+
+
+def vectors(args) -> int:
+    """The approximate vector index against a full scan, on the development questions."""
+    retriever = open_retriever(local_engine())
+    if retriever.embedder is None:
+        raise CorpusError("This comparison needs the embedding model")
+    run, asked = retriever.run, [q["question"] for q in development()]
+    made = retriever.embedder.queries(asked)
+    found, ways = {}, {"full scan": {"exact": True}}
+    ways |= {f"HNSW ef_search {n}": {"ef_search": n} for n in (150, 200, 400)}
+    with retriever.engine.connect() as connection:
+        for name, how in ways.items():
+            lists, times = [], []
+            for vector in made:
+                started = time.perf_counter()
+                rows = vector_search(
+                    connection, run["dataset"], run["chunking"], run["profile"],
+                    run["dimensions"], vector, 50, **how,
+                )  # fmt: skip
+                times.append((time.perf_counter() - started) * 1000)
+                lists.append([row[0] for row in rows])
+            truth = found["full scan"]["lists"] if found else lists
+            found[name] = {
+                "lists": lists,
+                "ms_median": evaluation.percentile(times, 0.5),
+                "ms_p95": evaluation.percentile(times, 0.95),
+                "recall10": share(lists, truth, 10),
+                "recall50": share(lists, truth, 50),
+            }
+    table = {k: {n: x for n, x in v.items() if n != "lists"} for k, v in found.items()}
+    if args.save:
+        write_json(RESULTS / f"{args.save}.json", {"queries": len(asked), "ways": table})
+    print(json.dumps(table, indent=1))
+    return 0
+
+
+def share(lists, truth, n) -> float:
+    kept = [
+        len(set(a[:n]) & set(b[:n])) / max(1, len(b[:n])) for a, b in zip(lists, truth, strict=True)
+    ]
+    return round(sum(kept) / len(kept), 4)
 
 
 def freeze(args) -> int:
@@ -265,6 +313,7 @@ def main() -> int:
         ("benchmark", benchmark),
         ("compare", compare),
         ("leakage", leakage),
+        ("vectors", vectors),
         ("freeze", freeze),
     ):
         command = commands.add_parser(name, help=run.__doc__)

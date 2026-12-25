@@ -13,6 +13,7 @@ It does not approve a plan, confirm ownership, or give legal advice. Later amend
 | [Regulatory validation](docs/karachi/regulatory-validation.md) | How contradictions are found and handled |
 | [Local development](docs/karachi/local-development.md) | Setup, database environments and tests |
 | [Karachi Zoning Explorer](docs/karachi/phase-1a-zoning-explorer.md) | How the lookup works and what each outcome means |
+| [Legal retrieval engine](docs/karachi/retrieval/README.md) | Phase 2A: how provisions of law are found, and how well. Local only, not on the website |
 | [Dataset](data/karachi/zoning/README.md) | The source, how each value was checked, and known conflicts |
 
 ## Run locally
@@ -30,7 +31,7 @@ Local work never uses a hosted database, even if your `.env` holds a hosted URL.
 ## Checks
 
 ```powershell
-uv sync --project backend --frozen --extra dev --extra corpus
+uv sync --project backend --frozen --extra dev --extra corpus --extra retrieval
 ```
 
 ```powershell

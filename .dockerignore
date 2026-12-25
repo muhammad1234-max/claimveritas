@@ -8,8 +8,10 @@
 artifacts
 tmp/
 .cache
-data/raw
-!data/raw/
-data/raw/*
-!data/raw/cellar-english-metadata.json
-!data/raw/oj-l-202401689-en.xhtml
+research
+evaluation
+final-presentation
+docs
+.git*
+.neon
+**/*.zip

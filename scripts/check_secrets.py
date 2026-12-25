@@ -10,7 +10,26 @@ from zipfile import ZipFile
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "backend"))
 
-from app.core.config import Settings  # noqa: E402
+from dotenv import dotenv_values  # noqa: E402
+from sqlalchemy.engine import make_url  # noqa: E402
+from sqlalchemy.exc import ArgumentError  # noqa: E402
+
+EXAMPLES = {".env.example", ".env.hosted.example"}
+
+
+def local_passwords():
+    """Passwords in the ignored .env. They are compared with file contents, never printed."""
+    found = set()
+    for name, value in dotenv_values(ROOT / ".env").items():
+        if name.endswith("DATABASE_URL") and value:
+            try:
+                found.add(make_url(value).password)
+            except ArgumentError:
+                continue
+        elif name.endswith("PASSWORD"):
+            found.add(value)
+    # The example password is public. Any other one must stay out of the files.
+    return [value.encode() for value in found - {None, "", "local-demo-only"}]
 
 
 def check(*, staged=False):
@@ -20,17 +39,7 @@ def check(*, staged=False):
         else ["git", "ls-files", "--cached", "--others", "--exclude-standard"]
     )
     paths = subprocess.check_output(args, cwd=ROOT, text=True).splitlines()
-    settings = Settings(_env_file=ROOT / ".env")
-    keys = [
-        k.get_secret_value().encode()
-        for k in (
-            settings.openai_api_key,
-            settings.groq_api_key,
-            settings.gemini_api_key,
-            settings.openrouter_api_key,
-        )
-        if k.get_secret_value()
-    ]
+    keys = local_passwords()
     patterns = {
         "provider_key_signature": (
             rb"(?:gsk_[A-Za-z0-9]{40,}|sk-(?:proj-|svcacct-)?[A-Za-z0-9_-]{40,})"
@@ -45,7 +54,7 @@ def check(*, staged=False):
         if name.startswith("tmp/"):
             continue  # unrelated owner work is never staged by this sprint
         p = ROOT / name
-        if (p.name.startswith(".env") and p.name != ".env.example") or any(
+        if (p.name.startswith(".env") and p.name not in EXAMPLES) or any(
             x in p.parts for x in (".cache", "node_modules", ".venv", ".next")
         ):
             failures.append(dict(path=name, category="generated_or_private_file"))

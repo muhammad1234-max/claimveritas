@@ -1,161 +1,62 @@
 # ClaimVeritas
 
-ClaimVeritas investigates regulatory questions and claims against a frozen subset of the EU Artificial Intelligence Act. The local workspace uses Groq to interpret a question and produce a cited answer from verified passages. The public showcase preserves the historical OpenAI research record. Results support research and decisions and do not constitute legal advice or compliance certification.
+ClaimVeritas shows what the Karachi Building and Town Planning Regulations, 2002 print for a plot, with the official page each rule comes from. It is for the general public. It needs no login, API key or language model.
 
-[Live showcase](https://claimveritas.vercel.app/) · [System demo](https://claimveritas.vercel.app/#demo) · [Verification workspace](https://claimveritas.vercel.app/workspace) · [Evaluation](https://claimveritas.vercel.app/#evaluation)
+It does not approve a plan, confirm ownership, or give legal advice. Later amendments may be missing and some printed text contradicts itself, so every answer says what to confirm with the authority.
 
 ## Documentation
 
 | Document | What it covers |
 |---|---|
-| [ClaimVeritas Report (PDF)](docs/ClaimVeritas-Report.pdf) | Abstract, related research, system design, experimental method, results, limitations, and references |
-| [Website master guide (PDF)](docs/ClaimVeritas-Master-Guide.pdf) | Step-by-step instructions for navigating the site, replaying cases, reading evidence, and presenting the project |
-| [Final evaluation artifacts](https://github.com/Sabeeh138/ClaimVeritas/tree/release/claimveritas-v1.0/evaluation/results/admission-v3) | Scored cases, analysis, benchmark receipts, and charts |
-| [Read-only scoring instructions](https://github.com/Sabeeh138/ClaimVeritas/blob/release/claimveritas-v1.0/evaluation/results/admission-v3/reproduce.md) | Recompute published scores from saved artifacts without new provider calls |
-| [Presentation slides (PDF)](https://github.com/Sabeeh138/ClaimVeritas/blob/release/claimveritas-v1.0/final-presentation/ClaimVeritas_Final_Presentation.pdf) | Final presentation deck |
-| [Release and verification notes](https://github.com/Sabeeh138/ClaimVeritas/blob/release/claimveritas-v1.0/docs/release-verification.md) | Verified checkpoints, exclusions, and release constraints |
-
-## Try it
-
-1. Open the [System demo](https://claimveritas.vercel.app/#demo) and choose **CV-01** to see a supported case from a historical OpenAI run.
-2. Open **Evidence & findings** and compare the exact quote with its original context.
-3. Select **Investigation replay** to see how the stored run reached its decision.
-4. Open [Evaluation](https://claimveritas.vercel.app/#evaluation) to inspect all 20 outcomes or filter the case list.
-
-The public homepage is a read-only showcase of saved results. The workspace can read a run when it exists in the connected database. The GitHub release restricts new browser submissions to localhost, so public workspace submissions return HTTP 403. The hosted backend runs in offline mode with provider calls disabled.
-
-## Architecture
-
-```text
-Next.js workspace → FastAPI → LangGraph
-  → PostgreSQL full-text search + local FastEmbed / pgvector
-  → reciprocal rank fusion → audited reference traversal
-  → exact quote verification → structured assessment
-  → deterministic verdict → stored result + append-only review
-```
-
-The frozen English corpus comes from the [original Official Journal edition](https://eur-lex.europa.eu/eli/reg/2024/1689/oj). It contains **347 sections** from **15 articles and five annexes**, with **375 embedding chunks**. Local CPU embeddings use `BAAI/bge-small-en-v1.5` (384 dimensions). Search combines lexical and dense rankings. The graph can follow 12 audited reference occurrences, up to two hops. The quote verifier checks the original text and exact offsets. Human review records append to the history alongside the machine verdict.
-
-| Mode | What runs |
-|---|---|
-| Saved showcase | Bundled original results and traces. No inference or API credits on playback. |
-| Local Groq workspace | Owner-authorized, Free-plan investigations with cited answers and live progress. |
-| Internal offline testing | Real retrieval and quotation checks with scripted assessments. |
-| Evaluated OpenAI implementation | Preserved research workflow and historical records. |
-
-The evaluated application is [`62e64cf`](https://github.com/Sabeeh138/ClaimVeritas/commit/62e64cf). The citation-first showcase is [`bf0fcc0`](https://github.com/Sabeeh138/ClaimVeritas/commit/bf0fcc0). The public deployment uses Vercel and Railway. The homepage routing, favicon and workspace styling were deployed separately from the measured application release.
-
-## Final benchmark · admission-v3
-
-| Measure | Result |
-|---|---:|
-| Completed cases / execution failures | 20/20 · 0 failures |
-| Verdict agreement | 75% (15/20), 95% Wilson interval 53.1–88.8% |
-| Retrieval case hit@5 | 100% (15/15 eligible) |
-| Retrieval recall@5 | 77.3% micro (17/22 IDs) · 85.6% macro |
-| Exact quotation integrity | 100% (30/30 returned spans) |
-| Logged tool success | 100% (106/106) |
-| Insufficient-evidence recall | 40% (2/5) |
-| Strict multi-hop evidence coverage | 0/5 |
-| Worker latency | 25.371 s median · 35.993 s p95 |
-| Provider usage | 64 calls · 63,889 tokens · $0.180826 historical estimated cost |
-
-The 20 references were AI-annotated and frozen before execution. They were not independently validated by human experts. Hit@5 means at least one required section appeared in the first five results. A quotation can be exact even when it misses the decisive provision. Five verdicts differed from their references. Several multi-hop cases used parent article or annex IDs or lacked the required audited path. See the [error analysis](https://github.com/Sabeeh138/ClaimVeritas/blob/release/claimveritas-v1.0/evaluation/results/admission-v3/analysis.md).
-
+| [Phase 1A.1](docs/karachi/phase-1a-1.md) | Latest changes, deployment notes and limits |
+| [Source coverage](docs/karachi/source-coverage.md) | Official documents used, and what is missing |
+| [Regulatory validation](docs/karachi/regulatory-validation.md) | How contradictions are found and handled |
+| [Local development](docs/karachi/local-development.md) | Setup, database environments and tests |
+| [Karachi Zoning Explorer](docs/karachi/phase-1a-zoning-explorer.md) | How the lookup works and what each outcome means |
+| [Dataset](data/karachi/zoning/README.md) | The source, how each value was checked, and known conflicts |
 
 ## Run locally
 
-Use Git, Docker Desktop configured for Linux containers, Python 3.11, uv 0.13.7, Node.js 24 and npm. First setup needs access to dependencies, container images, and the pinned embedding files.
+You need Git, Docker Desktop, Python 3.11, uv, Node.js 24 and npm. With Docker, one command migrates the database, imports the rules and starts everything:
 
 ```powershell
-git clone --branch release/claimveritas-v1.0 https://github.com/Sabeeh138/ClaimVeritas.git
-Set-Location ClaimVeritas
-if (-not (Test-Path .env)) { Copy-Item .env.example .env }
+docker compose up -d --build --wait
+```
+
+Then open <http://127.0.0.1:3000>. To run the parts separately, follow the [setup guide](docs/karachi/local-development.md).
+
+Local work never uses a hosted database, even if your `.env` holds a hosted URL.
+
+## Checks
+
+```powershell
 uv sync --project backend --frozen --extra dev
+```
+
+```powershell
 npm --prefix frontend ci
-docker compose config --quiet
-docker compose up -d --build
 ```
-
-Keep `LIVE_LLM_ENABLED=false` and `APP_INFERENCE_MODE=mock` for offline assessment. For a new empty database, prepare the pinned model cache, check the source snapshot, and ingest once. The ingestion tool rejects divergent source or database state.
 
 ```powershell
-.\backend\.venv\Scripts\python.exe scripts/corpus_db.py prepare-model
-.\backend\.venv\Scripts\python.exe scripts/ingest.py --check
-.\backend\.venv\Scripts\python.exe scripts/corpus_db.py ingest
-.\backend\.venv\Scripts\python.exe scripts/corpus_db.py check
-.\backend\.venv\Scripts\python.exe scripts/docker_smoke.py
+backend\.venv\Scripts\python scripts/verify.py
 ```
-
-On Linux/macOS, use `backend/.venv/bin/python` in place of the Windows path. Run the commands from the checkout root.
-
-- [Local platform and recorded demo](http://localhost:3000/)
-- [Local verification workspace](http://localhost:3000/workspace)
-- [Interactive research showcase](http://localhost:3000/showcase)
-- [Historical OpenAI execution](http://localhost:3000/presentation)
-- [Local backend API docs](http://127.0.0.1:8000/docs)
-- [Local readiness endpoint](http://127.0.0.1:8000/api/v1/ready)
-
-These routes use one Next.js frontend. Submit and review claims in `/workspace`. The landing demo and showcase use recorded benchmark data. Legacy `/?run=<UUID>` links redirect to `/workspace` with the run ID. The presentation loads the original record where available and uses the documented read-only export when the database lacks the historical run. The deployed release may still serve the earlier route layout.
-
-The landing backdrop is an original SVG. The [VeilGuard](https://motionsites.ai/design/veilguard-cta) and [DeepThink](https://motionsites.ai/design/deepthink) designs informed the composition and interaction. The referenced WebP was accessible, but its redistribution permission could not be established from the [MotionSites terms](https://motionsites.ai/terms). The original CV mark pairs an open citation bracket with a diagonal V. Instrument Sans and IBM Plex Mono are self-hosted through Fontsource under the SIL Open Font License.
-
-To stop local services while preserving the database volume, use `docker compose stop`. For the optional live model workflow, follow the [owner-approved OpenAI operating guide](https://github.com/Sabeeh138/ClaimVeritas/blob/release/claimveritas-v1.0/docs/hosted-application.md). Keep provider keys on the backend.
-
-### Run the live Groq workspace
-
-Set `GROQ_API_KEY` and an independent random `LOCAL_OWNER_KEY` in the ignored root `.env`. Confirm the Groq organization is on the Free plan before setting `GROQ_FREE_TIER_CONFIRMED=true`. Keep Docker Desktop running and use the already ingested corpus.
-
-```powershell
-.\backend\.venv\Scripts\python.exe scripts/prepare_groq_tokenizer.py
-docker compose -f compose.yaml -f compose.groq.yaml up -d --build --wait
-Invoke-RestMethod 'http://localhost:3000/api/v1/ready'
-```
-
-Open [the workspace](http://localhost:3000/workspace) and submit one original question or claim. The loopback workspace unlocks automatically. It streams worker progress and displays the saved evidence-grounded answer when available. A complete investigation uses up to three GPT-OSS 120B requests, with conservative 65-second pacing. See [the live product guide](docs/live-product.md) for authorization, quotas, data boundaries and research provenance.
-
-The base Compose configuration keeps the offline verification API available for internal regression testing. Its browser workspace displays the live service as unavailable.
-
-## Verify and troubleshoot
-
-From the repository root, run the standard checks and the frontend contract checks:
-
-```powershell
-.\backend\.venv\Scripts\python.exe scripts/verify.py
-node scripts/test-workspace.mjs
-node scripts/test-presentation.mjs
-```
-
-For tests that require a running database and the local embedding cache, run `.venv\Scripts\python.exe -m pytest --run-db --run-model -ra` from `backend/`. The default test run skips those opt-ins.
-
-| Problem | What to check |
-|---|---|
-| Local database is unavailable | Run `docker compose ps` and check service startup and migrations. |
-| Source or model cache is missing | Restore the pinned assets and rerun the corpus check. See the [corpus guide](https://github.com/Sabeeh138/ClaimVeritas/blob/release/claimveritas-v1.0/docs/corpus.md). |
-| Public form returns 403 | Use the local verification form for new offline claims, or choose a saved case in the public showcase. |
-| Saved run is missing | Confirm its UUID and database. See [backup and restore](https://github.com/Sabeeh138/ClaimVeritas/blob/release/claimveritas-v1.0/docs/backup-restore.md) or open the equivalent bundled case. |
-| Hosted admission is blocked | Review the owner approval, runtime configuration and remaining session allowance. See the [live-mode policy](https://github.com/Sabeeh138/ClaimVeritas/blob/release/claimveritas-v1.0/docs/hosted-application.md). |
-
 
 ## Repository map
 
-| Path | Responsibility |
+| Path | Holds |
 |---|---|
-| `frontend/` | Next.js workspace, presentation, and showcase |
-| `backend/` | FastAPI service, orchestration, retrieval, citation checks, migrations |
-| `contracts/` | API contracts and controlled fixtures |
-| `data/` | Source provenance, frozen corpus and model pins |
-| `evaluation/` | Benchmark inputs, saved outputs and scoring |
-| `scripts/` | Corpus ingestion, diagnostics and verification |
-| `docs/` | Research, deployment, and user documentation |
+| `frontend/` | Next.js page and API proxy |
+| `backend/` | FastAPI service, rule matching and migrations |
+| `data/karachi/` | The checked rules |
+| `contracts/` | OpenAPI contract |
+| `scripts/` | Import and checks |
+| `docs/karachi/` | Current documentation |
 
-## Known limitations
+## Earlier EU AI Act version
 
-- The prototype covers a frozen subset of the original English EU AI Act edition. It does not check the full current law or certify compliance.
-- The evaluation sample is small and AI-annotated. It does not estimate performance against independent human judgments.
-- Retrieval can miss required sections or emit a coarser source ID. Exact text matching establishes quotation provenance, not legal entailment.
-- Public browser submissions are blocked by the localhost origin restriction, and the historical database views depend on stored runs.
-- The release’s live mode is designed for a local single-owner session, with no automatic provider fallback.
+ClaimVeritas first checked claims against the EU AI Act. That application was removed. Its code is in the Git history up to `f7fb54a` and in the [v1.0 release branch](https://github.com/Sabeeh138/ClaimVeritas/tree/release/claimveritas-v1.0).
+
+The other files in `docs/`, `evaluation/`, `final-presentation/` and `plan.md` are records of that version. Nothing in the application uses them.
 
 ## Team
 
@@ -168,4 +69,3 @@ Final Year Project · FAST National University of Computer & Emerging Sciences
 | Muhammad Abbas | 23K-0068 | Team Lead |
 | Muhammad Sabeeh | 23K-0002 | Team Member |
 | Zaid Bin Naveed | 23K-0028 | Team Member |
-

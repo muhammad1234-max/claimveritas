@@ -1,6 +1,7 @@
 .env
 .env.*
 !.env.example
+!.env.hosted.example
 .venv/
 __pycache__/
 *.py[cod]
@@ -22,3 +23,8 @@ artifacts/
 /ReviewJsonAI/
 /ReviewJsonAI_V3/
 /tmp/
+.neon
+
+# Phase 0 and 1A source files. Some name people or hold national identity numbers.
+/research/**/samples/
+/research/**/*.zip

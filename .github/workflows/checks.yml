@@ -1,4 +1,4 @@
-name: Foundation checks
+name: Checks
 on: [push, pull_request]
 permissions:
   contents: read
@@ -6,10 +6,17 @@ jobs:
   offline-checks:
     runs-on: ubuntu-latest
     env:
-      LIVE_LLM_ENABLED: "false"
-      LLM_MAX_CALLS: "0"
-      LLM_MAX_TOTAL_TOKENS: "0"
       NEXT_TELEMETRY_DISABLED: "1"
+      CLAIMVERITAS_ENV: local
+    services:
+      db:
+        image: pgvector/pgvector:0.8.2-pg17
+        env:
+          POSTGRES_DB: claimveritas
+          POSTGRES_USER: claimveritas
+          POSTGRES_PASSWORD: local-demo-only
+        ports: ["127.0.0.1:5432:5432"]
+        options: --health-cmd "pg_isready -U claimveritas" --health-interval 5s --health-retries 12
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,21 +33,25 @@ jobs:
       - run: backend/.venv/bin/python scripts/verify.py
       - run: npm --prefix frontend run types:generate
       - run: git diff --exit-code -- frontend/src/lib/api.generated.ts
-      - run: backend/.venv/bin/python scripts/ingest.py --check
       - run: docker compose config --quiet
       - run: .venv/bin/python -m alembic -c alembic.ini upgrade head --sql
         working-directory: backend
       - run: npm --prefix frontend run build
-      - name: Production fixture smoke
+      - run: .venv/bin/python -m pytest --run-db tests/integration
+        working-directory: backend
+      - name: Browser check on the built application
         shell: bash
         run: |
+          (cd backend && .venv/bin/python -m alembic upgrade head)
+          backend/.venv/bin/python scripts/zoning_db.py import
           (cd backend && .venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8000) > /tmp/claimveritas-backend.log 2>&1 &
           backend_pid=$!
           npm --prefix frontend start > /tmp/claimveritas-frontend.log 2>&1 &
           frontend_pid=$!
           trap 'kill "$frontend_pid" "$backend_pid"' EXIT
           for attempt in {1..30}; do
-            if curl --fail --silent http://127.0.0.1:3000 > /dev/null && curl --fail --silent http://127.0.0.1:8000/api/v1/mode > /dev/null; then break; fi
+            if curl --fail --silent http://127.0.0.1:3000 > /dev/null && curl --fail --silent http://127.0.0.1:8000/api/v1/ready > /dev/null; then break; fi
             sleep 1
           done
           npm --prefix frontend run smoke
+          node scripts/test-zoning-e2e.mjs

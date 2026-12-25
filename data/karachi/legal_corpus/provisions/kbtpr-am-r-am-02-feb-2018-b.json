@@ -1,0 +1,6 @@
+{"document_id":"kbtpr-am-r-am-02-feb-2018-b","instrument_id":"kbtpr-am-r-am-02-feb-2018-b","document_sha256":"e80c66ac1bbfabe6096beec948916b98c5ac8a04f43071569a9324fa7de23646","report":{"structure":"SECTIONS","units":4,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-02-feb-2018-b:s1","SECTION","1",null,["PART-I"],null,888,2307,1,2,"1","9b9ce02b2ad3e43b4b8ec211cbc2a404640c96ca1cd1146676378e00c4dfd016","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-02-feb-2018-b:s2","SECTION","2",null,["PART-I"],"PS to Chief Secretary, Sindh",2308,2340,2,2,null,"d88a896de0002148062ac6c7a510490b45384e0a9d847b1078879050ca4c7f03","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-02-feb-2018-b:s3","SECTION","3",null,["PART-I"],"PS to Secretary to Local Government",2341,2380,2,2,null,"21eb5ee2626138bc107916428760432cbe2108b448c394e1b4bcc5953e319680","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-02-feb-2018-b:s4","SECTION","4",null,["PART-I"],"All Directors, Head Quarter/ Regional Directors, SBCA. Copy to Superintendent Govt",2381,2565,2,2,null,"225019bedb07b6ccb31548dd9d540425d8c6a0dd1e26d3f497d02003dd3882ba","en","OCR_UNVERIFIED",[]]
+]}

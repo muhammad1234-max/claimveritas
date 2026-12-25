@@ -1,0 +1,8 @@
+{"document_id":"urban-state-land-2001-am-2001","instrument_id":"urban-state-land-2001-am-2001","document_sha256":"94070166af2bb803ed4ac59d6fb07522e726adc1a1a43b4523b92a1a9e1858a2","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["urban-state-land-2001-am-2001:s1","SECTION","1",null,[],null,1101,1368,1,1,null,"e60deef0961ceea78e817374425e006b0fcbd24cf18be0185ac70907b24b1d89","en","NATIVE_TEXT",[]],
+["urban-state-land-2001-am-2001:s1.1","SUBSECTION","1","urban-state-land-2001-am-2001:s1",[],null,1104,1250,1,1,null,"150f95eca3325b89a1754a519b0e8f27012fe8f74080655b354bdf3122f848af","en","NATIVE_TEXT",[]],
+["urban-state-land-2001-am-2001:s1.2","SUBSECTION","2","urban-state-land-2001-am-2001:s1",[],null,1251,1368,1,1,null,"1dfc39997c2d8a673bd4f677eba731ca6722133eac022db8dffb57609c0d32c8","en","NATIVE_TEXT",[]],
+["urban-state-land-2001-am-2001:s2","SECTION","2",null,[],null,1369,1632,1,1,null,"5712dc2a92f9621957a38fb188c9cc4418d0312ff64635e91a0b91d06e67fbdc","en","NATIVE_TEXT",[]],
+["urban-state-land-2001-am-2001:s2.1","SUBSECTION","1","urban-state-land-2001-am-2001:s2",[],null,1372,1632,1,1,null,"96547666ae3d1fef832f99388600faed313e535875e24ad003c1abe4459fc51f","en","NATIVE_TEXT",[]],
+["urban-state-land-2001-am-2001:s3","SECTION","3",null,[],null,1633,2335,1,2,null,"c5dd73226eae5ed26df0575eb547edf1e44c0b37e8880dc4f46dda0cee70870f","en","NATIVE_TEXT",[]]
+]}

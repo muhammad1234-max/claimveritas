@@ -1,0 +1,8 @@
+{"document_id":"consumer-2014-am-2019","instrument_id":"consumer-2014-am-2019","document_sha256":"cd3061256190f2ad5278024b8645063b1a81405cc9568ab384e142f5d4973162","report":{"structure":"SECTIONS","units":4,"missing_numbers":[],"contents_entries":4,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["consumer-2014-am-2019:s1","SECTION","1",null,[],"Short title and commencement",617,768,2,2,"2","497c7ae8dc24781579c767c5cfe8748bcd767f2482f2e9903565956f47ad4f8d","en","NATIVE_TEXT",[]],
+["consumer-2014-am-2019:s1.1","SUBSECTION","1","consumer-2014-am-2019:s1",[],null,620,700,2,2,"2","d44fd5ec71912ff689195b86282528ec0bb099ef946fcece9ae2dd28c6551cf5","en","NATIVE_TEXT",[]],
+["consumer-2014-am-2019:s1.2","SUBSECTION","2","consumer-2014-am-2019:s1",[],null,701,768,2,2,"2","8874cdb4fb019d1f66a181e3c09c3722a8e1b5f86bf54e3ce50208c486321286","en","NATIVE_TEXT",[]],
+["consumer-2014-am-2019:s2","SECTION","2",null,[],"Amendment of section 2 of Sindh Act No",769,1367,2,2,"2","e167dbd68740881a1562a499aa5d6eb2d87d6aa9556dbc27557db6577231026a","en","NATIVE_TEXT",[]],
+["consumer-2014-am-2019:s3","SECTION","3",null,[],"Amendment of section 30 of Sindh Act No",1368,1654,2,2,"2","ebd3f12e1532b3df485195a4d7c6af1ab918ff2772328bf712e9e2f988016af8","en","NATIVE_TEXT",[]],
+["consumer-2014-am-2019:s4","SECTION","4",null,[],"Amendment of section 34 of Sindh Act No",1655,1842,2,2,"2","bcf56466da62d331a6ea3318e1e955d45fd5c1c2300f15efb10080f8e44149a9","en","NATIVE_TEXT",[]]
+]}

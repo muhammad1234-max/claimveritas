@@ -1,0 +1,12 @@
+{"document_id":"uipt-1958-am-1999","instrument_id":"uipt-1958-am-1999","document_sha256":"013d486a69e22cd1e8008c7ac8f2396755bd437ed5f901d1b9a098abeb933084","report":{"structure":"SECTIONS","units":8,"missing_numbers":[4],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["uipt-1958-am-1999:s1","SECTION","1",null,[],null,710,888,1,1,null,"021e2adcc69bd60cbc8b174b95ecf5d11a47abb35e0f8a087cd8479ef0b3ecce","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1999:s1.1","SUBSECTION","1","uipt-1958-am-1999:s1",[],null,713,819,1,1,null,"566406d8c9c85d628c6cd0db47f6bb839ad67f2eda8e2b9a016d4cf7bbf3702c","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1999:s1.2","SUBSECTION","2","uipt-1958-am-1999:s1",[],null,821,888,1,1,null,"9688741e909030c3377b02a5899a4e1f17fb3534b8f30ca2e6e385a520b3af80","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1999:s2","SECTION","2",null,[],null,889,1184,1,1,null,"b2100ad4e8cf442d40391566e0ce840d3b993d8b01b42a8c2b5f3086c108fe0d","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1999:s3","SECTION","3",null,[],"In the said Act, in section 3- (i) After sub-section(2-A), the following new sub\u0002section shall be inserted",1185,2078,1,2,null,"951650fcf1d6895e56eb6e610b36b54f39cd57363b8c1f1ab0e04d4b75c4b80e","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1999:s5","SECTION","5",null,[],"In the Act, after section 5, the following new section 5-A shall be added",2080,2417,2,2,null,"766f3619d15d3fe320b1e710ddd680b6a56ab53f5cb84d4ce045f3b53249b736","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1999:s6","SECTION","6",null,[],"In the said Act, after section 7-C, the following new section shall be added",2418,2665,2,2,null,"6b5481b1726f919d47ea32adb30409fb72af7df359816e2171b1edb907a09cf3","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1999:s7","SECTION","7",null,[],null,2666,2798,2,2,null,"6be8d77cd5ae1fd45b81efce9509334eb64ac95988670b01bf020cbb1a5dd714","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1999:s8","SECTION","8",null,[],"In the said Act, in section 16 after sub-section (4), the following new sub-section shall be added",2799,3203,2,3,null,"aaea50a9af1519b30d5a8ee0f381978aae105fedd45d5c22b24034efdc2044db","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1999:s9","SECTION","9",null,[],"In the said Act in section 23, sub-section (4) shall be omitted",3204,3272,3,3,null,"1903f0d90bac98917026eb3a96b0ab0c25d511095d989672666357a797df044b","en","NATIVE_TEXT",[]]
+]}

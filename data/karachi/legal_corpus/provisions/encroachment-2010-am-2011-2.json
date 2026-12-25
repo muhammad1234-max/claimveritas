@@ -1,0 +1,18 @@
+{"document_id":"encroachment-2010-am-2011-2","instrument_id":"encroachment-2010-am-2011-2","document_sha256":"df66dccf7408999232fd785cec2aa60a12a9466d127b77b291639ae12814aa9a","report":{"structure":"SECTIONS","units":4,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["encroachment-2010-am-2011-2:s1","SECTION","1",null,[],null,764,958,1,1,null,"d411c313b2878a19eeb8d0b4dce7d2ef254a86d6f935a019a71cf36fcf36deb2","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011-2:s1.1","SUBSECTION","1","encroachment-2010-am-2011-2:s1",[],null,767,889,1,1,null,"3954a2432d2600962d434fd9be36ef6155897f025577485a69b57a8705607db6","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011-2:s1.2","SUBSECTION","2","encroachment-2010-am-2011-2:s1",[],null,890,958,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011-2:s2","SECTION","2",null,[],null,959,2187,1,2,null,"93830f4adab74a2f8ea9f47543a36980ce580cdc942bceb1d72b1242ebaba884","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011-2:s2.1","SUBSECTION","1","encroachment-2010-am-2011-2:s2",[],null,1128,1296,1,1,null,"72adb59d57393e081fe45f786c7f620af039e2fb964f74273ee117a387eff44e","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011-2:s2.2","SUBSECTION","2","encroachment-2010-am-2011-2:s2",[],null,1297,1528,1,1,null,"1269a9f40ab489400377f50360e1569b6c47013967bac789687c63d3517ddc6e","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011-2:s2.3","SUBSECTION","3","encroachment-2010-am-2011-2:s2",[],null,1529,1658,1,1,null,"8ffbbdba2f2b2924b7f90986284690652f0e0f3026e6452958a0362d1de92abf","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011-2:s2.4","SUBSECTION","4","encroachment-2010-am-2011-2:s2",[],null,1659,1995,1,2,null,"519cfa49f422b42a0d414cfbd3c1d2367911ddf85c883d68d0afe65081e6fbc4","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011-2:s2.5","SUBSECTION","5","encroachment-2010-am-2011-2:s2",[],null,1996,2187,2,2,null,"655da5de7e3e91629243a370e49cdef1f013a32e95d151e03558f774a11a51cf","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011-2:s3","SECTION","3",null,[],null,2188,2380,2,2,null,"e1568ed09caabf24b6c8af2ea35f5141b9c179486b1c2a9934cfb07f66df18b0","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011-2:s4","SECTION","4",null,[],"In the said Act, for section 26, the following shall be substituted",2381,3531,2,2,null,"f633d65cfd9a6cca1cbf445f2d4984b959dc4cd6cc4d6e5fdb9966e7fc3ffa71","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011-2:s4.1","SUBSECTION","1","encroachment-2010-am-2011-2:s4",[],null,2460,2766,2,2,null,"35672eeecfd5058b4e1d72e5da6040e17ac1a8a7418b10446d6a0a33ae309193","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011-2:s4.2","SUBSECTION","2","encroachment-2010-am-2011-2:s4",[],null,2767,2891,2,2,null,"6ac404e5525d2c8ab5fd95f60a59be2b5e25015aa1ad6295ac8a2c1168d363bb","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011-2:s4.3","SUBSECTION","3","encroachment-2010-am-2011-2:s4",[],null,2892,3047,2,2,null,"144684ce39cf81a7b84687c7683315dc247e727d1a7a541025a263236114fbf7","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011-2:s4.4","SUBSECTION","4","encroachment-2010-am-2011-2:s4",[],null,3048,3277,2,2,null,"4c925dcef80a75133ea55a5b65decf4b1c3444c18eb2f8cdb8229b930a47835c","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011-2:s4.5","SUBSECTION","5","encroachment-2010-am-2011-2:s4",[],null,3278,3531,2,2,null,"e7914cb390b3b3642c5292890a8f8d7779e810ef082a5d89aa632c77f4e156e5","en","NATIVE_TEXT",[]]
+]}

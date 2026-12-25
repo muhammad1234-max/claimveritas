@@ -1,0 +1,7 @@
+{"document_id":"civil-courts-1962-am-1994","instrument_id":"civil-courts-1962-am-1994","document_sha256":"a0d4f409b5f96835f2d791a35e99aefdc0822d77b6cf6d13dec5210a6beeb334","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["civil-courts-1962-am-1994:s1","SECTION","1",null,[],null,311,477,1,1,null,"3a72f1405e28a9cc38e1e297a233d66a0c133d3539da9c4d3d13d8bdef60cb74","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1994:s1.1","SUBSECTION","1","civil-courts-1962-am-1994:s1",[],null,314,418,1,1,null,"216cd9667e1ce5dc292943640899a9e582f255dd795198a61bf88538cce63f7d","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1994:s1.2","SUBSECTION","2","civil-courts-1962-am-1994:s1",[],null,420,477,1,1,null,"8a8dc91c307e262ac41c127267abfc5b44148208b794af05ca0e02bf921916af","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1994:s2","SECTION","2",null,[],null,478,733,1,1,null,"6419b2628143df1ae96025bf8ed1a1afca786b5a3aac2cbcbddd3b4936c23a64","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1994:s3","SECTION","3",null,[],"The Sindh Civil Courts (Amendment) Ordinance, 1994 is hereby repealed. Repeal",734,816,1,1,null,"dd6f0fa6bfb370bcd1e7c77014b72086f6ea276abdb9d05393575e0c324422fd","en","NATIVE_TEXT",[]]
+]}

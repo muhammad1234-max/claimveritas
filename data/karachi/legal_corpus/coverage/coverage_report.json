@@ -1,0 +1,965 @@
+{
+ "denominator": "The instrument registry and question bank in this folder",
+ "total": {
+  "principal": {
+   "identified": 103,
+   "acquired": 103
+  },
+  "amendments": {
+   "identified": 238,
+   "acquired": 236
+  },
+  "rules_and_notifications": {
+   "identified": 29,
+   "acquired": 28
+  },
+  "guidance": {
+   "identified": 28,
+   "acquired": 28
+  },
+  "judgments": {
+   "identified": 61,
+   "acquired": 60
+  },
+  "documents": 461,
+  "pages": 8419,
+  "pages_by_method": {
+   "blank": 13,
+   "embedded_ocr": 132,
+   "native": 7214,
+   "ocr": 881,
+   "unread": 179
+  },
+  "provisions": 40840,
+  "provisions_by_kind": {
+   "ARTICLE": 609,
+   "CLAUSE": 8853,
+   "ORDER": 52,
+   "PAGE": 527,
+   "PARAGRAPH": 1431,
+   "REGULATION": 8045,
+   "RULE": 896,
+   "SCHEDULE": 91,
+   "SCHEDULE_ITEM": 1437,
+   "SECTION": 7852,
+   "SUBSECTION": 11047
+  },
+  "text_status": {
+   "NATIVE_TEXT": 36367,
+   "OCR_UNVERIFIED": 3612,
+   "PARTIALLY_VERIFIED": 8,
+   "REQUIRES_REVIEW": 610,
+   "UNREADABLE": 179,
+   "VISUALLY_VERIFIED": 64
+  },
+  "visually_verified": 64,
+  "references": {
+   "INSTRUMENT_ONLY": 558,
+   "RESOLVED": 8952,
+   "UNRESOLVED": 9810
+  },
+  "applicability": {
+   "AMENDMENT_CHAIN_INCOMPLETE": 27,
+   "CURRENT_UNCONFIRMED": 426,
+   "HISTORICAL": 5,
+   "JURISDICTION_UNCLEAR": 1
+  },
+  "questions": {
+   "FULLY_SUPPORTED_BY_AVAILABLE_CORPUS": 85,
+   "JURISDICTION_UNCERTAIN": 4,
+   "MISSING_AMENDMENT": 3,
+   "MISSING_PRIMARY_SOURCE": 11,
+   "OUTSIDE_CURRENT_SCOPE": 1,
+   "PARTIALLY_SUPPORTED": 105,
+   "REQUIRES_CLARIFICATION": 4,
+   "REQUIRES_PROFESSIONAL_REVIEW": 3
+  }
+ },
+ "domains": {
+  "A": {
+   "name": "Building control and construction",
+   "principal": {
+    "identified": 7,
+    "acquired": 7
+   },
+   "amendments": {
+    "identified": 73,
+    "acquired": 73
+   },
+   "rules_and_notifications": {
+    "identified": 11,
+    "acquired": 11
+   },
+   "guidance": {
+    "identified": 7,
+    "acquired": 7
+   },
+   "judgments": {
+    "identified": 6,
+    "acquired": 6
+   },
+   "documents": 106,
+   "pages": 2400,
+   "pages_by_method": {
+    "blank": 9,
+    "embedded_ocr": 3,
+    "native": 1701,
+    "ocr": 687
+   },
+   "provisions": 12010,
+   "provisions_by_kind": {
+    "ARTICLE": 113,
+    "CLAUSE": 1029,
+    "PAGE": 91,
+    "PARAGRAPH": 184,
+    "REGULATION": 7857,
+    "RULE": 5,
+    "SCHEDULE": 25,
+    "SCHEDULE_ITEM": 314,
+    "SECTION": 1057,
+    "SUBSECTION": 1335
+   },
+   "text_status": {
+    "NATIVE_TEXT": 9879,
+    "OCR_UNVERIFIED": 1766,
+    "PARTIALLY_VERIFIED": 3,
+    "REQUIRES_REVIEW": 344,
+    "VISUALLY_VERIFIED": 18
+   },
+   "visually_verified": 18,
+   "references": {
+    "INSTRUMENT_ONLY": 136,
+    "RESOLVED": 984,
+    "UNRESOLVED": 908
+   },
+   "applicability": {
+    "AMENDMENT_CHAIN_INCOMPLETE": 5,
+    "CURRENT_UNCONFIRMED": 99
+   },
+   "questions": {
+    "FULLY_SUPPORTED_BY_AVAILABLE_CORPUS": 6,
+    "MISSING_AMENDMENT": 1,
+    "MISSING_PRIMARY_SOURCE": 1,
+    "PARTIALLY_SUPPORTED": 17,
+    "REQUIRES_CLARIFICATION": 1,
+    "REQUIRES_PROFESSIONAL_REVIEW": 1
+   }
+  },
+  "B": {
+   "name": "Zoning, land use and commercialization",
+   "principal": {
+    "identified": 13,
+    "acquired": 13
+   },
+   "amendments": {
+    "identified": 104,
+    "acquired": 104
+   },
+   "rules_and_notifications": {
+    "identified": 11,
+    "acquired": 11
+   },
+   "guidance": {
+    "identified": 1,
+    "acquired": 1
+   },
+   "judgments": {
+    "identified": 9,
+    "acquired": 9
+   },
+   "documents": 140,
+   "pages": 2180,
+   "pages_by_method": {
+    "blank": 9,
+    "embedded_ocr": 3,
+    "native": 1485,
+    "ocr": 683
+   },
+   "provisions": 10855,
+   "provisions_by_kind": {
+    "ARTICLE": 113,
+    "CLAUSE": 885,
+    "PAGE": 81,
+    "PARAGRAPH": 266,
+    "REGULATION": 6765,
+    "RULE": 15,
+    "SCHEDULE": 14,
+    "SCHEDULE_ITEM": 243,
+    "SECTION": 1307,
+    "SUBSECTION": 1166
+   },
+   "text_status": {
+    "NATIVE_TEXT": 8567,
+    "OCR_UNVERIFIED": 1815,
+    "PARTIALLY_VERIFIED": 2,
+    "REQUIRES_REVIEW": 455,
+    "VISUALLY_VERIFIED": 16
+   },
+   "visually_verified": 16,
+   "references": {
+    "INSTRUMENT_ONLY": 116,
+    "RESOLVED": 911,
+    "UNRESOLVED": 1016
+   },
+   "applicability": {
+    "AMENDMENT_CHAIN_INCOMPLETE": 7,
+    "CURRENT_UNCONFIRMED": 131
+   },
+   "questions": {
+    "FULLY_SUPPORTED_BY_AVAILABLE_CORPUS": 3,
+    "JURISDICTION_UNCERTAIN": 1,
+    "MISSING_PRIMARY_SOURCE": 3,
+    "PARTIALLY_SUPPORTED": 12,
+    "REQUIRES_CLARIFICATION": 1
+   }
+  },
+  "C": {
+   "name": "Tenancy, rent and eviction",
+   "principal": {
+    "identified": 8,
+    "acquired": 8
+   },
+   "amendments": {
+    "identified": 5,
+    "acquired": 5
+   },
+   "rules_and_notifications": {
+    "identified": 0,
+    "acquired": 0
+   },
+   "guidance": {
+    "identified": 0,
+    "acquired": 0
+   },
+   "judgments": {
+    "identified": 13,
+    "acquired": 13
+   },
+   "documents": 27,
+   "pages": 343,
+   "pages_by_method": {
+    "embedded_ocr": 1,
+    "native": 341,
+    "ocr": 1
+   },
+   "provisions": 1494,
+   "provisions_by_kind": {
+    "CLAUSE": 444,
+    "PARAGRAPH": 195,
+    "SCHEDULE": 2,
+    "SECTION": 538,
+    "SUBSECTION": 315
+   },
+   "text_status": {
+    "NATIVE_TEXT": 1481,
+    "PARTIALLY_VERIFIED": 3,
+    "VISUALLY_VERIFIED": 10
+   },
+   "visually_verified": 10,
+   "references": {
+    "INSTRUMENT_ONLY": 11,
+    "RESOLVED": 314,
+    "UNRESOLVED": 430
+   },
+   "applicability": {
+    "CURRENT_UNCONFIRMED": 25,
+    "HISTORICAL": 1
+   },
+   "questions": {
+    "FULLY_SUPPORTED_BY_AVAILABLE_CORPUS": 24,
+    "JURISDICTION_UNCERTAIN": 1,
+    "PARTIALLY_SUPPORTED": 8,
+    "REQUIRES_CLARIFICATION": 1
+   }
+  },
+  "D": {
+   "name": "Purchase, sale and transfer",
+   "principal": {
+    "identified": 11,
+    "acquired": 11
+   },
+   "amendments": {
+    "identified": 15,
+    "acquired": 14
+   },
+   "rules_and_notifications": {
+    "identified": 0,
+    "acquired": 0
+   },
+   "guidance": {
+    "identified": 12,
+    "acquired": 12
+   },
+   "judgments": {
+    "identified": 11,
+    "acquired": 11
+   },
+   "documents": 48,
+   "pages": 800,
+   "pages_by_method": {
+    "blank": 1,
+    "embedded_ocr": 1,
+    "native": 782,
+    "ocr": 16
+   },
+   "provisions": 3562,
+   "provisions_by_kind": {
+    "ARTICLE": 168,
+    "CLAUSE": 1025,
+    "PAGE": 74,
+    "PARAGRAPH": 323,
+    "SCHEDULE": 6,
+    "SCHEDULE_ITEM": 300,
+    "SECTION": 905,
+    "SUBSECTION": 761
+   },
+   "text_status": {
+    "NATIVE_TEXT": 3530,
+    "OCR_UNVERIFIED": 15,
+    "REQUIRES_REVIEW": 9,
+    "VISUALLY_VERIFIED": 8
+   },
+   "visually_verified": 8,
+   "references": {
+    "INSTRUMENT_ONLY": 39,
+    "RESOLVED": 728,
+    "UNRESOLVED": 705
+   },
+   "applicability": {
+    "AMENDMENT_CHAIN_INCOMPLETE": 2,
+    "CURRENT_UNCONFIRMED": 47
+   },
+   "questions": {
+    "FULLY_SUPPORTED_BY_AVAILABLE_CORPUS": 12,
+    "MISSING_AMENDMENT": 1,
+    "MISSING_PRIMARY_SOURCE": 1,
+    "PARTIALLY_SUPPORTED": 11,
+    "REQUIRES_CLARIFICATION": 1,
+    "REQUIRES_PROFESSIONAL_REVIEW": 1
+   }
+  },
+  "E": {
+   "name": "Ownership, title and land records",
+   "principal": {
+    "identified": 19,
+    "acquired": 19
+   },
+   "amendments": {
+    "identified": 26,
+    "acquired": 25
+   },
+   "rules_and_notifications": {
+    "identified": 0,
+    "acquired": 0
+   },
+   "guidance": {
+    "identified": 7,
+    "acquired": 7
+   },
+   "judgments": {
+    "identified": 8,
+    "acquired": 8
+   },
+   "documents": 59,
+   "pages": 988,
+   "pages_by_method": {
+    "blank": 1,
+    "native": 923,
+    "ocr": 64
+   },
+   "provisions": 4903,
+   "provisions_by_kind": {
+    "ARTICLE": 168,
+    "CLAUSE": 1083,
+    "ORDER": 52,
+    "PAGE": 65,
+    "PARAGRAPH": 205,
+    "RULE": 623,
+    "SCHEDULE": 4,
+    "SCHEDULE_ITEM": 189,
+    "SECTION": 1302,
+    "SUBSECTION": 1212
+   },
+   "text_status": {
+    "NATIVE_TEXT": 4762,
+    "OCR_UNVERIFIED": 111,
+    "REQUIRES_REVIEW": 17,
+    "VISUALLY_VERIFIED": 13
+   },
+   "visually_verified": 13,
+   "references": {
+    "INSTRUMENT_ONLY": 48,
+    "RESOLVED": 1223,
+    "UNRESOLVED": 753
+   },
+   "applicability": {
+    "AMENDMENT_CHAIN_INCOMPLETE": 3,
+    "CURRENT_UNCONFIRMED": 57
+   },
+   "questions": {
+    "FULLY_SUPPORTED_BY_AVAILABLE_CORPUS": 5,
+    "JURISDICTION_UNCERTAIN": 1,
+    "MISSING_PRIMARY_SOURCE": 1,
+    "OUTSIDE_CURRENT_SCOPE": 1,
+    "PARTIALLY_SUPPORTED": 8
+   }
+  },
+  "F": {
+   "name": "Inheritance, succession and gifts",
+   "principal": {
+    "identified": 22,
+    "acquired": 22
+   },
+   "amendments": {
+    "identified": 2,
+    "acquired": 2
+   },
+   "rules_and_notifications": {
+    "identified": 1,
+    "acquired": 1
+   },
+   "guidance": {
+    "identified": 5,
+    "acquired": 5
+   },
+   "judgments": {
+    "identified": 14,
+    "acquired": 13
+   },
+   "documents": 43,
+   "pages": 675,
+   "pages_by_method": {
+    "blank": 2,
+    "embedded_ocr": 1,
+    "native": 649,
+    "ocr": 23
+   },
+   "provisions": 3267,
+   "provisions_by_kind": {
+    "CLAUSE": 699,
+    "PAGE": 33,
+    "PARAGRAPH": 356,
+    "RULE": 11,
+    "SCHEDULE": 12,
+    "SCHEDULE_ITEM": 177,
+    "SECTION": 1190,
+    "SUBSECTION": 789
+   },
+   "text_status": {
+    "NATIVE_TEXT": 3198,
+    "OCR_UNVERIFIED": 43,
+    "PARTIALLY_VERIFIED": 1,
+    "REQUIRES_REVIEW": 13,
+    "VISUALLY_VERIFIED": 12
+   },
+   "visually_verified": 12,
+   "references": {
+    "INSTRUMENT_ONLY": 38,
+    "RESOLVED": 801,
+    "UNRESOLVED": 471
+   },
+   "applicability": {
+    "AMENDMENT_CHAIN_INCOMPLETE": 3,
+    "CURRENT_UNCONFIRMED": 41
+   },
+   "questions": {
+    "FULLY_SUPPORTED_BY_AVAILABLE_CORPUS": 7,
+    "JURISDICTION_UNCERTAIN": 1,
+    "PARTIALLY_SUPPORTED": 8
+   }
+  },
+  "G": {
+   "name": "Property disputes and illegal possession",
+   "principal": {
+    "identified": 17,
+    "acquired": 17
+   },
+   "amendments": {
+    "identified": 18,
+    "acquired": 18
+   },
+   "rules_and_notifications": {
+    "identified": 2,
+    "acquired": 2
+   },
+   "guidance": {
+    "identified": 0,
+    "acquired": 0
+   },
+   "judgments": {
+    "identified": 6,
+    "acquired": 6
+   },
+   "documents": 44,
+   "pages": 1268,
+   "pages_by_method": {
+    "blank": 2,
+    "embedded_ocr": 1,
+    "native": 1261,
+    "ocr": 4
+   },
+   "provisions": 6770,
+   "provisions_by_kind": {
+    "ARTICLE": 496,
+    "CLAUSE": 1691,
+    "ORDER": 52,
+    "PAGE": 1,
+    "PARAGRAPH": 106,
+    "RULE": 724,
+    "SCHEDULE": 15,
+    "SCHEDULE_ITEM": 541,
+    "SECTION": 1384,
+    "SUBSECTION": 1760
+   },
+   "text_status": {
+    "NATIVE_TEXT": 6741,
+    "OCR_UNVERIFIED": 6,
+    "PARTIALLY_VERIFIED": 1,
+    "REQUIRES_REVIEW": 9,
+    "VISUALLY_VERIFIED": 13
+   },
+   "visually_verified": 13,
+   "references": {
+    "INSTRUMENT_ONLY": 68,
+    "RESOLVED": 1160,
+    "UNRESOLVED": 587
+   },
+   "applicability": {
+    "AMENDMENT_CHAIN_INCOMPLETE": 3,
+    "CURRENT_UNCONFIRMED": 39,
+    "JURISDICTION_UNCLEAR": 1
+   },
+   "questions": {
+    "FULLY_SUPPORTED_BY_AVAILABLE_CORPUS": 8,
+    "PARTIALLY_SUPPORTED": 12,
+    "REQUIRES_PROFESSIONAL_REVIEW": 1
+   }
+  },
+  "H": {
+   "name": "Builders, developers and apartment buyers",
+   "principal": {
+    "identified": 9,
+    "acquired": 9
+   },
+   "amendments": {
+    "identified": 62,
+    "acquired": 62
+   },
+   "rules_and_notifications": {
+    "identified": 1,
+    "acquired": 1
+   },
+   "guidance": {
+    "identified": 8,
+    "acquired": 8
+   },
+   "judgments": {
+    "identified": 1,
+    "acquired": 1
+   },
+   "documents": 84,
+   "pages": 1053,
+   "pages_by_method": {
+    "native": 420,
+    "ocr": 633
+   },
+   "provisions": 4418,
+   "provisions_by_kind": {
+    "CLAUSE": 995,
+    "PAGE": 107,
+    "PARAGRAPH": 20,
+    "REGULATION": 1345,
+    "SCHEDULE": 5,
+    "SCHEDULE_ITEM": 35,
+    "SECTION": 1056,
+    "SUBSECTION": 855
+   },
+   "text_status": {
+    "NATIVE_TEXT": 2595,
+    "OCR_UNVERIFIED": 1759,
+    "REQUIRES_REVIEW": 45,
+    "VISUALLY_VERIFIED": 19
+   },
+   "visually_verified": 19,
+   "references": {
+    "INSTRUMENT_ONLY": 74,
+    "RESOLVED": 348,
+    "UNRESOLVED": 150
+   },
+   "applicability": {
+    "AMENDMENT_CHAIN_INCOMPLETE": 3,
+    "CURRENT_UNCONFIRMED": 78
+   },
+   "questions": {
+    "FULLY_SUPPORTED_BY_AVAILABLE_CORPUS": 6,
+    "MISSING_PRIMARY_SOURCE": 2,
+    "PARTIALLY_SUPPORTED": 8
+   }
+  },
+  "I": {
+   "name": "Consumer protection and misrepresentation",
+   "principal": {
+    "identified": 2,
+    "acquired": 2
+   },
+   "amendments": {
+    "identified": 1,
+    "acquired": 1
+   },
+   "rules_and_notifications": {
+    "identified": 0,
+    "acquired": 0
+   },
+   "guidance": {
+    "identified": 1,
+    "acquired": 1
+   },
+   "judgments": {
+    "identified": 0,
+    "acquired": 0
+   },
+   "documents": 5,
+   "pages": 109,
+   "pages_by_method": {
+    "native": 108,
+    "ocr": 1
+   },
+   "provisions": 638,
+   "provisions_by_kind": {
+    "CLAUSE": 203,
+    "PAGE": 21,
+    "SECTION": 171,
+    "SUBSECTION": 243
+   },
+   "text_status": {
+    "NATIVE_TEXT": 636,
+    "VISUALLY_VERIFIED": 2
+   },
+   "visually_verified": 2,
+   "references": {
+    "INSTRUMENT_ONLY": 33,
+    "RESOLVED": 107,
+    "UNRESOLVED": 28
+   },
+   "applicability": {
+    "AMENDMENT_CHAIN_INCOMPLETE": 1,
+    "CURRENT_UNCONFIRMED": 3
+   },
+   "questions": {
+    "FULLY_SUPPORTED_BY_AVAILABLE_CORPUS": 5,
+    "MISSING_PRIMARY_SOURCE": 1,
+    "PARTIALLY_SUPPORTED": 4
+   }
+  },
+  "J": {
+   "name": "Cooperative housing societies",
+   "principal": {
+    "identified": 5,
+    "acquired": 5
+   },
+   "amendments": {
+    "identified": 8,
+    "acquired": 8
+   },
+   "rules_and_notifications": {
+    "identified": 2,
+    "acquired": 2
+   },
+   "guidance": {
+    "identified": 0,
+    "acquired": 0
+   },
+   "judgments": {
+    "identified": 4,
+    "acquired": 4
+   },
+   "documents": 19,
+   "pages": 163,
+   "pages_by_method": {
+    "native": 149,
+    "ocr": 14
+   },
+   "provisions": 1119,
+   "provisions_by_kind": {
+    "CLAUSE": 266,
+    "PARAGRAPH": 47,
+    "RULE": 66,
+    "SCHEDULE": 3,
+    "SCHEDULE_ITEM": 21,
+    "SECTION": 336,
+    "SUBSECTION": 380
+   },
+   "text_status": {
+    "NATIVE_TEXT": 1008,
+    "OCR_UNVERIFIED": 15,
+    "REQUIRES_REVIEW": 92,
+    "VISUALLY_VERIFIED": 4
+   },
+   "visually_verified": 4,
+   "references": {
+    "INSTRUMENT_ONLY": 11,
+    "RESOLVED": 301,
+    "UNRESOLVED": 128
+   },
+   "applicability": {
+    "AMENDMENT_CHAIN_INCOMPLETE": 2,
+    "CURRENT_UNCONFIRMED": 17
+   },
+   "questions": {
+    "FULLY_SUPPORTED_BY_AVAILABLE_CORPUS": 4,
+    "MISSING_PRIMARY_SOURCE": 1,
+    "PARTIALLY_SUPPORTED": 6
+   }
+  },
+  "K": {
+   "name": "Cantonments, DHA and special authorities",
+   "principal": {
+    "identified": 8,
+    "acquired": 8
+   },
+   "amendments": {
+    "identified": 0,
+    "acquired": 0
+   },
+   "rules_and_notifications": {
+    "identified": 7,
+    "acquired": 7
+   },
+   "guidance": {
+    "identified": 10,
+    "acquired": 10
+   },
+   "judgments": {
+    "identified": 2,
+    "acquired": 2
+   },
+   "documents": 27,
+   "pages": 1413,
+   "pages_by_method": {
+    "blank": 9,
+    "embedded_ocr": 125,
+    "native": 1276,
+    "ocr": 3
+   },
+   "provisions": 9185,
+   "provisions_by_kind": {
+    "CLAUSE": 1121,
+    "PAGE": 64,
+    "PARAGRAPH": 96,
+    "REGULATION": 5420,
+    "SCHEDULE": 14,
+    "SCHEDULE_ITEM": 230,
+    "SECTION": 944,
+    "SUBSECTION": 1296
+   },
+   "text_status": {
+    "NATIVE_TEXT": 7769,
+    "OCR_UNVERIFIED": 1407,
+    "PARTIALLY_VERIFIED": 2,
+    "REQUIRES_REVIEW": 1,
+    "VISUALLY_VERIFIED": 6
+   },
+   "visually_verified": 6,
+   "references": {
+    "INSTRUMENT_ONLY": 73,
+    "RESOLVED": 814,
+    "UNRESOLVED": 356
+   },
+   "applicability": {
+    "CURRENT_UNCONFIRMED": 26,
+    "HISTORICAL": 1
+   },
+   "questions": {
+    "FULLY_SUPPORTED_BY_AVAILABLE_CORPUS": 4,
+    "JURISDICTION_UNCERTAIN": 3,
+    "MISSING_PRIMARY_SOURCE": 1,
+    "PARTIALLY_SUPPORTED": 14
+   }
+  },
+  "L": {
+   "name": "Property taxes, fees and duties",
+   "principal": {
+    "identified": 8,
+    "acquired": 8
+   },
+   "amendments": {
+    "identified": 36,
+    "acquired": 36
+   },
+   "rules_and_notifications": {
+    "identified": 2,
+    "acquired": 2
+   },
+   "guidance": {
+    "identified": 1,
+    "acquired": 1
+   },
+   "judgments": {
+    "identified": 1,
+    "acquired": 1
+   },
+   "documents": 48,
+   "pages": 2623,
+   "pages_by_method": {
+    "embedded_ocr": 4,
+    "native": 2399,
+    "ocr": 41,
+    "unread": 179
+   },
+   "provisions": 10803,
+   "provisions_by_kind": {
+    "CLAUSE": 3438,
+    "PAGE": 270,
+    "PARAGRAPH": 79,
+    "RULE": 29,
+    "SCHEDULE": 38,
+    "SCHEDULE_ITEM": 712,
+    "SECTION": 1696,
+    "SUBSECTION": 4541
+   },
+   "text_status": {
+    "NATIVE_TEXT": 10579,
+    "OCR_UNVERIFIED": 16,
+    "PARTIALLY_VERIFIED": 1,
+    "REQUIRES_REVIEW": 26,
+    "UNREADABLE": 179,
+    "VISUALLY_VERIFIED": 2
+   },
+   "visually_verified": 2,
+   "references": {
+    "INSTRUMENT_ONLY": 221,
+    "RESOLVED": 4492,
+    "UNRESOLVED": 5962
+   },
+   "applicability": {
+    "AMENDMENT_CHAIN_INCOMPLETE": 5,
+    "CURRENT_UNCONFIRMED": 41,
+    "HISTORICAL": 2
+   },
+   "questions": {
+    "FULLY_SUPPORTED_BY_AVAILABLE_CORPUS": 1,
+    "MISSING_AMENDMENT": 1,
+    "PARTIALLY_SUPPORTED": 3
+   }
+  },
+  "M": {
+   "name": "Mortgages, financing and security",
+   "principal": {
+    "identified": 5,
+    "acquired": 5
+   },
+   "amendments": {
+    "identified": 0,
+    "acquired": 0
+   },
+   "rules_and_notifications": {
+    "identified": 1,
+    "acquired": 0
+   },
+   "guidance": {
+    "identified": 1,
+    "acquired": 1
+   },
+   "judgments": {
+    "identified": 0,
+    "acquired": 0
+   },
+   "documents": 7,
+   "pages": 440,
+   "pages_by_method": {
+    "native": 432,
+    "ocr": 8
+   },
+   "provisions": 1986,
+   "provisions_by_kind": {
+    "CLAUSE": 409,
+    "ORDER": 52,
+    "PAGE": 7,
+    "RULE": 623,
+    "SCHEDULE": 2,
+    "SCHEDULE_ITEM": 18,
+    "SECTION": 424,
+    "SUBSECTION": 451
+   },
+   "text_status": {
+    "NATIVE_TEXT": 1975,
+    "OCR_UNVERIFIED": 7,
+    "REQUIRES_REVIEW": 1,
+    "VISUALLY_VERIFIED": 3
+   },
+   "visually_verified": 3,
+   "references": {
+    "INSTRUMENT_ONLY": 13,
+    "RESOLVED": 595,
+    "UNRESOLVED": 77
+   },
+   "applicability": {
+    "CURRENT_UNCONFIRMED": 7
+   },
+   "questions": {
+    "FULLY_SUPPORTED_BY_AVAILABLE_CORPUS": 2
+   }
+  },
+  "N": {
+   "name": "Land categories, acquisition, heritage and environment",
+   "principal": {
+    "identified": 35,
+    "acquired": 35
+   },
+   "amendments": {
+    "identified": 53,
+    "acquired": 52
+   },
+   "rules_and_notifications": {
+    "identified": 10,
+    "acquired": 10
+   },
+   "guidance": {
+    "identified": 1,
+    "acquired": 1
+   },
+   "judgments": {
+    "identified": 8,
+    "acquired": 8
+   },
+   "documents": 106,
+   "pages": 1182,
+   "pages_by_method": {
+    "blank": 1,
+    "native": 1072,
+    "ocr": 109
+   },
+   "provisions": 7461,
+   "provisions_by_kind": {
+    "ARTICLE": 441,
+    "CLAUSE": 1765,
+    "PAGE": 4,
+    "PARAGRAPH": 254,
+    "REGULATION": 209,
+    "RULE": 152,
+    "SCHEDULE": 27,
+    "SCHEDULE_ITEM": 251,
+    "SECTION": 1671,
+    "SUBSECTION": 2687
+   },
+   "text_status": {
+    "NATIVE_TEXT": 6690,
+    "OCR_UNVERIFIED": 327,
+    "REQUIRES_REVIEW": 428,
+    "VISUALLY_VERIFIED": 16
+   },
+   "visually_verified": 16,
+   "references": {
+    "INSTRUMENT_ONLY": 97,
+    "RESOLVED": 1186,
+    "UNRESOLVED": 1002
+   },
+   "applicability": {
+    "AMENDMENT_CHAIN_INCOMPLETE": 11,
+    "CURRENT_UNCONFIRMED": 95,
+    "HISTORICAL": 1
+   },
+   "questions": {}
+  }
+ }
+}

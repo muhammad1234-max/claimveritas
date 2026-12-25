@@ -1,0 +1,18 @@
+{"document_id":"coastal-1994-am-2006","instrument_id":"coastal-1994-am-2006","document_sha256":"a5a1ecf001cbf83549fe1ee75fa28aa7097c7a2caadc4ead38c8c7887924af30","report":{"structure":"SECTIONS","units":5,"missing_numbers":[5],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["coastal-1994-am-2006:s1","SECTION","1",null,[],null,326,481,1,1,null,"81df08a395ce0eb0a1ddc0a3074b88180c149eac6a1fc171509a5b0e039ddf6e","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2006:s2","SECTION","2",null,[],null,482,753,1,1,null,"957704c9b001c48b6d47315ccbacabcd8b47b87d6e926bc912635f251a761f31","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2006:s3","SECTION","3",null,[],"In the said Act, in section 2, alter clause (c), the following shall be substituted",754,969,1,1,null,"cec3a75e838835c41c54214e472b8cba49334d1d40432fe95f659903b15f43c2","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2006:s4","SECTION","4",null,[],null,970,2672,1,2,null,"186eb6f74715fc7b66bc9d113f23b42d6038426dc6e20936e20fb366c3050d7c","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2006:s4.1","SUBSECTION","1","coastal-1994-am-2006:s4",[],null,2204,2281,2,2,null,"6c7811789837e54b8a6474d92d59cfcf802f6f0a851c3e00518ee8bcc5a6be77","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2006:s4.2","SUBSECTION","2","coastal-1994-am-2006:s4",[],null,2282,2406,2,2,null,"79a16d0c5888e97fba4b36a88bacba662f18d2ff1ea3e0a75d5244a529ead85f","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2006:s4.3","SUBSECTION","3","coastal-1994-am-2006:s4",[],null,2407,2672,2,2,null,"5baaacc8a6261ef1114bcf551f4ca7f872610e5d7796583980c16fa07dc3bd4a","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2006:s6","SECTION","6",null,[],"In the said Act, after section 6, the following new section shall be inserted",2673,4075,2,3,null,"565b239ba2b6e881dcfa61a099a4f2d3a2ec6131d77d4cf8d625405272d3dc17","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2006:s6.1","SUBSECTION","1","coastal-1994-am-2006:s6",[],null,2762,2905,2,2,null,"f87c9e605981103fb89f936f0dbd3a37892f7de74239ae1b76129f4aa65aef0c","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2006:s6.2","SUBSECTION","2","coastal-1994-am-2006:s6",[],null,2906,3118,2,3,null,"f1215188fcee4c7d23cf15b9e9f5e4a9831499617cb0c1f8296e89c8ef89fdff","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2006:s6.3","SUBSECTION","3","coastal-1994-am-2006:s6",[],null,3119,4075,3,3,null,"1a4bf495ecdb8fad0ab64794fb3184497b21e0db9ae7db877327fb852a20f8b5","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2006:s6.3.a","CLAUSE","a","coastal-1994-am-2006:s6.3",[],null,3242,3365,3,3,null,"665acfbdeb244778942e1b6974c0b6de8ddb9132f942cb68609bae557f01509c","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2006:s6.3.b","CLAUSE","b","coastal-1994-am-2006:s6.3",[],null,3366,3546,3,3,null,"87e599c42541b9f069127c911d4b0c6db70e1d5f72b54c9d52459cbddf1be644","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2006:s6.3.c","CLAUSE","c","coastal-1994-am-2006:s6.3",[],null,3547,3686,3,3,null,"55db2b878daca03b635869e1d9562d647c40d4f6e0fa7c3d433591af4224b52c","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2006:s6.3.d","CLAUSE","d","coastal-1994-am-2006:s6.3",[],null,3687,3795,3,3,null,"50ef6d3bf69a119e757f19ee658a5892b9965e62c7387e512d757f520ff43c05","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2006:s6.3.e","CLAUSE","e","coastal-1994-am-2006:s6.3",[],null,3796,4075,3,3,null,"4faaf3cd6d8e6c738f1d858a44f96b3638328c0a9f14d8641b245e8b9a98e542","en","NATIVE_TEXT",[]]
+]}

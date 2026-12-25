@@ -1,0 +1,8 @@
+{"document_id":"sbco-1979-am-1994","instrument_id":"sbco-1979-am-1994","document_sha256":"5dadce15875b334b9192596bda67cd13f33958901d4e0c669a7859544732976f","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["sbco-1979-am-1994:s1","SECTION","1",null,[],null,323,489,1,1,"1","886d3700e656569001c3ff11e828da26a3bf9b0197a997166dfb93fae41f8001","en","NATIVE_TEXT",[]],
+["sbco-1979-am-1994:s1.1","SUBSECTION","1","sbco-1979-am-1994:s1",[],null,326,439,1,1,"1","bd4e9e5eb3a4b4d2edcb6b45b9e78f7a2e67321ca61099294802961aa77089db","en","NATIVE_TEXT",[]],
+["sbco-1979-am-1994:s1.2","SUBSECTION","2","sbco-1979-am-1994:s1",[],null,440,489,1,1,"1","30bc49b47b7f160d534659aee4056204560ea7b5d3775c2efc700dd45412e523","en","NATIVE_TEXT",[]],
+["sbco-1979-am-1994:s2","SECTION","2",null,[],null,490,884,1,1,"1","b143053a8f3e92f7c887f3f3e3a640b015437b64235a1f8a41e4c9056a7b8b31","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["sbco-1979-am-1994:s2.1-A","SUBSECTION","1-A","sbco-1979-am-1994:s2",[],null,571,884,1,1,"1","fa2bbf2363ea695200a436c60f8989e58396aee2e0763fbfe6f23e66ac381a0f","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["sbco-1979-am-1994:s3","SECTION","3",null,[],"The Sindh Building Control (Amendment) Ordinance, 1994 is hereby repealed. Repeal of Sindh Ordinance No",885,1006,1,1,"1","bb4e62adf168409f99cce8c61dd49617ca26259b93899aa7eed70fc7cda14c97","en","NATIVE_TEXT",[]]
+]}

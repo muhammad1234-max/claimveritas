@@ -1,0 +1,5 @@
+{"document_id":"kbtpr-am-20230524","instrument_id":"kbtpr-am-20230524","document_sha256":"e85a62037313ed1a611c92c47c1d8e9fd89845c04113ec48d773bf85734e0bf6","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":1,"contents_not_found":["9"]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-20230524:s1","SECTION","1",null,[],"Less than 50% 1",14213,14289,5,5,null,"32ef6ade46bfa2dcaa414c7b58a1637416204bfa71c1e8bda9298561e338089c","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-20230524:s2","SECTION","2",null,[],"More than 40% 1",14290,14602,5,5,null,"512221fc592040890e41309d8bc7990225ae6fb85d2c06017df3c580cf688b33","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-20230524:s3","SECTION","3",null,[],"More than 40% 1",14603,14842,5,5,null,"87a3ec68399ca86753c027653aad9cb099e6fb073cdd23bc528a66bcff034a49","en","OCR_UNVERIFIED",[]]
+]}

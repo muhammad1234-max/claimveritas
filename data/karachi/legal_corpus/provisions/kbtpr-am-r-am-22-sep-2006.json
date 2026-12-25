@@ -1,0 +1,11 @@
+{"document_id":"kbtpr-am-r-am-22-sep-2006","instrument_id":"kbtpr-am-r-am-22-sep-2006","document_sha256":"2fcdfc9550ef82be6e4a00b0c19fc220417297ffb3b04cbd658824806d0b6a02","report":{"structure":"SECTIONS","units":9,"missing_numbers":[1,2,3,4,8,11,12,13,14,15,16,20],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-22-sep-2006:s5","SECTION","5",null,["PART-1"],null,2407,2596,2,2,null,"5d5ac40a629ac81c5057354e685d84f260a5f783bdb79580ad180a6280508b95","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-22-sep-2006:s6","SECTION","6",null,["PART-1"],null,2597,3013,2,2,null,"db4b893b42b565c6bafd7ec187de3cf8d576c686d3b82dbe36c874ffdd495067","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-22-sep-2006:s7","SECTION","7",null,["PART-1"],null,3014,3845,2,3,null,"d3e41b903691d53d4919e72a2613ab85550d10d551b40e43ae3223ee14b91ca7","en","REQUIRES_REVIEW",[]],
+["kbtpr-am-r-am-22-sep-2006:s9","SECTION","9",null,["PART-1"],null,3846,4398,3,3,null,"16a5b89c16fd2803ca83d5c900b47ecf7e016ac8bcb3671594ee0e7913c88bd6","en","REQUIRES_REVIEW",[]],
+["kbtpr-am-r-am-22-sep-2006:s10","SECTION","10",null,["PART-1"],null,4399,6529,3,4,null,"9f0faf486ae10fff5c4ce42b55cd9f431a0cb1b0be88ac58213e809a8d3660a7","en","REQUIRES_REVIEW",[]],
+["kbtpr-am-r-am-22-sep-2006:s17","SECTION","17",null,["PART-1"],null,6530,6709,4,4,"6","45d18730b29b57b63f0f26abdce5bcb3fda2a14062900b84ebbc01d182d88221","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-22-sep-2006:s18","SECTION","18",null,["PART-1"],null,6710,6885,4,4,"6","4cd904c4437aaf275f103e0d45b5f7e5b75326d119ba2b7c353fdbd1a59e7d80","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-22-sep-2006:s19","SECTION","19",null,["PART-1"],null,6886,7345,4,4,"6","879c376632a1c5fc5504973e27517f21509b7fdb9408ae6f6eb9c912d99f6c64","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-22-sep-2006:s21","SECTION","21",null,["PART-1"],null,7346,9926,4,6,"6","c5dcb43966841de7a09626c2c73dcc8828a03ad4cfbe12f74b6e6c0ce4e63474","en","OCR_UNVERIFIED",[]]
+]}

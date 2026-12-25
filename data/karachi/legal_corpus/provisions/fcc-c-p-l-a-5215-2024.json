@@ -1,0 +1,12 @@
+{"document_id":"fcc-c-p-l-a-5215-2024","instrument_id":"fcc-c-p-l-a-5215-2024","document_sha256":"ae438d51408822713db7d9919f7b0e484690d281781947fab5d6e86c8071533d","report":{"structure":"SECTIONS","units":10,"missing_numbers":[1],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["fcc-c-p-l-a-5215-2024:para2","PARAGRAPH","2",null,[],null,926,1211,1,1,null,"9d7cf1855ba5ebfe57c65432085359e7dd978d9c206563a085e8a7683d0bcf79","en","NATIVE_TEXT",[]],
+["fcc-c-p-l-a-5215-2024:para3","PARAGRAPH","3",null,[],null,1212,1976,1,2,null,"cd1e13cd453ce65f58bda4fded4ca1be6b27002b4dcaff664914585d541d85ca","en","NATIVE_TEXT",[]],
+["fcc-c-p-l-a-5215-2024:para4","PARAGRAPH","4",null,[],null,1977,3048,2,2,null,"f169adf9c7ea3d29f9c56f6370c17846bfa3c54993925882c986ecba6c5440c4","en","NATIVE_TEXT",[]],
+["fcc-c-p-l-a-5215-2024:para5","PARAGRAPH","5",null,[],null,3049,3504,2,2,null,"05dbe9419b128802fafa4982aef3b63df04f48d05c0c61512e756630c37ba887","en","NATIVE_TEXT",[]],
+["fcc-c-p-l-a-5215-2024:para6","PARAGRAPH","6",null,[],null,3505,4036,2,3,null,"a8c40de218cebdf6f7dde059d9c77f906074fd81c8d610c5c514d9e7209831c8","en","NATIVE_TEXT",[]],
+["fcc-c-p-l-a-5215-2024:para7","PARAGRAPH","7",null,[],null,4037,4730,3,3,null,"e60a800bf98d7b3affc5c56896140d48bcccb416889b9adc1bd72811ca48df26","en","NATIVE_TEXT",[]],
+["fcc-c-p-l-a-5215-2024:para8","PARAGRAPH","8",null,[],null,4731,5347,3,3,null,"f2f1e90522c8b653f4a1b8f4bc661a9be7db74b76f4e4a037db5178c1f62c9fd","en","NATIVE_TEXT",[]],
+["fcc-c-p-l-a-5215-2024:para9","PARAGRAPH","9",null,[],null,5348,6189,3,4,null,"bb90e9477d54c521961dbada33ff82efe39dba86f8ccf0b2e398d2195dd18b6a","en","NATIVE_TEXT",[]],
+["fcc-c-p-l-a-5215-2024:para10","PARAGRAPH","10",null,[],null,6190,6788,4,4,null,"06aece0f824d2eba31bb9cd47691f06cf5860380a92e0b3cf06bc4342b17a10a","en","NATIVE_TEXT",[]],
+["fcc-c-p-l-a-5215-2024:para11","PARAGRAPH","11",null,[],null,6789,7124,4,4,null,"4590a5244bae38f90de5f6e99090e1238d9580b8e04c9645f46d45f5feca2796","en","NATIVE_TEXT",[]]
+]}

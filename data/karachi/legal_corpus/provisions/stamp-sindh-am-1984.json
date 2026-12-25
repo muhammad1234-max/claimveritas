@@ -1,0 +1,6 @@
+{"document_id":"stamp-sindh-am-1984","instrument_id":"stamp-sindh-am-1984","document_sha256":"58b9c8c2c595bc2fec689fc3fa11be118caeaee7a6030edfc68a742a44d430ca","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["stamp-sindh-am-1984:s1","SECTION","1",null,[],null,544,693,1,1,null,"42075b774e2537667c7e371d77aaa4b108ae5c447c4e25344dd4fa4c46db84bf","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-1984:s1.1","SUBSECTION","1","stamp-sindh-am-1984:s1",[],null,547,624,1,1,null,"84ea7c2cf9b7f8dfdea0487edbc19a8d3fc2809c083bf6f146ebe6b023c888ec","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-1984:s1.2","SUBSECTION","2","stamp-sindh-am-1984:s1",[],null,625,693,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-1984:s2","SECTION","2",null,[],null,694,1020,1,1,null,"facd25b96684aca0b5261c83771e3cb7b9d6f90b076f863eccb1cfaad1880ae3","en","NATIVE_TEXT",[]]
+]}

@@ -1,0 +1,5 @@
+{"document_id":"sbca-documents-required","instrument_id":"sbca-documents-required","document_sha256":"8db734830813a3690efdc45810eebf29a5c062cbd40ab32b7f9e27625de8dc28","report":{"structure":"PAGES","units":3,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["sbca-documents-required:p1","PAGE","1",null,[],null,0,1084,1,1,null,"505cbcf297455219cb3bd7e9d26c39ba516017ed7ae2adaafaa824d83dca3d60","en","NATIVE_TEXT",[]],
+["sbca-documents-required:p2","PAGE","2",null,[],null,1086,2204,2,2,null,"367826bea8c26581cc91ca068a7a4bb4cf5aaebc412ce1219b0060fe467a831c","en","NATIVE_TEXT",[]],
+["sbca-documents-required:p3","PAGE","3",null,[],null,2207,3531,3,3,null,"bf505559573480e71d82818903675339c60b5ad6415bc604c300db9d4969513a","en","NATIVE_TEXT",[]]
+]}

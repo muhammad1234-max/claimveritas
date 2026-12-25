@@ -1,0 +1,11 @@
+{"document_id":"srpo-1979-am-2001","instrument_id":"srpo-1979-am-2001","document_sha256":"f987e8a67a4d7be2951cbe65e6dfaa7e9dad6ee3dba1fe865afa4402e282379c","report":{"structure":"SECTIONS","units":6,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["srpo-1979-am-2001:s1","SECTION","1",null,[],null,912,1069,1,1,null,"382ce80a949ed3e9c234661112286d87ae66706761a3bc9bbe041bebc965975c","en","NATIVE_TEXT",[]],
+["srpo-1979-am-2001:s2","SECTION","2",null,[],null,1070,1362,1,1,null,"cd477a954899de8012ffdc2d28e3b494f4b6e7e97846f8dca9e4446f6b4017f8","en","NATIVE_TEXT",[]],
+["srpo-1979-am-2001:s3","SECTION","3",null,[],null,1363,2076,1,1,null,"a1752a75b93f5ce28d44f16aabcb9bd0cad092027b718647dcc9bf6f3c765be3","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["srpo-1979-am-2001:s4","SECTION","4",null,[],null,2077,2681,1,2,null,"1b3bfe7acbb58461f6756fa52a351768dbe06c9a8feb4e4cd3f95d6f938db889","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["srpo-1979-am-2001:s5","SECTION","5",null,[],null,2682,4213,2,2,null,"62e1da2756e801241f64785dd07e9001080e71ed956bc6a26874bb034f824063","en","NATIVE_TEXT",[]],
+["srpo-1979-am-2001:s5.a","CLAUSE","a","srpo-1979-am-2001:s5",[],null,3792,3949,2,2,null,"83622bfebbc93e8b6405de9bd09ef659a0b4137ededb6736439f1d30c287bd95","en","NATIVE_TEXT",[]],
+["srpo-1979-am-2001:s5.b","CLAUSE","b","srpo-1979-am-2001:s5",[],null,3950,4213,2,2,null,"882fa7128cf8525fa273609eba641a7d8cf06f696066797f57e7230c0fa5b7ab","en","NATIVE_TEXT",[]],
+["srpo-1979-am-2001:s6","SECTION","6",null,[],"In the said Ordinance, after section 21, the following new section shall be inserted",4214,4760,2,2,null,"49d6c275ec0879284ee2ec0f6c471f65475901412df418fc6915b5130ad36795","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["srpo-1979-am-2001:s6.1","SUBSECTION","1","srpo-1979-am-2001:s6",[],null,4572,4760,2,2,null,"7a2fc39f51faeee72e25da14fbbed9f46c02fca9c0f5e77e01725d4f790179b6","en","NATIVE_TEXT",["HAS_PROVISO"]]
+]}

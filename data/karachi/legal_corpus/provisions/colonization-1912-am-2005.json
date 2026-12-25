@@ -1,0 +1,14 @@
+{"document_id":"colonization-1912-am-2005","instrument_id":"colonization-1912-am-2005","document_sha256":"824b60c1cdcc38264a406a5462de2b56a8258b8f7d6ce5462bd8a1020ec06456","report":{"structure":"SECTIONS","units":6,"missing_numbers":[6,7,8,9],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["colonization-1912-am-2005:s1","SECTION","1",null,[],null,817,992,1,1,null,"e91788b140e6fcbc9b011256a4deff05ac6bb2ff976230fa082263896e4b5d48","en","NATIVE_TEXT",[]],
+["colonization-1912-am-2005:s1.1","SUBSECTION","1","colonization-1912-am-2005:s1",[],null,820,923,1,1,null,"599e00ad8c8ffae1ff692a5b8a09402eb2fd6943d3178642e358739572241277","en","NATIVE_TEXT",[]],
+["colonization-1912-am-2005:s1.2","SUBSECTION","2","colonization-1912-am-2005:s1",[],null,924,992,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["colonization-1912-am-2005:s2","SECTION","2",null,[],null,993,1315,1,1,null,"121a90ec441cf54b4b54aa754d3edb0467352701e80986c8462dfdf522f51b27","en","NATIVE_TEXT",[]],
+["colonization-1912-am-2005:s3","SECTION","3",null,[],null,1316,1441,1,1,null,"bd873f20bee9b539c5ad533436f86ef59b3d316b20fe377378471efac809d2c6","en","NATIVE_TEXT",[]],
+["colonization-1912-am-2005:s3.1","SUBSECTION","1","colonization-1912-am-2005:s3",[],null,1365,1441,1,1,null,"d46d622ebc1c004a805868aaef57c1e2f09f5233262a362ba6905ab89d1d2db4","en","NATIVE_TEXT",[]],
+["colonization-1912-am-2005:s4","SECTION","4",null,[],"In the said Act, for section 3, the following shall be substituted",1442,7981,1,4,null,"1bf0ac797f8c056c1ecd909a563bf76bb1cfe3a16f859e91045eef3ed4f596b0","en","NATIVE_TEXT",["HAS_EXPLANATION"]],
+["colonization-1912-am-2005:s5","SECTION","5",null,[],"In the said Act, after Section 10, the following shall be added",7982,11036,4,5,null,"42395dc4f9368a270f5abf6ea54be0444ded3a7d6f66b39900a732d96bd8604f","en","NATIVE_TEXT",[]],
+["colonization-1912-am-2005:s5.1","SUBSECTION","1","colonization-1912-am-2005:s5",[],null,8057,8234,4,4,null,"b8f932ba1c6e01a6d0442a9eec6c1fe069e436797463976faff9ef0b54871c27","en","NATIVE_TEXT",[]],
+["colonization-1912-am-2005:s5.2","SUBSECTION","2","colonization-1912-am-2005:s5",[],null,8235,9402,4,5,null,"e4bfe5d29263650c4dbb6f85d870191016d7f1baa445ecbef711a0f59aa14f42","en","NATIVE_TEXT",[]],
+["colonization-1912-am-2005:s5.3","SUBSECTION","3","colonization-1912-am-2005:s5",[],null,9403,11036,5,5,null,"678bbd27ff79341e2d3564f17388fabf4ef7a0858fb30833972451846300eea4","en","NATIVE_TEXT",[]],
+["colonization-1912-am-2005:s10-F","SECTION","10-F",null,[],null,11037,11595,5,5,null,"02269662755aa9981e6f4395cd50266452bebb580a6da386b0d29be77bcea4ea","en","NATIVE_TEXT",[]]
+]}

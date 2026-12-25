@@ -1,0 +1,4 @@
+{"document_id":"sbca-licensing-enlistment-of-professional","instrument_id":"sbca-licensing-enlistment-of-professional","document_sha256":"8b40c2697f31b06b6b9ba595ee60e15783e8c0206dea407c05278fbe97471d94","report":{"structure":"PAGES","units":2,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["sbca-licensing-enlistment-of-professional:p1","PAGE","1",null,[],null,0,1739,1,1,null,"0714424cafecc5f9b297d7d2c5c5c2835b777b9e1fb3e7a9229e026f75280489","en","OCR_UNVERIFIED",[]],
+["sbca-licensing-enlistment-of-professional:p2","PAGE","2",null,[],null,1741,3179,2,2,null,"ddd79d452c30a2c1139f3e154b0dfe94c8d0799a6f148ac9f5dd446226b1bc8b","en","OCR_UNVERIFIED",[]]
+]}

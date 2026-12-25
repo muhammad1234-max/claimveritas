@@ -1,0 +1,7 @@
+{"document_id":"colonization-1912-am-2009","instrument_id":"colonization-1912-am-2009","document_sha256":"b24a74db5da132312a94d11f92e0945acdb9f5bacc3b57642e38a7226a5d24dc","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["colonization-1912-am-2009:s1","SECTION","1",null,[],null,343,470,1,1,null,"38b680b74847fffb2997f8088c9c1efdd7cc26c815f87c3e3ff652310bfaec68","en","NATIVE_TEXT",[]],
+["colonization-1912-am-2009:s1.1","SUBSECTION","1","colonization-1912-am-2009:s1",[],null,346,432,1,1,null,"3a6a16477379b253004c46b9e32f8166e87ebb0234245e7cae86878d5069770f","en","NATIVE_TEXT",[]],
+["colonization-1912-am-2009:s1.2","SUBSECTION","2","colonization-1912-am-2009:s1",[],null,433,470,1,1,null,"e36af6e2e6940105bf85fab732eb24727560837b2099aafce4f8b78a55364134","en","NATIVE_TEXT",[]],
+["colonization-1912-am-2009:s2","SECTION","2",null,[],null,471,2008,1,2,null,"c02f17462000a6158d6728822c70a0c4b45f1d35629d12dad308715e92756d88","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["colonization-1912-am-2009:s3","SECTION","3",null,[],"In the said Act, after section 24, the following new section shall be inserted",2009,2698,2,2,null,"8295bea054895a333d47b162c620f96245a72b5f6d81ae866c12ac127148ac00","en","NATIVE_TEXT",["HAS_PROVISO"]]
+]}

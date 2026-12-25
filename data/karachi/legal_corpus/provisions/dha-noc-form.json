@@ -1,0 +1,3 @@
+{"document_id":"dha-noc-form","instrument_id":"dha-noc-form","document_sha256":"80840f74470e378a727f9b63f9d90e34290b09bb8c85b884e86a78a6cdc24e09","report":{"structure":"PAGES","units":1,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["dha-noc-form:p1","PAGE","1",null,[],null,0,1302,1,1,null,"d6430788c8344bbb6d0b163cde03524ff178b03eee2c204648a35872a81f2281","en","NATIVE_TEXT",[]]
+]}

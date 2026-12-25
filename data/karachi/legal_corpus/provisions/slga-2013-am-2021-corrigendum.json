@@ -1,0 +1,3 @@
+{"document_id":"slga-2013-am-2021-corrigendum","instrument_id":"slga-2013-am-2021-corrigendum","document_sha256":"50184247607f0c6bbc816240de5ee78500a2994f39aad44f7544f3658a695843","report":{"structure":"PAGES","units":1,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["slga-2013-am-2021-corrigendum:p1","PAGE","1",null,[],null,0,676,1,1,null,"e89dbce44423b6b3ab6e690dae9f03b5da2ed1ba1f8e9452b3d946f92328ce49","en","OCR_UNVERIFIED",[]]
+]}

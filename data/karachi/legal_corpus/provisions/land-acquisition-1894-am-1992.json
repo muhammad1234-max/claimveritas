@@ -1,0 +1,11 @@
+{"document_id":"land-acquisition-1894-am-1992","instrument_id":"land-acquisition-1894-am-1992","document_sha256":"b30313b5af6f8a0dbedf01cac0da6f98aba48c5ac6346f708ee371a135023830","report":{"structure":"SECTIONS","units":7,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["land-acquisition-1894-am-1992:s1","SECTION","1",null,[],null,384,532,1,1,null,"0ab8543125f74c0df9c6911d5063a7497b6b564652c012fc75be95c74350bb1c","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-1992:s1.1","SUBSECTION","1","land-acquisition-1894-am-1992:s1",[],null,387,494,1,1,null,"49b48b423c4cb7b3f868e40702eaaeae11d0c3f8d007b2d7efec82cd2e8b642a","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-1992:s1.2","SUBSECTION","2","land-acquisition-1894-am-1992:s1",[],null,495,532,1,1,null,"e36af6e2e6940105bf85fab732eb24727560837b2099aafce4f8b78a55364134","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-1992:s2","SECTION","2",null,[],null,533,930,1,1,null,"305de45e6842d648958b4204e897f730bffe53106fd30a71e0647c106d3a11b7","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-1992:s3","SECTION","3",null,[],null,931,1171,1,1,null,"52bc056bb2bc856345810a2202db2d470feedcf348a607b01e232e432bf857fe","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-1992:s4","SECTION","4",null,[],null,1172,1394,1,1,null,"ce668b5171c8f43871a1d94b76374b74f176fa34000ae40f3217c99debc26534","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-1992:s5","SECTION","5",null,[],null,1395,1677,1,1,null,"b6a7327bc2a8af559360c8249d03f1abf9c58ac42561f6f98792ba16e24b78d9","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-1992:s6","SECTION","6",null,[],null,1678,1811,1,1,null,"77662fe35f0dcd2a3b8b8de477fe9ebd312cbc2ad3b1db5446ef415641c1d4b4","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-1992:s7","SECTION","7",null,[],null,1812,1974,1,1,null,"0eb151fb449e5a2a2099552f445b52085a0fb127c798eca0cbd0a70825fb3b1a","en","NATIVE_TEXT",[]]
+]}

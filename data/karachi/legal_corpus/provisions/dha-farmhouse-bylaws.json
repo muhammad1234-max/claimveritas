@@ -1,0 +1,5 @@
+{"document_id":"dha-farmhouse-bylaws","instrument_id":"dha-farmhouse-bylaws","document_sha256":"65f76b90e78ba3fee0249ea376a74602cc692245249c973c3e0ff3751e4c5e34","report":{"structure":"PAGES","units":3,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["dha-farmhouse-bylaws:p1","PAGE","1",null,[],null,0,108,1,1,null,"c04deaca10f35e09672683916781587fb490e47d0b3b26236977bbde8c1d51cd","en","OCR_UNVERIFIED",[]],
+["dha-farmhouse-bylaws:p2","PAGE","2",null,[],null,110,1089,2,2,null,"e6dfce23c4078ef8d19ce335353719e071b15ca87f1a4365a0fab19f12534dba","en","OCR_UNVERIFIED",[]],
+["dha-farmhouse-bylaws:p3","PAGE","3",null,[],null,1091,1706,3,3,null,"87c3cc766ffb477b1bb83ae3fab5ce255ce088c3ff1c1c83893236726acb9698","en","OCR_UNVERIFIED",[]]
+]}

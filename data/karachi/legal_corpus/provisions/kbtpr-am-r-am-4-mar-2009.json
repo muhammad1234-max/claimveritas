@@ -1,0 +1,7 @@
+{"document_id":"kbtpr-am-r-am-4-mar-2009","instrument_id":"kbtpr-am-r-am-4-mar-2009","document_sha256":"0515d39c947b4ee03e6722103c47cd68a796925f0b11d883e89bf82e33986fd7","report":{"structure":"SECTIONS","units":5,"missing_numbers":[],"contents_entries":3,"contents_not_found":["11","12","13"]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-4-mar-2009:s1","SECTION","1",null,["PART-1"],"Chief Secretary",5946,5972,5,5,null,"0e93191f328d99c61ef957810de7a3622029559014ec892654e9d77909ddbb69","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-4-mar-2009:s2","SECTION","2",null,["PART-1"],"Secretary to Local Government",5973,6006,5,5,null,"26d4a063c4048d0732986e717cfa3dcfbbf2738d1b9520703874d215b23babff","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-4-mar-2009:s3","SECTION","3",null,["PART-1"],"Secretary to Chief Seeretary",6007,6039,5,5,null,"43af83ffeeaa93ccfc94be2c3ddc3f1e20d3a0707fd170ad5a2a7e4874fe3e0d","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-4-mar-2009:s4","SECTION","4",null,["PART-1"],"District Coordination Officer",6040,6081,5,5,null,"3cc5aec9eba8e82b83f604ee79a9c72dd952868dd60ca394d1f7d62d186c799e","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-4-mar-2009:s5","SECTION","5",null,["PART-1"],"Chief Controller of Buildings",6082,6757,5,5,null,"473fd19796a94d72882205e935bec79e8e2606986e9264b155589eb14ce2a971","en","OCR_UNVERIFIED",[]]
+]}

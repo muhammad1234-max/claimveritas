@@ -1,0 +1,6 @@
+{"document_id":"land-revenue-1967-am-2019","instrument_id":"land-revenue-1967-am-2019","document_sha256":"c820b9940463e0557135473ffa01fad481372d38d7c7f435da2b7029bba53273","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["land-revenue-1967-am-2019:s1","SECTION","1",null,[],null,620,768,1,1,null,"fe3921ac5b95ade8f84260d15d7c1250957d8dc5dd6f8dab00486ed9b5804ed3","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2019:s1.1","SUBSECTION","1","land-revenue-1967-am-2019:s1",[],null,623,696,1,1,null,"08a18071c6a66afe96510f34c928b8c7cff96f1d8c258063d8194f00805ed688","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2019:s1.2","SUBSECTION","2","land-revenue-1967-am-2019:s1",[],null,699,768,1,1,null,"e3c63a596bbdaeeba7c0a64529536ac2f959524ed1e26b518baa9a99df415832","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2019:s2","SECTION","2",null,[],"In the Sindh Land Revenue Act, 1967, for section 52, the following shall be substituted",770,1396,1,1,null,"1cbc2a4996aa01b31f3128296c8e52dc6ab9e4269cfd62840836b351a3b93333","en","NATIVE_TEXT",[]]
+]}

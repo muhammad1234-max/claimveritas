@@ -1,0 +1,16 @@
+{"document_id":"kda-order-1957-am-2016","instrument_id":"kda-order-1957-am-2016","document_sha256":"f3a20ac80b49c0f540f1548e49ef83e9165ece8d710bc4d87a508398d2c638c9","report":{"structure":"SECTIONS","units":4,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-order-1957-am-2016:s1","SECTION","1",null,[],null,441,608,1,1,null,"61c80ed8c058045c16db0c0f0dcda642593c5d37ca03a82e76b3ee727cda78e2","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-2016:s1.1","SUBSECTION","1","kda-order-1957-am-2016:s1",[],null,444,539,1,1,null,"826452f2771a1b597c07f86e06ebd0d229f6a4992f429c0f2ecf6f991c26abf3","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-2016:s1.2","SUBSECTION","2","kda-order-1957-am-2016:s1",[],null,540,608,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-2016:s2","SECTION","2",null,[],null,609,883,1,1,null,"2057bd8fa0e790c89c5ff4ba4975b14c8a3f868910fd63e31539970caae14879","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-2016:s3","SECTION","3",null,[],"In the said Order, in Article 5",884,1746,1,2,null,"a50dd1aee77c1998d626182d1fb4e6c62276d61ca890608270f594ac1fd811d9","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-2016:s3.a","CLAUSE","a","kda-order-1957-am-2016:s3",[],null,1058,1132,1,1,null,"c7d358a2bd69d8e1536bb7b1ddf687427984b23cec3d1cefbf53ecbc70e9b605","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-2016:s3.b","CLAUSE","b","kda-order-1957-am-2016:s3",[],null,1133,1213,1,1,null,"5e98e5d43f29bc8ed026425fd64fb1e92e116eb548b25204cb086d8f48cb63d1","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-2016:s3.c","CLAUSE","c","kda-order-1957-am-2016:s3",[],null,1214,1290,1,1,null,"8ce829a2a5a959e5ce0b254a000f2a2143c4098afa1efdb6e4a6649d41ac8531","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-2016:s3.d","CLAUSE","d","kda-order-1957-am-2016:s3",[],null,1291,1323,1,1,null,"3c451920844f6e3e145646ed6d0fd5031e02fd8bfb6712a8faf4f91776d654bd","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-2016:s3.e","CLAUSE","e","kda-order-1957-am-2016:s3",[],null,1324,1393,1,1,null,"fe7f231d17d9ea34e6bc71e22ff4d8d8b2dc1bdbdd1159c36d5e66f4fb4723f7","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-2016:s3.f","CLAUSE","f","kda-order-1957-am-2016:s3",[],null,1394,1452,1,1,null,"2f5a1b090f4e4816d93299ecd9dca22489c4b505db3f3829db2e3ee662981a01","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-2016:s3.g","CLAUSE","g","kda-order-1957-am-2016:s3",[],null,1453,1646,1,2,null,"ea1626c13066c614b16e4e8835c6b2c376a35760e9c5d5b34b9a48d0e01c3c80","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-2016:s3.h","CLAUSE","h","kda-order-1957-am-2016:s3",[],null,1647,1746,2,2,null,"b24cb2495ae40c566614cee8c7b5e54d82134afb9e1d2374dcb5e60dabef8df7","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-2016:s4","SECTION","4",null,[],null,1747,2318,2,2,null,"39c2af1562060ecdc12743219d13915dc6cd5262b4d8e4962d2789a21a9a7d90","en","NATIVE_TEXT",[]]
+]}

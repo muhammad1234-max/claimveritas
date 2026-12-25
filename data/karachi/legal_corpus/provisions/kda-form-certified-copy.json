@@ -1,0 +1,9 @@
+{"document_id":"kda-form-certified-copy","instrument_id":"kda-form-certified-copy","document_sha256":"4a5c0c1c6f2f49706b831a8aa6227cf74a96087b6db464d3dca6bc6d5be9f373","report":{"structure":"PAGES","units":7,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-form-certified-copy:p1","PAGE","1",null,[],null,0,237,1,1,"2232","9c667040acb887bb39b25241aef5627b5edef9f2f80c42e9d0da03822efe39fb","en","OCR_UNVERIFIED",[]],
+["kda-form-certified-copy:p2","PAGE","2",null,[],null,239,2865,2,2,null,"47324af3b19f13b30967e1b4f2b2b278674553922109a32af7399ce839dd027c","en","OCR_UNVERIFIED",[]],
+["kda-form-certified-copy:p3","PAGE","3",null,[],null,2867,3686,3,3,null,"83fcf8671a45c647cd4d9dca81706f908c88a3fdc0d6bc4d55845627eb0647f8","en","OCR_UNVERIFIED",[]],
+["kda-form-certified-copy:p4","PAGE","4",null,[],null,3688,4699,4,4,null,"8e22011e04e2148be348321f5520362f99a6e838d40adb1df359c987a49b836a","en","OCR_UNVERIFIED",[]],
+["kda-form-certified-copy:p5","PAGE","5",null,[],null,4701,6585,5,5,null,"6be4799322b0a74f1e797db6f0dd0ab824803d88bf904bdb0b70cf2aa131626f","en","OCR_UNVERIFIED",[]],
+["kda-form-certified-copy:p6","PAGE","6",null,[],null,6587,7754,6,6,null,"f08f28d5f6d8a2a3c31ea50411fa4c972e1aacfeef251be29ab615c8da8d41c3","en","OCR_UNVERIFIED",[]],
+["kda-form-certified-copy:p7","PAGE","7",null,[],null,7756,10140,7,7,null,"164a7e1501dcb32495d9d53c3a120443a72f8bfdc95e43b881557f1827daae8b","en","OCR_UNVERIFIED",[]]
+]}

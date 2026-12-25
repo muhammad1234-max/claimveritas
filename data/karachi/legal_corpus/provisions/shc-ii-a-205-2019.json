@@ -1,0 +1,14 @@
+{"document_id":"shc-ii-a-205-2019","instrument_id":"shc-ii-a-205-2019","document_sha256":"9079396b79805770616cf1d6c248b72ff04f9165a241178adee6163037889f91","report":{"structure":"SECTIONS","units":12,"missing_numbers":[1],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["shc-ii-a-205-2019:para2","PARAGRAPH","2",null,[],null,1320,1926,1,2,"1","33917c8df3d9518e2b29ba77e951503c001f0fc2830328ad9552094f11b97e1c","en","NATIVE_TEXT",[]],
+["shc-ii-a-205-2019:para3","PARAGRAPH","3",null,[],null,1928,2396,2,2,"2","b0f8f0f34776dbc808f8a19867e812f1ef0e9b7d4aef5aebfe510ac14cced4f3","en","NATIVE_TEXT",[]],
+["shc-ii-a-205-2019:para4","PARAGRAPH","4",null,[],null,2397,2475,2,2,"2","e6bc76df12e50a8ea7d6e2b93e0557672ca0d8aaca84a3be0e918834f34e2f7f","en","NATIVE_TEXT",[]],
+["shc-ii-a-205-2019:para5","PARAGRAPH","5",null,[],null,2477,3710,2,3,"2","80727edc59a54085287952fab0a66b11e36e6cec8a28ae3dc787b1a45251e0aa","en","NATIVE_TEXT",[]],
+["shc-ii-a-205-2019:para6","PARAGRAPH","6",null,[],null,3711,4469,3,3,"3","9c6ba0af0aff7b4f3bf55f72a0c2236c6741a347e8ba7fdf7d2850594d911e06","en","NATIVE_TEXT",[]],
+["shc-ii-a-205-2019:para7","PARAGRAPH","7",null,[],null,4471,4966,3,3,"3","1e46f9d660d4e5fc13ba020abae217ba83aee1e0efbd920c3c0d1b6524aba10c","en","NATIVE_TEXT",[]],
+["shc-ii-a-205-2019:para8","PARAGRAPH","8",null,[],null,4967,5398,3,3,"3","69e0a96ef58c0cdb475f33ea81d42f24653a489d74e915ba0ff56b9528cabc49","en","NATIVE_TEXT",[]],
+["shc-ii-a-205-2019:para9","PARAGRAPH","9",null,[],null,5400,5902,3,4,"3","a4f54066103671dd15ad5121fd5ccd2b060f6a98aede375b5a13d8f8ca232db3","en","NATIVE_TEXT",[]],
+["shc-ii-a-205-2019:para10","PARAGRAPH","10",null,[],null,5903,6675,4,4,"4","ded9de4b098f67bcd33c7565da2e5a659acb0cd386e4cc9a90a7eca73bf13132","en","NATIVE_TEXT",[]],
+["shc-ii-a-205-2019:para11","PARAGRAPH","11",null,[],null,6677,7224,4,4,"4","0228ff51508ae1062ed14fc88aa410dff36a1a60936ca8af474d734165b45a9c","en","NATIVE_TEXT",[]],
+["shc-ii-a-205-2019:para12","PARAGRAPH","12",null,[],null,7226,7888,4,5,"4","b2c6cce019f3b28fa6d2e29fd0d8a97cb0cd7c8005f37abf9c441a0644a5805b","en","NATIVE_TEXT",[]],
+["shc-ii-a-205-2019:para13","PARAGRAPH","13",null,[],null,7889,7971,5,5,"5","59990000d937d8dafd9b294d6dda0bdec54c68de44f1ba7a2d6567bd21eecdd4","en","NATIVE_TEXT",[]]
+]}

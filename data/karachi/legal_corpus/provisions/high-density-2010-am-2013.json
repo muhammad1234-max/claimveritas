@@ -1,0 +1,6 @@
+{"document_id":"high-density-2010-am-2013","instrument_id":"high-density-2010-am-2013","document_sha256":"78fea3be02a369a90e29df029633edd9104be67737b74d5eb0051ea993369c28","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["high-density-2010-am-2013:s1","SECTION","1",null,[],null,346,508,1,1,"1","e7e52398c9ac1c7669e120ba5fa50b54b514ce7cc08a1ecdd7dfdfc8ba1995af","en","NATIVE_TEXT",[]],
+["high-density-2010-am-2013:s1.1","SUBSECTION","1","high-density-2010-am-2013:s1",[],null,349,439,1,1,"1","3c9458f8efc57bd9d7bea72bf6aec6d66ed77281584ab3b01ed1d71f97bec99b","en","NATIVE_TEXT",[]],
+["high-density-2010-am-2013:s1.2","SUBSECTION","2","high-density-2010-am-2013:s1",[],null,440,508,1,1,"1","85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["high-density-2010-am-2013:s2","SECTION","2",null,[],"In the Sindh High Density Development Board Act, 2010, for section 3, the following shall be substituted",509,1322,1,1,"1","e3b703e96238ac59e849c763ff801b58079a2bfb3671d1454b4ba743af06bf6b","en","NATIVE_TEXT",[]]
+]}

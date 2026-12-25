@@ -1,0 +1,3 @@
+{"document_id":"kbtpr-am-r-am-07-aug-2025-01","instrument_id":"kbtpr-am-r-am-07-aug-2025-01","document_sha256":"f197aceb780cc527f3eecbfad3274fecc10a00a0d407019d2f5f3c50a2ff6c40","report":{"structure":"PAGES","units":1,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-07-aug-2025-01:p1","PAGE","1",null,[],null,0,1591,1,1,null,"9823990291f1b845bdad14ec9a8332189f1d3ea715c65c1703f15d69ba4e120b","en","OCR_UNVERIFIED",[]]
+]}

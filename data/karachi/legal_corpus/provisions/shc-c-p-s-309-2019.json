@@ -1,0 +1,10 @@
+{"document_id":"shc-c-p-s-309-2019","instrument_id":"shc-c-p-s-309-2019","document_sha256":"3691fc1a3e9893616514998916b125b10885e28a95f5007fe75a7a2705e53f88","report":{"structure":"SECTIONS","units":8,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["shc-c-p-s-309-2019:para1","PARAGRAPH","1",null,[],null,332,2690,1,2,null,"955422532677472004ef59e5ea73dc116ba901779058ddb9b2af21ae0fdb38ec","en","NATIVE_TEXT",[]],
+["shc-c-p-s-309-2019:para2","PARAGRAPH","2",null,[],null,2691,6861,2,4,null,"b9b9d29947cc090837d1ceaa1863146c7375dbbfe608765b06f001be23a3763b","en","NATIVE_TEXT",[]],
+["shc-c-p-s-309-2019:para3","PARAGRAPH","3",null,[],null,6863,6925,4,4,null,"422edb926a8c7524adb27393d6fec00d70b65058550d7033362e8f200eae774f","en","NATIVE_TEXT",[]],
+["shc-c-p-s-309-2019:para4","PARAGRAPH","4",null,[],null,6927,8334,4,5,null,"909dc0db9db75094334a0ad11d1a709d8f083c5512315d7e4d4ae0445cc894b2","en","NATIVE_TEXT",[]],
+["shc-c-p-s-309-2019:para5","PARAGRAPH","5",null,[],null,8336,14043,5,7,null,"e7389fa8d55ee547d164b218379cd244f025dbf3c21d4cb39e2a6a72d3335962","en","NATIVE_TEXT",[]],
+["shc-c-p-s-309-2019:para6","PARAGRAPH","6",null,[],null,14045,16551,7,8,null,"ad7537aa5fc697f930523f975d29df79bb9d7f59969b405870d647d330f6d308","en","NATIVE_TEXT",[]],
+["shc-c-p-s-309-2019:para7","PARAGRAPH","7",null,[],null,16553,20481,8,9,null,"a5484bbb60c8cd1d0facd87672604381177e3b08595d4be1a153ebe67d473409","en","NATIVE_TEXT",[]],
+["shc-c-p-s-309-2019:para8","PARAGRAPH","8",null,[],null,20482,21665,9,10,null,"92d907e97c9eab2e752ffaf2034facbd9a866392ea1d967e2dfd58337a57783f","en","NATIVE_TEXT",[]]
+]}

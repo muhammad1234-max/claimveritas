@@ -1,0 +1,11 @@
+{"document_id":"majority-1875","instrument_id":"majority-1875","document_sha256":"4a51dce90509211cbd7598ec71522ff666eef907866ee28bd090acefe2ed4304","report":{"structure":"SECTIONS","units":4,"missing_numbers":[],"contents_entries":4,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["majority-1875:s1","SECTION","1",null,[],"Short title",578,834,2,2,"2","af09fda3412334b22903d9845c6f5e2fc5ceb232d83a06d3a8d1039de9ff86ea","en","NATIVE_TEXT",[]],
+["majority-1875:s2","SECTION","2",null,[],"Savings",835,1110,2,2,"2","95d78ebaa52a368791efafb70b8b8c11c14eae33ea24dc6efde2371a0c8930a8","en","NATIVE_TEXT",["OMITTED_TEXT"]],
+["majority-1875:s2.a","CLAUSE","a","majority-1875:s2",[],null,886,998,2,2,"2","45d91cbb7f2edd7707775ef3f80ff28f5a0a8b32fd591a8370aa8b5c54101da4","en","NATIVE_TEXT",[]],
+["majority-1875:s2.b","CLAUSE","b","majority-1875:s2",[],null,999,1110,2,2,"2","059f7bd7b1df048ae06f65ad8e74dac79f0cc8bfc48ac9558a390dbeb8b49505","en","NATIVE_TEXT",["OMITTED_TEXT"]],
+["majority-1875:s3","SECTION","3",null,[],"Age of majority of persons domiciled in Pakistan",1111,4435,2,3,"2","e2a08f0e66c068886753e873d6927c9bf1c98ed9a53786f7c880b6b4fed62c6d","en","NATIVE_TEXT",["EDITOR_NOTE_INSIDE"]],
+["majority-1875:s4","SECTION","4",null,[],"Age of majority how computed",4436,6661,3,3,"3","44c945ad0cd63950dd1bdd985ce0a29fd6013fd2b7a8a0cdd7bc8b3c71f4be7e","en","NATIVE_TEXT",["EDITOR_NOTE_INSIDE"]],
+["majority-1875:s4.a","CLAUSE","a","majority-1875:s4",[],null,4865,5101,3,3,"3","ef748af8a65e33f16dbf748223eb32763133a00aca16163ce96294cffdce2ffc","en","NATIVE_TEXT",[]],
+["majority-1875:s4.b","CLAUSE","b","majority-1875:s4",[],null,5102,5358,3,3,"3","6d682b3a1a6228bad129935773498a857d0b483cbff17cf39275ef94f7a51420","en","NATIVE_TEXT",[]],
+["majority-1875:s4.c","CLAUSE","c","majority-1875:s4",[],null,5359,6661,3,3,"3","d834f855df759c2b92e0105b8c094de261b165cb505b2e9dbc54f3ebef9c5252","en","NATIVE_TEXT",["EDITOR_NOTE_INSIDE"]]
+]}

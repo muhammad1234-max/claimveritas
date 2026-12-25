@@ -1,0 +1,5 @@
+{"document_id":"sbco-1979-am-1998","instrument_id":"sbco-1979-am-1998","document_sha256":"5f6d4c1f1a1f44f04a0017a430ee3785950ea6a4adc94dbeb0fce523a7e47c51","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["sbco-1979-am-1998:s1","SECTION","1",null,[],null,312,461,1,1,null,"ec96b7db705ab3936f484265c1a02e5838f2498904e81b63ea22e28045fb0934","en","NATIVE_TEXT",[]],
+["sbco-1979-am-1998:s2","SECTION","2",null,[],"In the Sind Buildings Control Ordinance, 1979, in section 19, in sub section (1",462,797,1,1,null,"cd37386f5fbe14566fbf4fe5387169ace0f8cf32ec68081fa8a7f4dd9b7c03d7","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["sbco-1979-am-1998:s3","SECTION","3",null,[],null,798,978,1,1,null,"38a943b9fa3c71ed56d53311399190b40de20c98845337d07475fb2dced03e82","en","NATIVE_TEXT",[]]
+]}

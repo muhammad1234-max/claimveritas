@@ -1,0 +1,9 @@
+{"document_id":"civil-courts-1962-am-2021","instrument_id":"civil-courts-1962-am-2021","document_sha256":"1add159ba2c3a0a8957397b4078b5f6dcd07855083a7d85674eaa9e58f1b4b64","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["civil-courts-1962-am-2021:s1","SECTION","1",null,[],null,756,902,1,1,null,"6028bb2e0c72a7679d748f4d97294f42ebc8d550531942e5154506e9830689e0","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-2021:s1.1","SUBSECTION","1","civil-courts-1962-am-2021:s1",[],null,759,831,1,1,null,"6ecd7c64204f8df6b47eee1b197919f2c16f79a1cd713dad1b525f2e10c4ac37","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-2021:s1.2","SUBSECTION","2","civil-courts-1962-am-2021:s1",[],null,833,902,1,1,null,"e3c63a596bbdaeeba7c0a64529536ac2f959524ed1e26b518baa9a99df415832","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-2021:s2","SECTION","2",null,[],"In the Sindh Civil Courts Ordinance, 1962, hereinafter referred to as the said Ordinance, in section 7",904,1263,1,1,null,"31b9dd9ede4cf68dd1035b822c1fa51019223b8014918d88b721bf707668571c","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-2021:s2.a","CLAUSE","a","civil-courts-1962-am-2021:s2",[],null,1014,1108,1,1,null,"bcb8fe521fd1be0bfc6e32b4fa7a8f27d622f59909307e17b3d75703939f326e","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-2021:s2.b","CLAUSE","b","civil-courts-1962-am-2021:s2",[],null,1110,1263,1,1,null,"2a452e358d66cc0ac9ccf66a9cc91569510319ec63edf2a184f740a67de9d0b3","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-2021:s3","SECTION","3",null,[],null,1265,1494,1,1,null,"09438f6261e8a6fdc5437132b283a5bae64e5e4f759e1f531888e411b189cbb3","en","NATIVE_TEXT",[]]
+]}

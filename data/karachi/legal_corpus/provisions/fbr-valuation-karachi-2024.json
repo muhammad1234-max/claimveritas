@@ -1,0 +1,7 @@
+{"document_id":"fbr-valuation-karachi-2024","instrument_id":"fbr-valuation-karachi-2024","document_sha256":"5d329f09c45c7f6ecaa4188c1ac70db70ffba9f249bbfa3cf81283353a9ae66d","report":{"structure":"PAGES","units":5,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["fbr-valuation-karachi-2024:p1","PAGE","1",null,[],null,0,3465,1,1,null,"f1f6a8ae544e699cb2a487f8d289a0985a8b65512218328f0a0ca6afa2d76bd3","en","OCR_UNVERIFIED",["OMITTED_TEXT"]],
+["fbr-valuation-karachi-2024:p2","PAGE","2",null,[],null,3467,7262,2,2,null,"5520e2f3913f77f63ccc5c5398247b40773c01982fe44412fe28bd80addc4236","en","NATIVE_TEXT",[]],
+["fbr-valuation-karachi-2024:p3","PAGE","3",null,[],null,7264,11227,3,3,null,"60646bc36ee1a0b19de8c546a88c791ca7aa2da8f18de27440c75be3cd363ef1","en","NATIVE_TEXT",[]],
+["fbr-valuation-karachi-2024:p4","PAGE","4",null,[],null,11229,15164,4,4,null,"1b7a62aa453b35e6a111629f04d036c7ab9975a978e624347a242e0a6f0fbccb","en","REQUIRES_REVIEW",[]],
+["fbr-valuation-karachi-2024:p5","PAGE","5",null,[],null,15166,17293,5,5,null,"872ac14e557b94e3de1fa5ef57858063a7e31c68b04f9906e8ff9b7eef152985","en","NATIVE_TEXT",[]]
+]}

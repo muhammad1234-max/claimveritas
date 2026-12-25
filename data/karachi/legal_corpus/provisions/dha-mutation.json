@@ -1,0 +1,3 @@
+{"document_id":"dha-mutation","instrument_id":"dha-mutation","document_sha256":"6d0e6c2e0867bb50f58b8d7a8fb6e6281114c7331775162ff54badcd68021c00","report":{"structure":"PAGES","units":1,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["dha-mutation:p1","PAGE","1",null,[],null,0,2186,1,1,null,"b5c7af1714483529b9ddbf8f36be8f94e72d17b56c1e9a45f64f20b8d1a3291c","en","NATIVE_TEXT",[]]
+]}

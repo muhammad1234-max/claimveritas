@@ -1,0 +1,6 @@
+{"document_id":"kbtpr-am-r-am-7-jul-2007","instrument_id":"kbtpr-am-r-am-7-jul-2007","document_sha256":"c4737caca30f27af011faf87e8e3641e12fe5868f1266c027084a9b53fb62769","report":{"structure":"PAGES","units":4,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-7-jul-2007:p1","PAGE","1",null,[],null,0,1826,1,1,"2","1f17d372bba4c45dd7e93e1be563e318c030d08732313b7cef51405c74e0ffc7","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-7-jul-2007:p2","PAGE","2",null,[],null,1828,4117,2,2,"3","147b98a6ff555164790cc2dcc87d42fca54f5bf1395ceb8b5feb217ad16a3cd3","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-7-jul-2007:p3","PAGE","3",null,[],null,4119,5744,3,3,"4","82a335e8293d3c4585bc81b7ef114603643523f4404bdeed42b3f2d5acd283b6","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-7-jul-2007:p4","PAGE","4",null,[],null,5746,6340,4,4,"5","14627a4125352923d82ee3e3aaadebb98a8ed3e29ada21942674fb9d95b273b5","en","OCR_UNVERIFIED",[]]
+]}

@@ -1,0 +1,8 @@
+{"document_id":"kbtpr-am-r-am-15-jun-2012","instrument_id":"kbtpr-am-r-am-15-jun-2012","document_sha256":"f2c42c909868d0dbac8d803c9686c055c14a1f51d9049b13acc9e8f0732c2eca","report":{"structure":"SECTIONS","units":6,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-15-jun-2012:s1","SECTION","1",null,["PART-1"],"Schedule 'A' Sr",944,1255,1,1,null,"e70ef61079873367a6da3df7b6e2ca5fc4d1676dd5b6f473897e6cbbe59ced0d","en","NATIVE_TEXT",[]],
+["kbtpr-am-r-am-15-jun-2012:s2","SECTION","2",null,["PART-1"],"Secretary to Local Government",1256,1289,1,1,null,"26d4a063c4048d0732986e717cfa3dcfbbf2738d1b9520703874d215b23babff","en","NATIVE_TEXT",[]],
+["kbtpr-am-r-am-15-jun-2012:s3","SECTION","3",null,["PART-1"],"Secretary to Chief Secretary",1290,1322,1,1,null,"ccc7a68e7abfdaacf2f3ba6966614b61c729e43d1452a6fd47eaa76a2c267d45","en","NATIVE_TEXT",[]],
+["kbtpr-am-r-am-15-jun-2012:s4","SECTION","4",null,["PART-1"],"Administrator, KMC, Karachi",1323,1354,1,1,null,"f19c09202c464c06ccc55b879a93ea17d3c3a308ffc1e8a0661a647cfdd57d76","en","NATIVE_TEXT",[]],
+["kbtpr-am-r-am-15-jun-2012:s5","SECTION","5",null,["PART-1"],"Director General, SBCA",1355,1381,1,1,null,"803cf8b8ffa999e4435847050da1dd8b34f42cd7845f06a94c3f094acc7d0fda","en","NATIVE_TEXT",[]],
+["kbtpr-am-r-am-15-jun-2012:s6","SECTION","6",null,["PART-1"],"All Regional Director, SBCA. Copy to Superintendent Govt",1382,1666,1,1,null,"60a9e5150781844f63419fe0fd42ea2d11eda2c204cdb956f4bb156919370735","en","NATIVE_TEXT",[]]
+]}

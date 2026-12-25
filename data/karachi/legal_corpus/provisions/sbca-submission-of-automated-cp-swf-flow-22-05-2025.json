@@ -1,0 +1,5 @@
+{"document_id":"sbca-submission-of-automated-cp-swf-flow-22-05-2025","instrument_id":"sbca-submission-of-automated-cp-swf-flow-22-05-2025","document_sha256":"1ce50416ae68d6c62da45ed740f24d54a49e2980949698c1005bbc5b138f42ac","report":{"structure":"PAGES","units":3,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["sbca-submission-of-automated-cp-swf-flow-22-05-2025:p1","PAGE","1",null,[],null,0,1116,1,1,null,"9b9e471bea5cac65e44f915ce322dbac9695b3d0c6876ef41ec4df42e69de403","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["sbca-submission-of-automated-cp-swf-flow-22-05-2025:p2","PAGE","2",null,[],null,1118,3942,2,2,null,"70253096982682fdf48134ac340680bb2c2c92067039c8d46611a601cd92b84f","en","NATIVE_TEXT",["OMITTED_TEXT"]],
+["sbca-submission-of-automated-cp-swf-flow-22-05-2025:p3","PAGE","3",null,[],null,3945,6287,3,3,null,"4dd5e1e0fff202ddb3552855a4105b4fbe105f5a8a9c0b530ca4baa4fdf1cb3f","en","NATIVE_TEXT",["OMITTED_TEXT"]]
+]}

@@ -1,0 +1,4 @@
+{"document_id":"land-acquisition-1894-am-1971","instrument_id":"land-acquisition-1894-am-1971","document_sha256":"41c0e47febd55a64c502e7c652651b62ae6752a5ea6e75b43d86ea4b96cd317f","report":{"structure":"SECTIONS","units":2,"missing_numbers":[1],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["land-acquisition-1894-am-1971:s2","SECTION","2",null,[],null,779,1070,1,1,null,"64b19cbfc6348f5b900e7220f582cf9c97b7d218490dcd1fdb5fc215660e8cd8","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-1971:s3","SECTION","3",null,[],null,1071,1458,1,1,null,"140c1ebcca76be6241f3010d39a1e612a733034d649ecf8918fa5a69831db53f","en","NATIVE_TEXT",[]]
+]}

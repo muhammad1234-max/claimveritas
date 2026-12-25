@@ -1,0 +1,3 @@
+{"document_id":"dha-heirs-mutation","instrument_id":"dha-heirs-mutation","document_sha256":"2ec9c78b66ccc24a21bed06ee2da3f5c9f5f3d15dac9c8389e7c3e98bb746b96","report":{"structure":"PAGES","units":1,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["dha-heirs-mutation:p1","PAGE","1",null,[],null,2,1380,1,1,null,"d2137620da239bea8fb53634ca6effd153943227975928e03e589da9e28ea239","en","NATIVE_TEXT",[]]
+]}

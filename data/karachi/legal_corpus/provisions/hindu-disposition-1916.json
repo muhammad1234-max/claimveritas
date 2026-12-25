@@ -1,0 +1,11 @@
+{"document_id":"hindu-disposition-1916","instrument_id":"hindu-disposition-1916","document_sha256":"f4936e493fd1f6a9f83d51955f0f6cedcdff34243f054b75b33f97a917e31297","report":{"structure":"SECTIONS","units":5,"missing_numbers":[],"contents_entries":5,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["hindu-disposition-1916:s1","SECTION","1",null,[],"Short title and extent",788,934,2,2,"2","b9edfb115fb6ce363eeeb4618603ae305f5266786f02c59b7fea72dbc08df572","en","NATIVE_TEXT",[]],
+["hindu-disposition-1916:s1.1","SUBSECTION","1","hindu-disposition-1916:s1",[],null,819,894,2,2,"2","0b14a58a21ab333edad70f2478822a277566774d1905d23cb00028ce06c63e2e","en","NATIVE_TEXT",[]],
+["hindu-disposition-1916:s1.2","SUBSECTION","2","hindu-disposition-1916:s1",[],null,894,934,2,2,"2","f7356616249c99f7901582fa67f619bf4032df9fcbd0f7a75ff6593c166a645e","en","NATIVE_TEXT",[]],
+["hindu-disposition-1916:s2","SECTION","2",null,[],"Disposition for the benefit of persons not in existence",935,1284,2,2,"2","3d6e9f9220d8ae72924e833e0e8e49ee2154612e453079ac2bfb8edf8ce0eaad","en","NATIVE_TEXT",[]],
+["hindu-disposition-1916:s3","SECTION","3",null,[],"Limitations and conditions",1285,1694,2,2,"2","528fafe16e48c81dafc2c6c7766a43e72037e3a3ec93d579b726a526d58f1e41","en","NATIVE_TEXT",[]],
+["hindu-disposition-1916:s3.a","CLAUSE","a","hindu-disposition-1916:s3",[],null,1406,1549,2,2,"2","9ddfab278e1640c1bab1d1013b0a63ceb61538094d5c2f755a71036f5df065d2","en","NATIVE_TEXT",[]],
+["hindu-disposition-1916:s3.b","CLAUSE","b","hindu-disposition-1916:s3",[],null,1550,1694,2,2,"2","ab36addbc7ceaaf794dda7e2da546378ca90cc462c4024618f3fae7d71bd3886","en","NATIVE_TEXT",[]],
+["hindu-disposition-1916:s4","SECTION","4",null,[],"Failure of prior disposition",1695,1816,2,2,"2","8b89c7ef820108677dac72ecdbaebc4a8098f9c74abc07fc6ac5f71a1822ae18","en","NATIVE_TEXT",[]],
+["hindu-disposition-1916:s5","SECTION","5",null,[],"Application of this Act to the Khoja community",1817,3222,2,2,"2","86336eab124d8e3af6581b4e11b42f537365eae51ffe72288b6796e7c4322638","en","NATIVE_TEXT",["EDITOR_NOTE_INSIDE"]]
+]}

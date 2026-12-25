@@ -1,0 +1,6 @@
+{"document_id":"slga-2013-am-2017","instrument_id":"slga-2013-am-2017","document_sha256":"be317175848a14692fb7197cf0ed82c507b97154174b2925f995e950977238d4","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["slga-2013-am-2017:s1","SECTION","1",null,[],null,292,440,1,1,null,"ddbcb4a9053ddfb1d4295fd383a1973df94b6ddd6070fa3df1e2b0030259adbb","en","NATIVE_TEXT",[]],
+["slga-2013-am-2017:s1.1","SUBSECTION","1","slga-2013-am-2017:s1",[],null,295,371,1,1,null,"dc2693cf2cb816a3d9150235d7add5e47478876d803b50c98c7aee0ef640438e","en","NATIVE_TEXT",[]],
+["slga-2013-am-2017:s1.2","SUBSECTION","2","slga-2013-am-2017:s1",[],null,372,440,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["slga-2013-am-2017:s2","SECTION","2",null,[],null,441,669,1,1,null,"8004291c91cef69e444d3efa06bb3f95a4fd692a28dd99eba0430c72b03587ff","en","NATIVE_TEXT",[]]
+]}

@@ -1,0 +1,4 @@
+{"document_id":"dha-bc-lease","instrument_id":"dha-bc-lease","document_sha256":"e5beae16a2fc556418de44165593f31e5402dcfb8225973aeaef670562b25428","report":{"structure":"PAGES","units":2,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["dha-bc-lease:p1","PAGE","1",null,[],null,0,2354,1,1,null,"421f4179e928302b28056cc665e85b7012fc475bfa0acb6be75154501b558f64","en","NATIVE_TEXT",[]],
+["dha-bc-lease:p2","PAGE","2",null,[],null,2357,3471,2,2,null,"078880af5cde45f55615aac6a3517ac3ba6d3c29e5805d1e0089fc606833b87f","en","NATIVE_TEXT",[]]
+]}

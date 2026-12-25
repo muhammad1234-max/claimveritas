@@ -1,0 +1,7 @@
+{"document_id":"land-acquisition-1894-am-2019","instrument_id":"land-acquisition-1894-am-2019","document_sha256":"9f597fad2bc76618f332d20c2bbda48822eb2dd01553be11f752f4faf4c97e87","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":3,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["land-acquisition-1894-am-2019:s1","SECTION","1",null,[],"Short title and commencement",611,761,2,2,"2","1115d66aae278795be6ec4214c211769526664f04f4e43a2abbe3018ec287fea","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-2019:s1.1","SUBSECTION","1","land-acquisition-1894-am-2019:s1",[],null,614,691,2,2,"2","5336f25c1a0754e4b4b8f372e732c6c8da2e0d69af7c4965140430be4dab3a34","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-2019:s1.2","SUBSECTION","2","land-acquisition-1894-am-2019:s1",[],null,693,761,2,2,"2","17de0429a5f182c49db01d6de7d1fc785d408dea7548afede9ccb9682bda59ed","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-2019:s2","SECTION","2",null,[],"Amendment of section 3 of Act No.I of 1894",762,1033,2,2,"2","ef55ee787bb32d00db2ec3fac53680d67785c6aadd11ad482ff3c0b4bbf83026","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-2019:s3","SECTION","3",null,[],"Amendment of section 23 of Act No.I of 1894",1034,1205,2,2,"2","09cb1d978ad28afe5753166c744c040377649c8d461d146e38c8b3090cfa8b1a","en","NATIVE_TEXT",[]]
+]}

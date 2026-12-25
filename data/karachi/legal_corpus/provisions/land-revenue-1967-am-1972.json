@@ -1,0 +1,17 @@
+{"document_id":"land-revenue-1967-am-1972","instrument_id":"land-revenue-1967-am-1972","document_sha256":"a1b29f426d8a2bb6c9ac97d645fe705fbc992159226fc0e2e328c677c7c32e05","report":{"structure":"SECTIONS","units":10,"missing_numbers":[1],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["land-revenue-1967-am-1972:s2","SECTION","2",null,[],null,477,694,1,1,null,"3c5b264612c05ea5d8cc7d7bc4a9d562ab423abbe9eedb17e3ff9ab5ac8b865c","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972:s3","SECTION","3",null,[],"In section 4 of the said Act",695,1404,1,1,null,"0d30540056bda5f8d582128a8d6b110d718a52b32b525440759dcc664b8adc15","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972:s4","SECTION","4",null,[],"In the said Act, in section 56",1405,2169,1,2,null,"f51c0e127f39e664c71c29da4a03c9336e8b544ee6d6e49552657dbca8f1e8d9","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972:s4.1","SUBSECTION","1","land-revenue-1967-am-1972:s4",[],null,1473,2169,1,2,null,"bc7a8357804bfc7ecf26ae06ca63eb545592a5bd3a72d38ade1510c6b07a3635","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972:s5","SECTION","5",null,[],"In the said Act, for section 57 the following shall be substituted",2170,3190,2,3,null,"e5c895a06290b184cd5e01c718b89f5072a7059a567ff6d4309346b89ce8389e","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["land-revenue-1967-am-1972:s5.1","SUBSECTION","1","land-revenue-1967-am-1972:s5",[],null,2247,3190,2,3,null,"e0b8822970527c5e2a1bf11635d7ff842b550a291af3eeda543a873e51c34782","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["land-revenue-1967-am-1972:s6","SECTION","6",null,[],"In the said Act section 58 to 69 shall be omitted",3191,3307,3,3,null,"4dac9a27ead19c6c69dc6e0a0d6bafb3df0217249846d22b215a2671c73eff19","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972:s7","SECTION","7",null,[],null,3308,3515,3,3,null,"0acce2ff4c43e80733033723c03f4dc16067bf048164ac5e13ab033285515833","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972:s7.1","SUBSECTION","1","land-revenue-1967-am-1972:s7",[],null,3343,3515,3,3,null,"0f6cae6ce83c3cc9dee07f42d97321e282242ee2526ef6869bc1cd8ae9b3c60e","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972:s8","SECTION","8",null,[],"In the said Act, in section 71, for clause (e) the following shall be substituted",3516,3759,3,3,null,"1027573893c5d783d570232c14b7cc9bde4ba8bc80b6df2f841e839440351ee5","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972:s9","SECTION","9",null,[],null,3760,3888,3,3,null,"e352756225140372326bf5c4bff6643dcb4b9324674862a5aea48e080088cfcf","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972:s10","SECTION","10",null,[],null,3889,4033,3,3,null,"3f08ea19f2a2acfc1b69e6292888f15f4dd95dcaa9b6770af8b83de30fe7d582","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972:s10.1","SUBSECTION","1","land-revenue-1967-am-1972:s10",[],null,3953,4033,3,3,null,"0dbf9ecba624f57edb9443ebc2ba44e6ea1b7293770f6bb8fb5a112974caf5de","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972:s11","SECTION","11",null,[],null,4034,4238,3,3,null,"166f84123fbf048adad6b49cd58b1342e0b5f6aeea1423552f7ae8c8bcaeb7ab","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972:s11.1","SUBSECTION","1","land-revenue-1967-am-1972:s11",[],null,4070,4238,3,3,null,"a4a6973b80ffa79fa18e1222248993d343de793ae07c498daedbb79ca31f4284","en","NATIVE_TEXT",[]]
+]}

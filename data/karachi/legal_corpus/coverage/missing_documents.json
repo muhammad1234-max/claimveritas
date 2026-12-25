@@ -1,0 +1,385 @@
+{
+ "schema_version": 1,
+ "documents": [
+  {
+   "title": "Notification of the master plan authority withdrawing SBCA/PS-CE/2019/01 (August 2026)",
+   "why": "It decides whether change of land use is open again after the court order of 12 May 2026.",
+   "authority": "Sindh Master Plan Authority",
+   "urls_attempted": [],
+   "failure": "Only news reports were found (Dawn 2025836, Express Tribune 2626594, August 2026). They say conversion still needs approval and fees. No official text turned up.",
+   "route": "Ask the Authority for a certified copy, or photograph the notification at its public counter.",
+   "questions_affected": [
+    "Q028",
+    "Q030",
+    "Q044"
+   ],
+   "priority": 0,
+   "domains": [
+    "B"
+   ]
+  },
+  {
+   "title": "Current list of declared commercial roads and category changes",
+   "why": "The zoning dataset relies on older lists.",
+   "authority": "Sindh Master Plan Authority",
+   "urls_attempted": [],
+   "failure": "Not found on an official site.",
+   "route": "Ask for the current list with its notification numbers.",
+   "questions_affected": [
+    "Q040"
+   ],
+   "priority": 0,
+   "domains": [
+    "B"
+   ]
+  },
+  {
+   "title": "Karachi Strategic Development Plan 2020: approved text, land use maps and approval notification",
+   "why": "Land use questions for a given place need the approved map.",
+   "authority": "Sindh Master Plan Authority / KMC",
+   "urls_attempted": [],
+   "failure": "No approved official text with maps is held.",
+   "route": "Ask for the approved plan and the notification that approved it.",
+   "questions_affected": [
+    "Q039"
+   ],
+   "priority": 0,
+   "domains": [
+    "B"
+   ]
+  },
+  {
+   "title": "KB&TPR amendments of 2025 and 2026 on commercial use of homes, fire safety and parking",
+   "why": "News reports say rules changed and one change was withdrawn.",
+   "authority": "Sindh Building Control Authority",
+   "urls_attempted": [
+    "https://www.sbca.gos.pk/"
+   ],
+   "failure": "The SBCA list held no file for these that we could match.",
+   "route": "Ask SBCA for all amendments since August 2025, and look in the Sindh Government Gazette.",
+   "questions_affected": [
+    "Q014",
+    "Q015",
+    "Q041"
+   ],
+   "priority": 0,
+   "domains": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "title": "Registration (Amendment) Act, 2026 (Sindh Act IX of 2026)",
+   "why": "It is the newest change to the deed registration law.",
+   "authority": "Government of Sindh, Law Department",
+   "urls_attempted": [
+    "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-26-000124.pdf"
+   ],
+   "failure": "HTTP 404. The portal says: PDF file not found.",
+   "route": "Ask the Law Department to repair the link, or get the Gazette of February 2026.",
+   "questions_affected": [
+    "Q099",
+    "Q100"
+   ],
+   "priority": 0,
+   "domains": [
+    "D",
+    "E"
+   ]
+  },
+  {
+   "title": "Stamp duty and registration fee schedule in force for 2026-27",
+   "why": "Buyers ask this first, and the amount changes with Finance Acts.",
+   "authority": "Board of Revenue, Sindh",
+   "urls_attempted": [
+    "https://bor.sindh.gov.pk/",
+    "https://sindhzameen.gos.pk/"
+   ],
+   "failure": "The law files on the first site lead to a login page, and we did not go around it. The second site timed out. News reports disagree on the rate for 2026-27 (2% or 3%).",
+   "route": "Download the schedule from a normal account, or ask any Sub-Registrar for the printed table.",
+   "questions_affected": [
+    "Q091"
+   ],
+   "priority": 0,
+   "domains": [
+    "D",
+    "L"
+   ]
+  },
+  {
+   "title": "Sindh amendments to the Land Revenue Act, as one official consolidated text",
+   "why": "21 amending laws are held one by one. The main copy mentions none of them.",
+   "authority": "Board of Revenue, Sindh",
+   "urls_attempted": [
+    "https://bor.sindh.gov.pk/"
+   ],
+   "failure": "Login page.",
+   "route": "Ask the Board of Revenue for its current consolidated Act.",
+   "questions_affected": [
+    "Q109",
+    "Q110",
+    "Q111",
+    "Q120"
+   ],
+   "priority": 0,
+   "domains": [
+    "E"
+   ]
+  },
+  {
+   "title": "Current building and lease by-laws of Clifton, Faisal, Malir, Korangi Creek, Manora and Karachi cantonments",
+   "why": "Large parts of the city follow these and not the SBCA rules.",
+   "authority": "Cantonment Boards; Military Lands and Cantonments Department",
+   "urls_attempted": [
+    "https://cbc.gov.pk/",
+    "https://cbmalir.gov.pk/",
+    "https://mlc.gov.pk/"
+   ],
+   "failure": "Connection failed, or HTTP 403.",
+   "route": "Visit or write to each board. An unofficial 2007 Clifton copy is held for reference only.",
+   "questions_affected": [
+    "Q043",
+    "Q068",
+    "Q069",
+    "Q120",
+    "Q199",
+    "Q200",
+    "Q216"
+   ],
+   "priority": 0,
+   "domains": [
+    "K"
+   ]
+  },
+  {
+   "title": "Pakistan Defence Officers Housing Authority Order, 1980 (President's Order 7 of 1980)",
+   "why": "It is the base of DHA's powers.",
+   "authority": "Government of Pakistan",
+   "urls_attempted": [
+    "https://pakistancode.gov.pk/"
+   ],
+   "failure": "It is not in the portal list that we read.",
+   "route": "Ask DHA Karachi or the Law Division for a copy.",
+   "questions_affected": [
+    "Q208"
+   ],
+   "priority": 1,
+   "domains": [
+    "K"
+   ]
+  },
+  {
+   "title": "Statement of which DHA by-laws are in force today",
+   "why": "DHA's site offers several 2017 and 2020 files.",
+   "authority": "DHA Karachi",
+   "urls_attempted": [
+    "https://www.dhakarachi.org/"
+   ],
+   "failure": "The page does not say which file is current.",
+   "route": "Ask the DHA building control branch in writing.",
+   "questions_affected": [
+    "Q136",
+    "Q201",
+    "Q202",
+    "Q208"
+   ],
+   "priority": 1,
+   "domains": [
+    "K"
+   ]
+  },
+  {
+   "title": "Supreme Court judgments on Karachi land, rent and building control",
+   "why": "Only later and lower court decisions are held.",
+   "authority": "Supreme Court of Pakistan",
+   "urls_attempted": [
+    "https://www.supremecourt.gov.pk/"
+   ],
+   "failure": "HTTP 403 for automated access.",
+   "route": "Download chosen judgments by hand in a browser.",
+   "questions_affected": [],
+   "priority": 1,
+   "domains": [
+    "A",
+    "B",
+    "C",
+    "G"
+   ]
+  },
+  {
+   "title": "SLGA amendment of 2014: readable file",
+   "why": "The stored PDF is damaged.",
+   "authority": "Government of Sindh, Law Department",
+   "urls_attempted": [
+    "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000086.pdf"
+   ],
+   "failure": "The file downloads but does not open.",
+   "route": "Ask for a new copy.",
+   "questions_affected": [],
+   "priority": 1,
+   "domains": [
+    "B"
+   ]
+  },
+  {
+   "title": "Competition Commission orders against real estate companies",
+   "why": "They show how the advertising rules are applied.",
+   "authority": "Competition Commission of Pakistan",
+   "urls_attempted": [
+    "https://cc.gov.pk/home/orders"
+   ],
+   "failure": "The page lists about 180 orders. They were not sorted in this phase.",
+   "route": "Pick the property cases from the public list.",
+   "questions_affected": [
+    "Q197"
+   ],
+   "priority": 1,
+   "domains": [
+    "I",
+    "H"
+   ]
+  },
+  {
+   "title": "Official list of approved and cancelled housing projects and societies, with dates",
+   "why": "Users ask about named projects. A legal text cannot answer that.",
+   "authority": "SBCA; Registrar of Cooperative Societies; MDA; LDA",
+   "urls_attempted": [
+    "https://www.sbca.gos.pk/"
+   ],
+   "failure": "Lists change, and the cooperation department page gave HTTP 404.",
+   "route": "A later phase could link to the live lists and not copy them.",
+   "questions_affected": [
+    "Q174",
+    "Q188"
+   ],
+   "priority": 1,
+   "domains": [
+    "H",
+    "J"
+   ]
+  },
+  {
+   "title": "A reliable, reusable source on inheritance shares",
+   "why": "Shares for Muslims come from personal law. No statute sets them out.",
+   "authority": "None. Needs an expert",
+   "urls_attempted": [],
+   "failure": "There is no single official text.",
+   "route": "Have a qualified lawyer choose and check a source.",
+   "questions_affected": [
+    "Q047",
+    "Q118",
+    "Q125",
+    "Q137",
+    "Q138"
+   ],
+   "priority": 1,
+   "domains": [
+    "F"
+   ]
+  },
+  {
+   "title": "Live lists: dangerous buildings (30 September 2026) and illegal societies",
+   "why": "People ask if a named building or society is on a list.",
+   "authority": "Sindh Building Control Authority",
+   "urls_attempted": [
+    "https://www.sbca.gos.pk/"
+   ],
+   "failure": "Not a failure. The lists are public, but they change and name private property, so no copy was stored.",
+   "route": "Link to the live list at the time of the question.",
+   "questions_affected": [
+    "Q005",
+    "Q188"
+   ],
+   "priority": 1,
+   "domains": [
+    "A",
+    "H"
+   ]
+  },
+  {
+   "title": "Sindh High Court II.A. 13/2011 and wider topic searches",
+   "why": "The search page timed out and one file is empty.",
+   "authority": "High Court of Sindh",
+   "urls_attempted": [
+    "https://caselaw.shc.gov.pk/"
+   ],
+   "failure": "Time-outs, and one empty file.",
+   "route": "Repeat at a quiet hour, or ask the court's library.",
+   "questions_affected": [],
+   "priority": 2,
+   "domains": [
+    "C",
+    "F",
+    "G"
+   ]
+  },
+  {
+   "title": "Coastal Development Authority (Amendment) Act, 2018",
+   "why": "Amendment chain gap.",
+   "authority": "Government of Sindh, Law Department",
+   "urls_attempted": [
+    "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-26-000121.pdf"
+   ],
+   "failure": "HTTP 404.",
+   "route": "As above.",
+   "questions_affected": [],
+   "priority": 2,
+   "domains": [
+    "N"
+   ]
+  },
+  {
+   "title": "Financial Institutions (Recovery of Finances) Rules, 2018",
+   "why": "Auction procedure for mortgaged homes.",
+   "authority": "Government of Pakistan",
+   "urls_attempted": [
+    "https://sja.gos.pk/assets/Updated_Laws/SFIRO%20Rules,2018.docx"
+   ],
+   "failure": "HTTP 404.",
+   "route": "Look in the Gazette of Pakistan for 2018.",
+   "questions_affected": [
+    "Q213"
+   ],
+   "priority": 2,
+   "domains": [
+    "M"
+   ]
+  },
+  {
+   "title": "Urban property tax rates in force for Karachi",
+   "why": "The amount depends on area tables.",
+   "authority": "Excise and Taxation Department, Sindh; KMC",
+   "urls_attempted": [
+    "https://excise.gos.pk/"
+   ],
+   "failure": "HTTP 403.",
+   "route": "Ask for the current valuation tables.",
+   "questions_affected": [
+    "Q212",
+    "Q216"
+   ],
+   "priority": 2,
+   "domains": [
+    "L"
+   ]
+  },
+  {
+   "title": "Number and Gazette page of the Sindh Information of Temporary Residents Act, 2015",
+   "why": "The portal's copy has the right text under the header of another Act.",
+   "authority": "Government of Sindh, Law Department",
+   "urls_attempted": [
+    "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-19-000024.pdf"
+   ],
+   "failure": "Header error in the official file.",
+   "route": "Ask the Law Department to confirm the Act number.",
+   "questions_affected": [
+    "Q048",
+    "Q049"
+   ],
+   "priority": 2,
+   "domains": [
+    "C"
+   ]
+  }
+ ]
+}

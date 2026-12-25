@@ -1,0 +1,16 @@
+{"document_id":"defacement-2013","instrument_id":"defacement-2013","document_sha256":"e18cbd47af2cef67ccc02dca5d39238c45fc34e5ecdd25dbf344288cc1ca4f1c","report":{"structure":"SECTIONS","units":6,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["defacement-2013:s1","SECTION","1",null,[],"Short title, extent and commencement. 2",112,1030,1,2,null,"9376021a282f4cdf61cb5b475949afb7eeecfd691eff154bda882fad9ab13f8d","en","NATIVE_TEXT",[]],
+["defacement-2013:s1.1","SUBSECTION","1","defacement-2013:s1",[],null,753,831,2,2,null,"d8569830f2cf3156a8415c981bc54ea3c0d2b830ef49c9ba2b636f4eca95cf24","en","NATIVE_TEXT",[]],
+["defacement-2013:s1.2","SUBSECTION","2","defacement-2013:s1",[],null,832,890,2,2,null,"cc5c0e5011b052ba27eddc3f0480d6aa2a7626d1c57c736c0051a2838d50cf6e","en","NATIVE_TEXT",[]],
+["defacement-2013:s1.3","SUBSECTION","3","defacement-2013:s1",[],null,891,1030,2,2,null,"d0f51c1adcfdad9e5d71019cb160fd762a6c5e6f671fdbe5dddf64db2543eaca","en","NATIVE_TEXT",[]],
+["defacement-2013:s2","SECTION","2",null,[],null,1031,1902,2,2,null,"f4e2989d730075a716882d9374cee588106ec43c6c7214aea217a88ed2f2e7e5","en","NATIVE_TEXT",[]],
+["defacement-2013:s3","SECTION","3",null,[],null,1903,2734,2,3,null,"a74c4e2393ee8baabcf73232cb9348d040accfdde1e970858a011c664a5d780a","en","NATIVE_TEXT",[]],
+["defacement-2013:s3.1","SUBSECTION","1","defacement-2013:s3",[],null,1906,2136,2,3,null,"d65135858d9e6769665229e660c0f4868e2bfee3fdcfa08836d488fb4171e2f6","en","NATIVE_TEXT",[]],
+["defacement-2013:s3.2","SUBSECTION","2","defacement-2013:s3",[],null,2137,2734,3,3,null,"8f1c1290206cca5e73aaa6930734e59cd0eb841a7ed28ad39476df3ae9787a73","en","NATIVE_TEXT",[]],
+["defacement-2013:s4","SECTION","4",null,[],null,2735,3597,3,3,null,"47be92135f17c39cda758d753675314f354da92153dceb2f92b88a53e4d49bbd","en","NATIVE_TEXT",[]],
+["defacement-2013:s4.1","SUBSECTION","1","defacement-2013:s4",[],null,2738,3149,3,3,null,"aaddb176c3fefb17ba533ec2d96640756cc89effcbb4b30d4aa6e3139b116c1e","en","NATIVE_TEXT",[]],
+["defacement-2013:s4.2","SUBSECTION","2","defacement-2013:s4",[],null,3150,3250,3,3,null,"ffc23c0ab9532965d37a977cbdee48d50b7c4484335ff34a04620bcd0b443024","en","NATIVE_TEXT",[]],
+["defacement-2013:s4.3","SUBSECTION","3","defacement-2013:s4",[],null,3251,3597,3,3,null,"15e7c02cd313ec779d731cf20ece3ac0916db22f18398d36e5a17ef87dc514ba","en","NATIVE_TEXT",[]],
+["defacement-2013:s5","SECTION","5",null,[],null,3598,3937,3,3,null,"64e6591acf017c6217e494b1ce644c36f4476188261cf1d9a079dc9ff9a0ccad","en","NATIVE_TEXT",[]],
+["defacement-2013:s6","SECTION","6",null,[],"Government may make rules for carrying out the purposes of this Act",3938,4030,3,3,null,"d27fe6fcdea4e7f9f0ac5b0876fe914d1effb0da232e2b125622fefd9bc055c6","en","NATIVE_TEXT",[]]
+]}

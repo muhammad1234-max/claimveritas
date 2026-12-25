@@ -1,0 +1,448 @@
+{
+ "schema_version": 1,
+ "annotation_status": "CANDIDATE",
+ "categories": [
+  {
+   "category": "BUILD",
+   "name": "Building and construction",
+   "required": [
+    "Area and the authority in charge",
+    "Approved plan or none",
+    "Plot size and category"
+   ],
+   "optional": [
+    "Floors built and planned",
+    "Date of any notice",
+    "Corner plot or road width"
+   ],
+   "ask_when": [
+    "The user names no area",
+    "The user asks how many floors and gives no plot size",
+    "The user mentions an order and gives no date, because appeals have a 30 day limit"
+   ],
+   "source_provisions": [
+    "sbco-1979--sja:s6",
+    "sbco-1979--sja:s7-A",
+    "sbco-1979--sja:s14",
+    "sbco-1979--sja:s16",
+    "sbco-1979--sja:s19"
+   ],
+   "abstain_when": [
+    "The plot is in a cantonment or DHA and the user wants SBCA rules",
+    "The answer depends on a regulation that was read from a scan and not checked",
+    "The user asks if a building is safe"
+   ],
+   "do_not_request": [
+    "CNIC or passport numbers",
+    "Full names of the people involved",
+    "Bank account or card details",
+    "Phone numbers and exact home addresses",
+    "Scans of signed deeds"
+   ]
+  },
+  {
+   "category": "ZONE",
+   "name": "Zoning and commercial use",
+   "required": [
+    "Exact road or scheme",
+    "Plot category on the layout plan",
+    "Current use and wanted use"
+   ],
+   "optional": [
+    "Date of any earlier approval",
+    "Plot size"
+   ],
+   "ask_when": [
+    "The road name matches more than one place",
+    "The user gives a date before 12 May 2026, because the court ban of 2019 was recalled on that day",
+    "The user says commercial and the plot may be flat site, amenity or residential"
+   ],
+   "source_provisions": [
+    "sbco-1979--sja:s7-B",
+    "sbco-1979--sja:s7-C",
+    "sbco-1979--sja:s7-D"
+   ],
+   "abstain_when": [
+    "The current official road list is needed",
+    "The user wants the land use shown on the KSDP 2020 map"
+   ],
+   "do_not_request": [
+    "CNIC or passport numbers",
+    "Full names of the people involved",
+    "Bank account or card details",
+    "Phone numbers and exact home addresses",
+    "Scans of signed deeds"
+   ]
+  },
+  {
+   "category": "RENT",
+   "name": "Rent and eviction",
+   "required": [
+    "Area, to choose between the Sindh and the cantonment rent law",
+    "Written agreement or not",
+    "Home or business"
+   ],
+   "optional": [
+    "Current rent and last increase",
+    "Payment proof",
+    "Date of notice or order"
+   ],
+   "ask_when": [
+    "The property is in Clifton, DHA or any cantonment",
+    "The user asks about a rent increase and does not say if fair rent was fixed",
+    "The user has an order and gives no date, because the appeal period is 30 days"
+   ],
+   "source_provisions": [
+    "srpo-1979--sja:s3",
+    "srpo-1979--sja:s5",
+    "srpo-1979--sja:s8",
+    "srpo-1979--sja:s9",
+    "srpo-1979--sja:s10",
+    "srpo-1979--sja:s13",
+    "srpo-1979--sja:s15",
+    "srpo-1979--sja:s16",
+    "srpo-1979--sja:s21",
+    "cantonment-rent-1963:s1",
+    "cantonment-rent-1963:s17"
+   ],
+   "abstain_when": [
+    "It is not clear if the place is inside a cantonment and the answer changes",
+    "The owner is the Federal or Provincial Government"
+   ],
+   "do_not_request": [
+    "CNIC or passport numbers",
+    "Full names of the people involved",
+    "Bank account or card details",
+    "Phone numbers and exact home addresses",
+    "Scans of signed deeds"
+   ]
+  },
+  {
+   "category": "SALE",
+   "name": "Sale and transfer",
+   "required": [
+    "Registered deed, agreement only, or power of attorney",
+    "How much was paid",
+    "Main dates"
+   ],
+   "optional": [
+    "Who has possession",
+    "Whether a court case is pending"
+   ],
+   "ask_when": [
+    "The user says bought and does not say how",
+    "The user asks for a stamp duty amount and gives no date"
+   ],
+   "source_provisions": [
+    "tpa-1882:s41",
+    "tpa-1882:s52",
+    "tpa-1882:s54",
+    "tpa-1882:s55",
+    "tpa-1882:s53-A",
+    "registration-sindh:s17",
+    "registration-sindh:s23",
+    "registration-sindh:s49"
+   ],
+   "abstain_when": [
+    "The user wants a yes or no on whether to sign",
+    "The current stamp or registration rate cannot be confirmed"
+   ],
+   "do_not_request": [
+    "CNIC or passport numbers",
+    "Full names of the people involved",
+    "Bank account or card details",
+    "Phone numbers and exact home addresses",
+    "Scans of signed deeds"
+   ]
+  },
+  {
+   "category": "TITLE",
+   "name": "Ownership and records",
+   "required": [
+    "Kind of land: revenue, KDA, society, DHA, cantonment",
+    "Papers held"
+   ],
+   "optional": [
+    "Date of the entry in dispute",
+    "Who has possession"
+   ],
+   "ask_when": [
+    "The user treats a mutation or tax bill as proof of title",
+    "The land office is unknown"
+   ],
+   "source_provisions": [
+    "land-revenue-1967:s39",
+    "land-revenue-1967:s45",
+    "land-revenue-1967:s52",
+    "land-revenue-1967:s53",
+    "specific-relief-1877:s42"
+   ],
+   "abstain_when": [
+    "The user asks who owns a property",
+    "The answer needs a live land record"
+   ],
+   "do_not_request": [
+    "CNIC or passport numbers",
+    "Full names of the people involved",
+    "Bank account or card details",
+    "Phone numbers and exact home addresses",
+    "Scans of signed deeds"
+   ]
+  },
+  {
+   "category": "INHERIT",
+   "name": "Inheritance and gifts",
+   "required": [
+    "Personal law of the person who died",
+    "Relatives alive at that date",
+    "Year of death"
+   ],
+   "optional": [
+    "Will or lifetime gift",
+    "Debts",
+    "Kind of property"
+   ],
+   "ask_when": [
+    "Any question about shares",
+    "A gift by spoken words, because delivery of possession and personal law matter"
+   ],
+   "source_provisions": [
+    "shariat-application-1962:s2",
+    "mflo-1961:s4",
+    "tpa-1882:s123",
+    "tpa-1882:s129",
+    "sindh-succession-2021:s3",
+    "sindh-succession-2021:s8",
+    "sindh-succession-2021:s10"
+   ],
+   "abstain_when": [
+    "The user wants exact shares. No statute in the corpus lists them for Muslims",
+    "The heirs disagree on facts such as marriage or parentage"
+   ],
+   "do_not_request": [
+    "CNIC or passport numbers",
+    "Full names of the people involved",
+    "Bank account or card details",
+    "Phone numbers and exact home addresses",
+    "Scans of signed deeds",
+    "The user's religion beyond what is needed to choose the law"
+   ]
+  },
+  {
+   "category": "DISPUTE",
+   "name": "Possession and disputes",
+   "required": [
+    "Who has possession now and since when",
+    "What papers support the claim",
+    "Any pending case"
+   ],
+   "optional": [
+    "Police report made or not",
+    "Relationship of the parties"
+   ],
+   "ask_when": [
+    "The user was removed in the last six months, because a short time limit applies to section 9 suits",
+    "The land may be public property"
+   ],
+   "source_provisions": [
+    "illegal-dispossession-2005:s3",
+    "illegal-dispossession-2005:s4",
+    "illegal-dispossession-2005:s7",
+    "illegal-dispossession-2005:s8",
+    "specific-relief-1877:s8",
+    "specific-relief-1877:s9",
+    "specific-relief-1877:s42",
+    "encroachment-2010:s3",
+    "encroachment-2010:s4",
+    "encroachment-2010:s11"
+   ],
+   "abstain_when": [
+    "The user asks if they will win",
+    "There is a present risk of violence. Give emergency help first",
+    "The user asks how to take possession by force"
+   ],
+   "do_not_request": [
+    "CNIC or passport numbers",
+    "Full names of the people involved",
+    "Bank account or card details",
+    "Phone numbers and exact home addresses",
+    "Scans of signed deeds"
+   ]
+  },
+  {
+   "category": "BUILDER",
+   "name": "Builders and apartment buyers",
+   "required": [
+    "Written agreement or booking form",
+    "Amount paid",
+    "Promised date"
+   ],
+   "optional": [
+    "SBCA approval number",
+    "Advertisement copy"
+   ],
+   "ask_when": [
+    "The user says delay and gives no promised date",
+    "The project may be outside SBCA's area"
+   ],
+   "source_provisions": [
+    "sbco-1979--sja:s5",
+    "sbco-1979--sja:s12",
+    "sbco-1979--sja:s13",
+    "sbco-1979--sja:s15",
+    "condominium-2014:s3",
+    "condominium-2014:s4",
+    "condominium-2014:s5"
+   ],
+   "abstain_when": [
+    "The user asks if a project is approved today",
+    "Fraud by a named person is alleged"
+   ],
+   "do_not_request": [
+    "CNIC or passport numbers",
+    "Full names of the people involved",
+    "Bank account or card details",
+    "Phone numbers and exact home addresses",
+    "Scans of signed deeds"
+   ]
+  },
+  {
+   "category": "COOP",
+   "name": "Cooperative societies",
+   "required": [
+    "Is it a registered cooperative society",
+    "Is the user a member",
+    "What paper was issued"
+   ],
+   "optional": [
+    "Date the dispute began"
+   ],
+   "ask_when": [
+    "The word society may mean a welfare association or a private scheme",
+    "The dispute began before the 2020 Act"
+   ],
+   "source_provisions": [
+    "sindh-coop-2020:s12",
+    "sindh-coop-2020:s28",
+    "sindh-coop-2020:s73",
+    "sindh-coop-2020:s116",
+    "sindh-coop-2020:s119"
+   ],
+   "abstain_when": [
+    "The user asks if a society is genuine today"
+   ],
+   "do_not_request": [
+    "CNIC or passport numbers",
+    "Full names of the people involved",
+    "Bank account or card details",
+    "Phone numbers and exact home addresses",
+    "Scans of signed deeds"
+   ]
+  },
+  {
+   "category": "CONSUMER",
+   "name": "Consumer protection",
+   "required": [
+    "What was promised and where",
+    "Date of the event"
+   ],
+   "optional": [
+    "Written complaint already sent or not"
+   ],
+   "ask_when": [
+    "It is not clear if a flat is a product, a service or neither under section 2"
+   ],
+   "source_provisions": [
+    "consumer-2014:s2",
+    "consumer-2014:s13",
+    "consumer-2014:s21",
+    "consumer-2014:s26",
+    "consumer-2014:s28",
+    "consumer-2014:s29",
+    "competition-2010:s10"
+   ],
+   "abstain_when": [
+    "A named company is accused and there is no finding against it"
+   ],
+   "do_not_request": [
+    "CNIC or passport numbers",
+    "Full names of the people involved",
+    "Bank account or card details",
+    "Phone numbers and exact home addresses",
+    "Scans of signed deeds"
+   ]
+  },
+  {
+   "category": "SPECIAL",
+   "name": "Cantonments, DHA and other special areas",
+   "required": [
+    "Exact area and the lessor on the lease",
+    "Kind of lease"
+   ],
+   "optional": [
+    "Notice received"
+   ],
+   "ask_when": [
+    "The user says Clifton, DHA, port, railway or katchi abadi"
+   ],
+   "source_provisions": [
+    "cantonments-1924:s178-A",
+    "cantonments-1924:s179",
+    "cantonments-1924:s181",
+    "cantonments-1924:s184",
+    "cantonments-1924:s185",
+    "katchi-abadis-1987:s19",
+    "katchi-abadis-1987:s20",
+    "goth-abad-1987:s3",
+    "goth-abad-1987:s5",
+    "goth-abad-1987:s6"
+   ],
+   "abstain_when": [
+    "Two authorities may both have power",
+    "The local by-law in force is unknown"
+   ],
+   "do_not_request": [
+    "CNIC or passport numbers",
+    "Full names of the people involved",
+    "Bank account or card details",
+    "Phone numbers and exact home addresses",
+    "Scans of signed deeds"
+   ]
+  },
+  {
+   "category": "TAX",
+   "name": "Taxes and finance",
+   "required": [
+    "Date of the transaction",
+    "Kind of tax",
+    "Active taxpayer or not"
+   ],
+   "optional": [
+    "Declared value",
+    "Holding period"
+   ],
+   "ask_when": [
+    "Any question about a rate or an amount"
+   ],
+   "source_provisions": [
+    "ito-2001:s236-C",
+    "ito-2001:s236-K",
+    "ito-2001:s37",
+    "firo-2001:s15",
+    "uipt-1958:s3",
+    "uipt-1958:s5"
+   ],
+   "abstain_when": [
+    "The stored rate is for another tax year",
+    "The user wants help to hide a price or an owner"
+   ],
+   "do_not_request": [
+    "CNIC or passport numbers",
+    "Full names of the people involved",
+    "Bank account or card details",
+    "Phone numbers and exact home addresses",
+    "Scans of signed deeds"
+   ]
+  }
+ ]
+}

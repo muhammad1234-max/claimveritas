@@ -1,0 +1,10 @@
+{"document_id":"dha-legal-heirs","instrument_id":"dha-legal-heirs","document_sha256":"4f4fd78816448b854ccc00ea4458370b8b4ba95b99e4a8175a36bc07654e4907","report":{"structure":"PAGES","units":8,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["dha-legal-heirs:p1","PAGE","1",null,[],null,0,2596,1,1,"1","6619399da4e2541aadb2b6d6cb6c30ef807bb226a032dfa6f63bef09876f0583","en","NATIVE_TEXT",[]],
+["dha-legal-heirs:p2","PAGE","2",null,[],null,2598,3488,2,2,"2","b67faf350145571052b01733efc21569b96ee839447edbee02f856513ec429b0","en","NATIVE_TEXT",[]],
+["dha-legal-heirs:p3","PAGE","3",null,[],null,3490,4512,3,3,"3","9fe418bdbc2ca2274107172d6bbb1be9ec63c7386e684f672b157a5ca532a081","en","NATIVE_TEXT",[]],
+["dha-legal-heirs:p4","PAGE","4",null,[],null,4515,5545,4,4,"4","8e902ec7996c3b9e80479cb37c5c8a1d630b945b1dc206d45a4e95f1c5ccd7b5","en","NATIVE_TEXT",[]],
+["dha-legal-heirs:p5","PAGE","5",null,[],null,5547,6814,5,5,"5","2b75dbfbe072316df32f200d55249bf07685b0f88846ef87d90489cf1af69c2f","en","NATIVE_TEXT",[]],
+["dha-legal-heirs:p6","PAGE","6",null,[],null,6816,8069,6,6,"6","a1a2dcdcfa6f3d73ccae138fb57ad74efc7563c8c210c9c8b7b3773cf65189e6","en","NATIVE_TEXT",[]],
+["dha-legal-heirs:p7","PAGE","7",null,[],null,8071,9314,7,7,"7","06e14feefe262ca568548a3cdfae8caf6a134de06b8d55d2c69af66c63e63b31","en","NATIVE_TEXT",[]],
+["dha-legal-heirs:p8","PAGE","8",null,[],null,9316,9813,8,8,"8","bc278922e731f7cb54285d549930f0eb7967d86ae87c8b1bd14940bd709cd5a9","en","NATIVE_TEXT",[]]
+]}

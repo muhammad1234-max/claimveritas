@@ -1,0 +1,15 @@
+{"document_id":"sindh-finance-am-2014","instrument_id":"sindh-finance-am-2014","document_sha256":"eecc2d4bd05a33b588617c92896ffa4463981fbcf4d6a4c989c4132a5ce7151b","report":{"structure":"SECTIONS","units":4,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["sindh-finance-am-2014:s1","SECTION","1",null,[],"Short title and commencement. 2",90,863,1,2,null,"2c3253114599364eb2c7b4a4a9a2b48fbd08f67d8a45192b67c18833e810b2c9","en","NATIVE_TEXT",[]],
+["sindh-finance-am-2014:s1.1","SUBSECTION","1","sindh-finance-am-2014:s1",[],null,714,769,2,2,null,"3310505ce2ae68ccf94ed5d957d50638d54c1943839223890c9f055ef26fcbc8","en","NATIVE_TEXT",[]],
+["sindh-finance-am-2014:s1.2","SUBSECTION","2","sindh-finance-am-2014:s1",[],null,770,863,2,2,null,"ba4941a045d2f377967e196d871ee020a3817c8e615e3eefbc4a5f9ac266a469","en","NATIVE_TEXT",[]],
+["sindh-finance-am-2014:s2","SECTION","2",null,[],"In the Sindh Finance Act, 2010, in section 4",864,2268,2,3,null,"5f649d0f9afd30b4de523e4ddad1b01404915e4660ffe9acb004fb5a2cfda9c6","en","NATIVE_TEXT",[]],
+["sindh-finance-am-2014:s3","SECTION","3",null,[],null,2269,5467,3,5,null,"b94f54ce055163a53cf5a2950b7061dc1c15f58c66f9dc5549b3f4cbf9398a2c","en","NATIVE_TEXT",[]],
+["sindh-finance-am-2014:s3.a","CLAUSE","a","sindh-finance-am-2014:s3",[],null,2935,2977,3,3,null,"cba5bb42f6c913e9e271400f2f669163d75d72bb677fd38e6a9a7acd2dff0ffc","en","NATIVE_TEXT",[]],
+["sindh-finance-am-2014:s3.b","CLAUSE","b","sindh-finance-am-2014:s3",[],null,2978,5467,3,5,null,"042d0d151e0d3cc8906cf5f556420cc640c5ed26c2f3f48d45f2b5488ecbca83","en","NATIVE_TEXT",[]],
+["sindh-finance-am-2014:s4","SECTION","4",null,[],"In the Sindh Sales Tax on Services Act, 2011",5468,27414,5,18,null,"f5e1fceb5456ef56a3469bab96a3f135b11a1b3512d21ee5072a3169e60bc697","en","NATIVE_TEXT",["HAS_PROVISO","HAS_EXPLANATION"]],
+["sindh-finance-am-2014:s4.1","SUBSECTION","1","sindh-finance-am-2014:s4",[],null,7039,22889,6,15,null,"5e880ba862f234b12068a25235b12654bc36b791b207dc55003c8645010c4141","en","NATIVE_TEXT",["HAS_PROVISO","HAS_EXPLANATION"]],
+["sindh-finance-am-2014:s4.2","SUBSECTION","2","sindh-finance-am-2014:s4",[],null,22890,27414,15,18,null,"22b3a277d418e25286813c4510bbb4e1f5e962714e90696e2de7659cb5a27d5f","en","NATIVE_TEXT",[]],
+["sindh-finance-am-2014:s4.1.a","CLAUSE","a","sindh-finance-am-2014:s4.1",[],null,18439,18530,12,12,null,"a813d822a88dd8581ed63758466b277881d889e7d3864125fd7e60e26bffc90b","en","NATIVE_TEXT",[]],
+["sindh-finance-am-2014:s4.1.b","CLAUSE","b","sindh-finance-am-2014:s4.1",[],null,18531,21186,12,14,null,"5c67c1e94f8772cb3077acec9a29f0653b1fefdc6e22544809343c5c36780e42","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["sindh-finance-am-2014:s4.1.c","CLAUSE","c","sindh-finance-am-2014:s4.1",[],null,21187,22889,14,15,null,"3a787400cb5509062b410f574db6465b89420df4b4fce061f6fdd01367e58011","en","NATIVE_TEXT",["HAS_PROVISO"]]
+]}

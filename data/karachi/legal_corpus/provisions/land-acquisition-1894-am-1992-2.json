@@ -1,0 +1,10 @@
+{"document_id":"land-acquisition-1894-am-1992-2","instrument_id":"land-acquisition-1894-am-1992-2","document_sha256":"202422b3c2e0cf16d97818826f3f34bf23241d26f6d10da904515dde784e7861","report":{"structure":"SECTIONS","units":6,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["land-acquisition-1894-am-1992-2:s1","SECTION","1",null,[],null,762,925,1,1,null,"3bab43a1343d267b53246e81c97c9a0e9962413de72fc7129a8a94c083c35723","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-1992-2:s1.1","SUBSECTION","1","land-acquisition-1894-am-1992-2:s1",[],null,765,854,1,1,null,"cf2f68b34c8317386fcff74c17d640716b771fc7265c583470fda20f3a424820","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-1992-2:s1.2","SUBSECTION","2","land-acquisition-1894-am-1992-2:s1",[],null,856,925,1,1,null,"e3c63a596bbdaeeba7c0a64529536ac2f959524ed1e26b518baa9a99df415832","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-1992-2:s2","SECTION","2",null,[],null,927,1326,1,1,null,"4368f98cc2494b76722291f263903dfebd05362f210e6db441556e2896ac7538","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-1992-2:s3","SECTION","3",null,[],null,1328,1569,1,1,null,"6be8b940b31adcbf2303e2c674e8b8cfaa1a587762d116f5acb0e046d756cf4d","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-1992-2:s4","SECTION","4",null,[],null,1571,1796,1,1,null,"3a9868a0e8dceb576e66242b29598bd031ce7eec43c199b3a16abdaaa495c0cc","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-1992-2:s5","SECTION","5",null,[],null,1798,2080,1,1,null,"7b38b6b41a535dca2bd9950f876acfdcb2257e025df76498b5236a118a107597","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-1992-2:s6","SECTION","6",null,[],null,2082,2260,1,1,null,"889f820397b84802f5b802628466520792c2003e85d60d63ff6e1bd2805f75e3","en","NATIVE_TEXT",[]]
+]}

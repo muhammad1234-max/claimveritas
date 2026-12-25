@@ -1,0 +1,13 @@
+{"document_id":"stamp-sindh-am-2023","instrument_id":"stamp-sindh-am-2023","document_sha256":"fcc2f5a15910906e028d937e34d01d073e8eba8544626cf65fd08327ffefe6b7","report":{"structure":"SECTIONS","units":6,"missing_numbers":[6],"contents_entries":6,"contents_not_found":["6"]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["stamp-sindh-am-2023:s1","SECTION","1",null,[],"Short title and commencement",701,838,2,2,"2","3bf0a5419420c63e162e1ca89d624c9680916520a2df0d4dd2bb944967260ce1","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2023:s1.1","SUBSECTION","1","stamp-sindh-am-2023:s1",[],null,704,770,2,2,"2","0d3758fceb9e4f6cb6a3923888d8806245c78ec1d55931e8611d267c80c1447b","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2023:s1.2","SUBSECTION","2","stamp-sindh-am-2023:s1",[],null,771,838,2,2,"2","8874cdb4fb019d1f66a181e3c09c3722a8e1b5f86bf54e3ce50208c486321286","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2023:s2","SECTION","2",null,[],"Amendment of Act No",839,1043,2,2,"2","fa4f01abb5e5c7da2f8c33059242af05d221ff09285c5a6afdd35f621f81dd56","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2023:s3","SECTION","3",null,[],"Amendment of section 1 of Act No",1044,1209,2,2,"2","af6a5521916a3e838babeeb8e600201d43e01570a6ecff346478063d665e9937","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2023:s4","SECTION","4",null,[],"Amendment of section 2 of Act No",1210,2183,2,3,"2","057ce82a3064e3b7ca2944dd5943ec7cffa16bf9f3db6560c1edf0b5e9599cbb","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2023:s4.a","CLAUSE","a","stamp-sindh-am-2023:s4",[],null,1441,1677,2,2,"2","9f3b1dd2e4050f26d927faf78a7545489910057c100e610fa8d93e6ae78bb744","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2023:s4.b","CLAUSE","b","stamp-sindh-am-2023:s4",[],null,1678,2060,2,3,"2","0921374b095905fad707c41917109a8c4374b38a6099860d7182616c0b4595af","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2023:s4.c","CLAUSE","c","stamp-sindh-am-2023:s4",[],null,2061,2183,3,3,"3","cdbb761787d5968133d7ad45a99bfd745af33abff3c12226f05a0526377b7093","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2023:s5","SECTION","5",null,[],"Amendment of section 27-A of Act of 1899",2184,2676,3,3,"3","9175529bc509605cbe1725cf1d39a2df965c7d8800102b0f9d1cf5216ac8f4f5","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2023:s7","SECTION","7",null,[],null,2677,3274,3,3,"3","ccb3929830a3a77bc7c47a804d09acf42c63c47fd3941395b5f7055662b92392","en","NATIVE_TEXT",["HAS_PROVISO"]]
+]}

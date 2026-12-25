@@ -1,0 +1,6 @@
+{"document_id":"srpo-1979-am-1986","instrument_id":"srpo-1979-am-1986","document_sha256":"b0dbe79a5ad5d4e404fc87de29832c32ed1ac03fd542e7ca8d24182822eb808f","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["srpo-1979-am-1986:s1","SECTION","1",null,[],null,421,568,1,1,"1","b3d438901ca0ec1047c8a430aab789b0753cc2d314ea81eaaaa11d5accf9479e","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1986:s1.1","SUBSECTION","1","srpo-1979-am-1986:s1",[],null,424,498,1,1,"1","fd77a5b94bc2841fb3ae2cb043268dfe25f8373e8f3314c703efd23c945ca5ee","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1986:s1.2","SUBSECTION","2","srpo-1979-am-1986:s1",[],null,499,568,1,1,"1","b2184a82c3ee97450cfdbf49369a3ff120243296ca28c053c884a997474e67d0","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1986:s2","SECTION","2",null,[],"In the Sind Rented Premises Ordinance 1979, for section 22, the following shall be substituted",569,1149,1,1,"1","b55b78bb31750bde75ba566993effe02345c2d9c7ff6e9f6a5db94091bf8c94a","en","NATIVE_TEXT",["HAS_EXPLANATION"]]
+]}

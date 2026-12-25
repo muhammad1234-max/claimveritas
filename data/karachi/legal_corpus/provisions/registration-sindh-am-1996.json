@@ -1,0 +1,6 @@
+{"document_id":"registration-sindh-am-1996","instrument_id":"registration-sindh-am-1996","document_sha256":"e35c6a9fb63aa9b2ec96a591de81e59d5e7a689ed2769ac91233724992fff6f9","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["registration-sindh-am-1996:s1","SECTION","1",null,[],null,753,905,1,1,null,"2be05c1e1c8c7126e35e91302088ebb9351adfdaf4f1a76b9bc0bc91185e6cf8","en","NATIVE_TEXT",[]],
+["registration-sindh-am-1996:s1.1","SUBSECTION","1","registration-sindh-am-1996:s1",[],null,756,834,1,1,null,"cb118d5d6ce9cf2b396e7164fedfcccc7b1425974abac604c4fb412ac6920a1c","en","NATIVE_TEXT",[]],
+["registration-sindh-am-1996:s1.2","SUBSECTION","2","registration-sindh-am-1996:s1",[],null,836,905,1,1,null,"bff394e44dfefdee59737c74efba6cc89a7d773265bf835f095e98f5333c0ea3","en","NATIVE_TEXT",[]],
+["registration-sindh-am-1996:s2","SECTION","2",null,[],null,906,1187,1,1,null,"2604dff1ac3a3f66da6399300bcfc40a825568ab0104847a80176aadc5ef86a5","en","NATIVE_TEXT",[]]
+]}

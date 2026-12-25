@@ -1,0 +1,5 @@
+{"document_id":"hindu-inheritance-1928","instrument_id":"hindu-inheritance-1928","document_sha256":"70c4da90026eabfa4b9e17530e7def00d4c0a812fe2b26ce5f0f006f6e095711","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":3,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["hindu-inheritance-1928:s1","SECTION","1",null,[],"Short title, extent and application",650,905,2,2,"2","856d6a6fa509321d9010f194a6e421f5d46f778bf6cd2e169b8b174cc76add66","en","NATIVE_TEXT",[]],
+["hindu-inheritance-1928:s2","SECTION","2",null,[],"Persons not to be excluded form inheritance or rights in joint-family property",906,1320,2,2,"2","64778a785dbfd4e2cb1edd6103057100971f031a658406d2a72c26b3897d81b5","en","NATIVE_TEXT",[]],
+["hindu-inheritance-1928:s3","SECTION","3",null,[],"Saving and exception",1321,1872,2,2,"2","add99bd673d1cad3c178d4d2425b4d2d31624934ae75dd8770785ffdc76f2956","en","NATIVE_TEXT",["EDITOR_NOTE_INSIDE"]]
+]}

@@ -1,0 +1,7 @@
+{"document_id":"kbtpr-am-r-am-6-may-2011","instrument_id":"kbtpr-am-r-am-6-may-2011","document_sha256":"124e40dc6531a2b4b8388a56bb32ae145c8271c98c3d4ca2619f43f7fd78395a","report":{"structure":"PAGES","units":5,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-6-may-2011:p1","PAGE","1",null,[],null,0,1172,1,1,null,"65fc7059b0e322d219b9bd6eac4f40a82bad82d754f25f9ea29d3a3ac4623e69","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-6-may-2011:p2","PAGE","2",null,[],null,1174,3003,2,2,"2","6d9cf9c9dec82381aa288b2a90faee212993f76c763a73cdd0316fa6e743d7fb","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-6-may-2011:p3","PAGE","3",null,[],null,3005,5181,3,3,"3","00d66fb080838d621e0de9ef220d5afdfd3d58c1efe0ec602ad8f40fe0917866","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-6-may-2011:p4","PAGE","4",null,[],null,5183,6782,4,4,"4","0b5c314e92effee7442ea0d31899705b7ee75506748329997a76257c337ac391","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-6-may-2011:p5","PAGE","5",null,[],null,6784,7368,5,5,"5","0671033cd127e7ad5850042ba000efa782f053bb7b31670406f45634482f9190","en","OCR_UNVERIFIED",[]]
+]}

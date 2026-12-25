@@ -1,0 +1,6 @@
+{"document_id":"colonization-1912-am-1995-2","instrument_id":"colonization-1912-am-1995-2","document_sha256":"2b44e54fa59d71e6d98461abe07d678f5b86a1fe20d8efe25ae32779b8917bfb","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["colonization-1912-am-1995-2:s1","SECTION","1",null,[],null,756,932,1,1,null,"b295ba6a88c1f2635370868ac0473e946b165520d41df6f5a91202186db03f96","en","NATIVE_TEXT",[]],
+["colonization-1912-am-1995-2:s1.1","SUBSECTION","1","colonization-1912-am-1995-2:s1",[],null,759,894,1,1,null,"3f4cad5d34f63598dd778e36704109a3c6cbfb0d8eee98c05c50663413fea9bb","en","NATIVE_TEXT",[]],
+["colonization-1912-am-1995-2:s1.2","SUBSECTION","2","colonization-1912-am-1995-2:s1",[],null,895,932,1,1,null,"e36af6e2e6940105bf85fab732eb24727560837b2099aafce4f8b78a55364134","en","NATIVE_TEXT",[]],
+["colonization-1912-am-1995-2:s2","SECTION","2",null,[],null,933,1146,1,1,null,"f16aaa37bfd5b571bcc2d0a45d528d723e20ca19a6ad73069228ebbdc11f634d","en","NATIVE_TEXT",[]]
+]}

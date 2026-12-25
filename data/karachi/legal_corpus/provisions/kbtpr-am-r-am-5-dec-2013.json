@@ -1,0 +1,8 @@
+{"document_id":"kbtpr-am-r-am-5-dec-2013","instrument_id":"kbtpr-am-r-am-5-dec-2013","document_sha256":"adad590cee66c009da424f2527029f462ea0005f0bfa1ae17a88d106d4185703","report":{"structure":"SECTIONS","units":6,"missing_numbers":[],"contents_entries":1,"contents_not_found":["13"]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-5-dec-2013:s1","SECTION","1",null,["PART-I"],"Chief Secretary, Sindh",3066,3115,2,2,"2","f2f34aa1b889a1bbdfabd1ff06dc3aef5623d3501f7dde5d0fa0c4190ab1254a","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-5-dec-2013:s2","SECTION","2",null,["PART-I"],"Secretary to Local Government",3116,3180,2,2,"2","f0098a474e4a63edf067288073499349a064c5bbe1c2b0b8a5a73c64bc70c9bc","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-5-dec-2013:s3","SECTION","3",null,["PART-I"],"Secretary to Chief Secretary",3181,3240,2,2,"2","92a5b0265db0ce1ee288f3cebad1b4f9f6a1d6f1c169fc9fcfbf21c16aed44bf","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-5-dec-2013:s4","SECTION","4",null,["PART-I"],"Administrator, KMC, Karachi",3241,3271,2,2,"2","36fea83d28d97864ffa78d273f7f38cfa4a9fa2639cc9f63fb950ecafcfabebd","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-5-dec-2013:s5","SECTION","5",null,["PART-I"],"Director General, SBCA",3272,3297,2,2,"2","877e128ffe6a98cc2438af4fa77f6c4d9315c84a9d029b631f30f328a2f38cf9","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-5-dec-2013:s6","SECTION","6",null,["PART-I"],"All Regiónal Director, SBCA Copy to Superintendent Govt",3298,3466,2,2,"2","31cbfd6fa96a6a742cf213bc2159c8dff18f86791bd5abbc729b8357307b047c","en","OCR_UNVERIFIED",[]]
+]}

@@ -1,0 +1,3 @@
+{"document_id":"kda-rules-1979-01-21","instrument_id":"kda-rules-1979-01-21","document_sha256":"08d199f6a043e60bbab8af65ffb9a78c276b53b4afc9ad26a56c7326371dab6d","report":{"structure":"PAGES","units":1,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-rules-1979-01-21:p1","PAGE","1",null,[],null,0,2341,1,1,null,"3fb06509da0db38ceb8f8b263f6a4b5b1efc17271cb1f399af4266cef997b42e","en","REQUIRES_REVIEW",[]]
+]}

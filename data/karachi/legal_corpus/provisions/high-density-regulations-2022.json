@@ -1,0 +1,6 @@
+{"document_id":"high-density-regulations-2022","instrument_id":"high-density-regulations-2022","document_sha256":"57521044bbdd5997cd9146643c5ef494d69b65f1a4d04b67f1fd340d753c08a9","report":{"structure":"PAGES","units":4,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["high-density-regulations-2022:p1","PAGE","1",null,[],null,0,1643,1,1,null,"b1318aec61ab2843115aa6c9c5682b25b9d34a81c82aeb4e4e026492f157413a","en","OCR_UNVERIFIED",[]],
+["high-density-regulations-2022:p2","PAGE","2",null,[],null,1645,3760,2,2,null,"82ad755db8fb50a88c0e1482dff4bdec2824b785c9678265502989296edbfc78","en","OCR_UNVERIFIED",[]],
+["high-density-regulations-2022:p3","PAGE","3",null,[],null,3762,6152,3,3,null,"76fd7805ccb2e8ff531993efb119b823c3223ccc545ccf1f08062a088543970e","en","OCR_UNVERIFIED",[]],
+["high-density-regulations-2022:p4","PAGE","4",null,[],null,6154,8369,4,4,null,"d574f975f0fe6699dec42c6278a18497d9e34cf72db2962201010108e618d484","en","OCR_UNVERIFIED",[]]
+]}

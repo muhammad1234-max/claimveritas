@@ -1,0 +1,8 @@
+{"document_id":"land-revenue-1967-am-2011","instrument_id":"land-revenue-1967-am-2011","document_sha256":"8356ed231b4d88fc217226bbcac97e45bf6d29aecbf760b44c3f3ba0dedf3fb1","report":{"structure":"SECTIONS","units":4,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["land-revenue-1967-am-2011:s1","SECTION","1",null,[],null,743,1019,1,1,null,"19206335d1e2455087a3fbc57c2ed9c937f16cd6281764fbde7ff88ac484b0a1","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2011:s1.1","SUBSECTION","1","land-revenue-1967-am-2011:s1",[],null,746,881,1,1,null,"654fe1b5161dfcac9225cf2813fd1e12b4b3271492a9ac3865f7a1e0c5587bf4","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2011:s1.2","SUBSECTION","2","land-revenue-1967-am-2011:s1",[],null,882,1019,1,1,null,"cf06be4d5776fb0fbee237711ca2f7529c2aba353105b435eed822e669e3fbdd","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2011:s2","SECTION","2",null,[],null,1021,1151,1,1,null,"e74c9710750d8f2e71cafb1339fb93a673aeb689ebd79e82bbe8a311add6cdd7","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2011:s3","SECTION","3",null,[],null,1152,1319,1,1,null,"3a0fd6e2da6dcfd6eb128959a42db5aca045cd0ef9aecbf5b7918a1cfdd44f7a","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2011:s4","SECTION","4",null,[],null,1320,1550,1,1,null,"7a31c7fbc7c9e540a60ce982a914c7491628eda894aeca2a4dcc33152d393b38","en","NATIVE_TEXT",[]]
+]}

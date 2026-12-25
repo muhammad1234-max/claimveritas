@@ -1,0 +1,9 @@
+{"document_id":"kda-form-mutation-inheritance","instrument_id":"kda-form-mutation-inheritance","document_sha256":"fb46e398cc109c68ff25af543fa75edce094384b498b31236efc544b098787ba","report":{"structure":"PAGES","units":7,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-form-mutation-inheritance:p1","PAGE","1",null,[],null,0,304,1,1,null,"f2dc465fa267a9947d48f7c4eb223b84a6ec51e8d0c60036e30f517b8dd7abaa","en","OCR_UNVERIFIED",[]],
+["kda-form-mutation-inheritance:p2","PAGE","2",null,[],null,306,2985,2,2,"1840","bdcefba85d27d1f2f138c8b77ba653e49c19053eb590cc88ebc33b622b27ea20","en","REQUIRES_REVIEW",[]],
+["kda-form-mutation-inheritance:p3","PAGE","3",null,[],null,2987,8128,3,3,null,"37cd1587b25236d32a200b499900f6bb5564c4362c888f4ea10bf2a4064a05a0","en","OCR_UNVERIFIED",[]],
+["kda-form-mutation-inheritance:p4","PAGE","4",null,[],null,8130,9316,4,4,null,"b47960bc88b843aa30964b3ea548ae3745b88166d8a9e6c52105a28eca706b2c","en","OCR_UNVERIFIED",[]],
+["kda-form-mutation-inheritance:p5","PAGE","5",null,[],null,9318,12258,5,5,"1840","e123abd511732a2de17d1ef7df81763b98cf7d6e4797883ade9d6e0a71df67c5","en","OCR_UNVERIFIED",[]],
+["kda-form-mutation-inheritance:p6","PAGE","6",null,[],null,12260,13320,6,6,"8881","b9b3e8addec2d053e3dc5018748f4a5e80dc65c6d11db3b82a3bc8346765d0aa","en","OCR_UNVERIFIED",[]],
+["kda-form-mutation-inheritance:p7","PAGE","7",null,[],null,13322,14059,7,7,null,"c03acd2258b177f91218b18eb57c8a8635b12fabcc85a95c9cf6a6359bdddb80","en","OCR_UNVERIFIED",[]]
+]}

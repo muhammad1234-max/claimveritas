@@ -1,0 +1,7 @@
+{"document_id":"slga-2013-am-2023","instrument_id":"slga-2013-am-2023","document_sha256":"ba9bd521beb9cf844cf88c6fe8af5ad4e58e272487fcb85369ba5c45765bd6b9","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["slga-2013-am-2023:s1","SECTION","1",null,[],null,633,858,1,1,null,"ea9e7d2753bcabd2a7f5c51e7223a988fa2c318e9f539bbbd33e22663e877620","en","NATIVE_TEXT",[]],
+["slga-2013-am-2023:s1.1","SUBSECTION","1","slga-2013-am-2023:s1",[],null,636,713,1,1,null,"2cf66bf7d6b6a14e9c1bf788a4b2c667fe57517f5c7f50e590676a48f5327516","en","NATIVE_TEXT",[]],
+["slga-2013-am-2023:s1.2","SUBSECTION","2","slga-2013-am-2023:s1",[],null,716,858,1,1,null,"8cc2aaafc73a6d4c8dfcaa5d96c0c965cd74df808fd807294ca6c5e47aa57840","en","NATIVE_TEXT",[]],
+["slga-2013-am-2023:s2","SECTION","2",null,[],null,860,1115,1,1,null,"d6ed39694618149c2a5d437170415b364f3df647f15751f21cfb109577a143b1","en","NATIVE_TEXT",[]],
+["slga-2013-am-2023:s3","SECTION","3",null,[],"In the said Act, after section 18-A, the following shall be inserted",1117,2047,1,1,null,"dc9aaa1d9236db5706d7420e7483f149b2fc1363c382f055e739c9f8c86aa473","en","NATIVE_TEXT",[]]
+]}

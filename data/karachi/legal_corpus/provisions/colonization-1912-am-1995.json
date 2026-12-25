@@ -1,0 +1,8 @@
+{"document_id":"colonization-1912-am-1995","instrument_id":"colonization-1912-am-1995","document_sha256":"f0db79e002df96b958aa061453481956a3eb09ae8d30b8bbee184945cbb93434","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["colonization-1912-am-1995:s1","SECTION","1",null,[],null,340,501,1,1,"1","d567c8f6e2959fac90516607e2789cf465008ce4c99cf95e4a0e5f1105cc07b5","en","NATIVE_TEXT",[]],
+["colonization-1912-am-1995:s1.1","SUBSECTION","1","colonization-1912-am-1995:s1",[],null,343,435,1,1,"1","0c0a9385ae34abc76e815ad4ad50156862010cf63f961e55b8adb42f01c32560","en","NATIVE_TEXT",[]],
+["colonization-1912-am-1995:s1.2","SUBSECTION","2","colonization-1912-am-1995:s1",[],null,436,501,1,1,"1","7e23c4907179a2f3bcda4ca790c30c72bec9539c146fb0657a565f9c4c32176a","en","NATIVE_TEXT",[]],
+["colonization-1912-am-1995:s2","SECTION","2",null,[],"In the Colonization of Government Lands Act, 1912",502,1070,1,1,"1","d464424766eb1f1a227677213ee442a8ce3f1dfa7526a9b6ee042e092ea1a8fc","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["colonization-1912-am-1995:s2.1","SUBSECTION","1","colonization-1912-am-1995:s2",[],null,706,1070,1,1,"1","e394d93eea2dbc5fa2424fac65f0ad0f5cc4aa15135e54b72a6fb4645fd5eeef","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["colonization-1912-am-1995:s3","SECTION","3",null,[],null,1071,1206,1,1,"1","33bc188a8dd0d5076bacfd87a7be26cb30dc7470637ffdb472458bafec5d3403","en","NATIVE_TEXT",[]]
+]}

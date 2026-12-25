@@ -1,0 +1,8 @@
+{"document_id":"powers-of-attorney-1882","instrument_id":"powers-of-attorney-1882","document_sha256":"5279b7806147f5a8a6c7d6f57514e1837a16a4c9481a366e5d5dca4513b99cbf","report":{"structure":"SECTIONS","units":6,"missing_numbers":[],"contents_entries":5,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["powers-of-attorney-1882:s1","SECTION","1",null,[],"Short title, extent and commencement",571,774,2,2,"2","e9332af148b5d352dcad9747aaa22afac4e0f4508db5ff80005df5f697e52b26","en","NATIVE_TEXT",[]],
+["powers-of-attorney-1882:s2","SECTION","2",null,[],"Execution under power-of-attorney",776,1402,2,2,"2","f2cb39886d2684dffd0811dd6d56b4ef87df4cffa40011aab7788f96bf5e0e3d","en","NATIVE_TEXT",[]],
+["powers-of-attorney-1882:s3","SECTION","3",null,[],"Payment by attorney under power, without notice of death, etc., good",1404,2323,2,2,"2","1deb83ea12ab68cd7fa9bc8f9e68a8d5449cd2bb15969cf8dc910cab52e143b5","en","NATIVE_TEXT",[]],
+["powers-of-attorney-1882:s4","SECTION","4",null,[],"Deposit of original instruments creating powers-of-attorney",2324,3792,2,3,"2","b1e2ca7af97efb75ed1cb22eaa9a73540adedbd8e609f0cc6cdcfafa2ac32d75","en","NATIVE_TEXT",["OMITTED_TEXT","EDITOR_NOTE_INSIDE"]],
+["powers-of-attorney-1882:s5","SECTION","5",null,[],"Power-of-attorney of married women",3794,4325,3,3,"3","c3617ba9d6bdde02ee001b2f3d9c936991ecff0df82e86cb9cba85cce8b10eb2","en","NATIVE_TEXT",[]],
+["powers-of-attorney-1882:s6","SECTION","6",null,[],"4[Repealed",4327,4611,3,3,"3","4b21a79f7f7e5d301bb3966a8289ec91090a66c97d52826ee6ef1fcb50bc334e","en","NATIVE_TEXT",["EDITOR_NOTE_INSIDE"]]
+]}

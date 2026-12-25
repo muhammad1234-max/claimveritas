@@ -1,0 +1,9 @@
+{"document_id":"shc-const-p-2031-2026","instrument_id":"shc-const-p-2031-2026","document_sha256":"f52b2c09ff1d02d0ef261832542229067b030b528ca201edd9e7c934dbe721cb","report":{"structure":"SECTIONS","units":7,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["shc-const-p-2031-2026:para1","PARAGRAPH","1",null,[],null,275,840,1,1,null,"bcb317a554205836bd5eb392cc12da149c5f1cb6b4a656af5da90b60fba3a1e2","en","NATIVE_TEXT",[]],
+["shc-const-p-2031-2026:para2","PARAGRAPH","2",null,[],null,841,1787,1,2,null,"85d4ba4f278c2c3e242de5924a69f71677b52635029716df2e5212a25d78b1ee","en","NATIVE_TEXT",[]],
+["shc-const-p-2031-2026:para3","PARAGRAPH","3",null,[],null,1788,1842,2,2,"2","be4c14a684d035ab6493c147c3a386ed6a162417cede38d6fccb3e9f3d5974fb","en","NATIVE_TEXT",[]],
+["shc-const-p-2031-2026:para4","PARAGRAPH","4",null,[],null,1843,3959,2,2,"2","f10961d481d8bbc50eefee9f2658b9459e684f4bc20d11305132450426104057","en","NATIVE_TEXT",["HAS_EXPLANATION"]],
+["shc-const-p-2031-2026:para5","PARAGRAPH","5",null,[],null,3960,5355,2,3,"2","0bb594bdd94fcb68831dca77d5206e0207a67704d014f9e2bd274e6a6d2098d7","en","NATIVE_TEXT",[]],
+["shc-const-p-2031-2026:para6","PARAGRAPH","6",null,[],null,5356,6729,3,4,"3","dde16e1ef091e99bcc4ffffabaa32dcd2b3d561f6e7a1939140c6dc4bbc2a759","en","NATIVE_TEXT",[]],
+["shc-const-p-2031-2026:para7","PARAGRAPH","7",null,[],null,6730,6906,4,4,"4","220f6db680155be9bd49679b51af773fafe5213c5f6dba5e6df3887c5236ab8e","en","NATIVE_TEXT",[]]
+]}

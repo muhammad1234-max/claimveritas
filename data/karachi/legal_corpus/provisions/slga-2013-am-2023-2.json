@@ -1,0 +1,12 @@
+{"document_id":"slga-2013-am-2023-2","instrument_id":"slga-2013-am-2023-2","document_sha256":"8b28e4b161b5242f4ae4bb9025351634e974905f1ef27c2168acbb73c0eb1a15","report":{"structure":"SECTIONS","units":6,"missing_numbers":[],"contents_entries":6,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["slga-2013-am-2023-2:s1","SECTION","1",null,[],"Short title and Commencement",753,907,2,2,"2","2b6181703ad9614e681db47b5ed903904595548214941516bf72d7e2ccf5bd94","en","NATIVE_TEXT",[]],
+["slga-2013-am-2023-2:s1.1","SUBSECTION","1","slga-2013-am-2023-2:s1",[],null,756,839,2,2,"2","647dff2bcaf40aef38207c221570986745e1a839cb7f1b768601c40378f3b094","en","NATIVE_TEXT",[]],
+["slga-2013-am-2023-2:s1.2","SUBSECTION","2","slga-2013-am-2023-2:s1",[],null,840,907,2,2,"2","9688741e909030c3377b02a5899a4e1f17fb3534b8f30ca2e6e385a520b3af80","en","NATIVE_TEXT",[]],
+["slga-2013-am-2023-2:s2","SECTION","2",null,[],"Amendment of section 132 of Sindh Act No.XLII of 2013",908,1156,2,2,"2","9c33343956067ee5819aa00aae201e258fb8f258314364b21bcd310ad5b44606","en","NATIVE_TEXT",[]],
+["slga-2013-am-2023-2:s3","SECTION","3",null,[],"Amendment of section 133 of Sindh Act No.XLII of 2013",1157,1447,2,2,"2","756097b6beb29d39825827f5f5f155aa2facfffa9039828b1fd823bf127a603b","en","NATIVE_TEXT",[]],
+["slga-2013-am-2023-2:s4","SECTION","4",null,[],"Amendment of section 136 of Sindh Act No.XLII of 2013",1448,2652,2,3,"2","125dea4607f6931df89b0831b6f49f005a7fd6dcbf2d603578818f42e5c6fea0","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["slga-2013-am-2023-2:s5","SECTION","5",null,[],"Amendment of Schedule-II of Sindh Act No.XLII of 2013",2653,2943,3,3,"3","58cccc208efc70c94c58e720ea3501449bf9fb056e1f1f602dc4f84fd90fcafe","en","NATIVE_TEXT",[]],
+["slga-2013-am-2023-2:s5.a","CLAUSE","a","slga-2013-am-2023-2:s5",[],null,2744,2804,3,3,"3","fdc4ab2869d06f78b7f5f36173969c94dc6a0d682c05275377fc25854e04ccbb","en","NATIVE_TEXT",[]],
+["slga-2013-am-2023-2:s5.b","CLAUSE","b","slga-2013-am-2023-2:s5",[],null,2805,2943,3,3,"3","0c419115ae6f07b268b7a3cda152af8abc4c24fef757175a5d3ff850d8569cb6","en","NATIVE_TEXT",[]],
+["slga-2013-am-2023-2:s6","SECTION","6",null,[],"Amendment of Schedule-V of Sindh Act No",2944,3220,3,3,"3","cc328ade9dfb1b50df74664a327570e140245e3ec59ca2150f774c193319a4b4","en","NATIVE_TEXT",[]]
+]}

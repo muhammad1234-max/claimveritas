@@ -1,0 +1,7 @@
+{"document_id":"land-revenue-1967-am-1983","instrument_id":"land-revenue-1967-am-1983","document_sha256":"08deb4537164e50c1cd3d92025601fc1309172c63523a0879b3e58c38d3fc01e","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["land-revenue-1967-am-1983:s1","SECTION","1",null,[],null,483,719,1,1,null,"4bf1f6e8fc1e666b6aae74e3c27e74f56e292ddbc34cf4a6971ff249a273bda4","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1983:s1.1","SUBSECTION","1","land-revenue-1967-am-1983:s1",[],null,486,570,1,1,null,"eee81faac7a5121f472803745cf3d1b153eee8a8ab901db40166f5ab91d7b8d6","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1983:s1.2","SUBSECTION","2","land-revenue-1967-am-1983:s1",[],null,572,719,1,1,null,"73544df7eac0c654508b93767892c959f51aa1d2a3fe54762c4752d5e29482f6","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1983:s2","SECTION","2",null,[],"In the Sind Land Revenue Act, 1976, in sub-section (1) of section 56, after clause (e), the following shall be added",720,1080,1,1,null,"02d9b8b122d62f9ce0eb3ad967488a3f7005179586262a254fa1f61ed07901ec","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1983:s2.1","SUBSECTION","1","land-revenue-1967-am-1983:s2",[],null,774,1080,1,1,null,"75f5f93db0117ed0af4f5b8ab8a771017889af9cb251ad37d31645f903d9d9cd","en","NATIVE_TEXT",[]]
+]}

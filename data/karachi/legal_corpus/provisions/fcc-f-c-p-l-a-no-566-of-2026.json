@@ -1,0 +1,9 @@
+{"document_id":"fcc-f-c-p-l-a-no-566-of-2026","instrument_id":"fcc-f-c-p-l-a-no-566-of-2026","document_sha256":"ec757c6ff3f5b0c15141e8561bcefd3e613bdab8b2a94a19313199275de12c73","report":{"structure":"SECTIONS","units":7,"missing_numbers":[1],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["fcc-f-c-p-l-a-no-566-of-2026:para2","PARAGRAPH","2",null,[],null,1129,1901,1,2,null,"890dc0369b07b1e11fbfacea334e79e8699cd8037b49b2fc89418e53f0810152","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-566-of-2026:para3","PARAGRAPH","3",null,[],null,1903,2575,2,2,null,"1563eb930f64372601617f5151c134a250d6dd4224e4ab6b4ef527bd69e289f0","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-566-of-2026:para4","PARAGRAPH","4",null,[],null,2577,3779,2,3,null,"9d60e5a62768c126db18f85905dd359a994c8ee28375fe0164325ab70bd2c4ae","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-566-of-2026:para5","PARAGRAPH","5",null,[],null,3780,3940,3,3,null,"9fc9718a2f626aabbb0f5ad95e0d95963badf3d791215f4ce91f9dcd200ea2c1","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-566-of-2026:para6","PARAGRAPH","6",null,[],null,3941,5817,3,3,null,"69129cf532015405f7228b38d8930a1dd3355da4e66293a65df436ec592b7efd","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-566-of-2026:para7","PARAGRAPH","7",null,[],null,5818,7480,3,4,null,"1d54d42e77ed28daaa80797cc06da3c2dcce8444aa0d9ca3a2891b834321f443","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-566-of-2026:para8","PARAGRAPH","8",null,[],null,7481,7690,4,4,null,"655c9f92a918773cc6e4736be9b37dabc95c5f89d4aa2920d9af9ddd0a1e1479","en","NATIVE_TEXT",[]]
+]}

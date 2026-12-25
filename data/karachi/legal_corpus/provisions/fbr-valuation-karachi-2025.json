@@ -1,0 +1,5 @@
+{"document_id":"fbr-valuation-karachi-2025","instrument_id":"fbr-valuation-karachi-2025","document_sha256":"5c437d1d87f52c685490f7ff2dc38a7ecf22b4505e0e6f926673821316c9d069","report":{"structure":"PAGES","units":3,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["fbr-valuation-karachi-2025:p1","PAGE","1",null,[],null,0,2038,1,1,null,"3c6b3a8ccbf1ec3738f242a1c1234d26f49c16fd5958615ed17a864617c12529","en","OCR_UNVERIFIED",[]],
+["fbr-valuation-karachi-2025:p2","PAGE","2",null,[],null,2040,3303,2,2,null,"ee04d4da353600f1ec64a09733c7039445ac5a5dbe7d4dbcb31a56aa76d6a245","en","OCR_UNVERIFIED",[]],
+["fbr-valuation-karachi-2025:p3","PAGE","3",null,[],null,3305,3622,3,3,null,"02010c1ba5db683dc0be50d291185695221bcb8de7c5bc42774fe8bb597e39e1","en","OCR_UNVERIFIED",[]]
+]}

@@ -1,0 +1,6 @@
+{"document_id":"land-revenue-1967-am-2013","instrument_id":"land-revenue-1967-am-2013","document_sha256":"8b2ffd00d4a52d15243c635a3257850d3edf23f4c750f6faf803f2ad7fa67bf8","report":{"structure":"SECTIONS","units":3,"missing_numbers":[1],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["land-revenue-1967-am-2013:s2","SECTION","2",null,[],null,437,969,1,1,null,"480ac8419c99792e6ceb5eb32af4c7b20bc6d7943f8dd247f8915d3df2139e58","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2013:s3","SECTION","3",null,[],"In the said Act, in section 39, in sub-section (2), after clause (d), the following shall be added",970,1335,1,1,null,"27546004671490769fb690a09cbea4a4ebdd8cad810b476f01412bd6734f65b0","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2013:s4","SECTION","4",null,[],"In the said Act, in section 40, after sub-section (3), the following shall be added",1336,2215,1,2,null,"26d0c76a9d338aadce1c78e4a39cf54dc65873e92006e658bf2acb0fb568c1eb","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["land-revenue-1967-am-2013:s4.1","SUBSECTION","1","land-revenue-1967-am-2013:s4",[],null,2195,2215,2,2,null,"b0d7aeff6e5b402da4a5023bff328d49fe3506b31c0cb35c842f6e9ebaef86ae","en","NATIVE_TEXT",[]]
+]}

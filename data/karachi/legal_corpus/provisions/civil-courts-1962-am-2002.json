@@ -1,0 +1,10 @@
+{"document_id":"civil-courts-1962-am-2002","instrument_id":"civil-courts-1962-am-2002","document_sha256":"a5b81356246cde0db65d3bbad60996c4a58ac0fc447983e6d7c09844ca5a5fd1","report":{"structure":"SECTIONS","units":6,"missing_numbers":[6],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["civil-courts-1962-am-2002:s1","SECTION","1",null,[],null,910,1067,1,1,null,"f0a19c28ce4991731ceec126ac4a2ddc925ba3c9aae38eee830c10c183106da8","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-2002:s1.1","SUBSECTION","1","civil-courts-1962-am-2002:s1",[],null,913,998,1,1,null,"cdb3dc58b6e45d0b2a80ea12e6cc1d369b4a02819b481fc597ff3a71403aa1c4","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-2002:s1.2","SUBSECTION","2","civil-courts-1962-am-2002:s1",[],null,999,1067,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-2002:s2","SECTION","2",null,[],null,1068,1662,1,1,null,"554f2efc6d1744aaf77b422d8a53d9e354ead2d257fb355246d80885aa26433c","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-2002:s3","SECTION","3",null,[],"In the said Ordinance, in section 18, for sub-section (1), the following shall be substituted",1663,1930,1,1,null,"1ac22aea49c1cbe4dbd22408d674e19037bf82c31c461b60165ea94203c69819","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-2002:s4","SECTION","4",null,[],null,1931,2144,1,1,null,"718775a2851c61e0b43e21ad71218f7eb73c6aa53141ffcb90ef8a3bf7a98fd9","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-2002:s5","SECTION","5",null,[],null,2145,2492,1,1,null,"6de1573644e1db9597e60ed3e40c0161e43d3c250b5ce84eb78b6aaff8b4733b","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-2002:s7","SECTION","7",null,[],"Original Jurisdiction of the Court of District Judge",2492,2552,1,1,null,"f6a88caf7e496f4a66737fc29c0078c53df3d967eaf4410718e6cb1ebbacbf2a","en","NATIVE_TEXT",[]]
+]}

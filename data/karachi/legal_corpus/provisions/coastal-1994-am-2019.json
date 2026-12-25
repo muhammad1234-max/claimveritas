@@ -1,0 +1,8 @@
+{"document_id":"coastal-1994-am-2019","instrument_id":"coastal-1994-am-2019","document_sha256":"b81bf2bab864d35ba26cbacabde20c4077281243c0ff873ef2b63a0742b0fc4a","report":{"structure":"SECTIONS","units":4,"missing_numbers":[],"contents_entries":4,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["coastal-1994-am-2019:s1","SECTION","1",null,[],"Short title and commencement",662,817,2,2,"2","c4b553db5ceed6d7817a25c1433a4941e48aee8ee23dc9b7124e4d63a7b695c0","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2019:s1.1","SUBSECTION","1","coastal-1994-am-2019:s1",[],null,665,749,2,2,"2","079921791c46093e00075306d8a021224dd4354111b1ffb2fadf451bd3b238e0","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2019:s1.2","SUBSECTION","2","coastal-1994-am-2019:s1",[],null,750,817,2,2,"2","8874cdb4fb019d1f66a181e3c09c3722a8e1b5f86bf54e3ce50208c486321286","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2019:s2","SECTION","2",null,[],"Amendment of Long Title and Preamble of Sindh Act No",818,1151,2,2,"2","e6d421cc373232ed236254e1e887ecf90cda5ae1145901cf78fc1ac9e92173ef","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2019:s3","SECTION","3",null,[],"Amendment of section 2 of Sindh Act No",1152,1372,2,2,"2","511d0936155b179c67ac25787272744e27f7637e8fb0037f94d5db101b07fa42","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2019:s4","SECTION","4",null,[],"Amendment of section 5 of Sindh Act No",1373,1761,2,2,"2","22aa0616437996844ff5d5c3335754ed75460482bf10a4d9fce25bdaa1f8056f","en","NATIVE_TEXT",[]]
+]}

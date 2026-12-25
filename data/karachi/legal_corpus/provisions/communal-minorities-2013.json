@@ -1,0 +1,18 @@
+{"document_id":"communal-minorities-2013","instrument_id":"communal-minorities-2013","document_sha256":"5bede930e785ea5e7de3bdc7443820e1b65bca9bf6bced3754fc87f6b9b9a604","report":{"structure":"SECTIONS","units":7,"missing_numbers":[],"contents_entries":7,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["communal-minorities-2013:s1","SECTION","1",null,[],"Short title and Commencement",739,1072,2,2,null,"499c3e5c7395938587fde4d89d99892b68954f6a57e11a7074a7c93d67d09d7c","en","NATIVE_TEXT",[]],
+["communal-minorities-2013:s1.1","SUBSECTION","1","communal-minorities-2013:s1",[],null,742,838,2,2,null,"bde039667ecd9076d5a01adbbd89a36e3df6c8adaaf4402c84a9734d3d8d3ca2","en","NATIVE_TEXT",[]],
+["communal-minorities-2013:s1.2","SUBSECTION","2","communal-minorities-2013:s1",[],null,840,888,2,2,null,"c97286149ad3150e654cadd0d96a69045d59729f0bc725d9ca67ae7c92b3297b","en","NATIVE_TEXT",[]],
+["communal-minorities-2013:s1.3","SUBSECTION","3","communal-minorities-2013:s1",[],null,890,927,2,2,null,"bf2da8a32a07e31266ddc9668beaca2f088e3bf6dddae8088d341907d9f59924","en","NATIVE_TEXT",[]],
+["communal-minorities-2013:s1.4","SUBSECTION","4","communal-minorities-2013:s1",[],null,930,1072,2,2,null,"cd47589a5bede86261103b86ed6c57657664cf8e672a8ca0ee9587f20d7a7345","en","NATIVE_TEXT",[]],
+["communal-minorities-2013:s2","SECTION","2",null,[],"Definitions",1073,1594,2,2,null,"fd0b17ed20bf14072dc17bd6360733c1db6dbfc349e9afaed4684e2ae6111c1c","en","NATIVE_TEXT",[]],
+["communal-minorities-2013:s2.a","CLAUSE","a","communal-minorities-2013:s2",[],null,1166,1231,2,2,null,"7a6e17c8c22d3800f8d313fcc6eb7634ce9b616e69381eda2ababdd474337387","en","NATIVE_TEXT",[]],
+["communal-minorities-2013:s2.b","CLAUSE","b","communal-minorities-2013:s2",[],null,1232,1594,2,2,null,"3615b1fb33949dc24e0bda95019dd3dffd341427a77d6a63866e629e348a89ea","en","NATIVE_TEXT",[]],
+["communal-minorities-2013:s3","SECTION","3",null,[],"Ban on sale or transfer of Minorities Properties",1595,2259,2,3,null,"cc3c56bb37eb9c2fe03be3e4831b6795d1f0011f85e3e058db971a9d7038e419","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["communal-minorities-2013:s3.1","SUBSECTION","1","communal-minorities-2013:s3",[],null,1598,1814,2,2,null,"857dffccc2d57837935e29137480ad581e7ceab6988b2d5148bd44519b6dd58d","en","NATIVE_TEXT",[]],
+["communal-minorities-2013:s3.2","SUBSECTION","2","communal-minorities-2013:s3",[],null,1816,2103,2,3,null,"b2efbd3276df69e5e6af9a6767767b6ce6ff6961e5617f027d0e01788955eabb","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["communal-minorities-2013:s3.3","SUBSECTION","3","communal-minorities-2013:s3",[],null,2105,2259,3,3,null,"7d84e8971f5af4245c0b3e9b8590eef59e3baae659609781ca951fbca3d395c5","en","NATIVE_TEXT",[]],
+["communal-minorities-2013:s4","SECTION","4",null,[],"Act not apply to evacuee trust properties",2260,2432,3,3,null,"e1364b58be8bc0fef6c707571a487854385714351e9d508b6f3056aa464019f5","en","NATIVE_TEXT",[]],
+["communal-minorities-2013:s5","SECTION","5",null,[],"Punishment",2433,2835,3,3,null,"864f6abae9090ad7150603381e991e43be7c2ff7f6eee77e12a95fc319ec0665","en","NATIVE_TEXT",[]],
+["communal-minorities-2013:s6","SECTION","6",null,[],"Removal of difficulties",2836,3115,3,3,null,"051aaa5eeb19771083efa747b01396bc83e0bb09137a8d5bf837b1b03d9355cb","en","NATIVE_TEXT",[]],
+["communal-minorities-2013:s7","SECTION","7",null,[],"Power to make rules",3116,3268,3,3,null,"f6327de47fd1317cbcc21cc64bdc380593ead2e01e1ea360d463567bec0950b9","en","NATIVE_TEXT",[]]
+]}

@@ -1,0 +1,10 @@
+{"document_id":"uipt-1958-am-1987","instrument_id":"uipt-1958-am-1987","document_sha256":"2c1aafba1c1774b6e16f2e3d065a9142f8fbd10aab2b02c4430918806e059b58","report":{"structure":"SECTIONS","units":4,"missing_numbers":[4,5,6,7],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["uipt-1958-am-1987:s1","SECTION","1",null,[],null,343,503,1,1,null,"37f36eaccfd69f728c7c10b7d094c0ba3194da9f5e47fa68db2707669f9d2ef4","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1987:s1.1","SUBSECTION","1","uipt-1958-am-1987:s1",[],null,346,434,1,1,null,"1196af11f914b348b0a0c9fdc78f79e86bce00e6f2a29510e83e0d5a639c97e1","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1987:s1.2","SUBSECTION","2","uipt-1958-am-1987:s1",[],null,435,503,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1987:s2","SECTION","2",null,[],"In the Sind Urban Immovable Property Tax Act, 1958, hereinafter referred to as the said Act, in section 7-A",504,1206,1,1,null,"3411f38d20f19860e8adf11933efa99665e907dc92db9b0cce16fdf3764ce55d","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1987:s2.a","CLAUSE","a","uipt-1958-am-1987:s2",[],null,619,681,1,1,null,"b58db930518efc0ce24e63ca4d04e3cec40b056b92e2a1a0daa0f84e9f7ad686","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1987:s2.b","CLAUSE","b","uipt-1958-am-1987:s2",[],null,682,1206,1,1,null,"19cb4358463674fa5dc7307d2e37446e62cf27762bc406517c6c82c1b8fc9858","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1987:s3","SECTION","3",null,[],"In the said Act, for section 8-A, the following section shall be substituted",1207,1437,1,2,null,"7c1d40b8150b88bd0df5c77e64ea112cacdf23ac164ce914c9cf06878f9edd44","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1987:s8-A","SECTION","8-A",null,[],null,1438,2165,2,2,null,"8b4e2cb6426b48a13781d56debbdc83e1f7e6062848e600d8781471e1c77fd8c","en","NATIVE_TEXT",[]]
+]}

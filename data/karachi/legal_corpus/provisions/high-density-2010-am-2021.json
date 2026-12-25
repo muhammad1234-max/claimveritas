@@ -1,0 +1,7 @@
+{"document_id":"high-density-2010-am-2021","instrument_id":"high-density-2010-am-2021","document_sha256":"7d582aa9e9398fcd1e3583ec2fefb58a49cd94fd2893fc01cb95107d8321347d","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["high-density-2010-am-2021:s1","SECTION","1",null,[],null,696,862,1,1,null,"256228a461369a396f3bf63cd6ba3bd6901259c5d2de071cc5dd974c5b33bfd8","en","NATIVE_TEXT",[]],
+["high-density-2010-am-2021:s1.1","SUBSECTION","1","high-density-2010-am-2021:s1",[],null,699,790,1,1,null,"b2c25af5d1835d80716da570082121550512a0a983e508509a7b993a844ffd28","en","NATIVE_TEXT",[]],
+["high-density-2010-am-2021:s1.2","SUBSECTION","2","high-density-2010-am-2021:s1",[],null,793,862,1,1,null,"e3c63a596bbdaeeba7c0a64529536ac2f959524ed1e26b518baa9a99df415832","en","NATIVE_TEXT",[]],
+["high-density-2010-am-2021:s2","SECTION","2",null,[],null,864,1060,1,1,null,"d8070c791a1cede1e33c044748b4bc46bf639521ce686fa4eb1069784a735e50","en","NATIVE_TEXT",[]],
+["high-density-2010-am-2021:s3","SECTION","3",null,[],"In the said Act, for section 3, the following shall be substituted",1062,1915,1,1,null,"9a1a9630462713911bb7bd222b9fbb5246a0b8d985007479149e36c28875acdb","en","NATIVE_TEXT",[]]
+]}

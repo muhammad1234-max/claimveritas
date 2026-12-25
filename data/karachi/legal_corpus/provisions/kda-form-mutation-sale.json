@@ -1,0 +1,8 @@
+{"document_id":"kda-form-mutation-sale","instrument_id":"kda-form-mutation-sale","document_sha256":"2578a22c43a648eb0f7ffa3a20a9144d13d5e6fe369eb71475725ae1f2086b93","report":{"structure":"PAGES","units":6,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-form-mutation-sale:p1","PAGE","1",null,[],null,0,313,1,1,null,"cff6504a5cf174514816edc5ebbe4794776b50a487d8b74100e7bd54e43cdc18","en","OCR_UNVERIFIED",[]],
+["kda-form-mutation-sale:p2","PAGE","2",null,[],null,315,2973,2,2,null,"fce0abaf15af8933a0e58c36225296c7cd857b7db7d788bcfd3c9b15c911fe46","en","OCR_UNVERIFIED",[]],
+["kda-form-mutation-sale:p3","PAGE","3",null,[],null,2975,5463,3,3,null,"405b635bbdbf04d32756ceaded0877161ab0a4dc621c7682bb4c02ce40319941","en","OCR_UNVERIFIED",[]],
+["kda-form-mutation-sale:p4","PAGE","4",null,[],null,5465,6490,4,4,null,"eb3398b5d44eec18476b1a2403b491f686bd6bf5753ed5460b4861ef009b86b7","en","OCR_UNVERIFIED",[]],
+["kda-form-mutation-sale:p5","PAGE","5",null,[],null,6492,9602,5,5,null,"f3a30d0f47d363ccdaae3e60c5d26c7e120fb6a79b04191208371784e9264ec5","en","OCR_UNVERIFIED",[]],
+["kda-form-mutation-sale:p6","PAGE","6",null,[],null,9605,10691,6,6,null,"41201c0eb0b86f3dfcb381ba411aa79165d48891d68fac443bfe843e376f721f","en","OCR_UNVERIFIED",[]]
+]}

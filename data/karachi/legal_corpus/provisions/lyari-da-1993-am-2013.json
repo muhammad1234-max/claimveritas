@@ -1,0 +1,17 @@
+{"document_id":"lyari-da-1993-am-2013","instrument_id":"lyari-da-1993-am-2013","document_sha256":"d3d3110debe33371d84e9e2140be19cb4636b097cafdfef08f7bc37106965df9","report":{"structure":"SECTIONS","units":6,"missing_numbers":[5],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["lyari-da-1993-am-2013:s1","SECTION","1",null,[],null,477,641,1,1,null,"5dc366fb7253205c13bcd4ac7e7b449856ed7b343451198b60779828a6991dfb","en","NATIVE_TEXT",[]],
+["lyari-da-1993-am-2013:s1.1","SUBSECTION","1","lyari-da-1993-am-2013:s1",[],null,479,572,1,1,null,"9f44ba89d25d9a45ecf01e9ab16f858bef38ac471c21b816372fb3dbbeab07ef","en","NATIVE_TEXT",[]],
+["lyari-da-1993-am-2013:s1.2","SUBSECTION","2","lyari-da-1993-am-2013:s1",[],null,573,641,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["lyari-da-1993-am-2013:s2","SECTION","2",null,[],null,642,877,1,1,null,"6e79e49a8b8a49958b0483622ef54f4c6ce58d88fe57f9defe20e8b0831eb491","en","NATIVE_TEXT",[]],
+["lyari-da-1993-am-2013:s3","SECTION","3",null,[],"In section 2, after clause (f), the following new clause shall be inserted",878,1144,1,1,null,"b4ee1222524047cc234ff05b1a183fdec366a2ddab530ebd8fdec5490dcf5a63","en","NATIVE_TEXT",[]],
+["lyari-da-1993-am-2013:s4","SECTION","4",null,[],"In section 4, for sub section (1), the following shall be substituted",1145,2268,1,2,null,"72fc18b6e191e3259f1a106a350423cc9cb2c9cdb7614ae83ff60c57271a2e3d","en","NATIVE_TEXT",[]],
+["lyari-da-1993-am-2013:s4.a","CLAUSE","a","lyari-da-1993-am-2013:s4",[],null,1343,1459,1,1,null,"e02e7b02e404234dd5f386ab6cb416d39a1477f0337b5a0034e6ac749c846b06","en","NATIVE_TEXT",[]],
+["lyari-da-1993-am-2013:s4.b","CLAUSE","b","lyari-da-1993-am-2013:s4",[],null,1460,1538,1,1,null,"940220a4cddd2c2e6fd13fc84c894a56324f8689fd02aa9bb29054ca0ea18eb1","en","NATIVE_TEXT",[]],
+["lyari-da-1993-am-2013:s4.c","CLAUSE","c","lyari-da-1993-am-2013:s4",[],null,1539,1770,1,2,null,"85aad7704ea0775b6758c9270f8d3b419a76697db5b6c66b99c06fe62d72db2c","en","NATIVE_TEXT",[]],
+["lyari-da-1993-am-2013:s4.d","CLAUSE","d","lyari-da-1993-am-2013:s4",[],null,1771,1803,2,2,null,"3c451920844f6e3e145646ed6d0fd5031e02fd8bfb6712a8faf4f91776d654bd","en","NATIVE_TEXT",[]],
+["lyari-da-1993-am-2013:s4.e","CLAUSE","e","lyari-da-1993-am-2013:s4",[],null,1804,1859,2,2,null,"6c954da519320ede239d32beee58db703d57091afeeedf2be7958a73006a8573","en","NATIVE_TEXT",[]],
+["lyari-da-1993-am-2013:s4.f","CLAUSE","f","lyari-da-1993-am-2013:s4",[],null,1860,1908,2,2,null,"79aba657d0ccbba333b904c56236678a7d31180cdea215fd1b7064e004896f25","en","NATIVE_TEXT",[]],
+["lyari-da-1993-am-2013:s4.g","CLAUSE","g","lyari-da-1993-am-2013:s4",[],null,1909,2268,2,2,null,"9aaee0f8606fbebff12211d13160c34391e7dc703273c329ba2a12c4afd4095e","en","NATIVE_TEXT",[]],
+["lyari-da-1993-am-2013:s6","SECTION","6",null,[],null,2269,2528,2,2,null,"e3dd9e40c062a32bc2d07948849aec7c42ee015ad700793475517ae5ab8fa4e7","en","NATIVE_TEXT",[]],
+["lyari-da-1993-am-2013:s7","SECTION","7",null,[],null,2529,3099,2,2,null,"87418bf801e4ec9e76025ab9655f502a27b21976ca71e77a6ac9da46595bbafb","en","NATIVE_TEXT",[]]
+]}

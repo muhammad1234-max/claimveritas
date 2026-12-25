@@ -1,0 +1,80 @@
+{
+ "passages": [
+  {
+   "document_id": "kbtpr-am-r-am-08-apr-2024",
+   "page": 1,
+   "condition": "clear scan",
+   "words": 177,
+   "word_errors": 2,
+   "characters": 1204,
+   "character_errors": 1,
+   "sensitive_fields": 22,
+   "sensitive_fields_lost": []
+  },
+  {
+   "document_id": "kbtpr-am-r-am-07-aug-2025-01",
+   "page": 1,
+   "condition": "clear phone scan",
+   "words": 118,
+   "word_errors": 0,
+   "characters": 823,
+   "character_errors": 0,
+   "sensitive_fields": 8,
+   "sensitive_fields_lost": []
+  },
+  {
+   "document_id": "sindh-succession-rules-2020",
+   "page": 3,
+   "condition": "clear Gazette scan",
+   "words": 191,
+   "word_errors": 3,
+   "characters": 1121,
+   "character_errors": 2,
+   "sensitive_fields": 18,
+   "sensitive_fields_lost": []
+  },
+  {
+   "document_id": "kda-rules-1983-01-02",
+   "page": 1,
+   "condition": "faded page with print showing through, notes in both margins",
+   "words": 247,
+   "word_errors": 99,
+   "characters": 1422,
+   "character_errors": 318,
+   "sensitive_fields": 36,
+   "sensitive_fields_lost": [
+    "may",
+    "may",
+    "may",
+    "not",
+    "shall"
+   ]
+  },
+  {
+   "document_id": "sindh-coop-rules-2020",
+   "page": 5,
+   "condition": "very noisy photocopy",
+   "words": 240,
+   "word_errors": 48,
+   "characters": 1332,
+   "character_errors": 171,
+   "sensitive_fields": 26,
+   "sensitive_fields_lost": [
+    "12",
+    "14",
+    "7"
+   ]
+  },
+  {
+   "document_id": "kda-rules-2001",
+   "page": 1,
+   "condition": "photocopy of a law book",
+   "words": 156,
+   "word_errors": 10,
+   "characters": 987,
+   "character_errors": 8,
+   "sensitive_fields": 7,
+   "sensitive_fields_lost": []
+  }
+ ]
+}

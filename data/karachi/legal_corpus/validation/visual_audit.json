@@ -1,0 +1,998 @@
+{
+ "schema_version": 1,
+ "checked_on": "2026-12-25",
+ "checked_by": "AI assistant, by reading page images beside the extracted text. Not a lawyer and not an independent second reader.",
+ "sample": "Pages picked at random (seed 20261225) in 28 documents, 14 of these read, plus pages chosen because later answers depend on them, plus two random scanned pages of the 2002 building regulations.",
+ "checked": 81,
+ "documents": 19,
+ "with_wrong_words": 0,
+ "by_status": {
+  "VISUALLY_VERIFIED": 64,
+  "PARTIALLY_VERIFIED": 8,
+  "REQUIRES_REVIEW": 9
+ },
+ "observations": {
+  "Margin heading follows the text of the section": 15,
+  "The period of limitation is not beside its own entry, because the table was read by column": 9,
+  "Editor's notes are inside the text": 5,
+  "The next group title is at the end": 1,
+  "A page number line is inside the original text. The cleaned text removes it": 1,
+  "The running title and chapter title of the next page are at the end": 1,
+  "The running title of the next page is at the end": 1,
+  "Before the fix, this paragraph also held the signature block and another judge's note": 1,
+  "A stray footnote mark is at the end": 1,
+  "OCR added a stray dot": 1,
+  "Stored heading comes from the contents list and lacks the word \"by\"": 1,
+  "The opening bracket of section 15-A is at the end": 1,
+  "Heading brackets are out of place, as in the source": 1
+ },
+ "provisions": [
+  {
+   "provision_id": "cantonment-rent-1963:s25",
+   "text_sha256": "f0bb7bceddc2d2f433bccf3b9392f57694f81d4ec53aa0a39d5897fc0a852be1",
+   "pages": [
+    14,
+    14
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "cantonment-rent-1963:s26",
+   "text_sha256": "f6e865e4ea7eb53cb893bb71b154d6d86787d724de91c908aa2a75b6a63d913e",
+   "pages": [
+    14,
+    14
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "cantonment-rent-1963:s27",
+   "text_sha256": "2210e33eae32552a7270626c533247deae16cbeadbd770bb2fefd16744c5d0a3",
+   "pages": [
+    14,
+    14
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "cantonments-1924:s247",
+   "text_sha256": "3157b6ecfc07ce635e2f856b08696e0da5cf40ae89d8ffdd708b223f6521137f",
+   "pages": [
+    117,
+    117
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "cantonments-1924:s248",
+   "text_sha256": "005212250268aff6d53b44fbc2b7a366fcde6c4b5ac4e483ae1b9a8bf6fa1533",
+   "pages": [
+    117,
+    117
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "cantonments-1924:s249",
+   "text_sha256": "98c768fb86a6a98326ab7538f5f40e47d7db261adb8042339a8950ea6714da94",
+   "pages": [
+    117,
+    117
+   ],
+   "status": "PARTIALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "The next group title is at the end"
+   ]
+  },
+  {
+   "provision_id": "constitution-1973:art21",
+   "text_sha256": "8522095211d11b200469a791114456c0ef887da8a30fb08d406f969e561602ac",
+   "pages": [
+    25,
+    25
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "constitution-1973:art22",
+   "text_sha256": "ac4cb370fda7fd957584a853ab07a2eae61c8f2a95736ecb8317add1fa0f2f44",
+   "pages": [
+    25,
+    25
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "constitution-1973:art23",
+   "text_sha256": "fada1d9bdced3135c86152db3fb21f4266228c88a21972a83e9f26ba51d19e2b",
+   "pages": [
+    25,
+    25
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "constitution-1973:art24",
+   "text_sha256": "dc2266ab62f265b03df8b0b61fc3f89c8318593ede438442536f123f9636bb64",
+   "pages": [
+    25,
+    26
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "A page number line is inside the original text. The cleaned text removes it"
+   ]
+  },
+  {
+   "provision_id": "consumer-2014:s7",
+   "text_sha256": "a863d2c4453eec4e0d40823dddd07f9425268182091c64344be6743066ffdc6b",
+   "pages": [
+    10,
+    10
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Margin heading follows the text of the section"
+   ]
+  },
+  {
+   "provision_id": "consumer-2014:s8",
+   "text_sha256": "3531562cc5401330d58e650c6f9ee98ed41444b23435082fe0e40d83647bad85",
+   "pages": [
+    10,
+    10
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Margin heading follows the text of the section"
+   ]
+  },
+  {
+   "provision_id": "dha-bctp-2020:reg5.42.4",
+   "text_sha256": "1de149d7e7acc9cd2ce317dc93f11dc71911e465524b4fc2e061366e780b7198",
+   "pages": [
+    50,
+    50
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "dha-bctp-2020:reg5.42.5",
+   "text_sha256": "91d1a92c50b6b1c6003dab30a1c08922a1422bdc0c0275784cc57b4ecc04d19a",
+   "pages": [
+    50,
+    51
+   ],
+   "status": "PARTIALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "The running title and chapter title of the next page are at the end"
+   ]
+  },
+  {
+   "provision_id": "encroachment-2010:s13",
+   "text_sha256": "1afeb083e3a27e02864ac79a6cf3fd605d1f0242d37f8fc8e80a4e69a1e7dc9d",
+   "pages": [
+    8,
+    8
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Margin heading follows the text of the section"
+   ]
+  },
+  {
+   "provision_id": "encroachment-2010:s14",
+   "text_sha256": "22787c2ad6927148fcba46249dd7b4072f38ed29ab954b7d63efe9a5683c77e7",
+   "pages": [
+    8,
+    8
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Margin heading follows the text of the section"
+   ]
+  },
+  {
+   "provision_id": "encroachment-2010:s15",
+   "text_sha256": "42cbffb1f87e8aad7b4ebb4d9355e0f621f2d3fe015fd16573a0372889e822c3",
+   "pages": [
+    8,
+    8
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Margin heading follows the text of the section"
+   ]
+  },
+  {
+   "provision_id": "encroachment-2010:s16",
+   "text_sha256": "06cadcd05ecf0b6eaf1e0e8007f8e321376399c526e68754153b2a4af76794bf",
+   "pages": [
+    8,
+    8
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "fcc-c-p-l-a-815-k-of-2016:para15",
+   "text_sha256": "3beba85f68ce42303bb5b0a8f167e7a4f0c7a3e637cd7558690606cadcf136d7",
+   "pages": [
+    8,
+    9
+   ],
+   "status": "PARTIALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "The running title of the next page is at the end"
+   ]
+  },
+  {
+   "provision_id": "fcc-c-p-l-a-815-k-of-2016:para16",
+   "text_sha256": "59b07f01c10666a8b645d8d6c8988084a814706c77f3717bf75819426ce4b3bd",
+   "pages": [
+    9,
+    9
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Before the fix, this paragraph also held the signature block and another judge's note"
+   ]
+  },
+  {
+   "provision_id": "illegal-dispossession-2005:s8",
+   "text_sha256": "590e3e40f45829e9581a9edefbd6d51ae0751cd069913861b1044109833b72c7",
+   "pages": [
+    4,
+    4
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "A stray footnote mark is at the end"
+   ]
+  },
+  {
+   "provision_id": "illegal-dispossession-2005:s8-A",
+   "text_sha256": "925cb999812aac04f81f0e9c709bbb0b370af994af0f812a161e776645799cfd",
+   "pages": [
+    4,
+    4
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "illegal-dispossession-2005:s9",
+   "text_sha256": "c25ca155a7e709ea38472cb4b507a3283edeb201d606a2fa4318685549638dcd",
+   "pages": [
+    4,
+    4
+   ],
+   "status": "PARTIALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Editor's notes are inside the text"
+   ]
+  },
+  {
+   "provision_id": "kbtpr-2002:reg10-3.1.2",
+   "text_sha256": "4f8c9e7da6c0364ac629c6805e034e26a1be4032944dcce5eb545b84fda1ab9c",
+   "pages": [
+    192,
+    192
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "kbtpr-2002:reg10-3.1.3",
+   "text_sha256": "67c2e170cfa83b98f5b4f1c711a816bcd7d75934c8d8fb235d873cc2a578e1d0",
+   "pages": [
+    192,
+    192
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "kbtpr-2002:reg10-3.2",
+   "text_sha256": "7e43b9541d7a17ed76826bad9eb422bbb370437beaa1e577d3a9997bc1cf7f2d",
+   "pages": [
+    192,
+    192
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "kbtpr-2002:reg10-3.2.1",
+   "text_sha256": "da9f00c9d536ee49b89f4a203d0ecaca7ec9f5537ff4554ffe1da7f90348314d",
+   "pages": [
+    192,
+    192
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "kbtpr-2002:reg10-3.2.2",
+   "text_sha256": "4e7b8bd16eac40975deda4014e18419c5b6d405483f3905a195fcd20972ef70f",
+   "pages": [
+    192,
+    192
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "kbtpr-2002:reg10-3.2.3",
+   "text_sha256": "c5c36ccf8c3822daeb634facbd5b82cef5b1abe4d91dc5efb5d159c12c3ce59e",
+   "pages": [
+    192,
+    192
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "kbtpr-2002:reg10-3.3",
+   "text_sha256": "5e3005d03caa48bf2100809574466dc0e228ee7429e50cd8f0ac43b9d5736c37",
+   "pages": [
+    192,
+    192
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "kbtpr-2002:reg10-4",
+   "text_sha256": "05a2b72ea3cd95db2bad433a51b3ee4653b597319ddf9a9180b1d21c49f9cb0e",
+   "pages": [
+    192,
+    192
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "kbtpr-2002:reg5-1.15",
+   "text_sha256": "baf316a84ae85eb55b4f3157e766e2bb71b1c1577b2fd6639e83712c2ca31e2a",
+   "pages": [
+    142,
+    142
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "kbtpr-2002:reg5-1.16",
+   "text_sha256": "d507fbc151601f252d2870bdf249e118a0e278f2db8ef58eee85c8c43df3070c",
+   "pages": [
+    142,
+    142
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "OCR added a stray dot"
+   ]
+  },
+  {
+   "provision_id": "land-revenue-1967:s100",
+   "text_sha256": "7707d4483f71cb867e7e3aea18253d0928fe117b2368ef73d49d98c01d7df351",
+   "pages": [
+    36,
+    36
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "land-revenue-1967:s101",
+   "text_sha256": "2f6d8bea001af59ac762d2c07dbd4bceea3375e0bc33fbbdc54ddc300e4a8bb2",
+   "pages": [
+    36,
+    36
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "land-revenue-1967:s102",
+   "text_sha256": "31a65e218bf4940c0c8070de0f7ecbcbaaa5fa42ec101a9aed14ab9f36c3ff18",
+   "pages": [
+    36,
+    36
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "land-revenue-1967:s103",
+   "text_sha256": "0faae053610a39d4cb8512158c596880a75e65c04f9ca64b5124b463c3cfc02b",
+   "pages": [
+    36,
+    36
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "land-revenue-1967:s104",
+   "text_sha256": "751f70db2ef4af1be47b5b3426f313366f369be70b3edde168df35212ff6a3d9",
+   "pages": [
+    36,
+    36
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "land-revenue-1967:s105",
+   "text_sha256": "514b62fa23a9f34d47cb554bb3a9ac15f529b3c055bc50a897303a8ad47db8e1",
+   "pages": [
+    36,
+    36
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "land-revenue-1967:s98",
+   "text_sha256": "9c72fa84c019ca461dfe9ce6b1fc2678b4118977c228b3356fd2adde4c35224f",
+   "pages": [
+    36,
+    36
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Stored heading comes from the contents list and lacks the word \"by\""
+   ]
+  },
+  {
+   "provision_id": "land-revenue-1967:s99",
+   "text_sha256": "b9b573a0f16a78a8a8aee359068820666d9c01b44418b1e6ce7ee4cb71675631",
+   "pages": [
+    36,
+    36
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "limitation-1908:first-schedule.113",
+   "text_sha256": "d05035f40ddcfc5f05cdb576df9f668f901e881bb72e53a2609e30d64a40b808",
+   "pages": [
+    32,
+    32
+   ],
+   "status": "REQUIRES_REVIEW",
+   "wrong_words": 0,
+   "observations": [
+    "The period of limitation is not beside its own entry, because the table was read by column"
+   ]
+  },
+  {
+   "provision_id": "limitation-1908:first-schedule.114",
+   "text_sha256": "bebd32454b222a742f4bf81975013c9c2e8ab5ef9ea420bfe6ba0c48e99f7c57",
+   "pages": [
+    32,
+    32
+   ],
+   "status": "REQUIRES_REVIEW",
+   "wrong_words": 0,
+   "observations": [
+    "The period of limitation is not beside its own entry, because the table was read by column"
+   ]
+  },
+  {
+   "provision_id": "limitation-1908:first-schedule.115",
+   "text_sha256": "ea2c98e3fd79a3d44e159d4efd5e995383a8aeea1d725eb42420ee18d3220901",
+   "pages": [
+    32,
+    32
+   ],
+   "status": "REQUIRES_REVIEW",
+   "wrong_words": 0,
+   "observations": [
+    "The period of limitation is not beside its own entry, because the table was read by column"
+   ]
+  },
+  {
+   "provision_id": "limitation-1908:first-schedule.116",
+   "text_sha256": "40101e19e662787bf010a04aee8c2cd04763b4396f64d1d50c075dcd14a97132",
+   "pages": [
+    32,
+    32
+   ],
+   "status": "REQUIRES_REVIEW",
+   "wrong_words": 0,
+   "observations": [
+    "The period of limitation is not beside its own entry, because the table was read by column"
+   ]
+  },
+  {
+   "provision_id": "limitation-1908:first-schedule.117",
+   "text_sha256": "b07d02c82bce8b4518107af493e3e21134da53d91f6a2d13fc253601701cb3e5",
+   "pages": [
+    32,
+    32
+   ],
+   "status": "REQUIRES_REVIEW",
+   "wrong_words": 0,
+   "observations": [
+    "The period of limitation is not beside its own entry, because the table was read by column"
+   ]
+  },
+  {
+   "provision_id": "limitation-1908:first-schedule.118",
+   "text_sha256": "b830df89a325993d73413f8573a090f89aa650cd353b8ab01a700970e2bd536c",
+   "pages": [
+    32,
+    32
+   ],
+   "status": "REQUIRES_REVIEW",
+   "wrong_words": 0,
+   "observations": [
+    "The period of limitation is not beside its own entry, because the table was read by column"
+   ]
+  },
+  {
+   "provision_id": "limitation-1908:first-schedule.119",
+   "text_sha256": "1b88220d3063c0cdcc7ff31b564e5dd5aa9b42c919f413e1e4ec5346dae77fd6",
+   "pages": [
+    32,
+    32
+   ],
+   "status": "REQUIRES_REVIEW",
+   "wrong_words": 0,
+   "observations": [
+    "The period of limitation is not beside its own entry, because the table was read by column"
+   ]
+  },
+  {
+   "provision_id": "limitation-1908:first-schedule.120",
+   "text_sha256": "ba84c1648f81422f0eb9725f6e08a4e51ab85c574c7625d624a8c4aa8e839230",
+   "pages": [
+    32,
+    32
+   ],
+   "status": "REQUIRES_REVIEW",
+   "wrong_words": 0,
+   "observations": [
+    "The period of limitation is not beside its own entry, because the table was read by column"
+   ]
+  },
+  {
+   "provision_id": "limitation-1908:first-schedule.121",
+   "text_sha256": "507d8a00163a49a5dbd2d8af9e5877b1a113272cecf3d2f2de846d5e017dc4b4",
+   "pages": [
+    32,
+    33
+   ],
+   "status": "REQUIRES_REVIEW",
+   "wrong_words": 0,
+   "observations": [
+    "The period of limitation is not beside its own entry, because the table was read by column"
+   ]
+  },
+  {
+   "provision_id": "mflo-1961:s8",
+   "text_sha256": "59351351ca768f7dd715c6dd659419c36e2306ec39c3930da799db0517676db4",
+   "pages": [
+    6,
+    6
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "mflo-1961:s9",
+   "text_sha256": "60f0ad3fbe6bb861d8108025915358bfe7d7d50d3a64595977f5fd08b689b0ed",
+   "pages": [
+    6,
+    6
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "registration-sindh:s36",
+   "text_sha256": "065ef7b56358cbad59152292c18ef57f2304c7bb68842d113f381611c5a83f88",
+   "pages": [
+    20,
+    20
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "registration-sindh:s37",
+   "text_sha256": "aac168b49dcefb3e6b5cfb304ebbc3e6c9b2af8617134b267572fde5af731a71",
+   "pages": [
+    20,
+    20
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "sbco-1979--sja:s18-D",
+   "text_sha256": "778dcc2f30fe031f2fb72ee928c8a161d1d16a7f6642361686fbe2ea066e6f71",
+   "pages": [
+    18,
+    18
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "sbco-1979--sja:s18-E",
+   "text_sha256": "78f0f8787afab6b68756440fff89652e175b843018b73a50535bcf8607deb9ea",
+   "pages": [
+    18,
+    18
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "sbco-1979--sja:s18-F",
+   "text_sha256": "44cdc7220c2f36871b1118fafe49c4db6878aa01a9596960f7ae4f297ced259f",
+   "pages": [
+    18,
+    18
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "sbco-1979--sja:s18-G",
+   "text_sha256": "8ff79c8b3e92c7b949b4970e44d9c0f5a28fc317173a2db8040814117120b8a6",
+   "pages": [
+    18,
+    18
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "sindh-coop-2020:s24",
+   "text_sha256": "014f8d3ef91c3ce7792b38f9f4876f47904773288ccca7796907ce957b3635b6",
+   "pages": [
+    9,
+    9
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Margin heading follows the text of the section"
+   ]
+  },
+  {
+   "provision_id": "sindh-coop-2020:s25",
+   "text_sha256": "3e6a2260041b145caf1016af9967201e47dc0ee5a421dae2ce706ed685563384",
+   "pages": [
+    9,
+    9
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Margin heading follows the text of the section"
+   ]
+  },
+  {
+   "provision_id": "sindh-coop-2020:s26",
+   "text_sha256": "79a653c8b0c8323c3f03e1a3ef1a0346928540dd8bdb47f9b8e4bab656f67a37",
+   "pages": [
+    9,
+    9
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Margin heading follows the text of the section"
+   ]
+  },
+  {
+   "provision_id": "sindh-coop-2020:s27",
+   "text_sha256": "da4f8529024f03daa0f374248a9fdf286b14e2ec0c85b6e6acdf0bdc4379c75d",
+   "pages": [
+    9,
+    9
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Margin heading follows the text of the section"
+   ]
+  },
+  {
+   "provision_id": "sindh-succession-2021:s10",
+   "text_sha256": "1923586c552dd9698bf923a8c96662c6370a3b32d97024c4557611cf7c15a892",
+   "pages": [
+    6,
+    6
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Margin heading follows the text of the section"
+   ]
+  },
+  {
+   "provision_id": "sindh-succession-2021:s11",
+   "text_sha256": "d89c6f4c2c152a7458b8b08a9210cf7153b6a6c1d397fc44af09835ebf014de8",
+   "pages": [
+    6,
+    6
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Margin heading follows the text of the section"
+   ]
+  },
+  {
+   "provision_id": "sindh-succession-2021:s12",
+   "text_sha256": "20da91d7a9657d343c87c55d7250127ab45f78d23ebe1d30aa9a8fa51fcd9c23",
+   "pages": [
+    6,
+    6
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Margin heading follows the text of the section"
+   ]
+  },
+  {
+   "provision_id": "sindh-succession-2021:s13",
+   "text_sha256": "0d69cf30917c3cb86fab460f593aaced892f834dc746ed9e5d4bfd7ba523d86d",
+   "pages": [
+    6,
+    6
+   ],
+   "status": "PARTIALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Margin heading follows the text of the section",
+    "Editor's notes are inside the text"
+   ]
+  },
+  {
+   "provision_id": "sindh-succession-2021:s8",
+   "text_sha256": "b11fdcd634a1006e52d0b8afd61e313870824979bacbcf75dfc49e6ebfd472c4",
+   "pages": [
+    6,
+    6
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Margin heading follows the text of the section"
+   ]
+  },
+  {
+   "provision_id": "sindh-succession-2021:s9",
+   "text_sha256": "fd817291e7c87525540587f1f5b51bfe735ea75145c55a6a60cbf230d6a740e3",
+   "pages": [
+    6,
+    6
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Margin heading follows the text of the section"
+   ]
+  },
+  {
+   "provision_id": "specific-relief-1877:s36",
+   "text_sha256": "d3627695d3fa6ea3a7b63513bbd456fe63fd273abebd98feafd83bb225791ea3",
+   "pages": [
+    27,
+    27
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "specific-relief-1877:s37",
+   "text_sha256": "cc6addbd80a8bd5e2bba5a1005906d7c8c102db58143b1ce9a0613e68b9c4ec7",
+   "pages": [
+    27,
+    27
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "specific-relief-1877:s38",
+   "text_sha256": "4db8a4d37285179473a12df315ada50ef59595f965516924c19ce1adb41507b3",
+   "pages": [
+    27,
+    27
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "srpo-1979--sja:s12",
+   "text_sha256": "9361b0c6c14f4fad8de83996ee2e218f859aa0475e2cb4420cb30b3b96aff0c6",
+   "pages": [
+    7,
+    7
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "srpo-1979--sja:s13",
+   "text_sha256": "33e3eddf871fe444b7d27709b33549a612e00c22aed9a8f2b3c99f227b4e0264",
+   "pages": [
+    7,
+    7
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "srpo-1979--sja:s14",
+   "text_sha256": "4f0f2e07e0ebcaa80a88c9ee4fb95682a5992adaf70b122fca2a876b5a11c4d2",
+   "pages": [
+    7,
+    7
+   ],
+   "status": "PARTIALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Editor's notes are inside the text"
+   ]
+  },
+  {
+   "provision_id": "srpo-1979--sja:s15",
+   "text_sha256": "8f8772c9c32114808318ee643a5d2693bc78cc71e1890f009ba47b248d8fc3b7",
+   "pages": [
+    8,
+    9
+   ],
+   "status": "PARTIALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Editor's notes are inside the text",
+    "The opening bracket of section 15-A is at the end"
+   ]
+  },
+  {
+   "provision_id": "srpo-1979--sja:s15-A",
+   "text_sha256": "bde799e8e749e8994bc3a202143b3bc5a33af97d19d33afbc11c553b9c15e4c8",
+   "pages": [
+    9,
+    9
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Heading brackets are out of place, as in the source"
+   ]
+  },
+  {
+   "provision_id": "srpo-1979--sja:s16",
+   "text_sha256": "c514e734ecbf37092eeb5b77611e6c97c306405ce374391eff1055bc407699f4",
+   "pages": [
+    9,
+    9
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "srpo-1979--sja:s17",
+   "text_sha256": "8cd04823510299dd08e6273bc73ee68855777a1bf81dde9f9a2ce2348b77dd5b",
+   "pages": [
+    9,
+    10
+   ],
+   "status": "PARTIALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": [
+    "Editor's notes are inside the text"
+   ]
+  },
+  {
+   "provision_id": "tpa-1882:s42",
+   "text_sha256": "67476bff9dae69439eca70bb5b52eff98c364e4f3fd0edd424fbecf2fa299aab",
+   "pages": [
+    21,
+    21
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "tpa-1882:s43",
+   "text_sha256": "06252dab140bfb7862261a350b9bda60b72894dec4ee44cdbbfdbe4fd28d04db",
+   "pages": [
+    21,
+    21
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  },
+  {
+   "provision_id": "tpa-1882:s44",
+   "text_sha256": "eeb28cf341aaf50ce7f21ddbbaab068a1beeea049b78fad753daf0a7dad51e1c",
+   "pages": [
+    21,
+    21
+   ],
+   "status": "VISUALLY_VERIFIED",
+   "wrong_words": 0,
+   "observations": []
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{"document_id":"kda-rules-1983-01-02","instrument_id":"kda-rules-1983-01-02","document_sha256":"7eb856b134859500783f51e758a98b5013ab8d28e99c8f774c3b3b7f31783861","report":{"structure":"SECTIONS","units":2,"missing_numbers":[2],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-rules-1983-01-02:s1","SECTION","1",null,["PARTI"],null,811,1669,1,1,null,"c833f3e7730b1ef37e3627207024d8e7c3c31a46f6c805d4c4ff5cc0c8d57183","en","REQUIRES_REVIEW",[]],
+["kda-rules-1983-01-02:s1.1","SUBSECTION","1","kda-rules-1983-01-02:s1",["PARTI"],null,814,945,1,1,null,"622174aa9795d5cd508b8103098ac2e56248053a15f83b0a9c9e72eff1dcb006","en","REQUIRES_REVIEW",[]],
+["kda-rules-1983-01-02:s1.2","SUBSECTION","2","kda-rules-1983-01-02:s1",["PARTI"],null,946,1486,1,1,null,"599058bc78e0bde4451f24124aa34329f5a15bb0e43afe597358fe6374e601cc","en","REQUIRES_REVIEW",[]],
+["kda-rules-1983-01-02:s1.3","SUBSECTION","3","kda-rules-1983-01-02:s1",["PARTI"],null,1487,1669,1,1,null,"637f7659f1cd6be48b35c1e8ffe2683a87024ad85094c7a2204d0b95c8b84679","en","REQUIRES_REVIEW",[]],
+["kda-rules-1983-01-02:s3","SECTION","3",null,["PARTI"],"In the said Order, in Article 6-A, for cluse (1)",1670,2579,1,1,null,"49787f645382c9646eeb63b7bf03abf9733ec3d2556d547e5d2c020c3abc6bab","en","REQUIRES_REVIEW",[]]
+]}

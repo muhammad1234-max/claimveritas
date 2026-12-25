@@ -1,0 +1,9 @@
+{"document_id":"kbtpr-am-r-am-3-jan-2012","instrument_id":"kbtpr-am-r-am-3-jan-2012","document_sha256":"f390c6ecac6a539c38930e8c474d7a99c423988a5dc37ad0b3f7fa288caa9acf","report":{"structure":"SECTIONS","units":7,"missing_numbers":[1],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-3-jan-2012:s2","SECTION","2",null,[],"Road 16-3 30-50 100 passing JPMC- the Proposed Railway Line Sr",1036,1383,2,2,"2","cf70a655e0fe87c7a45dea1b97c4cecc7e46c0d5a718a63c95043364f143d9a1","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-3-jan-2012:s3","SECTION","3",null,[],"Commissioner, Karachi",1384,1408,2,2,"2","509b796425115aa444004c58bd9f99c1907af4ed9c1bc6f52a74a36afd264aec","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-3-jan-2012:s4","SECTION","4",null,[],"Direetor General",1409,1434,2,2,"2","219244140c3ad92342f023cff181618b6f6c1683a0a0a490b17a73fa2a42e3fd","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-3-jan-2012:s5","SECTION","5",null,[],"Administrator, KMC",1435,1456,2,2,"2","718f060c955113e87da1c8263cc195371e5ac69797592a5313967350bc0b9096","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-3-jan-2012:s6","SECTION","6",null,[],"Executive District Officer",1457,1492,2,2,"2","060c96ad2bab4736147f74df17c0d0936036aeb754a426f8fb31c50159ab11fb","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-3-jan-2012:s7","SECTION","7",null,[],"Regional Director, SBCA (All)",1493,1525,2,2,"2","bd0399008caf8fb07f65eae68a4357a892efede1784b99edfbfe2da2b0001aa2","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-3-jan-2012:s8","SECTION","8",null,[],null,1526,1678,2,2,"2","92d6ad6ba51696e4929461abfe55d403c63ab77d3c4cea166c32b5c864eceaa6","en","OCR_UNVERIFIED",[]]
+]}

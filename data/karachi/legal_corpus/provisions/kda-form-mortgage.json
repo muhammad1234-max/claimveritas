@@ -1,0 +1,8 @@
+{"document_id":"kda-form-mortgage","instrument_id":"kda-form-mortgage","document_sha256":"077877bdae71b8343d4a6615d1b2de7760f4bb5c8fa57e40a3f30ed1a7c4def6","report":{"structure":"PAGES","units":6,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-form-mortgage:p1","PAGE","1",null,[],null,0,283,1,1,null,"1ffc6e47e5504866258bb9ba9c77e319ea83c880a5c0195b663a3d6ac27b52c4","en","OCR_UNVERIFIED",[]],
+["kda-form-mortgage:p2","PAGE","2",null,[],null,285,2841,2,2,null,"1a87704677ad99006b6bc81a512b90d2aa8039f6ea55d4d65e1d7ce0f4928005","en","REQUIRES_REVIEW",[]],
+["kda-form-mortgage:p3","PAGE","3",null,[],null,2843,4636,3,3,null,"c9b1e0282bde63421a18d9106a0f25f92f7912562a0b5aea6909e1924403c0e3","en","OCR_UNVERIFIED",[]],
+["kda-form-mortgage:p4","PAGE","4",null,[],null,4638,5418,4,4,null,"7fe3d3875674a742d9d8dfe6f3ee6542575fa3cd1d748b2adacec3605b1d7041","en","OCR_UNVERIFIED",[]],
+["kda-form-mortgage:p5","PAGE","5",null,[],null,5420,6453,5,5,null,"012a90dcc9dc1197f44137bc24a086da0d2770c9b8fc60cad56fde8f36a40e1e","en","OCR_UNVERIFIED",[]],
+["kda-form-mortgage:p6","PAGE","6",null,[],null,6455,7599,6,6,null,"91066632a65454693e8164fc8f70d8179791cdcfd44f1fa36b9b17aef643f622","en","OCR_UNVERIFIED",[]]
+]}

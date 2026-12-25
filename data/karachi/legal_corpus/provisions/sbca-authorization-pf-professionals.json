@@ -1,0 +1,9 @@
+{"document_id":"sbca-authorization-pf-professionals","instrument_id":"sbca-authorization-pf-professionals","document_sha256":"1c5162f9c369a519c718f0bcfa6fab46179354d2cd599ca8ab9f4eaff403ad1c","report":{"structure":"SECTIONS","units":7,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["sbca-authorization-pf-professionals:s1","SECTION","1",null,[],null,129,269,1,1,null,"307fccbc7275333fd9d94c262efb610d91f26a39b51af664e8d5c7b4bca5257e","en","NATIVE_TEXT",[]],
+["sbca-authorization-pf-professionals:s2","SECTION","2",null,[],"Building Designer Design & Supervision Supervision",270,340,1,1,null,"a007fe0558f1ce733937cf64de77e43d26e0a128626c02900045124a740514bb","en","NATIVE_TEXT",[]],
+["sbca-authorization-pf-professionals:s3","SECTION","3",null,[],null,341,626,1,1,null,"4b4b71ba5155bd7bf7de12acc86e4bec77f8e8b3a99a6d5ff56025d1f376dd87","en","NATIVE_TEXT",[]],
+["sbca-authorization-pf-professionals:s4","SECTION","4",null,[],"Professional Engineer (Civil) Design & Supervision Supervision Supervision Supervision Supervision",627,730,1,1,null,"b29452294b299c974d500f4a86638dbf086c22220613af2c212879402c2b615e","en","NATIVE_TEXT",[]],
+["sbca-authorization-pf-professionals:s5","SECTION","5",null,[],null,731,899,1,1,null,"5e0341227a06789ca5f9ade7a562035f85a04551ae12e58010e5c9c4e3cc289c","en","NATIVE_TEXT",[]],
+["sbca-authorization-pf-professionals:s6","SECTION","6",null,[],"Proof Engineer ---- ---- Structural Vetting Structural Vetting",900,972,1,1,null,"71b47f201ab2500223754356a32b1cabda3a694a8fef9bdbd1e1f55bef8b3088","en","NATIVE_TEXT",[]],
+["sbca-authorization-pf-professionals:s7","SECTION","7",null,[],"Town Planner ---- ---- ---- ---- Design & Supervision",973,1030,1,1,null,"8b9ffcacf46e251c658b2bd8000394b5cd5866ced82ea6423a4e9300ff700acd","en","NATIVE_TEXT",[]]
+]}

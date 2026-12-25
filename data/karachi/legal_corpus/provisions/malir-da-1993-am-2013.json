@@ -1,0 +1,17 @@
+{"document_id":"malir-da-1993-am-2013","instrument_id":"malir-da-1993-am-2013","document_sha256":"3dc2aa3f433e6b36b7432a0c508fbef32c1b0dc4ab35b31b1ccf01f51d31134a","report":{"structure":"SECTIONS","units":6,"missing_numbers":[5],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["malir-da-1993-am-2013:s1","SECTION","1",null,[],null,475,639,1,1,null,"6c07317d6eedc4dbc617aa605352894c7c5b06910273431fb754f8c84d8dbd32","en","NATIVE_TEXT",[]],
+["malir-da-1993-am-2013:s1.1","SUBSECTION","1","malir-da-1993-am-2013:s1",[],null,477,570,1,1,null,"8cd4927cef8bc9026a681403c9bea4a6d1fbdf1e302e20988f49526d9f6bef5c","en","NATIVE_TEXT",[]],
+["malir-da-1993-am-2013:s1.2","SUBSECTION","2","malir-da-1993-am-2013:s1",[],null,571,639,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["malir-da-1993-am-2013:s2","SECTION","2",null,[],null,640,876,1,1,null,"f4c1857de9ad6fb9c1b84916e354254be311d9763feda772a9155def16c9fbef","en","NATIVE_TEXT",[]],
+["malir-da-1993-am-2013:s3","SECTION","3",null,[],"In section 2, after clause (f), the following new clause shall be inserted",877,1145,1,1,null,"d4f99d8dd45503c71dd75064268963529bf8a8de8f5a2435f28bb35fa01d31f2","en","NATIVE_TEXT",[]],
+["malir-da-1993-am-2013:s4","SECTION","4",null,[],"In section 4, for sub section (1), the following shall be substituted",1146,2270,1,2,null,"0bce2cfaa31f5922280bb1efc302d6c559c6cf55bdd5a46f703be8507c6737c3","en","NATIVE_TEXT",[]],
+["malir-da-1993-am-2013:s4.a","CLAUSE","a","malir-da-1993-am-2013:s4",[],null,1345,1470,1,1,null,"a46d55c74d28c007e58f0ae18f841ed52c905c4143d0f4d05fa05e8d25a73976","en","NATIVE_TEXT",[]],
+["malir-da-1993-am-2013:s4.b","CLAUSE","b","malir-da-1993-am-2013:s4",[],null,1471,1549,1,1,null,"940220a4cddd2c2e6fd13fc84c894a56324f8689fd02aa9bb29054ca0ea18eb1","en","NATIVE_TEXT",[]],
+["malir-da-1993-am-2013:s4.c","CLAUSE","c","malir-da-1993-am-2013:s4",[],null,1550,1770,1,2,null,"a471ec68e3f9887066243e8a95aade6f86944c66066d4eac658866277d399cf7","en","NATIVE_TEXT",[]],
+["malir-da-1993-am-2013:s4.d","CLAUSE","d","malir-da-1993-am-2013:s4",[],null,1771,1803,2,2,null,"3c451920844f6e3e145646ed6d0fd5031e02fd8bfb6712a8faf4f91776d654bd","en","NATIVE_TEXT",[]],
+["malir-da-1993-am-2013:s4.e","CLAUSE","e","malir-da-1993-am-2013:s4",[],null,1804,1859,2,2,null,"6c954da519320ede239d32beee58db703d57091afeeedf2be7958a73006a8573","en","NATIVE_TEXT",[]],
+["malir-da-1993-am-2013:s4.f","CLAUSE","f","malir-da-1993-am-2013:s4",[],null,1860,1908,2,2,null,"291af040dbf96543042a37a6b2cf447c1a4df3657c26cd1b7bf056fa5efc80e2","en","NATIVE_TEXT",[]],
+["malir-da-1993-am-2013:s4.g","CLAUSE","g","malir-da-1993-am-2013:s4",[],null,1909,2270,2,2,null,"27faa27b9b090e8ebfde9c0c750937f19d6683a4888d1deac216391ea853db7a","en","NATIVE_TEXT",[]],
+["malir-da-1993-am-2013:s6","SECTION","6",null,[],null,2271,2550,2,2,null,"5f64754405af40b3b6c9c128de9d43df9f11603853ea4d5939a2cdb5255bd557","en","NATIVE_TEXT",[]],
+["malir-da-1993-am-2013:s7","SECTION","7",null,[],null,2551,3121,2,2,null,"083e06ae30234141519af5c985657950f9a7242b666fd2cd4b92945802e84956","en","NATIVE_TEXT",[]]
+]}

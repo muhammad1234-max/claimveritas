@@ -1,0 +1,6 @@
+{"document_id":"katchi-abadis-1987-am-2009","instrument_id":"katchi-abadis-1987-am-2009","document_sha256":"eba861aad404a3a73d4148cff41515d7aa484391acaeb08075e0529c2d34c240","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["katchi-abadis-1987-am-2009:s1","SECTION","1",null,[],null,385,531,1,1,null,"6a9498de06103dcac95034503439165d6f41491afd333383a0904264095fdab8","en","NATIVE_TEXT",[]],
+["katchi-abadis-1987-am-2009:s1.1","SUBSECTION","1","katchi-abadis-1987-am-2009:s1",[],null,388,462,1,1,null,"0b6af4794d1b3a8dfb8512f14fcf2430b3ede80649363f852dd82b37e53e2033","en","NATIVE_TEXT",[]],
+["katchi-abadis-1987-am-2009:s1.2","SUBSECTION","2","katchi-abadis-1987-am-2009:s1",[],null,463,531,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["katchi-abadis-1987-am-2009:s2","SECTION","2",null,[],null,532,739,1,1,null,"af7e55f714d1b32743087f7d5283362fb291cce4992cff3161a5c70df33cd0e4","en","NATIVE_TEXT",[]]
+]}

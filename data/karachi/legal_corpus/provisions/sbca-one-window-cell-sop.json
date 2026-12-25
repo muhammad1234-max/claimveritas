@@ -1,0 +1,8 @@
+{"document_id":"sbca-one-window-cell-sop","instrument_id":"sbca-one-window-cell-sop","document_sha256":"a913f3a1dedd783b0870ca9007d75f6591d3abf6ee88b0091aa83cc8d42274a5","report":{"structure":"PAGES","units":6,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["sbca-one-window-cell-sop:p1","PAGE","1",null,[],null,0,1782,1,1,null,"54560d4b77eacfc6812df83fb733a2a8ab1f864e740dc8efd610a3e2333f2fbe","en","OCR_UNVERIFIED",[]],
+["sbca-one-window-cell-sop:p2","PAGE","2",null,[],null,1784,4092,2,2,null,"c5194c68820c06d94ab733e2b56ada8fa8857cf436b5880d94359cb7fef1f0aa","en","OCR_UNVERIFIED",[]],
+["sbca-one-window-cell-sop:p3","PAGE","3",null,[],null,4094,6512,3,3,null,"3bc009814fcbb9a5b1d74f622e547a4a0c05fd5016ebd9cb9716c11e6fc8bb32","en","OCR_UNVERIFIED",["HAS_PROVISO"]],
+["sbca-one-window-cell-sop:p4","PAGE","4",null,[],null,6514,8515,4,4,null,"cf257cdf1e00d4399aed03388a06ccbac062e3857ec48a3178de7afc04902e6f","en","OCR_UNVERIFIED",[]],
+["sbca-one-window-cell-sop:p5","PAGE","5",null,[],null,8517,10395,5,5,"1118","53b14588fd22135833a17a6e6293198ae3ea8acf7fef00dc67b13f137daba68a","en","OCR_UNVERIFIED",[]],
+["sbca-one-window-cell-sop:p6","PAGE","6",null,[],null,10397,11975,6,6,"6","48ef7cd92fca50a483d4bbafc8ed2673f7e071d8395b158cb0a1fad74ab63243","en","OCR_UNVERIFIED",[]]
+]}

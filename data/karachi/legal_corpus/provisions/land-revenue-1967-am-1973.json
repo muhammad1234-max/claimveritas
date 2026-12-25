@@ -1,0 +1,5 @@
+{"document_id":"land-revenue-1967-am-1973","instrument_id":"land-revenue-1967-am-1973","document_sha256":"b83f28449e18088886aae605276d3eabc2df8480993f135b23d3d8a668d39f90","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["land-revenue-1967-am-1973:s1","SECTION","1",null,[],"This Act may be called the West Pakistan Land Revenue (Sind Amendment) Act",498,582,1,1,"1","da06596961eca1215fe85c3199d977f99d6d5e581549cab9cee41097c46ed968","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1973:s2","SECTION","2",null,[],null,583,1221,1,1,"1","88c635e2706bc9f0f689c90cd52fc18d68fc14c96fd1accedb0bbb400fe7ced9","en","NATIVE_TEXT",["HAS_EXPLANATION"]],
+["land-revenue-1967-am-1973:s3","SECTION","3",null,[],null,1222,1349,1,1,"1","fa0130fd3e11af3ae93eb5dee27890d165db304d206b61a45333294d6ab7370a","en","NATIVE_TEXT",[]]
+]}

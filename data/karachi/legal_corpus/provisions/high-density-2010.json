@@ -1,0 +1,10 @@
+{"document_id":"high-density-2010","instrument_id":"high-density-2010","document_sha256":"995afce382bb661d88bab85f3a11a1a080b96377d4aebb71cc0da4ff6c40056c","report":{"structure":"SECTIONS","units":5,"missing_numbers":[],"contents_entries":5,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["high-density-2010:s1","SECTION","1",null,[],"Short title, commencement and extent",838,1053,2,2,null,"ba9a82283e0cc4c4f6a3d1754834345f39a092c80e62a5bf5a7b9a8c8c055bae","en","NATIVE_TEXT",[]],
+["high-density-2010:s1.1","SUBSECTION","1","high-density-2010:s1",[],null,841,960,2,2,null,"d31e1b8eeb6c4fdd0e54a61191b7c87bd3d70eb270f064f295b889be645c484e","en","NATIVE_TEXT",[]],
+["high-density-2010:s1.2","SUBSECTION","2","high-density-2010:s1",[],null,961,1015,2,2,null,"606feef445f33047e5df43622f45b1354a3ebee7e012bdce659091b23ce65342","en","NATIVE_TEXT",[]],
+["high-density-2010:s1.3","SUBSECTION","3","high-density-2010:s1",[],null,1016,1053,2,2,null,"bf2da8a32a07e31266ddc9668beaca2f088e3bf6dddae8088d341907d9f59924","en","NATIVE_TEXT",[]],
+["high-density-2010:s2","SECTION","2",null,[],"Definitions",1054,2043,2,3,null,"d8f72b5df47ea3a061eae3471e92dde7ae350667180036b8165d6ca573ca4507","en","NATIVE_TEXT",[]],
+["high-density-2010:s3","SECTION","3",null,[],"Constitution of Board",2044,2729,3,3,null,"2f75ba68cad78a37cd48ff79a0e69d5e2eb5e8bceccdfd90802ef068b18fec91","en","NATIVE_TEXT",[]],
+["high-density-2010:s4","SECTION","4",null,[],"Identification of high density zones",2730,2997,3,3,null,"ac3e1cf579bd98a654cbb91ca99f0add94e534019f256e7baac64cb873ca9dc8","en","NATIVE_TEXT",[]],
+["high-density-2010:s5","SECTION","5",null,[],"Power to make rules",2998,3092,3,3,null,"94aaa512d3298deb2e0938f7e10ffa127d75602e147a22baae4839847e87045c","en","NATIVE_TEXT",[]]
+]}

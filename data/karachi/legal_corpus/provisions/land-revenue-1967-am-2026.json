@@ -1,0 +1,15 @@
+{"document_id":"land-revenue-1967-am-2026","instrument_id":"land-revenue-1967-am-2026","document_sha256":"fca6e74ada41c4344191b33c7b2d04e1c66bc862e3cc51103bc9b9dd424a4dd2","report":{"structure":"SECTIONS","units":4,"missing_numbers":[],"contents_entries":4,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["land-revenue-1967-am-2026:s1","SECTION","1",null,[],"Short title and commencement",611,757,2,2,"2","3498f3b30233833481f7e2beab6d776603715c76052474b23f8eb516f975d323","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2026:s1.1","SUBSECTION","1","land-revenue-1967-am-2026:s1",[],null,614,687,2,2,"2","c56b62a54b4561e434ba41516f662461804df47561895df552ea085b7bb64b73","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2026:s1.2","SUBSECTION","2","land-revenue-1967-am-2026:s1",[],null,689,757,2,2,"2","85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2026:s2","SECTION","2",null,[],"Amendment of section 4 of Sindh Act No.XVII of 1967",758,5916,2,4,"2","79e95c589b30a1ab1d7447a8659c3da00c7fcb5231cd325a870ea39a3bb9f29f","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2026:s3","SECTION","3",null,[],"Amendment of section 39 of Sindh Act No.XVII of 1967",5918,7260,4,5,"4","819e5d97cfe1cd89263308eae8a7581238e795cb2465785ed5d337ab2264cfe8","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2026:s4","SECTION","4",null,[],"Insertion of new section 42-A and 42-B in Sindh Act No.XVII of 1967",7261,12116,5,7,"5","02307d9c4f9d97504669aa376cf8dcab641fd6c8ab4a12b3200d1de327b206cb","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["land-revenue-1967-am-2026:s4.1","SUBSECTION","1","land-revenue-1967-am-2026:s4",[],null,7434,7897,5,5,"5","4ef1ccc3d7810db1080133b8c54e03fb3e4d80cc9f7377c054f03a30a39aede2","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2026:s4.2","SUBSECTION","2","land-revenue-1967-am-2026:s4",[],null,7898,9653,5,6,"5","37b5a23aa386a5ccdf9ff71978d6b5d6266a56c95f09d818a2e6de095f6dc6e9","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2026:s4.3","SUBSECTION","3","land-revenue-1967-am-2026:s4",[],null,9654,9884,6,6,"6","8fab49de50362e1f126f5ebd9060a3b74b0a43a99fa79322301d5ffeccf43c15","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2026:s4.4","SUBSECTION","4","land-revenue-1967-am-2026:s4",[],null,9885,10517,6,7,"6","19cb9c948a0d09bb43e7a64b0dbbdf7003595b60dadb863642cbb0e53e2a4c0c","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-2026:s4.5","SUBSECTION","5","land-revenue-1967-am-2026:s4",[],null,10518,11132,7,7,"7","da21cea25dccece8343d3d32c840b2d16c8bf27ba075e0d99027377550823629","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["land-revenue-1967-am-2026:s4.6","SUBSECTION","6","land-revenue-1967-am-2026:s4",[],null,11133,11947,7,7,"7","18c7d686211e9f1b52d8d46df86ec62d70129dca9db95297ab8cb4ea16ac45b1","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["land-revenue-1967-am-2026:s4.7","SUBSECTION","7","land-revenue-1967-am-2026:s4",[],null,11949,12116,7,7,"7","ea0baa72cac60df8ff8c6f0afd65806e33589e78e1c9cd021d492d4957a3a77d","en","NATIVE_TEXT",[]]
+]}

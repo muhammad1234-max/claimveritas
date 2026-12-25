@@ -1,0 +1,7 @@
+{"document_id":"fbr-property-tax-guide","instrument_id":"fbr-property-tax-guide","document_sha256":"6723bb590023fc7487eddc982b19f8336627f5a85b4e8e7f414e1c25f065c7f5","report":{"structure":"PAGES","units":5,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["fbr-property-tax-guide:p1","PAGE","1",null,[],null,0,899,1,1,null,"6777747133419d28acfef7f21bfd850403397b661ea20cbed3f0ce1cc7de88ee","en","NATIVE_TEXT",[]],
+["fbr-property-tax-guide:p2","PAGE","2",null,[],null,901,1812,2,2,null,"076a750871b2f0cbe7356ec806ec45ca1da6584edcc4bb0246760e06ee50cd17","en","NATIVE_TEXT",[]],
+["fbr-property-tax-guide:p3","PAGE","3",null,[],null,1815,2300,3,3,null,"9b3f70db5836073aee81fbc1a7837e5a7ba4be3ebcb5e3bf608f1a87891b464e","en","NATIVE_TEXT",[]],
+["fbr-property-tax-guide:p4","PAGE","4",null,[],null,2303,2884,4,4,null,"8f62f5f074c6cfcb2cc922285c399c45eb197bc1e25b42196b71b9fe4a07120a","en","NATIVE_TEXT",[]],
+["fbr-property-tax-guide:p5","PAGE","5",null,[],null,2887,3291,5,5,null,"e4c62acf8a2cbc72035fa27b6651de63443ff5ce024b2b195bee804116959111","en","NATIVE_TEXT",[]]
+]}

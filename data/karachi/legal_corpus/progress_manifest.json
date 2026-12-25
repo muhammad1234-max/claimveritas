@@ -1,0 +1,56 @@
+{
+ "schema_version": 1,
+ "phase": "1B",
+ "updated": "2026-12-25",
+ "completed_steps": [
+  "audit",
+  "inventory",
+  "acquisition",
+  "extraction",
+  "parsing",
+  "references",
+  "citations",
+  "question bank",
+  "page audit",
+  "documentation"
+ ],
+ "documents": {
+  "registered": 465,
+  "stored": 461,
+  "with_provisions": 460
+ },
+ "extraction": {
+  "blank": 13,
+  "embedded_ocr": 132,
+  "native": 7214,
+  "ocr": 881,
+  "unread": 179
+ },
+ "not_stored": [
+  "coastal-1994-am-2018",
+  "firo-rules-2018",
+  "registration-sindh-am-2026",
+  "shc-ii-a-13-2011"
+ ],
+ "stored_but_unreadable": [
+  "slga-2013-am-2014"
+ ],
+ "skipped_on_purpose": [
+  "finance-act-2026: 179 scanned pages. The consolidated Income Tax Ordinance is held."
+ ],
+ "domains_with_gaps": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I",
+  "J",
+  "K",
+  "L"
+ ],
+ "next_action": "Request the first group of missing documents and have a lawyer check question links. Phase 2 has not started."
+}

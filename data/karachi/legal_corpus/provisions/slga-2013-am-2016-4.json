@@ -1,0 +1,10 @@
+{"document_id":"slga-2013-am-2016-4","instrument_id":"slga-2013-am-2016-4","document_sha256":"6e3149d54305006ea0ed37b752d90bf9c687e8c0f430f11adb6582664234e421","report":{"structure":"SECTIONS","units":4,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["slga-2013-am-2016-4:s1","SECTION","1",null,[],null,296,450,1,1,null,"874ab8bfe2af8ab171166c22f7abd02c79e12fc4142640fc147d0e8a311184fa","en","NATIVE_TEXT",[]],
+["slga-2013-am-2016-4:s1.1","SUBSECTION","1","slga-2013-am-2016-4:s1",[],null,299,381,1,1,null,"adc95f930bcdee37f9558ecd67ce23027d288cb1525f9687ba0c10f41facdfc8","en","NATIVE_TEXT",[]],
+["slga-2013-am-2016-4:s1.2","SUBSECTION","2","slga-2013-am-2016-4:s1",[],null,382,450,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["slga-2013-am-2016-4:s2","SECTION","2",null,[],null,451,895,1,1,null,"22e49cc4b4f69cc09d3deebaf2f913f8d70a9b09330f7d60751323ecc84e706e","en","NATIVE_TEXT",[]],
+["slga-2013-am-2016-4:s2.1","SUBSECTION","1","slga-2013-am-2016-4:s2",[],null,568,895,1,1,null,"d9a57ed4ad7cb83c0c4850efac3fd2621876dfbb6dfb349996bb4a32a714db47","en","NATIVE_TEXT",[]],
+["slga-2013-am-2016-4:s3","SECTION","3",null,[],"In the said Act, in section 90, for sub-section (1), the following shall be substituted",896,1296,1,1,null,"7ca3ece4cb50d6a6859e655a7f4b9a74118a9838ee6b7c36e142b91e8d5cc2c5","en","NATIVE_TEXT",[]],
+["slga-2013-am-2016-4:s4","SECTION","4",null,[],"In the said Act, in Schedule-II, in Part-II, in item 52, for sub\u0002section (1) the following shall be substituted",1297,1969,1,1,null,"7218f81724064063f88328fa2212b7d39a496015a474ed1b7376d04ad4b47bbe","en","NATIVE_TEXT",[]],
+["slga-2013-am-2016-4:s4.1","SUBSECTION","1","slga-2013-am-2016-4:s4",[],null,1373,1969,1,1,null,"d10b7dca4bebd9d4d36851a6c61f462639f03ee72dd8187fced3c3ccdab3fe84","en","NATIVE_TEXT",[]]
+]}

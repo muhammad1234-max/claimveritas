@@ -1,0 +1,5 @@
+{"document_id":"disposal-urban-land-repeal-2005","instrument_id":"disposal-urban-land-repeal-2005","document_sha256":"8c33f56f8062d9072155b736949f37fa0db6168abaf6fa8c1c8b64820a798a1e","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["disposal-urban-land-repeal-2005:s1","SECTION","1",null,[],"Preamble",110,122,1,1,null,"13ac872674fb9689491711bdc42a62d16d284f27cdd0a1c4bd70364cb70c7f7e","en","NATIVE_TEXT",[]],
+["disposal-urban-land-repeal-2005:s2","SECTION","2",null,[],"Short title and commencement",123,155,1,1,null,"91b7a7e3e5504d0e63dc8da381d6ccd5c48661753d3bd4c4834dfc9cbabb2666","en","NATIVE_TEXT",[]],
+["disposal-urban-land-repeal-2005:s3","SECTION","3",null,[],null,157,761,1,2,null,"c80cab496c4e6fbf55ace70c7042ab3011e16ec131bef5a30d47537735054438","en","NATIVE_TEXT",[]]
+]}

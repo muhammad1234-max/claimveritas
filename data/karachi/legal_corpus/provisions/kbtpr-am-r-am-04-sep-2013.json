@@ -1,0 +1,13 @@
+{"document_id":"kbtpr-am-r-am-04-sep-2013","instrument_id":"kbtpr-am-r-am-04-sep-2013","document_sha256":"a7db46772374f5b2e54911940a609a877f9b6d1d061aa3dfb14a2cbeecf153d2","report":{"structure":"SECTIONS","units":11,"missing_numbers":[1,3,6,7],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-04-sep-2013:s2","SECTION","2",null,[],null,983,1651,1,1,null,"afca8ea0d4330abc4ea0a595c703de53b75e57a8be563b0733308b999dbfe7d7","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-04-sep-2013:s4","SECTION","4",null,[],null,1652,1913,1,1,null,"805c2dbef78e18a8f705245ed9c0811bc8b1f81cc0f459e2bc733e9d46c2ed56","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-04-sep-2013:s5","SECTION","5",null,[],null,1914,2709,1,1,null,"fa541e4fdd42a2e3018ffd9351c91cee57fbe3aeb86ecfd54740deb38365ba47","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-04-sep-2013:s8","SECTION","8",null,[],null,2709,3275,1,1,null,"af97dde7fb20209a3953999106481dc3ca9392077c2dd8045327c9c083c3a997","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-04-sep-2013:s9","SECTION","9",null,[],null,3276,3528,1,1,null,"7a1593c9b1fac4812fbb40f5d33e0fe235687801f7dd4a35def3caaa5ee13277","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-04-sep-2013:s10","SECTION","10",null,[],null,3529,3952,1,1,null,"e393b5eea831184cfa6f4cd4efa963e29338417077828efd3d70efeecf56256e","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-04-sep-2013:s11","SECTION","11",null,[],"Director General/Chief Executive",3953,4133,1,1,null,"29243aa329266db354713ea2debbe9978f6b510a106301ef3ce70ec678c42fb9","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-04-sep-2013:s12","SECTION","12",null,[],"Police Assistance",4134,4581,1,1,null,"b7d85932d57a458dd045444c0c45541c6f43d89bfd001192e1cf2ec654501627","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-04-sep-2013:s13","SECTION","13",null,[],null,4582,4850,1,1,null,"58c4fb04a76fd6d1a55d805737747d5713db97e0b1fd0573d4c00db97a7f9b23","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-04-sep-2013:s14","SECTION","14",null,[],null,4851,5181,1,1,null,"3aa610c9f9a14400a20669f9fa9da3448a7829fd3cd9f14e29ba42dff03214d1","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-04-sep-2013:s15","SECTION","15",null,[],null,5182,5767,1,1,null,"65cebe2092d548ef84c95d236ce74dc69669be6f168de0eb94c9d9be22d5fd10","en","OCR_UNVERIFIED",[]]
+]}

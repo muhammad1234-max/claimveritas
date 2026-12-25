@@ -1,0 +1,12 @@
+{"document_id":"stamp-sindh-am-1996","instrument_id":"stamp-sindh-am-1996","document_sha256":"5327cfae8c385500c309d569451faa97ce86658220889843f11cf975d6ab0c0c","report":{"structure":"SECTIONS","units":4,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["stamp-sindh-am-1996:s1","SECTION","1",null,[],null,734,886,1,1,null,"2be05c1e1c8c7126e35e91302088ebb9351adfdaf4f1a76b9bc0bc91185e6cf8","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-1996:s1.1","SUBSECTION","1","stamp-sindh-am-1996:s1",[],null,737,815,1,1,null,"cb118d5d6ce9cf2b396e7164fedfcccc7b1425974abac604c4fb412ac6920a1c","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-1996:s1.2","SUBSECTION","2","stamp-sindh-am-1996:s1",[],null,817,886,1,1,null,"bff394e44dfefdee59737c74efba6cc89a7d773265bf835f095e98f5333c0ea3","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-1996:s2","SECTION","2",null,[],null,887,1796,1,2,null,"51141f3157240a859dca50933ec3e1f6c66131f1b4d099898514411c942527e8","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-1996:s3","SECTION","3",null,[],"In the said Act, after section 40, the following shall be added",1797,2564,2,2,null,"ad689b9a021ea04335cfd291c052a27dddb6956ecb23ada52347e104c26a18cc","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-1996:s3.1","SUBSECTION","1","stamp-sindh-am-1996:s3",[],null,1877,2056,2,2,null,"4bf5496e5f20d39529aca0988f8578b83932644daab351322f18c30c6c95f4df","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-1996:s3.2","SUBSECTION","2","stamp-sindh-am-1996:s3",[],null,2057,2284,2,2,null,"dabf787d901b207610e5a257b82734d7ae9fec4d5159cd10a5a599067c9c8a2a","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-1996:s3.3","SUBSECTION","3","stamp-sindh-am-1996:s3",[],null,2285,2564,2,2,null,"38c4545ef01c818c7d0e97ce89b88158aeeb0794a2e8d76a47666db8996c7812","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-1996:s4","SECTION","4",null,[],null,2565,3094,2,2,null,"46704d81380f89cfdf3078b1e719d35600d729f8583238560e62978ff11d9c4e","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-1996:s4.1","SUBSECTION","1","stamp-sindh-am-1996:s4",[],null,2633,3094,2,2,null,"98f5447a2ccc71593a9625dd08d7243c4e3b47ccb92dbb3b94f0c868e6eabad3","en","NATIVE_TEXT",[]]
+]}

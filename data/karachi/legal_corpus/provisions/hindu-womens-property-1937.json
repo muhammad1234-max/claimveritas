@@ -1,0 +1,13 @@
+{"document_id":"hindu-womens-property-1937","instrument_id":"hindu-womens-property-1937","document_sha256":"c904909c696943296f28b5344de76481ab5ccdf3a58a6d9fb7b037b2d9666cdd","report":{"structure":"SECTIONS","units":5,"missing_numbers":[],"contents_entries":5,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["hindu-womens-property-1937:s1","SECTION","1",null,[],"Short title and extent",502,649,2,2,"2","c4bb74b0a92b436eda828133e94fa7f7e2ce4c3ddd7bf958ef8e6244fadb44ec","en","NATIVE_TEXT",[]],
+["hindu-womens-property-1937:s1.1","SUBSECTION","1","hindu-womens-property-1937:s1",[],null,529,608,2,2,"2","dfbab6d2de55143258cab020b93dffdf73aa9ee01de4534e5262911e04da3306","en","NATIVE_TEXT",[]],
+["hindu-womens-property-1937:s1.2","SUBSECTION","2","hindu-womens-property-1937:s1",[],null,608,649,2,2,"2","74c9512e9ab7fd1713f6d723fc8b0f402d81c2cd66306053bd2bc44a9a8e2b26","en","NATIVE_TEXT",[]],
+["hindu-womens-property-1937:s2","SECTION","2",null,[],"Application",650,821,2,2,"2","a5732a5117d8202de4f1d1fc3b9d82594a1b1ab13eed5b89bea30c75a6018da0","en","NATIVE_TEXT",[]],
+["hindu-womens-property-1937:s3","SECTION","3",null,[],"Devolution of property",821,2687,2,3,"2","f1deb5d22b0f35e5402038f5cce771025db3f6b6d97fab84b99e79d0e24fd43e","en","NATIVE_TEXT",["HAS_PROVISO","EDITOR_NOTE_INSIDE"]],
+["hindu-womens-property-1937:s3.1","SUBSECTION","1","hindu-womens-property-1937:s3",[],null,849,1678,2,2,"2","38a103270e271114afa4e4071ed777cf03a8be261bc2b2ecee0f39572bdf28c2","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["hindu-womens-property-1937:s3.2","SUBSECTION","2","hindu-womens-property-1937:s3",[],null,1679,1994,2,2,"2","2b409faef9f141c00dacc99d860329b344a8a4098b1b3d25d161b2c76e32a9d0","en","NATIVE_TEXT",[]],
+["hindu-womens-property-1937:s3.3","SUBSECTION","3","hindu-womens-property-1937:s3",[],null,1995,2416,2,3,"2","cb6f1bc0361c839c30e26085205e788a38b1e7ba18d5c752a883a592a0b3c685","en","NATIVE_TEXT",["EDITOR_NOTE_INSIDE"]],
+["hindu-womens-property-1937:s3.4","SUBSECTION","4","hindu-womens-property-1937:s3",[],null,2417,2687,3,3,"3","e164243ec172a147920dfe79c69923e8dbdb000671834778f72ca06864825325","en","NATIVE_TEXT",[]],
+["hindu-womens-property-1937:s4","SECTION","4",null,[],"Savings",2689,2819,3,3,"3","3a80f1948713887f44415359fd075fe015925bec97e994135f6a27247beae654","en","NATIVE_TEXT",[]],
+["hindu-womens-property-1937:s5","SECTION","5",null,[],"Meaning of expression “die intestate”",2819,3117,3,3,"3","13e04be0aff52bc861178fe7227347ae5cbb1a70c5c2a49e4fc6d3d9236f3ffc","en","NATIVE_TEXT",["EDITOR_NOTE_INSIDE"]]
+]}

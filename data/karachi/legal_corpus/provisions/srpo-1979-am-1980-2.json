@@ -1,0 +1,6 @@
+{"document_id":"srpo-1979-am-1980-2","instrument_id":"srpo-1979-am-1980-2","document_sha256":"dc1e003952d359f0071030617ee5cf0914f8134b23739df0377ede51e0f1c949","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["srpo-1979-am-1980-2:s1","SECTION","1",null,[],null,519,687,1,1,null,"e1b44454607dfa0e48c2e2527420b69679d3cc1e25adf8e0ab243a948f4b14bf","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1980-2:s1.1","SUBSECTION","1","srpo-1979-am-1980-2:s1",[],null,522,616,1,1,null,"ba35553f01e0d8ef26e54d5236298f9cbbcd9928ec39308d4c89133f48a123f3","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1980-2:s1.2","SUBSECTION","2","srpo-1979-am-1980-2:s1",[],null,618,687,1,1,null,"d6bec3f6852236b2053ff02eaf75ff00245a0b27bfe58d856db53594684946cc","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1980-2:s2","SECTION","2",null,[],null,689,1096,1,1,null,"1e117e590a1c73242e0c639b935bc07910bf3f83ef14f65989f5635b3e1c72ed","en","NATIVE_TEXT",["HAS_PROVISO"]]
+]}

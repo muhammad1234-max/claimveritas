@@ -1,0 +1,7 @@
+{"document_id":"dha-gpa","instrument_id":"dha-gpa","document_sha256":"2411c8e78bc19a83eadb99fe5243b39100e44303927c877c447b69f178f0ce6a","report":{"structure":"PAGES","units":5,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["dha-gpa:p1","PAGE","1",null,[],null,0,1863,1,1,"1","12d3439b7d0d4826aa8a7143a084142f5fedfc64822e8f805606584cabc60613","en","NATIVE_TEXT",[]],
+["dha-gpa:p2","PAGE","2",null,[],null,1865,3169,2,2,"2","d3822a63a359fc598495f6fc0cc9d37dc161c725b28cc295de6ecaa9dfed9f8c","en","NATIVE_TEXT",[]],
+["dha-gpa:p3","PAGE","3",null,[],null,3171,4238,3,3,"3","e83e7ffb1a5530abb16524eaac3938369da24cd570f161d23cf91b8b4ad1d5a8","en","NATIVE_TEXT",[]],
+["dha-gpa:p4","PAGE","4",null,[],null,4240,7629,4,4,"4","89ee3a44228be57c2c49196a982f034fbecc3666234882fa43500f293d450a69","en","NATIVE_TEXT",[]],
+["dha-gpa:p5","PAGE","5",null,[],null,7631,9915,5,5,"5","f23b4a4f27267cec79bfa5c08787085c3930579b48f7f42a41dcf9ffe4bf0385","en","NATIVE_TEXT",[]]
+]}

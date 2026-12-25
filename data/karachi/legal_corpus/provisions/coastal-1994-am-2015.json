@@ -1,0 +1,7 @@
+{"document_id":"coastal-1994-am-2015","instrument_id":"coastal-1994-am-2015","document_sha256":"600793754fde0c1cfc529186fffa4a897fefc852b6c76cc8ae54ba124db760ca","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["coastal-1994-am-2015:s1","SECTION","1",null,[],null,327,490,1,1,null,"65eb73fb1ca17bb3ed26fcabbf694eccd172941d9ec6c69d8db1cef0c398e5c5","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2015:s1.1","SUBSECTION","1","coastal-1994-am-2015:s1",[],null,330,420,1,1,null,"14b783349f37d5f8fa4d23a7bb8b213c531999f97810203772dbb36127ab8c6c","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2015:s1.2","SUBSECTION","2","coastal-1994-am-2015:s1",[],null,422,490,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2015:s2","SECTION","2",null,[],null,491,839,1,1,null,"b0510cab57585f881891413eeb2047265055569e459d2db33332ba55ae3a461c","en","NATIVE_TEXT",[]],
+["coastal-1994-am-2015:s3","SECTION","3",null,[],"In the said Act, in section 5, in sub-section (1), for clause (b) and (c), the following shall be substituted",840,1241,1,1,null,"cbc468be97a172d01915e388686c5beec5f936531e4646e49d24f93a0617bf0a","en","NATIVE_TEXT",[]]
+]}

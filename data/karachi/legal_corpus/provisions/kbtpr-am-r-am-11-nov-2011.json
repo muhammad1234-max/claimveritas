@@ -1,0 +1,7 @@
+{"document_id":"kbtpr-am-r-am-11-nov-2011","instrument_id":"kbtpr-am-r-am-11-nov-2011","document_sha256":"a480a9d08593e328d368e29378a4c8f90cd971ec37b65fcd3ffe25c3991f8e87","report":{"structure":"SECTIONS","units":5,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-11-nov-2011:s1","SECTION","1",null,["PART-1"],"Chief Secretary, Sindh",7243,7269,3,3,null,"b04c3ff663378120b5af56dd2c89f3bf3dec9da516f94df2e09ee1b6be558010","en","NATIVE_TEXT",[]],
+["kbtpr-am-r-am-11-nov-2011:s2","SECTION","2",null,["PART-1"],"Secretary to Local Government",7270,7303,3,3,null,"26d4a063c4048d0732986e717cfa3dcfbbf2738d1b9520703874d215b23babff","en","NATIVE_TEXT",[]],
+["kbtpr-am-r-am-11-nov-2011:s3","SECTION","3",null,["PART-1"],"Secretary to Chief Secretary",7304,7336,3,3,null,"ccc7a68e7abfdaacf2f3ba6966614b61c729e43d1452a6fd47eaa76a2c267d45","en","NATIVE_TEXT",[]],
+["kbtpr-am-r-am-11-nov-2011:s4","SECTION","4",null,["PART-1"],"District Coordination Officer, Karachi",7337,7378,3,3,null,"7b330c1223e2dc3c38338eeb4093b53d68bd0b296ea3bc01dc0632470299db20","en","NATIVE_TEXT",[]],
+["kbtpr-am-r-am-11-nov-2011:s5","SECTION","5",null,["PART-1"],"Chief Controller of Buildings, KBCA Copy to Superintendent Govt",7379,11159,3,5,null,"5247a8da8fcaba710caf6ecfcc6f8b2b5f58780bc52e5f506632a1180b48ee8a","en","NATIVE_TEXT",[]]
+]}

@@ -30,7 +30,7 @@ Local work never uses a hosted database, even if your `.env` holds a hosted URL.
 ## Checks
 
 ```powershell
-uv sync --project backend --frozen --extra dev
+uv sync --project backend --frozen --extra dev --extra corpus
 ```
 
 ```powershell
@@ -47,7 +47,7 @@ backend\.venv\Scripts\python scripts/verify.py
 |---|---|
 | `frontend/` | Next.js page and API proxy |
 | `backend/` | FastAPI service, rule matching and migrations |
-| `data/karachi/` | The checked rules |
+| `data/karachi/` | The checked rules and the index of the [legal corpus](docs/karachi/legal-corpus/01_EXECUTIVE_SUMMARY.md) |
 | `contracts/` | OpenAPI contract |
 | `scripts/` | Import and checks |
 | `docs/karachi/` | Current documentation |

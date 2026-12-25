@@ -1,0 +1,14 @@
+{"document_id":"uipt-1958-am-2024","instrument_id":"uipt-1958-am-2024","document_sha256":"6b1341052690d878ddbe5533fa97a0a3a9daa5eef36ce2c02a4c4067a419f5b2","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":2,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["uipt-1958-am-2024:s1","SECTION","1",null,[],"Short title and commencement",558,719,2,2,"2","8852d5de86d57f338e3335243be66e03e8e9552c022d6f51a8b5bc128c9197ea","en","NATIVE_TEXT",[]],
+["uipt-1958-am-2024:s1.1","SUBSECTION","1","uipt-1958-am-2024:s1",[],null,561,650,2,2,"2","344f9f643e600e2d367915a3c6a72e076dbcd351059a51c697f0b0a27a9ae282","en","NATIVE_TEXT",[]],
+["uipt-1958-am-2024:s1.2","SUBSECTION","2","uipt-1958-am-2024:s1",[],null,651,719,2,2,"2","85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["uipt-1958-am-2024:s2","SECTION","2",null,[],"Insertion of new section 3-B in the West Pakistan Act No.V of 1958",720,3255,2,3,"2","e84b9a22fcc65da55aa07329c1946481221332d51bab34238bed96e462ffd561","en","NATIVE_TEXT",[]],
+["uipt-1958-am-2024:s2.1","SUBSECTION","1","uipt-1958-am-2024:s2",[],null,911,1637,2,2,"2","81ff17bb3613346ed3394cde9a8c65da8fef63d536f5b641f5df6356e8890b51","en","NATIVE_TEXT",[]],
+["uipt-1958-am-2024:s2.2","SUBSECTION","2","uipt-1958-am-2024:s2",[],null,1638,2131,2,3,"2","b643a2d8b9f93a57b00cbf341c8a7a89abe9e2823829d15864e4bb34278adfbe","en","NATIVE_TEXT",[]],
+["uipt-1958-am-2024:s2.3","SUBSECTION","3","uipt-1958-am-2024:s2",[],null,2132,2671,3,3,"3","daa3f398b28c78dc62310c6f2e5f45acd54259c6d5136f13ae0c8e6d9d95a85b","en","NATIVE_TEXT",[]],
+["uipt-1958-am-2024:s2.4","SUBSECTION","4","uipt-1958-am-2024:s2",[],null,2673,3015,3,3,"3","9de4d39dedcbe031a4ca56124ee2fcd3e5b3bf4ad01780f62839f3b4b6235237","en","NATIVE_TEXT",[]],
+["uipt-1958-am-2024:s2.5","SUBSECTION","5","uipt-1958-am-2024:s2",[],null,3016,3255,3,3,"3","9e90a87213663a173ffa820a8e6bc76bdcfdaf64bfbaf2489fd17fb91222b033","en","NATIVE_TEXT",[]],
+["uipt-1958-am-2024:s2.1.a","CLAUSE","a","uipt-1958-am-2024:s2.1",[],null,1106,1200,2,2,"2","a6d5b0af0a17370d0eab7ef7a32302613a007fc5d1ce13143d1aa435e59d9304","en","NATIVE_TEXT",[]],
+["uipt-1958-am-2024:s2.1.b","CLAUSE","b","uipt-1958-am-2024:s2.1",[],null,1201,1420,2,2,"2","cbebc6ef63a5def4a85669a7dbbad6b8f5c288cbdc85394dbf346c915e08aa7c","en","NATIVE_TEXT",[]],
+["uipt-1958-am-2024:s2.1.c","CLAUSE","c","uipt-1958-am-2024:s2.1",[],null,1421,1637,2,2,"2","b346f525354ef3fe31b39c0c021df742c46be55d0899a477678948f82eb84a06","en","NATIVE_TEXT",[]]
+]}

@@ -1,0 +1,7 @@
+{"document_id":"encroachment-2010-am-2010","instrument_id":"encroachment-2010-am-2010","document_sha256":"ca10daac8af287144cd935b5fc26d47069bd7a1989d971f51552cb4967d8898c","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["encroachment-2010-am-2010:s1","SECTION","1",null,[],null,381,554,1,1,null,"b49e0af974bf71358c06a315ad590c3991624711977d00112410d26e80fd65a2","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2010:s1.1","SUBSECTION","1","encroachment-2010-am-2010:s1",[],null,384,485,1,1,null,"38f13f84672ebb4a4a34c12dd0ecd176df2e91717d506c2362f4a95cec1191ec","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2010:s1.2","SUBSECTION","2","encroachment-2010-am-2010:s1",[],null,486,554,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2010:s2","SECTION","2",null,[],null,555,936,1,1,null,"ab091934397b1f801418b7b1b89981d143ed8e04b1e101b6a713ed9f3e5627cf","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2010:s3","SECTION","3",null,[],null,937,1110,1,1,null,"7ac70159784433c9ee471f0aab1178d63b77fff2604c11822cc4955be027459d","en","NATIVE_TEXT",[]]
+]}

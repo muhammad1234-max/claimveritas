@@ -1,0 +1,7 @@
+{"document_id":"kbtpr-am-r-am-19-dec-2008","instrument_id":"kbtpr-am-r-am-19-dec-2008","document_sha256":"f5c518228f12af98d5eb0762674facc7683279771a0b34c18980f044ad902168","report":{"structure":"SECTIONS","units":5,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-19-dec-2008:s1","SECTION","1",null,["PART-1"],"Chief Secretary, Sindh",2569,2595,3,3,null,"b04c3ff663378120b5af56dd2c89f3bf3dec9da516f94df2e09ee1b6be558010","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-19-dec-2008:s2","SECTION","2",null,["PART-1"],"Seeretary to Local Government",2596,2629,3,3,null,"4707db54b4173fbafd9b49ba6886c4cc2b0670a52f0a2fe522cc961ad7e09133","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-19-dec-2008:s3","SECTION","3",null,["PART-1"],"Secretary to Chief Secretary",2630,2662,3,3,null,"ccc7a68e7abfdaacf2f3ba6966614b61c729e43d1452a6fd47eaa76a2c267d45","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-19-dec-2008:s4","SECTION","4",null,["PART-1"],"District Coordination Officer",2663,2704,3,3,null,"3cc5aec9eba8e82b83f604ee79a9c72dd952868dd60ca394d1f7d62d186c799e","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-19-dec-2008:s5","SECTION","5",null,["PART-1"],"Chief Controller of Buildings, KBCA Copy to Superintendent Govt",2705,2870,3,3,null,"662e84c52c4dba4fc1898ca6304e64a80ed44ce16543be077c3a039991dcc005","en","OCR_UNVERIFIED",[]]
+]}

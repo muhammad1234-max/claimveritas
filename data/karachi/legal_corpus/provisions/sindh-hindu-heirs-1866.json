@@ -1,0 +1,11 @@
+{"document_id":"sindh-hindu-heirs-1866","instrument_id":"sindh-hindu-heirs-1866","document_sha256":"f44ce2ee4267e995a36c7969201b62d2d3b51a47ea400e85bcf1db8e80c1305c","report":{"structure":"SECTIONS","units":9,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["sindh-hindu-heirs-1866:s1","SECTION","1",null,[],null,429,664,1,1,null,"a26c40188de397841da83d5cd828270cc9388cc968284f58adc9d39dd04d523b","en","NATIVE_TEXT",[]],
+["sindh-hindu-heirs-1866:s2","SECTION","2",null,[],null,665,3537,1,2,null,"9861b62f365aa0cc96c6f54e6b1828606e838acff640fae2776eeba9d1a5f841","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["sindh-hindu-heirs-1866:s3","SECTION","3",null,[],"Pending suits.] Rep",3538,3579,2,2,null,"f91f6fa92b589d8d2c04f904fd876ca701093d0de3e0abc87379bc732cd78b7d","en","NATIVE_TEXT",[]],
+["sindh-hindu-heirs-1866:s4","SECTION","4",null,[],null,3580,3828,2,2,null,"dff81586761e7fd58abc9eebe1c5bc156fb6e3834a1edc403d3d826841071f6f","en","NATIVE_TEXT",["OMITTED_TEXT"]],
+["sindh-hindu-heirs-1866:s5","SECTION","5",null,[],null,3829,5001,2,2,null,"5a7393d036298060bae453a855eeae0d556fda8366d643ed79d516d746a1d8e6","en","NATIVE_TEXT",[]],
+["sindh-hindu-heirs-1866:s6","SECTION","6",null,[],null,5002,5484,2,2,null,"862198699a8f5266f47098238683fa613c66cdb8e628556ac953ec8773ddf125","en","NATIVE_TEXT",["OMITTED_TEXT"]],
+["sindh-hindu-heirs-1866:s7","SECTION","7",null,[],null,5485,5758,2,2,null,"25b450119efc5c0d18043f07b42dc1d0b5517b01aacd47e5b97508dda4b44dfc","en","NATIVE_TEXT",["OMITTED_TEXT"]],
+["sindh-hindu-heirs-1866:s8","SECTION","8",null,[],"Commencement of Act.] Rep",5759,5806,2,2,null,"4a7e59ae8e3f47f44819626faa6723299558a6bdfdc3371707ebf0c9f08b4461","en","NATIVE_TEXT",[]],
+["sindh-hindu-heirs-1866:s9","SECTION","9",null,[],"This Act may be cited for all purposes as the 4[Sind] Hindu Heirs’ Relief Act, 1866. Short title. 1",5807,6335,2,2,null,"7789631ed8407b64911a156e3df3bd432ff5a4c3e7097748a6a802a85c75cd88","en","NATIVE_TEXT",[]]
+]}

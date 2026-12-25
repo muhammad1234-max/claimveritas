@@ -1,0 +1,6 @@
+{"document_id":"sbco-1979-am-1994-2","instrument_id":"sbco-1979-am-1994-2","document_sha256":"5a65a73a63b3b1caf3937548f8b934f9b544d3cfd67d9063fbc62b3df95db6ba","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["sbco-1979-am-1994-2:s1","SECTION","1",null,[],null,690,851,1,1,null,"722e5ef749b2e471b2ef6b10b2ee90dc6bdcc4f11ac0561a8e34debf4268f10d","en","NATIVE_TEXT",[]],
+["sbco-1979-am-1994-2:s1.1","SUBSECTION","1","sbco-1979-am-1994-2:s1",[],null,693,782,1,1,null,"085e3f5134160b979506bb171044019b10b0ce8a4636f5dd4903d18744a77d96","en","NATIVE_TEXT",[]],
+["sbco-1979-am-1994-2:s1.2","SUBSECTION","2","sbco-1979-am-1994-2:s1",[],null,783,851,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["sbco-1979-am-1994-2:s2","SECTION","2",null,[],null,852,1241,1,1,null,"a5d869efc4f00fceaad1a6a0246e7fc3be2b6dfaff31c81798da4dda5ab2c3a9","en","NATIVE_TEXT",["HAS_PROVISO"]]
+]}

@@ -1,0 +1,7 @@
+{"document_id":"kbtpr-am-r-am-20-sep-2011","instrument_id":"kbtpr-am-r-am-20-sep-2011","document_sha256":"5dd309b9004c48a573e777d60d91b06daada1d6c1acff4cce7f6c9f321a9117b","report":{"structure":"SECTIONS","units":5,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-20-sep-2011:s1","SECTION","1",null,["PART – I"],"Chief Secretary, Sindh",9003,9028,3,3,null,"c8064f2dad9c2096fec622a711565a0f4e749fc607b5e0bfb8f6b1eb18c47f3b","en","NATIVE_TEXT",[]],
+["kbtpr-am-r-am-20-sep-2011:s2","SECTION","2",null,["PART – I"],"Secretary to Local Government",9029,9061,3,3,null,"19526e37cf9494ec42aa85523a2e696db0e29ffb6afd5855f517e606c53c7318","en","NATIVE_TEXT",[]],
+["kbtpr-am-r-am-20-sep-2011:s3","SECTION","3",null,["PART – I"],"Secretary to Chief Secretary",9062,9093,3,3,null,"80f2e11eb45a6a27a9f0cae34a3a8894b67373a9e1eaae2fdba0e7a0ee3cedea","en","NATIVE_TEXT",[]],
+["kbtpr-am-r-am-20-sep-2011:s4","SECTION","4",null,["PART – I"],"District Coordination Officer, Karachi",9094,9135,3,3,null,"7b330c1223e2dc3c38338eeb4093b53d68bd0b296ea3bc01dc0632470299db20","en","NATIVE_TEXT",[]],
+["kbtpr-am-r-am-20-sep-2011:s5","SECTION","5",null,["PART – I"],"Director General, SBCA Copy to Superintendent Govt",9136,9289,3,3,null,"c0d80fba433b6b8bd85ae4a80076e8a1f0105690b03247d48c4088dbf2f30c11","en","NATIVE_TEXT",[]]
+]}

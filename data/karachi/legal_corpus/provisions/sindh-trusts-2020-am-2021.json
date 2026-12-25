@@ -1,0 +1,18 @@
+{"document_id":"sindh-trusts-2020-am-2021","instrument_id":"sindh-trusts-2020-am-2021","document_sha256":"223e2aa1340340acab6ae7d762eae653e65b6b6769c585db9021e7d07df22773","report":{"structure":"SECTIONS","units":11,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["sindh-trusts-2020-am-2021:s1","SECTION","1",null,[],null,597,738,1,1,null,"c5aa5ced6129d8afa8dc0155c598ca8b03b4cf08fc5fa141acb6bd09b9a8331e","en","NATIVE_TEXT",[]],
+["sindh-trusts-2020-am-2021:s1.1","SUBSECTION","1","sindh-trusts-2020-am-2021:s1",[],null,600,666,1,1,null,"351c89e316b3e2c6d7f449acbb0b8e1b3d87856add0d3ddf10273fdc845660ef","en","NATIVE_TEXT",[]],
+["sindh-trusts-2020-am-2021:s1.2","SUBSECTION","2","sindh-trusts-2020-am-2021:s1",[],null,669,738,1,1,null,"e3c63a596bbdaeeba7c0a64529536ac2f959524ed1e26b518baa9a99df415832","en","NATIVE_TEXT",[]],
+["sindh-trusts-2020-am-2021:s2","SECTION","2",null,[],null,740,2066,1,2,null,"03b193b0fda2233dc602453bc7237bfb002c66d1e95ef9bc5d63da0a865068d2","en","NATIVE_TEXT",[]],
+["sindh-trusts-2020-am-2021:s2.1","SUBSECTION","1","sindh-trusts-2020-am-2021:s2",[],null,1138,2066,1,2,null,"4580292ed3565362e10e6d925dd6ab6158b456d941f02d413018b0b2c5661637","en","NATIVE_TEXT",[]],
+["sindh-trusts-2020-am-2021:s3","SECTION","3",null,[],null,2068,2211,2,2,null,"93fa1d7d9890fc7ef74ee534222afcfe8e88d5080bdf68a4ad309839a7133f05","en","NATIVE_TEXT",[]],
+["sindh-trusts-2020-am-2021:s4","SECTION","4",null,[],null,2213,2414,2,2,null,"6305f2606d881dbe6e6dfdbedaa0f73b8ed1362063a4e89f47c9546183c19617","en","NATIVE_TEXT",[]],
+["sindh-trusts-2020-am-2021:s5","SECTION","5",null,[],null,2416,2618,2,2,null,"273a07e55edaca6dfcfdd51e3a11c5cb6609e94cbc48ada00032ddc76dbcfce4","en","NATIVE_TEXT",[]],
+["sindh-trusts-2020-am-2021:s6","SECTION","6",null,[],null,2620,3353,2,2,null,"59aa6742ceed47e73585230916330dc568110df4738269de1a0fa558983dc83a","en","NATIVE_TEXT",[]],
+["sindh-trusts-2020-am-2021:s6.1","SUBSECTION","1","sindh-trusts-2020-am-2021:s6",[],null,2687,3156,2,2,null,"c94f6f184db0fdb4a3cd4a89a140cbea14fb4f888cbc3b312db6fa55cc016a8a","en","NATIVE_TEXT",[]],
+["sindh-trusts-2020-am-2021:s6.2","SUBSECTION","2","sindh-trusts-2020-am-2021:s6",[],null,3157,3353,2,2,null,"13262e576c727688a84151baa4daeb179466beedcc640b84f448d8dac63843e7","en","NATIVE_TEXT",[]],
+["sindh-trusts-2020-am-2021:s7","SECTION","7",null,[],"In the said Act, after section 12, the following new section shall be inserted",3355,4624,2,3,null,"30dec9bbc7f6894e01440a628417302adad120e2760bf8b2cd6c31ca483ed94e","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["sindh-trusts-2020-am-2021:s8","SECTION","8",null,[],null,4626,4890,3,3,null,"4c8cab08d56e7393094aba38e115e98284a8e00242bb35396c20be4961c09dd6","en","NATIVE_TEXT",[]],
+["sindh-trusts-2020-am-2021:s9","SECTION","9",null,[],"In the said Act, after section 16, the following new section shall be inserted",4892,5534,3,3,null,"c493d7fc3b173507b61c05e5ba79827e8af01fbf25d3d30f90b870f488dfd135","en","NATIVE_TEXT",[]],
+["sindh-trusts-2020-am-2021:s10","SECTION","10",null,[],"In the said Act, in section 97, after clause (c), the following new clauses shall be added",5536,5870,3,3,null,"932bcfff76a0ed852ddeb0a8d4e1777ff47ea1776d13f3da588e9cba60b2eeab","en","NATIVE_TEXT",[]],
+["sindh-trusts-2020-am-2021:s11","SECTION","11",null,[],"In the said Act, after section 118, the following new section shall be inserted, namely",5872,6499,3,3,null,"32f56d668126564a5f08aed678f933e2c1e1b80aa0beb596fc331561a3edeeea","en","NATIVE_TEXT",[]]
+]}

@@ -1,0 +1,8 @@
+{"document_id":"sbco-1979-am-1990-2","instrument_id":"sbco-1979-am-1990-2","document_sha256":"062d4a4e9b2e4b0b3490788a8dc9a0b3c4b1da2a5e98e18b790ba9012b151d1e","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["sbco-1979-am-1990-2:s1","SECTION","1",null,[],null,339,520,1,1,null,"9de9801bee3622e8fb0579d02a76469981d1c20210c80a290e144034c8264fe8","en","NATIVE_TEXT",[]],
+["sbco-1979-am-1990-2:s1.1","SUBSECTION","1","sbco-1979-am-1990-2:s1",[],null,342,462,1,1,null,"3e21c954e0944a48b89c95f20a286b6cd79df018edaf4b315ab84ccc10dc63fa","en","NATIVE_TEXT",[]],
+["sbco-1979-am-1990-2:s1.2","SUBSECTION","2","sbco-1979-am-1990-2:s1",[],null,463,520,1,1,null,"8e4787d8589e55c271e8940347ce220d6022b5598dbbf6717929934a912a1979","en","NATIVE_TEXT",[]],
+["sbco-1979-am-1990-2:s2","SECTION","2",null,[],null,521,1651,1,2,null,"ccbf08314ce4eb9223886df4bca66677c24b5f464ec16c318cc2d0b42e22e590","en","NATIVE_TEXT",["HAS_EXPLANATION"]],
+["sbco-1979-am-1990-2:s2.1","SUBSECTION","1","sbco-1979-am-1990-2:s2",[],null,813,1651,1,2,null,"1757b36bf8eba111c614617fbdfa9a2fef7b04b794977cbb62060d0237969f8a","en","NATIVE_TEXT",["HAS_EXPLANATION"]],
+["sbco-1979-am-1990-2:s3","SECTION","3",null,[],"The Sindh Buildings Control (Second Amendment) Ordinance, 1990 is hereby repealed. Repeal of Sindh Ordinance V of 1990",1652,1775,2,2,null,"230333bd3aa4b3b53ef67d78aa131ea911a3249cbd9386ee217466d4e84902b6","en","NATIVE_TEXT",[]]
+]}

@@ -1,0 +1,3725 @@
+{
+ "schema_version": 1,
+ "documents": [
+  {
+   "id": "aga-khan-succession-2025",
+   "instrument_id": "aga-khan-succession-2025",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-25-000026.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "antiquities-1975",
+   "instrument_id": "antiquities-1975",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratorda80475067b0b4ebdd3688ea3792097f.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "arbitration-1940",
+   "instrument_id": "arbitration-1940",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator0a802e3468735238090ceede22ccfd11.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "benami-2017",
+   "instrument_id": "benami-2017",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratorc3159176d17a29e713613851233c2845.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "bogus-entries-2009",
+   "instrument_id": "bogus-entries-2009",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000395.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "cantonment-rent-1963",
+   "instrument_id": "cantonment-rent-1963",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratorc20d57623842627ed28e8f56d29e58e1.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "cantonments-1924",
+   "instrument_id": "cantonments-1924",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratorab18a09560ff06aef68eb7ef0621c1c7.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "cantonments-house-1923",
+   "instrument_id": "cantonments-house-1923",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratore177c1bbaa6f138ba8fb1100bd6872f1.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "cantonments-ordinance-2002",
+   "instrument_id": "cantonments-ordinance-2002",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratorc774f7e02d8464e42ff93992c6abcba1.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "cantonments-requisition-1948",
+   "instrument_id": "cantonments-requisition-1948",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator08faeb7132cfcd3cb0dfe82ca6b14120.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "caste-disabilities-1850",
+   "instrument_id": "caste-disabilities-1850",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator288d0a3ec8ff89402149c031823f12e7.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "ccp-guidelines-2023",
+   "instrument_id": "ccp-guidelines-2023",
+   "url": "https://cc.gov.pk/assets/images/guidlines/deceptive_marketing_guidelines_03_april%202023.pdf",
+   "publisher": "Competition Commission of Pakistan",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "civil-courts-1962--sja",
+   "instrument_id": "civil-courts-1962",
+   "url": "https://sja.gos.pk/assets/Updated_Laws/Sindh%20Civil%20Court%20Ordinance%2C1962%20Final.pdf",
+   "publisher": "Sindh Judicial Academy",
+   "authority_class": "INSTITUTIONAL_REPRODUCTION",
+   "note": null
+  },
+  {
+   "id": "civil-courts-1962-am-1970",
+   "instrument_id": "civil-courts-1962-am-1970",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000016.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "civil-courts-1962-am-1970-2",
+   "instrument_id": "civil-courts-1962-am-1970-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000032.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "civil-courts-1962-am-1981",
+   "instrument_id": "civil-courts-1962-am-1981",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000532.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "civil-courts-1962-am-1981-2",
+   "instrument_id": "civil-courts-1962-am-1981-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000539.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "civil-courts-1962-am-1991",
+   "instrument_id": "civil-courts-1962-am-1991",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000770.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "civil-courts-1962-am-1991-2",
+   "instrument_id": "civil-courts-1962-am-1991-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000488.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "civil-courts-1962-am-1994",
+   "instrument_id": "civil-courts-1962-am-1994",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000802.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "civil-courts-1962-am-1994-2",
+   "instrument_id": "civil-courts-1962-am-1994-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000525.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "civil-courts-1962-am-1996",
+   "instrument_id": "civil-courts-1962-am-1996",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000008.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "civil-courts-1962-am-2002",
+   "instrument_id": "civil-courts-1962-am-2002",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000169.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "civil-courts-1962-am-2010",
+   "instrument_id": "civil-courts-1962-am-2010",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-17-000031.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "civil-courts-1962-am-2021",
+   "instrument_id": "civil-courts-1962-am-2021",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000069.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "civil-courts-1962-am-2025",
+   "instrument_id": "civil-courts-1962-am-2025",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-25-000018.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "clifton-bylaws-2007",
+   "instrument_id": "clifton-bylaws-2007",
+   "url": "https://khalidzafar.com/wp-content/files_mf/1527073619CantonmentBoardCliftonKarachiBuildingByelaws2007.pdf",
+   "publisher": "Law firm website",
+   "authority_class": "SECONDARY",
+   "note": null
+  },
+  {
+   "id": "coastal-1994",
+   "instrument_id": "coastal-1994",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000252.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "coastal-1994-am-2006",
+   "instrument_id": "coastal-1994-am-2006",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-17-000014.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "coastal-1994-am-2015",
+   "instrument_id": "coastal-1994-am-2015",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-19-000027.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "coastal-1994-am-2018",
+   "instrument_id": "coastal-1994-am-2018",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-26-000121.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "coastal-1994-am-2019",
+   "instrument_id": "coastal-1994-am-2019",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-25-000030.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "colonization-1912",
+   "instrument_id": "colonization-1912",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000089.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "colonization-1912-am-1995",
+   "instrument_id": "colonization-1912-am-1995",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000836.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "colonization-1912-am-1995-2",
+   "instrument_id": "colonization-1912-am-1995-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000512.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "colonization-1912-am-2005",
+   "instrument_id": "colonization-1912-am-2005",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000423.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "colonization-1912-am-2009",
+   "instrument_id": "colonization-1912-am-2009",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000391.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "colonization-1912-am-2010",
+   "instrument_id": "colonization-1912-am-2010",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-17-000030.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "colonization-1912-am-2010-2",
+   "instrument_id": "colonization-1912-am-2010-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000222.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "colonization-1912-am-2011",
+   "instrument_id": "colonization-1912-am-2011",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000564.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "communal-minorities-2001",
+   "instrument_id": "communal-minorities-2001",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratorec3ee90d7c8aef5ea43c2de8369e71a3.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "communal-minorities-2013",
+   "instrument_id": "communal-minorities-2013",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000595.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "competition-2010",
+   "instrument_id": "competition-2010",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratore1b5ab79c2c1975670e6aa7fe57e57d6.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "condominium-2014",
+   "instrument_id": "condominium-2014",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000094.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "constitution-1973",
+   "instrument_id": "constitution-1973",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator9d8e2ecc414c6d3371ac41114b61a2c4.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "consumer-2014",
+   "instrument_id": "consumer-2014",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000096.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "consumer-2014--sja",
+   "instrument_id": "consumer-2014",
+   "url": "https://sja.gos.pk/assets/Updated_Laws/Sindh%20Consumer%20Protection%20Act%2C%202014.pdf",
+   "publisher": "Sindh Judicial Academy",
+   "authority_class": "INSTITUTIONAL_REPRODUCTION",
+   "note": null
+  },
+  {
+   "id": "consumer-2014-am-2019",
+   "instrument_id": "consumer-2014-am-2019",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-25-000078.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "contract-1872",
+   "instrument_id": "contract-1872",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator8332a6df32386960ac7d81a5cf7aade2.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "coop-housing-authority-1982",
+   "instrument_id": "coop-housing-authority-1982",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000564.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "coop-housing-authority-1982-am-1985",
+   "instrument_id": "coop-housing-authority-1982-am-1985",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000691.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "coop-housing-authority-1982-am-1985-2",
+   "instrument_id": "coop-housing-authority-1982-am-1985-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000279.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "coop-housing-authority-1982-am-1988",
+   "instrument_id": "coop-housing-authority-1982-am-1988",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000288.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "coop-housing-rules-1986",
+   "instrument_id": "coop-housing-rules-1986",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000452.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "court-fees-1870",
+   "instrument_id": "court-fees-1870",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator9d60b89fa3dd51147d677e764c8772e3.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "cpc-1908",
+   "instrument_id": "cpc-1908",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator6598dabbad120033d4d42d717dcf9755.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "defacement-2013",
+   "instrument_id": "defacement-2013",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000071.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "dev-authorities-repeal-2002",
+   "instrument_id": "dev-authorities-repeal-2002",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000161.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "dha-bc-lease",
+   "instrument_id": "dha-bc-lease",
+   "url": "https://www.dhakarachi.org/wp-content/uploads/2022/08/b-c-lease.pdf",
+   "publisher": "Defence Housing Authority Karachi",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "dha-bctp-2020",
+   "instrument_id": "dha-bctp-2020",
+   "url": "https://www.dhakarachi.org/wp-content/uploads/2022/08/DHA-Kci-BCTP-2020.pdf",
+   "publisher": "Defence Housing Authority Karachi",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "dha-bctp-2020-approved",
+   "instrument_id": "dha-bctp-2020-approved",
+   "url": "https://www.dhakarachi.org/wp-content/uploads/2022/08/DHA_BCTP_2020_Approved_Black.pdf",
+   "publisher": "Defence Housing Authority Karachi",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "dha-bylaws-2020-revised",
+   "instrument_id": "dha-bylaws-2020-revised",
+   "url": "https://www.dhakarachi.org/wp-content/uploads/2022/07/Revised-DHA-ByLaws-2020-New.pdf",
+   "publisher": "Defence Housing Authority Karachi",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "dha-city-bylaws",
+   "instrument_id": "dha-city-bylaws",
+   "url": "https://www.dhakarachi.org/wp-content/uploads/2022/08/DCK-BYE-LAWS.pdf",
+   "publisher": "Defence Housing Authority Karachi",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "dha-city-bylaws-2017",
+   "instrument_id": "dha-city-bylaws-2017",
+   "url": "https://www.dhakarachi.org/wp-content/uploads/2022/08/DCK-Byelaws-2017.pdf",
+   "publisher": "Defence Housing Authority Karachi",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "dha-farmhouse-bylaws",
+   "instrument_id": "dha-farmhouse-bylaws",
+   "url": "https://www.dhakarachi.org/wp-content/uploads/2022/08/ByLaw-Farmhouses.pdf",
+   "publisher": "Defence Housing Authority Karachi",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "dha-fees-2026",
+   "instrument_id": "dha-fees-2026",
+   "url": "https://www.dhakarachi.org/wp-content/uploads/2026/06/Services-Fee-EBM.pdf",
+   "publisher": "Defence Housing Authority Karachi",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "dha-gpa",
+   "instrument_id": "dha-gpa",
+   "url": "https://www.dhakarachi.org/wp-content/uploads/2022/08/GPA-2024.pdf",
+   "publisher": "Defence Housing Authority Karachi",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "dha-heirs-mutation",
+   "instrument_id": "dha-heirs-mutation",
+   "url": "https://www.dhakarachi.org/wp-content/uploads/2026/11/Legal-Heirs-Mutation_105546.pdf",
+   "publisher": "Defence Housing Authority Karachi",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "dha-hiba",
+   "instrument_id": "dha-hiba",
+   "url": "https://www.dhakarachi.org/wp-content/uploads/2022/08/Hiba-zabani-New-Inst-slip.pdf",
+   "publisher": "Defence Housing Authority Karachi",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "dha-legal-heirs",
+   "instrument_id": "dha-legal-heirs",
+   "url": "https://www.dhakarachi.org/wp-content/uploads/2022/08/Legal-heirs-transfer-Inst-slip-Civilian.pdf",
+   "publisher": "Defence Housing Authority Karachi",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "dha-mutation",
+   "instrument_id": "dha-mutation",
+   "url": "https://www.dhakarachi.org/wp-content/uploads/2026/11/Mutation-instruction_105549.pdf",
+   "publisher": "Defence Housing Authority Karachi",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "dha-noc-form",
+   "instrument_id": "dha-noc-form",
+   "url": "https://www.dhakarachi.org/wp-content/uploads/2026/11/NOC-FORM_105553.pdf",
+   "publisher": "Defence Housing Authority Karachi",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "dha-sublease-a",
+   "instrument_id": "dha-sublease-a",
+   "url": "https://www.dhakarachi.org/wp-content/uploads/2022/08/sub-lease-a.pdf",
+   "publisher": "Defence Housing Authority Karachi",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "dha-surrender-deed",
+   "instrument_id": "dha-surrender-deed",
+   "url": "https://www.dhakarachi.org/wp-content/uploads/2022/08/surrender-deed.pdf",
+   "publisher": "Defence Housing Authority Karachi",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "disposal-govt-land-2005",
+   "instrument_id": "disposal-govt-land-2005",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000113.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "disposal-urban-land-2002",
+   "instrument_id": "disposal-urban-land-2002",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000149.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "disposal-urban-land-repeal-2005",
+   "instrument_id": "disposal-urban-land-repeal-2005",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-17-000023.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "easements-1882",
+   "instrument_id": "easements-1882",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator60670d614d75e2e43264070cfeefe0cb.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "encroachment-2010",
+   "instrument_id": "encroachment-2010",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-26-000094.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "encroachment-2010-am-2010",
+   "instrument_id": "encroachment-2010-am-2010",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-17-000034.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "encroachment-2010-am-2010-2",
+   "instrument_id": "encroachment-2010-am-2010-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000225.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "encroachment-2010-am-2011",
+   "instrument_id": "encroachment-2010-am-2011",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000612.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "encroachment-2010-am-2011-2",
+   "instrument_id": "encroachment-2010-am-2011-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000333.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "encroachment-2010-am-2026",
+   "instrument_id": "encroachment-2010-am-2026",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-26-000091.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "encroachment-tribunal-powers",
+   "instrument_id": "encroachment-tribunal-powers",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications/PUB-26-000057.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "evacuee-katchi-1972",
+   "instrument_id": "evacuee-katchi-1972",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratorcb5cefe03486e589bb9a96de6ed1d0f6.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "evacuee-trust-1975",
+   "instrument_id": "evacuee-trust-1975",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator9d6044552dddd25e9550942e2163e5da.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "evacuee-trust-sindh-2019",
+   "instrument_id": "evacuee-trust-sindh-2019",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000047.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "fbr-property-tax-guide",
+   "instrument_id": "fbr-property-tax-guide",
+   "url": "https://download1.fbr.gov.pk/Docs/202394159110263Tax_on_Immovable_Property.pdf",
+   "publisher": "Federal Board of Revenue",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "fbr-valuation-karachi-2024",
+   "instrument_id": "fbr-valuation-karachi-2024",
+   "url": "https://download1.fbr.gov.pk/SROs/20241031Karachi1724.pdf",
+   "publisher": "Federal Board of Revenue",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "fbr-valuation-karachi-2025",
+   "instrument_id": "fbr-valuation-karachi-2025",
+   "url": "https://download1.fbr.gov.pk/SROs/20252111624752700SRO144.pdf",
+   "publisher": "Federal Board of Revenue",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "fcc-c-a-no-204-p-of-2010",
+   "instrument_id": "fcc-c-a-no-204-p-of-2010",
+   "url": "https://fccp.gov.pk/api/public/site/files/46d8c716fbe7b2ea6fa07574efa459407ab7d0d15e54f8031c71cad00b537d8e",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-c-p-l-a-143-q-of-2025",
+   "instrument_id": "fcc-c-p-l-a-143-q-of-2025",
+   "url": "https://fccp.gov.pk/api/public/site/files/30f1d608a51bc18cd9340529f088188ad80ab353d12975f3a10f800e4b856e37",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-c-p-l-a-1442-k-of-2022",
+   "instrument_id": "fcc-c-p-l-a-1442-k-of-2022",
+   "url": "https://fccp.gov.pk/api/public/site/files/d145150271580e549884eb9a6c0cfdf9b747781feb25ec25725b478d41978b71",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-c-p-l-a-30-l-of-2025",
+   "instrument_id": "fcc-c-p-l-a-30-l-of-2025",
+   "url": "https://fccp.gov.pk/api/public/site/files/704661fcab2b153a2e64c27c3d11c8246fb503fbe956142f938094346d087cc3",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-c-p-l-a-5182-2024",
+   "instrument_id": "fcc-c-p-l-a-5182-2024",
+   "url": "https://fccp.gov.pk/api/public/site/files/6540ed093735662b6111e449f70d360e79d45d6b49d000b6d7cba1b4cce5e5c4",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-c-p-l-a-5215-2024",
+   "instrument_id": "fcc-c-p-l-a-5215-2024",
+   "url": "https://fccp.gov.pk/api/public/site/files/ae438d51408822713db7d9919f7b0e484690d281781947fab5d6e86c8071533d",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-c-p-l-a-815-k-of-2016",
+   "instrument_id": "fcc-c-p-l-a-815-k-of-2016",
+   "url": "https://fccp.gov.pk/api/public/site/files/2c29afd5ac9d4e7f97dd520b0c1c8935130ec0978dedf833f2259dca7eec4caf",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-c-p-l-a-no-07-l-of-2017",
+   "instrument_id": "fcc-c-p-l-a-no-07-l-of-2017",
+   "url": "https://fccp.gov.pk/api/public/site/files/a78a0395adfad856e6293ff34a08e0b2ed26108ae17fad48c77f13634967a591",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-c-p-l-a-no-1130-k-of-2024",
+   "instrument_id": "fcc-c-p-l-a-no-1130-k-of-2024",
+   "url": "https://fccp.gov.pk/api/public/site/files/2bd6f161b34891be90cf361b09005e5c8df5aa76c0842b9ac70ff8922b174265",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-c-p-l-a-no-136-l-of-2021",
+   "instrument_id": "fcc-c-p-l-a-no-136-l-of-2021",
+   "url": "https://fccp.gov.pk/api/public/site/files/76f4d74559ec0d37f62607c0c7c8667bd49547442b62ef49a7558ee09332a979",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-c-p-l-a-no-2259-l-of-2024",
+   "instrument_id": "fcc-c-p-l-a-no-2259-l-of-2024",
+   "url": "https://fccp.gov.pk/api/public/site/files/8e7b3a87cd6a31ee489fb1d4233e438959d499b0bd1f7e5c51bbd52df205b15f",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-c-p-l-a-no-2799-of-2023",
+   "instrument_id": "fcc-c-p-l-a-no-2799-of-2023",
+   "url": "https://fccp.gov.pk/api/public/site/files/fe5c584aefffd6ae7ede4de894a7af44809ebbc98716b75c9815936d71ab5158",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-c-p-l-a-no-3829-of-2025",
+   "instrument_id": "fcc-c-p-l-a-no-3829-of-2025",
+   "url": "https://fccp.gov.pk/api/public/site/files/44aafa31176e707405fb99258d4281281452476a5431debebf6fb191984d52de",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-c-p-l-a-no-5383-of-2024",
+   "instrument_id": "fcc-c-p-l-a-no-5383-of-2024",
+   "url": "https://fccp.gov.pk/api/public/site/files/754d874f337a2a8ded9738b8c03b309888ef44cb8c23bd611eb85a2bf7be18c7",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-f-c-p-l-a-172-l-of-2026",
+   "instrument_id": "fcc-f-c-p-l-a-172-l-of-2026",
+   "url": "https://fccp.gov.pk/api/public/site/files/d3e10f9434effa2d52fc57f31eb398c0b75b372bce5fa81ee6f194beda9b579a",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-f-c-p-l-a-no-423-of-2025",
+   "instrument_id": "fcc-f-c-p-l-a-no-423-of-2025",
+   "url": "https://fccp.gov.pk/api/public/site/files/64e17b06c4474c0c162138fb68546b969cc600f9948f45902bfff8f618582fba",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-f-c-p-l-a-no-566-of-2026",
+   "instrument_id": "fcc-f-c-p-l-a-no-566-of-2026",
+   "url": "https://fccp.gov.pk/api/public/site/files/ec757c6ff3f5b0c15141e8561bcefd3e613bdab8b2a94a19313199275de12c73",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-f-c-p-l-a-no-73-k-of-2026",
+   "instrument_id": "fcc-f-c-p-l-a-no-73-k-of-2026",
+   "url": "https://fccp.gov.pk/api/public/site/files/ca752f3b23b27f6eb6f93a7393155ab697f4e6ede08aab664ba8192530344184",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-f-c-p-l-a-no-781-of-2026",
+   "instrument_id": "fcc-f-c-p-l-a-no-781-of-2026",
+   "url": "https://fccp.gov.pk/api/public/site/files/93385c80d8fb36d9ebe3616f08bb7abcddcccd6f9fe65d0f0b58b28f0a5784c8",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "fcc-f-c-r-p-no-615-of-2026",
+   "instrument_id": "fcc-f-c-r-p-no-615-of-2026",
+   "url": "https://fccp.gov.pk/api/public/site/files/63688a15756ac91be7bcb239f23104ac77886d1b8e4c6a165286192284053797",
+   "publisher": "Federal Constitutional Court of Pakistan",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "federal-lands-recovery-1965",
+   "instrument_id": "federal-lands-recovery-1965",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratorcbc496362ddd945945553a29ecd45074.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "federal-succession-certificates-2020",
+   "instrument_id": "federal-succession-certificates-2020",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator6b6614c9d7ca507df639b8ebf467feb6.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "finance-act-2026",
+   "instrument_id": "finance-act-2026",
+   "url": "https://download1.fbr.gov.pk/Docs/20266291261044366FinanceAct2026.pdf",
+   "publisher": "Federal Board of Revenue",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "firo-2001",
+   "instrument_id": "firo-2001",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratorcf20efcd7f792c08850503359c31ce76.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "firo-2001--sja",
+   "instrument_id": "firo-2001",
+   "url": "https://sja.gos.pk/assets/Updated_Laws/FIRO,2001%20(1).docx",
+   "publisher": "Sindh Judicial Academy",
+   "authority_class": "INSTITUTIONAL_REPRODUCTION",
+   "note": null
+  },
+  {
+   "id": "firo-rules-2018",
+   "instrument_id": "firo-rules-2018",
+   "url": "https://sja.gos.pk/assets/Updated_Laws/SFIRO%20Rules,2018.docx",
+   "publisher": "Sindh Judicial Academy",
+   "authority_class": "INSTITUTIONAL_REPRODUCTION",
+   "note": null
+  },
+  {
+   "id": "general-clauses-1897",
+   "instrument_id": "general-clauses-1897",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratore8a332cad1093952d0ecb86288b38c75.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "goth-abad-1987",
+   "instrument_id": "goth-abad-1987",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000777.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "goth-abad-1987-am-2008",
+   "instrument_id": "goth-abad-1987-am-2008",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000386.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "goth-abad-1987-am-2023",
+   "instrument_id": "goth-abad-1987-am-2023",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-25-000082.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "goth-abad-rules-2008",
+   "instrument_id": "goth-abad-rules-2008",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000516.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "govt-land-cancellation-rules-2003",
+   "instrument_id": "govt-land-cancellation-rules-2003",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000116.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "guardians-wards-1890",
+   "instrument_id": "guardians-wards-1890",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratord265c726d2d564a9377ed7a8e04708ae.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "heritage-1994",
+   "instrument_id": "heritage-1994",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000797.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "high-density-2010",
+   "instrument_id": "high-density-2010",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000205.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "high-density-2010-am-2011",
+   "instrument_id": "high-density-2010-am-2011",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000126.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "high-density-2010-am-2013",
+   "instrument_id": "high-density-2010-am-2013",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000158.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "high-density-2010-am-2013-2",
+   "instrument_id": "high-density-2010-am-2013-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000368.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "high-density-2010-am-2021",
+   "instrument_id": "high-density-2010-am-2021",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000054.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "high-density-regulations-2022",
+   "instrument_id": "high-density-regulations-2022",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-22-000009.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "high-density-rules-2011",
+   "instrument_id": "high-density-rules-2011",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000377.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "hindu-disposition-1916",
+   "instrument_id": "hindu-disposition-1916",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator2153575f47e8a97a8776320d8eac6a3c.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "hindu-inheritance-1928",
+   "instrument_id": "hindu-inheritance-1928",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratorbffe66c6012e7d43ef73932bb2016971.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "hindu-womens-property-1937",
+   "instrument_id": "hindu-womens-property-1937",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator9a92dd810983fc449969d872d9ff53f4.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "ict-real-estate-2020",
+   "instrument_id": "ict-real-estate-2020",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator4e05bc32edb6557a94128c1d277d073a.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "illegal-dispossession-2005",
+   "instrument_id": "illegal-dispossession-2005",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator8af69a2733e5a880a7795e33df01e2e8.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "illegal-dispossession-2005--sja",
+   "instrument_id": "illegal-dispossession-2005",
+   "url": "https://sja.gos.pk/assets/Updated_Laws/ILLEGAL%20DISPOSSESSION%20ACT%2C%202005%20.pdf",
+   "publisher": "Sindh Judicial Academy",
+   "authority_class": "INSTITUTIONAL_REPRODUCTION",
+   "note": null
+  },
+  {
+   "id": "ito-2001",
+   "instrument_id": "ito-2001",
+   "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+   "publisher": "Federal Board of Revenue",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "ito-2001-to-2025",
+   "instrument_id": "ito-2001-to-2025",
+   "url": "https://download1.fbr.gov.pk/Docs/2025881983148210Income-Tax-Ordinance,-2001-Amended-upto-31.07.2025.pdf",
+   "publisher": "Federal Board of Revenue",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "karachi-rent-1953",
+   "instrument_id": "karachi-rent-1953",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator43948dd87dbd8f689bcb2d1583247464.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "katchi-abadis-1987",
+   "instrument_id": "katchi-abadis-1987",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000776.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "katchi-abadis-1987-am-2009",
+   "instrument_id": "katchi-abadis-1987-am-2009",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000100.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "katchi-abadis-1987-am-2022",
+   "instrument_id": "katchi-abadis-1987-am-2022",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000100.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "katchi-abadis-1987-am-2022-2",
+   "instrument_id": "katchi-abadis-1987-am-2022-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000075.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "katchi-lowcost-2009",
+   "instrument_id": "katchi-lowcost-2009",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-21-000019.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "katchi-regulations-1993",
+   "instrument_id": "katchi-regulations-1993",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000544.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "kbtpr-2002",
+   "instrument_id": "kbtpr-2002",
+   "url": "https://www.sbca.gos.pk/pdf/KB_TPR.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-13072023-the-sindh-govt-gazette",
+   "instrument_id": "kbtpr-am-13072023-the-sindh-govt-gazette",
+   "url": "https://www.sbca.gos.pk/pdf/13072023_The_Sindh_Govt_Gazette.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_GAZETTE",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-20190705195042",
+   "instrument_id": "kbtpr-am-20190705195042",
+   "url": "https://www.sbca.gos.pk/pdf/20190705195042.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_GAZETTE",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-20190705195137",
+   "instrument_id": "kbtpr-am-20190705195137",
+   "url": "https://www.sbca.gos.pk/pdf/20190705195137.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_GAZETTE",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-20190705195137-20",
+   "instrument_id": "kbtpr-am-20190705195137-20",
+   "url": "https://www.sbca.gos.pk/pdf/20190705195137_20.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_GAZETTE",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-20230524",
+   "instrument_id": "kbtpr-am-20230524",
+   "url": "https://www.sbca.gos.pk/pdf/20230524.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_GAZETTE",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-notification-14-06-23",
+   "instrument_id": "kbtpr-am-notification-14-06-23",
+   "url": "https://www.sbca.gos.pk/pdf/Notification_14-06-23.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-notification-dated-24-01-2020",
+   "instrument_id": "kbtpr-am-notification-dated-24-01-2020",
+   "url": "https://www.sbca.gos.pk/pdf/Notification-dated-24.01.2020.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-notification-dated-27-01-2020",
+   "instrument_id": "kbtpr-am-notification-dated-27-01-2020",
+   "url": "https://www.sbca.gos.pk/pdf/Notification-dated-27.01.2020.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-ps-ce-2018-06",
+   "instrument_id": "kbtpr-am-ps-ce-2018-06",
+   "url": "https://www.sbca.gos.pk/pdf/PS-CE-2018-06.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-ps-ce-2018-07",
+   "instrument_id": "kbtpr-am-ps-ce-2018-07",
+   "url": "https://www.sbca.gos.pk/pdf/PS-CE-2018-07.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-ps-ce-2018-08",
+   "instrument_id": "kbtpr-am-ps-ce-2018-08",
+   "url": "https://www.sbca.gos.pk/pdf/PS-CE-2018-08.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-ps-ce-2018-09",
+   "instrument_id": "kbtpr-am-ps-ce-2018-09",
+   "url": "https://www.sbca.gos.pk/pdf/PS-CE-2018-09.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-02-feb-2018",
+   "instrument_id": "kbtpr-am-r-am-02-feb-2018",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-02-Feb-2018.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-02-feb-2018-b",
+   "instrument_id": "kbtpr-am-r-am-02-feb-2018-b",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-02-Feb--2018.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-02-june-2020",
+   "instrument_id": "kbtpr-am-r-am-02-june-2020",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-02-June-2020.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-04-sep-2013",
+   "instrument_id": "kbtpr-am-r-am-04-sep-2013",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-04-Sep-2013.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-05-june-2023",
+   "instrument_id": "kbtpr-am-r-am-05-june-2023",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-05-June-2023.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-07-aug-2025-01",
+   "instrument_id": "kbtpr-am-r-am-07-aug-2025-01",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-01.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-07-aug-2025-02",
+   "instrument_id": "kbtpr-am-r-am-07-aug-2025-02",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-02.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-07-aug-2025-03",
+   "instrument_id": "kbtpr-am-r-am-07-aug-2025-03",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-03.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-07-aug-2025-04",
+   "instrument_id": "kbtpr-am-r-am-07-aug-2025-04",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-04.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-07-aug-2025-05",
+   "instrument_id": "kbtpr-am-r-am-07-aug-2025-05",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-05.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-07-aug-2025-06",
+   "instrument_id": "kbtpr-am-r-am-07-aug-2025-06",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-06.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-07-aug-2025-07",
+   "instrument_id": "kbtpr-am-r-am-07-aug-2025-07",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-07.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-07-aug-2025-08",
+   "instrument_id": "kbtpr-am-r-am-07-aug-2025-08",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-08.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-07-aug-2025-09",
+   "instrument_id": "kbtpr-am-r-am-07-aug-2025-09",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-09.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-08-apr-2024",
+   "instrument_id": "kbtpr-am-r-am-08-apr-2024",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-08-Apr-2024.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-09-sep-2016",
+   "instrument_id": "kbtpr-am-r-am-09-sep-2016",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-09-Sep-2016.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-10-feb-2010",
+   "instrument_id": "kbtpr-am-r-am-10-feb-2010",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-10-Feb-2010.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-11-nov-2011",
+   "instrument_id": "kbtpr-am-r-am-11-nov-2011",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-11-Nov-2011.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-12-aug-2016",
+   "instrument_id": "kbtpr-am-r-am-12-aug-2016",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-12-Aug-2016.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-13-feb-2014",
+   "instrument_id": "kbtpr-am-r-am-13-feb-2014",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-13-Feb-2014.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-13-mar-2010",
+   "instrument_id": "kbtpr-am-r-am-13-mar-2010",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-13-Mar-2010.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-14-nov-2007",
+   "instrument_id": "kbtpr-am-r-am-14-nov-2007",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-14-Nov-2007.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-15-dec-2007",
+   "instrument_id": "kbtpr-am-r-am-15-dec-2007",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-15-Dec-2007.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-15-jun-2012",
+   "instrument_id": "kbtpr-am-r-am-15-jun-2012",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-15-Jun-2012.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-17-mar-2016",
+   "instrument_id": "kbtpr-am-r-am-17-mar-2016",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-17-Mar-2016.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-19-dec-2008",
+   "instrument_id": "kbtpr-am-r-am-19-dec-2008",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-19-Dec-2008.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-19-feb-2015",
+   "instrument_id": "kbtpr-am-r-am-19-feb-2015",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-19-Feb-2015.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-19-mar-2013",
+   "instrument_id": "kbtpr-am-r-am-19-mar-2013",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-19-Mar-2013.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-20-sep-2011",
+   "instrument_id": "kbtpr-am-r-am-20-sep-2011",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-20-Sep-2011.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-2002-2004",
+   "instrument_id": "kbtpr-am-r-am-2002-2004",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-2002-2004.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-22-sep-2006",
+   "instrument_id": "kbtpr-am-r-am-22-sep-2006",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-22-Sep-2006.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-24-jan-2020",
+   "instrument_id": "kbtpr-am-r-am-24-jan-2020",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-24-Jan-2020.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-24-jun-2009",
+   "instrument_id": "kbtpr-am-r-am-24-jun-2009",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-24-Jun-2009.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-25-sep-2023",
+   "instrument_id": "kbtpr-am-r-am-25-sep-2023",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-25-Sep-2023.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-27-jan-2020",
+   "instrument_id": "kbtpr-am-r-am-27-jan-2020",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-27-Jan-2020.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-28-apr-2010",
+   "instrument_id": "kbtpr-am-r-am-28-apr-2010",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-28-Apr-2010.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-28-aug-2017",
+   "instrument_id": "kbtpr-am-r-am-28-aug-2017",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-28-Aug-2017.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-3-jan-2012",
+   "instrument_id": "kbtpr-am-r-am-3-jan-2012",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-3-Jan-2012.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-30-nov-2012",
+   "instrument_id": "kbtpr-am-r-am-30-nov-2012",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-30-Nov-2012.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-31-jan-2014",
+   "instrument_id": "kbtpr-am-r-am-31-jan-2014",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-31-Jan-2014.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-4-aug-2005",
+   "instrument_id": "kbtpr-am-r-am-4-aug-2005",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-4-Aug-2005.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-4-dec-2013",
+   "instrument_id": "kbtpr-am-r-am-4-dec-2013",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-4-Dec-2013.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-4-feb-2019",
+   "instrument_id": "kbtpr-am-r-am-4-feb-2019",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-4-Feb-2019.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-4-feb-2019-b",
+   "instrument_id": "kbtpr-am-r-am-4-feb-2019-b",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-4-Feb--2019.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-4-mar-2009",
+   "instrument_id": "kbtpr-am-r-am-4-mar-2009",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-4-Mar-2009.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-5-dec-2013",
+   "instrument_id": "kbtpr-am-r-am-5-dec-2013",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-5-Dec-2013.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-6-may-2011",
+   "instrument_id": "kbtpr-am-r-am-6-may-2011",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-6-May-2011.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-7-jul-2007",
+   "instrument_id": "kbtpr-am-r-am-7-jul-2007",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-7-Jul-2007.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-r-am-8-may-2009",
+   "instrument_id": "kbtpr-am-r-am-8-may-2009",
+   "url": "https://www.sbca.gos.pk/pdf/R-AM-8-May-2009.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kbtpr-am-the-sindh-govt-gazette",
+   "instrument_id": "kbtpr-am-the-sindh-govt-gazette",
+   "url": "https://www.sbca.gos.pk/pdf/The_Sindh_Govt_Gazette.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_GAZETTE",
+   "note": null
+  },
+  {
+   "id": "kda-allotment-regulations",
+   "instrument_id": "kda-allotment-regulations",
+   "url": "https://kda.gos.pk/Docs/CMS/file/KDA%20Rules/Allotment%20Regulations.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kda-disposal-land-1971",
+   "instrument_id": "kda-disposal-land-1971",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000576.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "kda-disposal-plots-1980",
+   "instrument_id": "kda-disposal-plots-1980",
+   "url": "https://kda.gos.pk/Docs/CMS/file/KDA%20Rules/Sind%20Disosal%20Plots%20%201980.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kda-form-allotment",
+   "instrument_id": "kda-form-allotment",
+   "url": "https://kda.gos.pk/Docs/CMS/file/Land%20Form/O%20Form%20Allotment%201.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "kda-form-certified-copy",
+   "instrument_id": "kda-form-certified-copy",
+   "url": "https://kda.gos.pk/Docs/CMS/file/Land%20Form/Land%20form%207.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "kda-form-lease-deed",
+   "instrument_id": "kda-form-lease-deed",
+   "url": "https://kda.gos.pk/Docs/CMS/file/Land%20Form/Land%20form%205.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "kda-form-mortgage",
+   "instrument_id": "kda-form-mortgage",
+   "url": "https://kda.gos.pk/Docs/CMS/file/Land%20Form/Land%20form%206.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "kda-form-mutation-gift",
+   "instrument_id": "kda-form-mutation-gift",
+   "url": "https://kda.gos.pk/Docs/CMS/file/Land%20Form/Land%20form%203-.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "kda-form-mutation-inheritance",
+   "instrument_id": "kda-form-mutation-inheritance",
+   "url": "https://kda.gos.pk/Docs/CMS/file/Land%20Form/Land%20Form%2004.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "kda-form-mutation-sale",
+   "instrument_id": "kda-form-mutation-sale",
+   "url": "https://kda.gos.pk/Docs/CMS/file/Land%20Form/Land%20form%202.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "kda-form-transfer",
+   "instrument_id": "kda-form-transfer",
+   "url": "https://kda.gos.pk/Docs/CMS/file/Land%20Form/land%20Form%2001.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_GUIDANCE",
+   "note": null
+  },
+  {
+   "id": "kda-order-1957",
+   "instrument_id": "kda-order-1957",
+   "url": "https://kda.gos.pk/Docs/CMS/file/KDA%20Rules/President%205%20of%2057-.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kda-order-1957-am-1973",
+   "instrument_id": "kda-order-1957-am-1973",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000199.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "kda-order-1957-am-1973-2",
+   "instrument_id": "kda-order-1957-am-1973-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000186.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "kda-order-1957-am-1979",
+   "instrument_id": "kda-order-1957-am-1979",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000471.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "kda-order-1957-am-1980",
+   "instrument_id": "kda-order-1957-am-1980",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000493.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "kda-order-1957-am-1982",
+   "instrument_id": "kda-order-1957-am-1982",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000575.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "kda-order-1957-am-1994",
+   "instrument_id": "kda-order-1957-am-1994",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000808.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "kda-order-1957-am-1994-2",
+   "instrument_id": "kda-order-1957-am-1994-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000532.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "kda-order-1957-am-1996",
+   "instrument_id": "kda-order-1957-am-1996",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000524.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "kda-order-1957-am-1998",
+   "instrument_id": "kda-order-1957-am-1998",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000235.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "kda-order-1957-am-2016",
+   "instrument_id": "kda-order-1957-am-2016",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000168.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "kda-order-1957-am-2018",
+   "instrument_id": "kda-order-1957-am-2018",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-26-000053.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "kda-rules-1962-03-27",
+   "instrument_id": "kda-rules-1962-03-27",
+   "url": "https://kda.gos.pk/Docs/CMS/file/KDA%20Rules/27-march-1962.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kda-rules-1962-09-26",
+   "instrument_id": "kda-rules-1962-09-26",
+   "url": "https://kda.gos.pk/Docs/CMS/file/KDA%20Rules/26-September%201962.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kda-rules-1967-07-29",
+   "instrument_id": "kda-rules-1967-07-29",
+   "url": "https://kda.gos.pk/Docs/CMS/file/KDA%20Rules/29-07-1967.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kda-rules-1968-07-15",
+   "instrument_id": "kda-rules-1968-07-15",
+   "url": "https://kda.gos.pk/Docs/CMS/file/KDA%20Rules/15-july-1968.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kda-rules-1972-03-17",
+   "instrument_id": "kda-rules-1972-03-17",
+   "url": "https://kda.gos.pk/Docs/CMS/file/KDA%20Rules/17-March-1972.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kda-rules-1979-01-21",
+   "instrument_id": "kda-rules-1979-01-21",
+   "url": "https://kda.gos.pk/Docs/CMS/file/KDA%20Rules/21-january-1979.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kda-rules-1983-01-02",
+   "instrument_id": "kda-rules-1983-01-02",
+   "url": "https://kda.gos.pk/Docs/CMS/file/KDA%20Rules/2-January-1983.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kda-rules-1999",
+   "instrument_id": "kda-rules-1999",
+   "url": "https://kda.gos.pk/Docs/CMS/file/KDA%20Rules/Ordidence%20%201999.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kda-rules-2000",
+   "instrument_id": "kda-rules-2000",
+   "url": "https://kda.gos.pk/Docs/CMS/file/KDA%20Rules/Ordidence%20%202000.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kda-rules-2001",
+   "instrument_id": "kda-rules-2001",
+   "url": "https://kda.gos.pk/Docs/CMS/file/KDA%20Rules/Ordenance-2001.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kda-rules-2002",
+   "instrument_id": "kda-rules-2002",
+   "url": "https://kda.gos.pk/Docs/CMS/file/KDA%20Rules/Ordidence%20%202002.pdf",
+   "publisher": "Karachi Development Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "kpt-1886",
+   "instrument_id": "kpt-1886",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratordfb16c171ac87d08adbd4f0e8a51a954.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-acquisition-1894",
+   "instrument_id": "land-acquisition-1894",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator306e16e98dc7d50afe4d3cc18892888b.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-acquisition-1894-am-1971",
+   "instrument_id": "land-acquisition-1894-am-1971",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000025.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-acquisition-1894-am-1984",
+   "instrument_id": "land-acquisition-1894-am-1984",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000613.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-acquisition-1894-am-1992",
+   "instrument_id": "land-acquisition-1894-am-1992",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000775.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-acquisition-1894-am-1992-2",
+   "instrument_id": "land-acquisition-1894-am-1992-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000503.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-acquisition-1894-am-2009",
+   "instrument_id": "land-acquisition-1894-am-2009",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000211.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-acquisition-1894-am-2012",
+   "instrument_id": "land-acquisition-1894-am-2012",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000348.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-acquisition-1894-am-2019",
+   "instrument_id": "land-acquisition-1894-am-2019",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-25-000073.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-control-karachi-1952",
+   "instrument_id": "land-control-karachi-1952",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator89ec1aed8993dc7500a42674b8433a47.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-control-karachi-1952-am-1972",
+   "instrument_id": "land-control-karachi-1952-am-1972",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000231.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-control-karachi-1952-am-1972-2",
+   "instrument_id": "land-control-karachi-1952-am-1972-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000214.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967",
+   "instrument_id": "land-revenue-1967",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratore28b1b7332386915d9316d75e71dec83.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-1972",
+   "instrument_id": "land-revenue-1967-am-1972",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000042.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-1972-2",
+   "instrument_id": "land-revenue-1967-am-1972-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000233.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-1972-3",
+   "instrument_id": "land-revenue-1967-am-1972-3",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000217.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-1973",
+   "instrument_id": "land-revenue-1967-am-1973",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000202.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-1974",
+   "instrument_id": "land-revenue-1967-am-1974",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000312.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-1974-2",
+   "instrument_id": "land-revenue-1967-am-1974-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000120.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-1976",
+   "instrument_id": "land-revenue-1967-am-1976",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000345.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-1976-2",
+   "instrument_id": "land-revenue-1967-am-1976-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000132.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-1978",
+   "instrument_id": "land-revenue-1967-am-1978",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000398.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-1980",
+   "instrument_id": "land-revenue-1967-am-1980",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000498.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-1982",
+   "instrument_id": "land-revenue-1967-am-1982",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000573.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-1983",
+   "instrument_id": "land-revenue-1967-am-1983",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000579.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-1983-b",
+   "instrument_id": "land-revenue-1967-am-1983-b",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000581-U.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-1984",
+   "instrument_id": "land-revenue-1967-am-1984",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000615.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-2008",
+   "instrument_id": "land-revenue-1967-am-2008",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000382.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-2011",
+   "instrument_id": "land-revenue-1967-am-2011",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000343.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-2011-2",
+   "instrument_id": "land-revenue-1967-am-2011-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-17-000050.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-2011-3",
+   "instrument_id": "land-revenue-1967-am-2011-3",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000341.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-2013",
+   "instrument_id": "land-revenue-1967-am-2013",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000073.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-2019",
+   "instrument_id": "land-revenue-1967-am-2019",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000078.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-2023",
+   "instrument_id": "land-revenue-1967-am-2023",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-25-000070.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-1967-am-2026",
+   "instrument_id": "land-revenue-1967-am-2026",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-26-000126.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "land-revenue-rules-abolition-2000",
+   "instrument_id": "land-revenue-rules-abolition-2000",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000044.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "limitation-1908",
+   "instrument_id": "limitation-1908",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator3294e35255f255ea96b3356091fb4844.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "local-councils-property-2017",
+   "instrument_id": "local-councils-property-2017",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-24-000024.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "lyari-da-1993",
+   "instrument_id": "lyari-da-1993",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000795.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "lyari-da-1993-am-2013",
+   "instrument_id": "lyari-da-1993-am-2013",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000599.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "majority-1875",
+   "instrument_id": "majority-1875",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator48b083e7f2c44e28f6eb0a73477e8297.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "malir-da-1993",
+   "instrument_id": "malir-da-1993",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000796.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "malir-da-1993-am-2013",
+   "instrument_id": "malir-da-1993-am-2013",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000596.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "mflo-1961",
+   "instrument_id": "mflo-1961",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratoreecaf3b490e2d43d2e3b50c0c068b5d7.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "mortgaged-lands-1964",
+   "instrument_id": "mortgaged-lands-1964",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator25f74a6f912750e4850b5070049c299b.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "nphda-2020",
+   "instrument_id": "nphda-2020",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratorbc103c7f3e2b3b1cf5445bd0673da0f6.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "overseas-property-court-2024",
+   "instrument_id": "overseas-property-court-2024",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator40e0cce20a81c2bf99dee2d468e3b256.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "parks-2002",
+   "instrument_id": "parks-2002",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000191.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "partition-1893",
+   "instrument_id": "partition-1893",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator32d19e5c21e9875c8aa6e9e234f86153.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "port-lands-1962",
+   "instrument_id": "port-lands-1962",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratorb27d6e146d5ae6fc96b77e4a81fa3cf6.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "powers-of-attorney-1882",
+   "instrument_id": "powers-of-attorney-1882",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratorb062eb64b9476b2fda4f4609312b273d.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "ppc-1860",
+   "instrument_id": "ppc-1860",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratord5622ea3f15bfa00b17d2cf7770a8434.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "qanun-e-shahadat-1984",
+   "instrument_id": "qanun-e-shahadat-1984",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator01031a2c8cddc523d08a0df0ec37d7d0.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "railways-1890",
+   "instrument_id": "railways-1890",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator2ee5578ca7f0081f5d589a84de29b868.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "registration-1908",
+   "instrument_id": "registration-1908",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator0f29bc9f1e3dfed37c0034eed1e29d53.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "registration-sindh",
+   "instrument_id": "registration-sindh",
+   "url": "https://sja.gos.pk/assets/Updated_Laws/Sindh_Registration_Act.pdf",
+   "publisher": "Sindh Judicial Academy",
+   "authority_class": "INSTITUTIONAL_REPRODUCTION",
+   "note": null
+  },
+  {
+   "id": "registration-sindh-am-1996",
+   "instrument_id": "registration-sindh-am-1996",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000522.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "registration-sindh-am-2024",
+   "instrument_id": "registration-sindh-am-2024",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-25-000021.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "registration-sindh-am-2026",
+   "instrument_id": "registration-sindh-am-2026",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-26-000124.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "regulation-control-2002",
+   "instrument_id": "regulation-control-2002",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000147.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "regulation-control-rules-2002",
+   "instrument_id": "regulation-control-rules-2002",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000118.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "revenue-jurisdiction-1876",
+   "instrument_id": "revenue-jurisdiction-1876",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000079.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sbca-authorization-pf-professionals",
+   "instrument_id": "sbca-authorization-pf-professionals",
+   "url": "https://www.sbca.gos.pk/pdf/Authorization%20pf%20Professionals.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "sbca-categories-of-development-works",
+   "instrument_id": "sbca-categories-of-development-works",
+   "url": "https://www.sbca.gos.pk/pdf/Categories%20of%20Development%20Works.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "sbca-documents-required",
+   "instrument_id": "sbca-documents-required",
+   "url": "https://www.sbca.gos.pk/pdf/Documents%20required.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "sbca-fees-notification",
+   "instrument_id": "sbca-fees-notification",
+   "url": "https://www.sbca.gos.pk/pdf/Fees%20-%20Notification.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "sbca-licensing-enlistment-of-professional",
+   "instrument_id": "sbca-licensing-enlistment-of-professional",
+   "url": "https://www.sbca.gos.pk/pdf/Licensing-Enlistment-of-Professional.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "sbca-list-of-heritage-buildings",
+   "instrument_id": "sbca-list-of-heritage-buildings",
+   "url": "https://www.sbca.gos.pk/pdf/LIST-OF-HERITAGE-BUILDINGS.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "sbca-one-window-cell-sop",
+   "instrument_id": "sbca-one-window-cell-sop",
+   "url": "https://www.sbca.gos.pk/pdf/one-window-cell-sop.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "sbca-submission-of-automated-cp-swf-flow-22-05-2025",
+   "instrument_id": "sbca-submission-of-automated-cp-swf-flow-22-05-2025",
+   "url": "https://www.sbca.gos.pk/pdf/Submission%20Of%20Automated%20CP%20-%20SWF%20Flow%2022-05-2025.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "sbco-1979",
+   "instrument_id": "sbco-1979",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-26-000131.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sbco-1979--gazette",
+   "instrument_id": "sbco-1979",
+   "url": "https://www.sbca.gos.pk/pdf/SINDH-GOVERNMENT-GAZETTE.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_GAZETTE",
+   "note": null
+  },
+  {
+   "id": "sbco-1979--sja",
+   "instrument_id": "sbco-1979",
+   "url": "https://sja.gos.pk/assets/Updated_Laws/Sind%20Building%20Control%20Ordinance%2C%201979%20%28Amendments%20upto%20date%29.pdf",
+   "publisher": "Sindh Judicial Academy",
+   "authority_class": "INSTITUTIONAL_REPRODUCTION",
+   "note": null
+  },
+  {
+   "id": "sbco-1979-am-1982",
+   "instrument_id": "sbco-1979-am-1982",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000562.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sbco-1979-am-1984",
+   "instrument_id": "sbco-1979-am-1984",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000656.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sbco-1979-am-1990",
+   "instrument_id": "sbco-1979-am-1990",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000475.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sbco-1979-am-1990-2",
+   "instrument_id": "sbco-1979-am-1990-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000760.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sbco-1979-am-1990-3",
+   "instrument_id": "sbco-1979-am-1990-3",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000478.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sbco-1979-am-1994",
+   "instrument_id": "sbco-1979-am-1994",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000809.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sbco-1979-am-1994-2",
+   "instrument_id": "sbco-1979-am-1994-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000526.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sbco-1979-am-1998",
+   "instrument_id": "sbco-1979-am-1998",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000026.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sbco-1979-am-2001",
+   "instrument_id": "sbco-1979-am-2001",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000100.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sbco-1979-am-2013",
+   "instrument_id": "sbco-1979-am-2013",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000608.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sbco-1979-am-2014",
+   "instrument_id": "sbco-1979-am-2014",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000077.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "shariat-application-1962",
+   "instrument_id": "shariat-application-1962",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator43496aa4c309b625076eccef03abef93.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "shc-c-p-d-6603-2021",
+   "instrument_id": "shc-c-p-d-6603-2021",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MzA1Mjk5Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-c-p-s-1335-2019",
+   "instrument_id": "shc-c-p-s-1335-2019",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MjgwNzg5Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-c-p-s-309-2019",
+   "instrument_id": "shc-c-p-s-309-2019",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MjI4OTAwY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-c-p-s-430-2023",
+   "instrument_id": "shc-c-p-s-430-2023",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MjAyMDk3Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-c-p-s-850-2025",
+   "instrument_id": "shc-c-p-s-850-2025",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/Mjg2ODUxY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-const-p-1074-2018",
+   "instrument_id": "shc-const-p-1074-2018",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTUwNzY4Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-const-p-1198-2026",
+   "instrument_id": "shc-const-p-1198-2026",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MzM3NzEzY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-const-p-1232-2024",
+   "instrument_id": "shc-const-p-1232-2024",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MzM1NTAxY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-const-p-132-2019",
+   "instrument_id": "shc-const-p-132-2019",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MjA4NTk1Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-const-p-160-2024",
+   "instrument_id": "shc-const-p-160-2024",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MzQxNzE1Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-const-p-2025-2008",
+   "instrument_id": "shc-const-p-2025-2008",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTMwNzIwY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-const-p-2031-2026",
+   "instrument_id": "shc-const-p-2031-2026",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MzM4MzIzY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-const-p-2465-2017",
+   "instrument_id": "shc-const-p-2465-2017",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTM2OTkyY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-const-p-401-2022",
+   "instrument_id": "shc-const-p-401-2022",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTk1MTQ3Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-const-p-4725-2015",
+   "instrument_id": "shc-const-p-4725-2015",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTM4ODc1Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-const-p-518-2020",
+   "instrument_id": "shc-const-p-518-2020",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTUwODE5Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-const-p-5508-2026",
+   "instrument_id": "shc-const-p-5508-2026",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MzM4MTIxY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-const-p-6115-2023",
+   "instrument_id": "shc-const-p-6115-2023",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MjEwNTc3Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-const-p-6793-2021",
+   "instrument_id": "shc-const-p-6793-2021",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MjE2MzA5Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-const-p-830-2011",
+   "instrument_id": "shc-const-p-830-2011",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MzM2ODc3Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-cr-acq-a-89-2015",
+   "instrument_id": "shc-cr-acq-a-89-2015",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTM5MDU2Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-cr-rev-57-2021",
+   "instrument_id": "shc-cr-rev-57-2021",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTcxMjkzY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-f-r-a-31-2016",
+   "instrument_id": "shc-f-r-a-31-2016",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTQ0NDM4Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-h-c-a-300-2008",
+   "instrument_id": "shc-h-c-a-300-2008",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MzM5NzIzY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-h-c-a-318-2017",
+   "instrument_id": "shc-h-c-a-318-2017",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/Mjc0NDgyY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-h-c-a-364-2006",
+   "instrument_id": "shc-h-c-a-364-2006",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MzM1MTExY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-h-c-a-384-2022",
+   "instrument_id": "shc-h-c-a-384-2022",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTk5MjI3Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-h-c-a-47-2013",
+   "instrument_id": "shc-h-c-a-47-2013",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTIwMDUyY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-ii-a-11-2016",
+   "instrument_id": "shc-ii-a-11-2016",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTY3MTc1Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-ii-a-13-2011",
+   "instrument_id": "shc-ii-a-13-2011",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/OTc5OTJjZm1zLWRjODM=",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-ii-a-205-2019",
+   "instrument_id": "shc-ii-a-205-2019",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTUxMjA3Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-r-a-civil-revision-106-2024",
+   "instrument_id": "shc-r-a-civil-revision-106-2024",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MzQwOTk5Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-r-a-civil-revision-191-2023",
+   "instrument_id": "shc-r-a-civil-revision-191-2023",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MjQ3MzUwY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-r-a-civil-revision-61-2019",
+   "instrument_id": "shc-r-a-civil-revision-61-2019",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MjY3NzM4Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-succession-appeal-2-2024",
+   "instrument_id": "shc-succession-appeal-2-2024",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MzM3NDMzY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-suit-1040-2009",
+   "instrument_id": "shc-suit-1040-2009",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MjAxNTgxY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-suit-119-2006",
+   "instrument_id": "shc-suit-119-2006",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/Mjc4OGNmbXMtZGM4Mw==",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-suit-1592-2010",
+   "instrument_id": "shc-suit-1592-2010",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MjAzMzA1Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-suit-1724-2009",
+   "instrument_id": "shc-suit-1724-2009",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTM3OTk5Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-suit-2389-2014",
+   "instrument_id": "shc-suit-2389-2014",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/MTA5MTY3Y2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "shc-suit-754-2024",
+   "instrument_id": "shc-suit-754-2024",
+   "url": "https://caselaw.shc.gov.pk/caselaw/view-file/Mjc2ODAxY2Ztcy1kYzgz",
+   "publisher": "High Court of Sindh",
+   "authority_class": "COURT_DECISION",
+   "note": null
+  },
+  {
+   "id": "sindh-coop-1925",
+   "instrument_id": "sindh-coop-1925",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000068.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-coop-1925-am-1977",
+   "instrument_id": "sindh-coop-1925-am-1977",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000364.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-coop-1925-am-1977-2",
+   "instrument_id": "sindh-coop-1925-am-1977-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000275.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-coop-1925-am-1984",
+   "instrument_id": "sindh-coop-1925-am-1984",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000612.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-coop-1925-am-1985",
+   "instrument_id": "sindh-coop-1925-am-1985",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000276.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-coop-1925-am-1989",
+   "instrument_id": "sindh-coop-1925-am-1989",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000747.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-coop-2020",
+   "instrument_id": "sindh-coop-2020",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000027.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-coop-rules-2020",
+   "instrument_id": "sindh-coop-rules-2020",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-21-000018.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-eia-2014",
+   "instrument_id": "sindh-eia-2014",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000267.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-epa-2014",
+   "instrument_id": "sindh-epa-2014",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000076.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-finance-am-2013",
+   "instrument_id": "sindh-finance-am-2013",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000155.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-finance-am-2014",
+   "instrument_id": "sindh-finance-am-2014",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000085.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-finance-am-2015",
+   "instrument_id": "sindh-finance-am-2015",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-19-000039.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-finance-am-2017",
+   "instrument_id": "sindh-finance-am-2017",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-26-000023.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-finance-am-2019",
+   "instrument_id": "sindh-finance-am-2019",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000012.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-finance-am-2024",
+   "instrument_id": "sindh-finance-am-2024",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-25-000020.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-finance-am-2025",
+   "instrument_id": "sindh-finance-am-2025",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-26-000002.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-finance-am-2026",
+   "instrument_id": "sindh-finance-am-2026",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-26-000096.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-hindu-heirs-1866",
+   "instrument_id": "sindh-hindu-heirs-1866",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000075.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-regional-tpr",
+   "instrument_id": "sindh-regional-tpr",
+   "url": "https://www.sbca.gos.pk/pdf/RIB_TPR.pdf",
+   "publisher": "Sindh Building Control Authority",
+   "authority_class": "OFFICIAL_REGULATOR",
+   "note": null
+  },
+  {
+   "id": "sindh-succession-2021",
+   "instrument_id": "sindh-succession-2021",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-26-000093.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-succession-rules-2020",
+   "instrument_id": "sindh-succession-rules-2020",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-21-000009.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-succession-rules-corrigendum",
+   "instrument_id": "sindh-succession-rules-corrigendum",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications/PUB-21-000026.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-trusts-2020",
+   "instrument_id": "sindh-trusts-2020",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000028.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-trusts-2020-am-2021",
+   "instrument_id": "sindh-trusts-2020-am-2021",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000039.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "sindh-waqf-2020",
+   "instrument_id": "sindh-waqf-2020",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000026.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013",
+   "instrument_id": "slga-2013",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000156.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2013",
+   "instrument_id": "slga-2013-am-2013",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000163.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2014",
+   "instrument_id": "slga-2013-am-2014",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000086.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2015",
+   "instrument_id": "slga-2013-am-2015",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000059.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2015-2",
+   "instrument_id": "slga-2013-am-2015-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-19-000030.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2015-3",
+   "instrument_id": "slga-2013-am-2015-3",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-19-000041.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2016",
+   "instrument_id": "slga-2013-am-2016",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000098.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2016-2",
+   "instrument_id": "slga-2013-am-2016-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000167.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2016-3",
+   "instrument_id": "slga-2013-am-2016-3",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000166.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2016-4",
+   "instrument_id": "slga-2013-am-2016-4",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000173.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2017",
+   "instrument_id": "slga-2013-am-2017",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-18-000188.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2019",
+   "instrument_id": "slga-2013-am-2019",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000005.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2019-2",
+   "instrument_id": "slga-2013-am-2019-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000006.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2021",
+   "instrument_id": "slga-2013-am-2021",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000062.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2021-b",
+   "instrument_id": "slga-2013-am-2021-b",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000061.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2021-corrigendum",
+   "instrument_id": "slga-2013-am-2021-corrigendum",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications/PUB-22-000008.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2023",
+   "instrument_id": "slga-2013-am-2023",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000103.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2023-2",
+   "instrument_id": "slga-2013-am-2023-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-25-000092.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "slga-2013-am-2026",
+   "instrument_id": "slga-2013-am-2026",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-26-000149.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "societies-registration-1860",
+   "instrument_id": "societies-registration-1860",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator0dc721bb2bef23db45633e35e344ae27.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "special-development-2014",
+   "instrument_id": "special-development-2014",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000430.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "specific-relief-1877",
+   "instrument_id": "specific-relief-1877",
+   "url": "https://pakistancode.gov.pk/pdffiles/administratorf257754bbb3c6863d879492bc8cd8f6e.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "srpo-1979",
+   "instrument_id": "srpo-1979",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000484.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "srpo-1979--sja",
+   "instrument_id": "srpo-1979",
+   "url": "https://sja.gos.pk/assets/Updated_Laws/Sindh%20Rented%20Premises%20Ordinance,1979.pdf",
+   "publisher": "Sindh Judicial Academy",
+   "authority_class": "INSTITUTIONAL_REPRODUCTION",
+   "note": null
+  },
+  {
+   "id": "srpo-1979-am-1980",
+   "instrument_id": "srpo-1979-am-1980",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000489.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "srpo-1979-am-1980-2",
+   "instrument_id": "srpo-1979-am-1980-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000499.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "srpo-1979-am-1984",
+   "instrument_id": "srpo-1979-am-1984",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000592.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "srpo-1979-am-1986",
+   "instrument_id": "srpo-1979-am-1986",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000703.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "srpo-1979-am-2001",
+   "instrument_id": "srpo-1979-am-2001",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000075.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "stamp-1899",
+   "instrument_id": "stamp-1899",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator999043d9ce6f33fcbb5ecd8a58f5c79d.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "stamp-sindh",
+   "instrument_id": "stamp-sindh",
+   "url": "https://sja.gos.pk/assets/Updated_Laws/Stamp%20Act%2C%201899.pdf",
+   "publisher": "Sindh Judicial Academy",
+   "authority_class": "INSTITUTIONAL_REPRODUCTION",
+   "note": null
+  },
+  {
+   "id": "stamp-sindh-am-1984",
+   "instrument_id": "stamp-sindh-am-1984",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000650.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "stamp-sindh-am-1994",
+   "instrument_id": "stamp-sindh-am-1994",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000528.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "stamp-sindh-am-1996",
+   "instrument_id": "stamp-sindh-am-1996",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000523.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "stamp-sindh-am-2000",
+   "instrument_id": "stamp-sindh-am-2000",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000056.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "stamp-sindh-am-2001",
+   "instrument_id": "stamp-sindh-am-2001",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000101.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "stamp-sindh-am-2002",
+   "instrument_id": "stamp-sindh-am-2002",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000193.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "stamp-sindh-am-2002-2",
+   "instrument_id": "stamp-sindh-am-2002-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000180.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "stamp-sindh-am-2002-3",
+   "instrument_id": "stamp-sindh-am-2002-3",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000163.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "stamp-sindh-am-2002-4",
+   "instrument_id": "stamp-sindh-am-2002-4",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000157.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "stamp-sindh-am-2002-5",
+   "instrument_id": "stamp-sindh-am-2002-5",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000167.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "stamp-sindh-am-2020",
+   "instrument_id": "stamp-sindh-am-2020",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-23-000020.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "stamp-sindh-am-2023",
+   "instrument_id": "stamp-sindh-am-2023",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-25-000071.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "succession-1925",
+   "instrument_id": "succession-1925",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator4a6efe2b68e892d437aea98367cf6687.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "suits-valuation-1887",
+   "instrument_id": "suits-valuation-1887",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator165ac315d2401298f0e4c29fc62b16b5.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "temporary-residents-2015",
+   "instrument_id": "temporary-residents-2015",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000062.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "temporary-residents-act-2015",
+   "instrument_id": "temporary-residents-act-2015",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-19-000024.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "tpa-1882",
+   "instrument_id": "tpa-1882",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator77923ce792b475e339e1f46ba0442da3.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "trusts-1882",
+   "instrument_id": "trusts-1882",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator097759e0f2a16527881669c6e1435919.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "uipt-1958",
+   "instrument_id": "uipt-1958",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator8ac9b15fd6b16b1bf2c846e09109d325.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "uipt-1958-am-1971",
+   "instrument_id": "uipt-1958-am-1971",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000023.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "uipt-1958-am-1973",
+   "instrument_id": "uipt-1958-am-1973",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000191.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "uipt-1958-am-1974",
+   "instrument_id": "uipt-1958-am-1974",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000304.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "uipt-1958-am-1974-2",
+   "instrument_id": "uipt-1958-am-1974-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000308.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "uipt-1958-am-1974-3",
+   "instrument_id": "uipt-1958-am-1974-3",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000130.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "uipt-1958-am-1975",
+   "instrument_id": "uipt-1958-am-1975",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000326.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "uipt-1958-am-1976",
+   "instrument_id": "uipt-1958-am-1976",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000352.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "uipt-1958-am-1978",
+   "instrument_id": "uipt-1958-am-1978",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000413.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "uipt-1958-am-1979",
+   "instrument_id": "uipt-1958-am-1979",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000477.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "uipt-1958-am-1980",
+   "instrument_id": "uipt-1958-am-1980",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000492.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "uipt-1958-am-1987",
+   "instrument_id": "uipt-1958-am-1987",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000732.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "uipt-1958-am-1987-2",
+   "instrument_id": "uipt-1958-am-1987-2",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000300.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "uipt-1958-am-1999",
+   "instrument_id": "uipt-1958-am-1999",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000032.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "uipt-1958-am-2024",
+   "instrument_id": "uipt-1958-am-2024",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-NEW-25-000014.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "urban-state-land-2001",
+   "instrument_id": "urban-state-land-2001",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000060.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "urban-state-land-2001-am-2001",
+   "instrument_id": "urban-state-land-2001-am-2001",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000095.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "urban-state-land-2001-am-2002",
+   "instrument_id": "urban-state-land-2001-am-2002",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-16-000187.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "vacant-plots-tax-1976",
+   "instrument_id": "vacant-plots-tax-1976",
+   "url": "https://www.sindhlaws.gov.pk/setup/publications_SindhCode/PUB-15-000462.pdf",
+   "publisher": "Government of Sindh, Law Department (Sindh Code)",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  },
+  {
+   "id": "womens-property-ict-2020",
+   "instrument_id": "womens-property-ict-2020",
+   "url": "https://pakistancode.gov.pk/pdffiles/administrator080fe2813f4e31fb566cb0385a414fe1.pdf",
+   "publisher": "The Pakistan Code, Ministry of Law and Justice",
+   "authority_class": "OFFICIAL_LEGISLATION_PORTAL",
+   "note": null
+  }
+ ]
+}

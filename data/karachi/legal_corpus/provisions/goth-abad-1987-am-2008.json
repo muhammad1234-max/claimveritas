@@ -1,0 +1,8 @@
+{"document_id":"goth-abad-1987-am-2008","instrument_id":"goth-abad-1987-am-2008","document_sha256":"b69e51fd14b2374cf4bdb783819715e78b35bb1ad0d37a857c4ad82821a674e6","report":{"structure":"SECTIONS","units":4,"missing_numbers":[1],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["goth-abad-1987-am-2008:s2","SECTION","2",null,[],null,492,853,1,1,null,"d0caca067387223dc67a959a7b34b68ca2b23e692b02092c11cf646f29990f8b","en","NATIVE_TEXT",[]],
+["goth-abad-1987-am-2008:s3","SECTION","3",null,[],null,854,1422,1,1,null,"d05af167d24ad41fca19945858af59b8ac05da0913a5bddd4411a71363f0e607","en","NATIVE_TEXT",[]],
+["goth-abad-1987-am-2008:s3.a","CLAUSE","a","goth-abad-1987-am-2008:s3",[],null,888,1189,1,1,null,"aeb3147fb999f1a192ee493c5fe07aa488c966a44c88ce82fe79a883164b2a53","en","NATIVE_TEXT",[]],
+["goth-abad-1987-am-2008:s3.b","CLAUSE","b","goth-abad-1987-am-2008:s3",[],null,1190,1422,1,1,null,"8631e543b1f8bd3b4aa2fa705852d6b735d1922121960661e92fc02365a80064","en","NATIVE_TEXT",[]],
+["goth-abad-1987-am-2008:s4","SECTION","4",null,[],"In the said Act, after section 2, the following new section shall be inserted",1423,1651,1,1,null,"6471ecded2529d85fce8437232020b9174fe90b6b62de7a8a10c10f2d508f9e2","en","NATIVE_TEXT",[]],
+["goth-abad-1987-am-2008:s5","SECTION","5",null,[],null,1652,1863,1,1,null,"973acd36bd80206911212ec644ade945f5b92a8bcd176c045192514d5f4a2749","en","NATIVE_TEXT",[]]
+]}

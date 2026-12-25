@@ -1,0 +1,7 @@
+{"document_id":"kda-order-1957-am-1973-2","instrument_id":"kda-order-1957-am-1973-2","document_sha256":"88da05583888140950d4ce9a0f20364f4b611c14350f97fee55dc478a21b49ff","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-order-1957-am-1973-2:s1","SECTION","1",null,[],null,644,841,1,1,null,"f3c75c5102b605a22ff6350ca1df50d6e8411bffe3591b1904d48c7e144930e8","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1973-2:s1.1","SUBSECTION","1","kda-order-1957-am-1973-2:s1",[],null,647,759,1,1,null,"acc9cf70c413aa38850626826b8180ecc79b3aee40ed74b034ab2bd431d90b08","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1973-2:s1.2","SUBSECTION","2","kda-order-1957-am-1973-2:s1",[],null,760,841,1,1,null,"39fb4b7bfecbd9341ba5b1c280a1c98c58166ee8abea067933254ffbea1adcb0","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1973-2:s2","SECTION","2",null,[],"In the Karachi Development Authority Order, 1957, the following amendments shall be made",842,1181,1,1,null,"624e78ab568dd66599d9f37e6194ff6f71dbfb4cfc498f1b235ac4277bd8a3cb","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1973-2:s2.1","SUBSECTION","1","kda-order-1957-am-1973-2:s2",[],null,1010,1181,1,1,null,"910ac8a66f8ac117d172ea7dbd072029e3407b80b18370b2f5a3d1bbdb2dab47","en","NATIVE_TEXT",[]]
+]}

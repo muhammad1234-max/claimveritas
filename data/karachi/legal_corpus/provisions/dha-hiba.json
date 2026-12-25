@@ -1,0 +1,10 @@
+{"document_id":"dha-hiba","instrument_id":"dha-hiba","document_sha256":"0ef9aa02ab9254a293085b47c90a9c7cedd29d99f76f99617cd1eca429fb7735","report":{"structure":"PAGES","units":8,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["dha-hiba:p1","PAGE","1",null,[],null,0,2379,1,1,"1","8931c7138e526e18551d8f86650072258d3ac4246f85a72da86fb2afffc3d33c","en","NATIVE_TEXT",[]],
+["dha-hiba:p2","PAGE","2",null,[],null,2381,3394,2,2,"2","f1a0785522cc37595647304c564fda2b80fe185db373afe474509a353d4569c3","en","NATIVE_TEXT",[]],
+["dha-hiba:p3","PAGE","3",null,[],null,3396,4581,3,3,"3","6d66f5fe763407f27c7d49690eaa62604050b180579fa4df31be7cacfd403301","en","NATIVE_TEXT",[]],
+["dha-hiba:p4","PAGE","4",null,[],null,4583,7210,4,4,"4","7a92b528efa0b1827090d0b32248ee0ade92dec3977cde5238678140eb21b6e7","en","NATIVE_TEXT",[]],
+["dha-hiba:p5","PAGE","5",null,[],null,7212,8696,5,5,"5","4dccfd85af0e9cbe9e81785e8b0b1bf2ad74714ea5e87aca0626e57146e96d73","en","NATIVE_TEXT",[]],
+["dha-hiba:p6","PAGE","6",null,[],null,8698,11219,6,6,"6","31adac8ecfa9be3ace1e10380a4d3811f29ba5cc8904db3d99ed3981041d9655","en","NATIVE_TEXT",[]],
+["dha-hiba:p7","PAGE","7",null,[],null,11221,12699,7,7,"7","e665f8488aa8f71ba92bfdf28c9e093e490098ce52d0c60500fd9e40085dd172","en","NATIVE_TEXT",[]],
+["dha-hiba:p8","PAGE","8",null,[],null,12701,13507,8,8,"8","76fa6faec3bca545607e2532581e11eb93b59fec70789bce6aa99fe49d16081b","en","NATIVE_TEXT",[]]
+]}

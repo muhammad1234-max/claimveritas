@@ -1,0 +1,12 @@
+{"document_id":"kda-order-1957-am-1982","instrument_id":"kda-order-1957-am-1982","document_sha256":"74fbe1f140ca2edb3395b5169943e8ba92d55b30d72c81eb72346e4f404a4a0f","report":{"structure":"SECTIONS","units":4,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-order-1957-am-1982:s1","SECTION","1",null,[],null,528,702,1,1,null,"443aad2f01eff7276ac0367e107aa5c1ba254977106acdf0b06d9c2c9aaf4a99","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1982:s1.1","SUBSECTION","1","kda-order-1957-am-1982:s1",[],null,531,632,1,1,null,"bf8518efa4629b203b7aa87139790a37b5bb0928cd0e119296ed5e53057d3021","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1982:s1.2","SUBSECTION","2","kda-order-1957-am-1982:s1",[],null,634,702,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1982:s2","SECTION","2",null,[],null,703,1431,1,1,null,"fa486e22d40205aa8d77f3c68bd00f71830fa039886ec0f941e3ba9f9ad15cee","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1982:s2.1","SUBSECTION","1","kda-order-1957-am-1982:s2",[],null,858,1070,1,1,null,"e60e09aa5b5663f93cef5099ab6f034529537d1fc2e81c52d29e0f624097e292","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1982:s2.2","SUBSECTION","2","kda-order-1957-am-1982:s2",[],null,1073,1193,1,1,null,"417102e268ba5312febd04f3ee0907240d8276c2635de37a3ea8666efae61245","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1982:s2.3","SUBSECTION","3","kda-order-1957-am-1982:s2",[],null,1194,1277,1,1,null,"197804a8c92671aa15d1cc06fa2ce55997439b264624209a806c98a27e1d0c91","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1982:s2.4","SUBSECTION","4","kda-order-1957-am-1982:s2",[],null,1278,1431,1,1,null,"afed9e5513157b044b29844ef8bcda18e630c744d4c37458edd86ef37263f490","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1982:s3","SECTION","3",null,[],"In the said order, in Article 6-A, for clause (1), the following shall be substituted",1432,2236,1,2,null,"0c93fe3ee651d540f2faf2ec8f99e9c41845da1123ec2750857b777bbb9bb247","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1982:s4","SECTION","4",null,[],"In the said order, in Article 9, for clause (2), the following shall be substituted",2237,2438,2,2,null,"c00c3e36ca2eedd10b48a3a469cf7191340384a52aef37a1ce7cde72514a1eb1","en","NATIVE_TEXT",[]]
+]}

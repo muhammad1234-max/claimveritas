@@ -1,0 +1,19 @@
+{"document_id":"encroachment-2010-am-2011","instrument_id":"encroachment-2010-am-2011","document_sha256":"9ff690b2d0010c157a30be01ca8352fa7654b8d993e980888467c6e58dcfee6f","report":{"structure":"SECTIONS","units":5,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["encroachment-2010-am-2011:s1","SECTION","1",null,[],null,403,585,1,1,null,"24c463cbd5320fd14af0d9fcde98ea982764266c9b9ef0ef45afdecc4e09684b","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011:s1.1","SUBSECTION","1","encroachment-2010-am-2011:s1",[],null,406,516,1,1,null,"f00aeb0a2da998d8b53546c3ee3a08091a2b279ca81366bf26427df5ddd27c5d","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011:s1.2","SUBSECTION","2","encroachment-2010-am-2011:s1",[],null,517,585,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011:s2","SECTION","2",null,[],null,586,1808,1,2,null,"0b8531d726a3672c104e97dd181349b744b3b41a25ad37ee4017da10d03edf67","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011:s2.1","SUBSECTION","1","encroachment-2010-am-2011:s2",[],null,756,924,1,1,null,"ce6eb24fdb5a8dff30ca66eabaf52f825d515f36ea40277e750384b9a6ebca0a","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011:s2.2","SUBSECTION","2","encroachment-2010-am-2011:s2",[],null,925,1155,1,1,null,"180f019c8b7b6f3070954862cff73f427871636d3547e8ef2caa4cfd763dae4a","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011:s2.3","SUBSECTION","3","encroachment-2010-am-2011:s2",[],null,1156,1286,1,1,null,"228e34ad122055dc60cd8f93cd489b3412e62e25e7aa1a23edff5e50dca1a9da","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011:s2.4","SUBSECTION","4","encroachment-2010-am-2011:s2",[],null,1287,1616,1,2,null,"13c254d04466022a3b1f5a31d3570ab66c839f14467dddbf6e83f4a478e3fc5d","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011:s2.5","SUBSECTION","5","encroachment-2010-am-2011:s2",[],null,1617,1808,2,2,null,"d388d2c1ae3f86d427227d88e49ddaffaf6739831ab0561b9f6f264ac9f9df86","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011:s3","SECTION","3",null,[],null,1809,2000,2,2,null,"c9720d25c404e0d9eccdc2da8dcf9ea3e0becaad6ac0891d5620602c7df0e6ba","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011:s4","SECTION","4",null,[],"In the said Act, for section 26, the following shall be substituted",2001,3156,2,2,null,"34b7d9f87187c7a28914e4f6a44eec56eea72a9aeaa0b34a42808efeb28f1d6c","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011:s4.1","SUBSECTION","1","encroachment-2010-am-2011:s4",[],null,2080,2387,2,2,null,"25d4933f59880e02a1af5a4721928765d24a20de1da3eb725de5149e7182bcdf","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011:s4.2","SUBSECTION","2","encroachment-2010-am-2011:s4",[],null,2388,2513,2,2,null,"78294aca1e0aa999b6192e09b6438039896a41c08016c62fa10f66fc2e289005","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011:s4.3","SUBSECTION","3","encroachment-2010-am-2011:s4",[],null,2514,2669,2,2,null,"75a6c1951ac1dc9fc9be51e04a41e35e6ef7e9c3dcefe171cab43d325c5a5ed0","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011:s4.4","SUBSECTION","4","encroachment-2010-am-2011:s4",[],null,2670,2847,2,2,null,"c06ed47186fb228d3f8a849e711e71e305438611aaff78709eaf0e13ff4d5e30","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011:s4.5","SUBSECTION","5","encroachment-2010-am-2011:s4",[],null,2848,3156,2,2,null,"fb80339930e5594a2b5276fe89fff7dcc4af7728aa5f649ceef2d26bd3bc0cb7","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2011:s5","SECTION","5",null,[],"The Sindh Public Property (Removal of Encroachment) (Second Amendment) Ordinance, 2011 is hereby repealed. Repeal",3157,3276,2,2,null,"c7f9fba37204009fd41274d1587aee946e27709d0ac334395a6c2731a9d31ba3","en","NATIVE_TEXT",[]]
+]}

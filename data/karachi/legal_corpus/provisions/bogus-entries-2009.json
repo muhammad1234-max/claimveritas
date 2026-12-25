@@ -1,0 +1,10 @@
+{"document_id":"bogus-entries-2009","instrument_id":"bogus-entries-2009","document_sha256":"b9afea7f63429e80dc204c5c0a4837ffa6bc50d2b6258b11eb5dfb0c4926163e","report":{"structure":"SECTIONS","units":6,"missing_numbers":[],"contents_entries":6,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["bogus-entries-2009:s1","SECTION","1",null,[],"Short title and commencement",897,1224,2,2,null,"6ca5a87dcc4d6eda5b618032f7fa302fbf6fabf1f533849d9e9d5f935c11dd7c","en","NATIVE_TEXT",[]],
+["bogus-entries-2009:s2","SECTION","2",null,[],"Definitions",1226,1576,2,2,null,"1de297db981cec3e7b97e9e827fc340808cfeb055ed59ed158b9c1a0b4a0febf","en","NATIVE_TEXT",[]],
+["bogus-entries-2009:s3","SECTION","3",null,[],"Power to cancel the Bogus Entries",1578,2248,2,3,null,"e89f37cd2fcd0f9732519dc042182a20d8c6b2cd71f2ca5d37a82bd05a69c86d","en","NATIVE_TEXT",[]],
+["bogus-entries-2009:s4","SECTION","4",null,[],"Appeal",2250,2531,3,3,null,"04d8a81579a4bb12b4cd3bb6828192b0a5ca8494e308b811ebd23f25eff2bd83","en","NATIVE_TEXT",[]],
+["bogus-entries-2009:s4.1","SUBSECTION","1","bogus-entries-2009:s4",[],null,2253,2445,3,3,null,"52306b53d5247928ebd41b1eb8cea865da715754fb3e5994cdf05bb9a086f824","en","NATIVE_TEXT",[]],
+["bogus-entries-2009:s4.2","SUBSECTION","2","bogus-entries-2009:s4",[],null,2446,2531,3,3,null,"55a64b4c55d71add6089f572e0d0d573f64ebab6a9f53359dcd7161c50ded5ae","en","NATIVE_TEXT",[]],
+["bogus-entries-2009:s5","SECTION","5",null,[],"Overriding Effect",2532,2694,3,3,null,"08dd5e10beb502156e77659ca1ab5afa82025ff342925bc95cd652f68cbe515f","en","NATIVE_TEXT",[]],
+["bogus-entries-2009:s6","SECTION","6",null,[],"Indemnity",2695,2880,3,3,null,"986dcd00b8908dc729a30a051d2d994ce8a2a055537bad99e736d679c81bd279","en","NATIVE_TEXT",[]]
+]}

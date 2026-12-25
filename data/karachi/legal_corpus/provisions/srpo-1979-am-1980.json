@@ -1,0 +1,11 @@
+{"document_id":"srpo-1979-am-1980","instrument_id":"srpo-1979-am-1980","document_sha256":"f7991542afcc87504e0ad9bb6531661e89c4f814ca9725eabae6471a133e05b0","report":{"structure":"SECTIONS","units":5,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["srpo-1979-am-1980:s1","SECTION","1",null,[],null,508,747,1,1,null,"f1afbedf23531235794b711e2f57908b9550b993157306f382d251e50a13105c","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1980:s1.1","SUBSECTION","1","srpo-1979-am-1980:s1",[],null,511,629,1,1,null,"ceb42711d381f6c3ed8a1140ba73ce30437a81dde21a58ddc0bebd5a589ce269","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1980:s1.2","SUBSECTION","2","srpo-1979-am-1980:s1",[],null,631,747,1,1,null,"0821d87e991fa6570ac515fd089501db48c810f3d634d784d9a0d43e44a9758c","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1980:s2","SECTION","2",null,[],null,748,952,1,1,null,"d27dacad172dcdb0db197be043e8799e863693326fd1dba34db206b7cc7c2b15","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1980:s3","SECTION","3",null,[],null,953,1214,1,1,null,"d3cf019f7192a333459da7b5b4e593926debcedfb708c64f9b31580fa0d5a44a","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1980:s4","SECTION","4",null,[],"In the said Ordinance, after section 15, the following new section shall be inserted",1215,1996,1,2,null,"d2c136c81508472d3d2e042faece1ecd0087b392589c6565703f9bbf56bd6b5a","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1980:s5","SECTION","5",null,[],"In the said Ordinance, in section 27, after sub-section (2), the following new sub-section shall be added",1997,3024,2,2,null,"551299c7f3704390880f61bc42212d74e7b8f81975528b52221b16ef715d37df","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1980:s5.1","SUBSECTION","1","srpo-1979-am-1980:s5",[],null,2247,2717,2,2,null,"1bcacf40faf6779576932b8b2136b28ab462d4fbc5d741b65e2447690cf9c3f2","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1980:s5.2","SUBSECTION","2","srpo-1979-am-1980:s5",[],null,2718,3024,2,2,null,"7095b0591fd5cb1e068b1367923dcb5e8d957079d8e70fa202c58886cdb61593","en","NATIVE_TEXT",[]]
+]}

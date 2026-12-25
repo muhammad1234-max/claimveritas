@@ -1,0 +1,11 @@
+{"document_id":"civil-courts-1962-am-1981","instrument_id":"civil-courts-1962-am-1981","document_sha256":"63e9bc746021885d99c82d1263c688854d745a2699aa6ca72472baff49fd8cc9","report":{"structure":"SECTIONS","units":5,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["civil-courts-1962-am-1981:s1","SECTION","1",null,[],null,648,804,1,1,null,"8783cd8e107be702415e2934cbfae28e761e590939747b1bd110a3e125c05be4","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1981:s1.1","SUBSECTION","1","civil-courts-1962-am-1981:s1",[],null,651,765,1,1,null,"8656f5d296f65a92f1f70a67c139a6b5edc59bdc2e7a6c49457675dc6acf5f55","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1981:s1.2","SUBSECTION","2","civil-courts-1962-am-1981:s1",[],null,767,804,1,1,null,"e36af6e2e6940105bf85fab732eb24727560837b2099aafce4f8b78a55364134","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1981:s2","SECTION","2",null,[],null,805,1432,1,1,null,"cc420b10f5634d2e530de63e483bf3cc1ff354d55df65420fb755be4d313e280","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1981:s3","SECTION","3",null,[],"In the said Ordinance, in section 24",1433,1864,1,2,null,"59a236342b950dd8f68956ca21f3908ead089f3f12a64b45c82726d11f4ef439","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1981:s3.a","CLAUSE","a","civil-courts-1962-am-1981:s3",[],null,1540,1656,1,1,null,"34081a1631b1ad201a0c295271d942695133aa42ee5b96f0d052fea79efbe9da","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1981:s3.b","CLAUSE","b","civil-courts-1962-am-1981:s3",[],null,1657,1864,1,2,null,"e117b7370b9fc7d2030a781e74f5e1e1db1c0b3abc7efb6d8ccb3cad2c4b5b00","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1981:s4","SECTION","4",null,[],null,1864,2144,2,2,null,"f18aeb585254ce4dbf9480b4e18a2b256f63f6f66318cab6c4b9f38c9da572c2","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1981:s5","SECTION","5",null,[],null,2145,2326,2,2,null,"aed03bf1ae752bec4b9dae65d028ea9c1d979e4e6ea80b44d56cf257e02032f2","en","NATIVE_TEXT",[]]
+]}

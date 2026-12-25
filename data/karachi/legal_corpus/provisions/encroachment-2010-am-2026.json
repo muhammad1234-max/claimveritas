@@ -1,0 +1,6 @@
+{"document_id":"encroachment-2010-am-2026","instrument_id":"encroachment-2010-am-2026","document_sha256":"05a723b98a5c17725e8b068cbc39694be1ff8ea3ed1c37c719973a3a3da2812c","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["encroachment-2010-am-2026:s1","SECTION","1",null,[],"Short title and Commencement",131,163,1,1,"1","a2bb14ff131a0686cd921691f7aefe8a6a5c281c6c0d4498ab11a8f320d240e5","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2026:s2","SECTION","2",null,[],null,164,1015,1,2,"1","77b0e0951dbcd2738c9592cc66cba8a9e99cc4f894937cfa6c32831509d397a0","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2026:s2.1","SUBSECTION","1","encroachment-2010-am-2026:s2",[],null,612,714,2,2,"2","c7a741ab3caec2e01655cda2c75495ff177cd614a48de082483d7d39565e0e6b","en","NATIVE_TEXT",[]],
+["encroachment-2010-am-2026:s2.2","SUBSECTION","2","encroachment-2010-am-2026:s2",[],null,715,1015,2,2,"2","5df233bdc862e8d696a22c48b19f2dce54532589a3f17fc9a238389e62b634c6","en","NATIVE_TEXT",[]]
+]}

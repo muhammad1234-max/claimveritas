@@ -1,0 +1,5 @@
+{"document_id":"civil-courts-1962-am-1970","instrument_id":"civil-courts-1962-am-1970","document_sha256":"da58702d7d6cde0846298ab35a25bc0b4cfacf50f141a497e70860e7dad3505a","report":{"structure":"SECTIONS","units":2,"missing_numbers":[1],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["civil-courts-1962-am-1970:s2","SECTION","2",null,[],null,798,1156,1,1,"1962","4cf7a115f362b74ff044695451ba24978b7ffe98b72bd96bb8b8620889b50749","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1970:s3","SECTION","3",null,[],null,1157,1444,1,1,"1962","547e424d033125d290ab29903a6d523bbce6fe712f72705a5d6f0b886c2525fa","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1970:s3.1","SUBSECTION","1","civil-courts-1962-am-1970:s3",[],null,1255,1444,1,1,"1962","f354180bbe3e50cc188315f7a3410bcb10accfb8ac7ff423897d45db5b3d5c71","en","NATIVE_TEXT",[]]
+]}

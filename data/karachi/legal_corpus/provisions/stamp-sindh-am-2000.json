@@ -1,0 +1,12 @@
+{"document_id":"stamp-sindh-am-2000","instrument_id":"stamp-sindh-am-2000","document_sha256":"21b90a20a9fd643e08ba26ba43f221a3f6b32bf8749b0fdc4586bece8c636ffa","report":{"structure":"SECTIONS","units":4,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["stamp-sindh-am-2000:s1","SECTION","1",null,[],null,1001,1121,1,1,null,"cc8a4108a668ac4ae4c109a51bb890348cf80bebfecf14c1b4c63613e41b4f20","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2000:s1.1","SUBSECTION","1","stamp-sindh-am-2000:s1",[],null,1004,1082,1,1,null,"b9f73de9a75f366dd53ef990a820d9a0bce35145290bb4910f4b033d4a7f1e34","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2000:s1.2","SUBSECTION","2","stamp-sindh-am-2000:s1",[],null,1084,1121,1,1,null,"e36af6e2e6940105bf85fab732eb24727560837b2099aafce4f8b78a55364134","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2000:s2","SECTION","2",null,[],null,1122,2046,1,2,null,"22a68ebd092c6cd57a88ac4b517bd4037d87af6dfd617cd621b1bb7324650754","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2000:s3","SECTION","3",null,[],"In the said Act, after section 40, the following new section shall be added",2047,2810,2,2,null,"ab158ea00d8eb69a9d7bbfa564693a441299c4c7cc47f7fc8538029d0772f70d","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2000:s3.1","SUBSECTION","1","stamp-sindh-am-2000:s3",[],null,2137,2315,2,2,null,"0ef9fa23b21ae700a2fdba3a462ee96ae4314a49df1dfe691462b05ec093e706","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2000:s3.2","SUBSECTION","2","stamp-sindh-am-2000:s3",[],null,2317,2543,2,2,null,"a1ef215bbf3f120a8d1a4e8f0840b8064d67eb6f9b8e9a39bce22b1b0a08ce0a","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2000:s3.3","SUBSECTION","3","stamp-sindh-am-2000:s3",[],null,2545,2810,2,2,null,"ac579c5da69ea405ec6bdc0f049cd2534f0834ae82df1abdedc7b003e6c9fe24","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2000:s4","SECTION","4",null,[],null,2811,3410,2,2,null,"8088c9ffbb88f4963330092e18bfec74f4229461b74ffe503132c7347261c710","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2000:s4.1","SUBSECTION","1","stamp-sindh-am-2000:s4",[],null,2878,3410,2,2,null,"25d0142aade79eb9fac28149d0c0617008e8f6f39791fd90e28011e4bbb7caaf","en","NATIVE_TEXT",[]]
+]}

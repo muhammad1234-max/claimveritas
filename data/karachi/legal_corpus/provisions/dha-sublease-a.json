@@ -1,0 +1,4 @@
+{"document_id":"dha-sublease-a","instrument_id":"dha-sublease-a","document_sha256":"0a9f50c5e29285837200f3b490a2477ac0d6849e79d0b466357b08a3bff22019","report":{"structure":"PAGES","units":2,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["dha-sublease-a:p1","PAGE","1",null,[],null,0,2265,1,1,null,"83ed729d6fa4dbac4dc64be67ce08e5fbd32c382cf29de260dd0995cc6ee93df","en","NATIVE_TEXT",[]],
+["dha-sublease-a:p2","PAGE","2",null,[],null,2267,2782,2,2,null,"5427b25346602c2ee205aa275c3afe803fc37840b066a61f10ce3c3adb28dd58","en","NATIVE_TEXT",[]]
+]}

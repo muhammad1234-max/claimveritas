@@ -1,0 +1,12 @@
+{"document_id":"high-density-rules-2011","instrument_id":"high-density-rules-2011","document_sha256":"07cc63a273f57739bdae397aae8080b48f5629e26dbe434069e18df0cc5254fc","report":{"structure":"SECTIONS","units":10,"missing_numbers":[],"contents_entries":11,"contents_not_found":["11"]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["high-density-rules-2011:r1","RULE","1",null,[],"Short title and commencement",775,970,2,2,"2","40b8b5af07421aa4ab19b7e7f267526e2d1150501a5ccafc8aadbab5c6c2f139","en","NATIVE_TEXT",[]],
+["high-density-rules-2011:r2","RULE","2",null,[],"Definition",971,1224,2,2,"2","14d76f9471a7ad538807f57ee1c60400c1c3ce6522e55addfb70c5140ef02159","en","NATIVE_TEXT",[]],
+["high-density-rules-2011:r3","RULE","3",null,[],"Amalgamation of Plots",1225,1609,2,2,"2","bf2fce5a79ef12878ee860932e3a4022b9094850ad5f55c5ba8299fc048f6dd9","en","NATIVE_TEXT",[]],
+["high-density-rules-2011:r4","RULE","4",null,[],"Change of Land use",1610,1777,2,2,"2","7813b7a7528d5852f1f758304b6d2664ff4cd0ece98a6a4712a9c6b4a2b55ddd","en","NATIVE_TEXT",[]],
+["high-density-rules-2011:r5","RULE","5",null,[],"Recreation Spaces",1778,2052,2,2,"2","64434af8cf90111af4ea4a62b79af0040ae3f4a42b38f114a8cda35b6995567f","en","NATIVE_TEXT",[]],
+["high-density-rules-2011:r6","RULE","6",null,[],"Height related setbacks of buildings",2053,2239,2,3,"2","80a6f029fee95088e39151ae7b49bb007d7ca2e406f01ac4fb24335cfcde7e11","en","NATIVE_TEXT",[]],
+["high-density-rules-2011:r7","RULE","7",null,[],"Commercial (Building Bulk Standards)",2240,2279,3,3,"3","844478b2092043614a2eff04ee63c6a189a4831471f43ab889e3002758b5d046","en","NATIVE_TEXT",[]],
+["high-density-rules-2011:r8","RULE","8",null,[],"Residential/Flat Sites",2280,2306,3,3,"3","30e59437f88a71f8f43db0f3976cb22a3ff879de285f1c0b59b50889a7350362","en","NATIVE_TEXT",[]],
+["high-density-rules-2011:r9","RULE","9",null,[],"Parking requirements",2307,2908,3,3,"3","c37c385eada9d87569eb69c59764fd80f95c2dcf363b1c1f641aa4e111445001","en","NATIVE_TEXT",[]],
+["high-density-rules-2011:r10","RULE","10",null,[],"Conditions to be fulfilled",2910,6404,3,5,"3","f2249579f02b7c0920cde0ec4b209c56f8bb222798c32a2a657124a5770f0c90","en","OCR_UNVERIFIED",[]]
+]}

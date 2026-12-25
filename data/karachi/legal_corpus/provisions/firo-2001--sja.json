@@ -1,0 +1,3 @@
+{"document_id":"firo-2001--sja","instrument_id":"firo-2001","document_sha256":"409aee6bd0f2f253e0601510db0f5e3155dc5529b7d5f922311632591c9e2cb4","report":{"structure":"PAGES","units":1,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["firo-2001--sja:p1","PAGE","1",null,[],null,0,57765,1,1,null,"a5615b9e1c5d9cdf465ff986e56099dba97174ccafb1929fc8b2279a02cc33c0","en","NATIVE_TEXT",["HAS_PROVISO","HAS_EXPLANATION"]]
+]}

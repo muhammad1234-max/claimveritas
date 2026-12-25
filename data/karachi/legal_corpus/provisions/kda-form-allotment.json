@@ -1,0 +1,7 @@
+{"document_id":"kda-form-allotment","instrument_id":"kda-form-allotment","document_sha256":"590c49f9d6a449081402fcf86597ef745c9ceef3c0afdffca60f8e19e632c2de","report":{"structure":"PAGES","units":5,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-form-allotment:p1","PAGE","1",null,[],null,0,411,1,1,null,"0a80f394be7d5a78805b10b24f3f2843ae6c21093d74bf043744d0ff083c1756","en","OCR_UNVERIFIED",[]],
+["kda-form-allotment:p2","PAGE","2",null,[],null,413,1569,2,2,null,"c84a4aa74548d7f69ad7ea5e1a7d465bc7c0a6a9fc77220b12889aa41717569a","en","REQUIRES_REVIEW",[]],
+["kda-form-allotment:p3","PAGE","3",null,[],null,1571,4204,3,3,null,"1e63c7070bcaba664ae10a0a81e696ba6fca5946e70939477098428281b8bf1b","en","REQUIRES_REVIEW",[]],
+["kda-form-allotment:p4","PAGE","4",null,[],null,4206,10514,4,4,null,"2c060fdf85b4a6f77ff91e05d279122c03ce4339be57bd3a57b059b6c5a1a46f","en","REQUIRES_REVIEW",[]],
+["kda-form-allotment:p5","PAGE","5",null,[],null,10517,11544,5,5,"0904","76b65b5b172e898af11dd8d9a1c229ddcc9c2b72877de20d81126118e17640ca","en","REQUIRES_REVIEW",[]]
+]}

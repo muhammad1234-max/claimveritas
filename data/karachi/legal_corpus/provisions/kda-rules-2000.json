@@ -1,0 +1,10 @@
+{"document_id":"kda-rules-2000","instrument_id":"kda-rules-2000","document_sha256":"2d611ccaeaf7449dc3f2786eb7746b177bc4233643039538709278622da22d82","report":{"structure":"SECTIONS","units":5,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-rules-2000:s1","SECTION","1",null,[],"Short title and commencement",1069,4208,1,4,"13","50d5304451233163a6b9fb7933a667f380ec010866e675fe9520c138ed496d1b","en","OCR_UNVERIFIED",[]],
+["kda-rules-2000:s1.1","SUBSECTION","1","kda-rules-2000:s1",[],null,1104,1189,1,1,"13","9abbb6a90799d33c6b75533be23d31c0dcc747ff06d173fa75052ae7a1922e04","en","OCR_UNVERIFIED",[]],
+["kda-rules-2000:s1.2","SUBSECTION","2","kda-rules-2000:s1",[],null,1190,4208,1,4,"13","d2e7caf0218c6c91eaf36a76d95d10d5e408324b5a2bc9731a9d5cb2d04f9f0e","en","OCR_UNVERIFIED",[]],
+["kda-rules-2000:s2","SECTION","2",null,[],"Definitions",4209,4915,4,4,null,"6f8f7d9e66bbda281acc72e1a956f932151693abc6f871c3d7256a770a67cd20","en","OCR_UNVERIFIED",[]],
+["kda-rules-2000:s3","SECTION","3",null,[],"Cancellation of allotments, conversions and exchanges",4916,5458,4,4,null,"2da4d4a01977ad66a7b966ecb157585086f5499d3c0a89c0bec783bc2dacce32","en","OCR_UNVERIFIED",[]],
+["kda-rules-2000:s4","SECTION","4",null,[],"Assessment of loss",5459,6361,4,5,null,"8f2415798c72b4a8e8f2d08434106f263eac625f2f4b8e051cf9eb5a7150926d","en","REQUIRES_REVIEW",[]],
+["kda-rules-2000:s4.1","SUBSECTION","1","kda-rules-2000:s4",[],null,5484,6361,4,5,null,"44b8390f6adb21643da68a691d9d5ab5cb1e0ab8af7051314c56550aa8af3d4f","en","REQUIRES_REVIEW",[]],
+["kda-rules-2000:s5","SECTION","5",null,[],null,6362,7088,5,6,null,"603a2eb0379126b587defa529081d9e3e700f2759e346c3058b49cad3ce8d7f1","en","REQUIRES_REVIEW",[]]
+]}

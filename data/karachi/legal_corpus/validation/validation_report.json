@@ -1,0 +1,64 @@
+{
+ "problems": [],
+ "provisions": 40840,
+ "kinds": {
+  "ARTICLE": 609,
+  "CLAUSE": 8853,
+  "ORDER": 52,
+  "PAGE": 527,
+  "PARAGRAPH": 1431,
+  "REGULATION": 8045,
+  "RULE": 896,
+  "SCHEDULE": 91,
+  "SCHEDULE_ITEM": 1437,
+  "SECTION": 7852,
+  "SUBSECTION": 11047
+ },
+ "citations_checked": 40661,
+ "citations_failed": [],
+ "text_status": {
+  "NATIVE_TEXT": 36367,
+  "OCR_UNVERIFIED": 3612,
+  "PARTIALLY_VERIFIED": 8,
+  "REQUIRES_REVIEW": 610,
+  "UNREADABLE": 179,
+  "VISUALLY_VERIFIED": 64
+ },
+ "ai_use": {
+  "EXACT_QUOTATION": 27568,
+  "HISTORICAL_ONLY": 5433,
+  "QUALIFIED_RETRIEVAL": 4902,
+  "QUARANTINED": 952,
+  "REFERENCE_ONLY": 1985
+ },
+ "duplicate_files": {
+  "285efdf1256266144a23223ebcfbe266ccddc52df97e515b33120c011da3f696": [
+   "kbtpr-am-r-am-4-feb-2019",
+   "kbtpr-am-r-am-4-feb-2019-b"
+  ],
+  "3654b28565c940f2c22f8e96c6c489e9d73da656685688da300d102048e44364": [
+   "kbtpr-am-notification-dated-24-01-2020",
+   "kbtpr-am-r-am-24-jan-2020"
+  ],
+  "599d7a3f8d3642029a8f50da978980ba770b1e7d9d5bd1ddc912f1dc54639daa": [
+   "kbtpr-am-the-sindh-govt-gazette",
+   "sbca-fees-notification"
+  ],
+  "7bdbb1d2f9cca4503cee516590b5e642016a75b6c3d19167a09d40b1c303d4dd": [
+   "kbtpr-am-20190705195137",
+   "kbtpr-am-20190705195137-20"
+  ],
+  "8153ec90bc00223fada25cb4fda4dbefb9b29a24a5c5d66a3a6d1b875283e889": [
+   "dha-bctp-2020-approved",
+   "dha-bylaws-2020-revised"
+  ],
+  "96d21dc18007faa96899965293a5ebc761c3240a65deb609a622d2ee6420b276": [
+   "kbtpr-am-notification-dated-27-01-2020",
+   "kbtpr-am-r-am-27-jan-2020"
+  ],
+  "e80c66ac1bbfabe6096beec948916b98c5ac8a04f43071569a9324fa7de23646": [
+   "kbtpr-am-r-am-02-feb-2018",
+   "kbtpr-am-r-am-02-feb-2018-b"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{"document_id":"shc-suit-1724-2009","instrument_id":"shc-suit-1724-2009","document_sha256":"ab6087076a1e9bad64958500247164237a2c42ed78164f71070c9f6d0ad10c12","report":{"structure":"SECTIONS","units":20,"missing_numbers":[1],"contents_entries":5,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["shc-suit-1724-2009:para2","PARAGRAPH","2",null,[],"P L D 1964 Supreme Court page-329",4577,5005,3,4,"3","b4d7154bd9eacd63fdf123b55d90957312b6118cf02103ef4b418f5c6ffcff32","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para3","PARAGRAPH","3",null,[],"S B L R 2017 Sindh page-105",5006,6384,4,4,"4","1438db974cd31caa0e2ed004e43ec60f009b38e12bf1b15941f1ae2daa40eb25","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para4","PARAGRAPH","4",null,[],"P L D 2007 Lahore page-180",6386,7106,4,5,"4","89fe213b4566a2bbe4463b9e7ef331ea579125bf7c2b80501e8a8187beee05e7","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para5","PARAGRAPH","5",null,[],"P L D 1976 Supreme Court page-37",7107,7342,5,5,"5","fc9f8f199b0c10358c3db57e581fcf7d72e2fa0a72ee4b696517180c7fea612f","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para6","PARAGRAPH","6",null,[],"P L D 1976 Supreme Court page-208",7343,8122,5,5,"5","3b6b4da713cdb8ca9fde138e79ab09fc879c5c5ba54b6bf99ad63d603461a35b","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para7","PARAGRAPH","7",null,[],null,8124,8908,5,6,"5","428184026b157d4986d14019b6a5da45d2cde4b4cda7ccaa605ceebd1960def5","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para8","PARAGRAPH","8",null,[],null,8910,9334,6,6,"6","80964eb8da8a9f557fbb305e0fbcf5a8b6261539c801a2d05f96ebad71b33478","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para9","PARAGRAPH","9",null,[],null,9335,10247,6,6,"6","4eb82e0b700cb1e2d5d1759ff4d8bc90cb07bbc1e23f7c12b685288638e944fc","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para10","PARAGRAPH","10",null,[],null,10249,11584,6,7,"6","6e5249ed0688fafce29b3301cf9e478dc10011525596363774586ba95aff5258","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para11","PARAGRAPH","11",null,[],null,11586,12184,7,7,"7","e6188558c9718cf67ca6da268fedad5ffa6f4c4ddf2b9f08b1a84096aee818aa","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para12","PARAGRAPH","12",null,[],null,12185,12505,7,8,"7","56e583ca15b88dac8cbc13f0dfa4cb46f23b586e69f0e3f3647ddf7345735668","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para13","PARAGRAPH","13",null,[],null,12506,16691,8,10,"8","463986565c4f86fe60d90c8d4a6cfcd8f4899c30aa8f4e5501d0ebd490422b18","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para14","PARAGRAPH","14",null,[],null,16693,17414,10,10,"10","6f1cd16d400488186dd1fc0d4afb73a545e1799f04a663720946668f59b2451b","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para15","PARAGRAPH","15",null,[],null,17415,20817,10,11,"10","2f2e3a5ce4aa04870c5301db9a7dd0e9cee2586addc38b2977e6e2fae24a51ee","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para16","PARAGRAPH","16",null,[],null,20818,21843,11,12,"11","60baf97d33b77cb23be763d7b54576cfb3977f579f8c2ea67fcde734a0f82121","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para17","PARAGRAPH","17",null,[],null,21844,22678,12,12,"12","21e5650d5db87e8876f6dfc5564eafb999145ecc5eece2c93d761418eba1cd87","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para18","PARAGRAPH","18",null,[],null,22679,22785,12,12,"12","9b992597845d528cee1ad43aeb8bdae18b842ac2853f6ff2ae807a391dc5e9ca","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para19","PARAGRAPH","19",null,[],null,22787,23178,12,13,"12","ae42c99c5a42593d117a981fff2ae19a651fd5a46737a1e72f34846afd94c69d","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para20","PARAGRAPH","20",null,[],null,23180,24262,13,13,"13","6891ce52b383fd08339ef1371d597d0775487b87c8da2f8edc8deb2f39cdefc4","en","NATIVE_TEXT",[]],
+["shc-suit-1724-2009:para21","PARAGRAPH","21",null,[],null,24263,24426,13,13,"13","268fa7bb219ca9e7b0d704a8da6287552441e4b70dcad33911be7752f7aaba5b","en","NATIVE_TEXT",[]]
+]}

@@ -1,0 +1,7 @@
+{"document_id":"land-control-karachi-1952-am-1972","instrument_id":"land-control-karachi-1952-am-1972","document_sha256":"e0526a4dd5e417ad440465869aac1e3e612d1aa73ce0bd1cd49d2e6176c4f1bc","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["land-control-karachi-1952-am-1972:s1","SECTION","1",null,[],null,420,581,1,1,null,"9d5381922e675caff01e73d3df636311cb621500fe87ddcec417fd5265ddc84d","en","NATIVE_TEXT",[]],
+["land-control-karachi-1952-am-1972:s1.1","SUBSECTION","1","land-control-karachi-1952-am-1972:s1",[],null,423,513,1,1,null,"5c1fb1a2dbec65a82ae56fc5e30f1a72a478a3dc685fd07388df5f16048ba243","en","NATIVE_TEXT",[]],
+["land-control-karachi-1952-am-1972:s1.2","SUBSECTION","2","land-control-karachi-1952-am-1972:s1",[],null,514,581,1,1,null,"8874cdb4fb019d1f66a181e3c09c3722a8e1b5f86bf54e3ce50208c486321286","en","NATIVE_TEXT",[]],
+["land-control-karachi-1952-am-1972:s2","SECTION","2",null,[],null,582,1064,1,1,null,"899c3f5bce978ecded9163a3f657cfcaa6b40efc829bc176cc08d7d2304be75c","en","NATIVE_TEXT",[]],
+["land-control-karachi-1952-am-1972:s3","SECTION","3",null,[],"The Land Control (Karachi Division) (Sind Amendment) Ordinance, 1972, is hereby repealed. Repeal",1065,1165,1,1,null,"681f19dce34fb5f2c5009937ea27dbe1bcba728e40cd115063fff8eb0d8e1d28","en","NATIVE_TEXT",[]]
+]}

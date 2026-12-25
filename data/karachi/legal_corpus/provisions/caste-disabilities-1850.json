@@ -1,0 +1,4 @@
+{"document_id":"caste-disabilities-1850","instrument_id":"caste-disabilities-1850","document_sha256":"824458b473b2abe3ded700619ca6aef50f07fedf5f1cdab3acb66f6efdda7d2e","report":{"structure":"PAGES","units":2,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["caste-disabilities-1850:p1","PAGE","1",null,[],null,0,187,1,1,"1","6925269cf2e35ef7b8fe46bdb9ca21f1f36fac9330ce77cdec0af3892819a821","en","NATIVE_TEXT",[]],
+["caste-disabilities-1850:p2","PAGE","2",null,[],null,189,3379,2,2,"2","5123ac7a078f1b8dbebfa35e2e60fa3b09bba7f5327ca9fe73323907e8809897","en","NATIVE_TEXT",["EDITOR_NOTE_INSIDE"]]
+]}

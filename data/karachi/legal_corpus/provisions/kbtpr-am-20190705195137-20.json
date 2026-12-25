@@ -1,0 +1,10 @@
+{"document_id":"kbtpr-am-20190705195137-20","instrument_id":"kbtpr-am-20190705195137-20","document_sha256":"7bdbb1d2f9cca4503cee516590b5e642016a75b6c3d19167a09d40b1c303d4dd","report":{"structure":"SECTIONS","units":2,"missing_numbers":[2],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-20190705195137-20:s1","SECTION","1",null,["PART-1"],null,961,4633,1,3,null,"93c07092831de60e99adb7b2ceb6e37faddfd35b37b95b0455eaeebcfe7e59b5","en","OCR_UNVERIFIED",["HAS_PROVISO"]],
+["kbtpr-am-20190705195137-20:s1.a","CLAUSE","a","kbtpr-am-20190705195137-20:s1",["PART-1"],null,1728,2882,2,2,null,"8be13c756311fc069402da8ec4e7473c8d66406fc38de6d8533f51a9e879e31f","en","OCR_UNVERIFIED",["HAS_PROVISO"]],
+["kbtpr-am-20190705195137-20:s1.b","CLAUSE","b","kbtpr-am-20190705195137-20:s1",["PART-1"],null,2883,3331,2,2,null,"7356b4e7891e55e3e973d9fcd55aae941a4ab40686db504166755b36e6aa3934","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-20190705195137-20:s1.c","CLAUSE","c","kbtpr-am-20190705195137-20:s1",["PART-1"],null,3332,4048,2,2,null,"d5b32ba75899a4ab929799c70ccd787ccd12be1161664cd9570670e797e59ba0","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-20190705195137-20:s1.d","CLAUSE","d","kbtpr-am-20190705195137-20:s1",["PART-1"],null,4050,4182,3,3,"3","9643236d43a9dff0308b93c86edb84afe64d9f8bf586f073f82ff86513653e07","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-20190705195137-20:s1.e","CLAUSE","e","kbtpr-am-20190705195137-20:s1",["PART-1"],null,4183,4287,3,3,"3","d475c44da1ea0da92527b4a0ef1dc831de3f4690e7ebc4d29ca5b0306029cfda","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-20190705195137-20:s1.f","CLAUSE","f","kbtpr-am-20190705195137-20:s1",["PART-1"],null,4288,4633,3,3,"3","64f0c6a12faa669b174d0881be6b52f94b600297cc603bb8988e06eb155f225b","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-20190705195137-20:s3","SECTION","3",null,["PART-1"],"PS to Secretary to Local Government. -1",4634,4887,3,3,"3","abe0bb1a981d19d8b805f32c1ec99f4d66f0e28fa4e91cf382ba543559227f52","en","OCR_UNVERIFIED",[]]
+]}

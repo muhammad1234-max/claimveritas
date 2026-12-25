@@ -1,0 +1,3 @@
+{"document_id":"shc-cr-rev-57-2021","instrument_id":"shc-cr-rev-57-2021","document_sha256":"0d4adb8b750465e98931b6f674c36ebc4c200f846b146c6e1ab4720d1f9d68a9","report":{"structure":"PAGES","units":1,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["shc-cr-rev-57-2021:p1","PAGE","1",null,[],null,0,20327,1,1,null,"2a75ac1050ffd07bc13ed2c95555b789cd372499d5f8b75c186f36c949e084f3","en","NATIVE_TEXT",[]]
+]}

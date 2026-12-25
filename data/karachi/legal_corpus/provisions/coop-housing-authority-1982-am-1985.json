@@ -1,0 +1,5 @@
+{"document_id":"coop-housing-authority-1982-am-1985","instrument_id":"coop-housing-authority-1982-am-1985","document_sha256":"a1a4026c6e88d7ad1e57bb59bc4d03e241c4980bd21e9cb64570bc3132871124","report":{"structure":"SECTIONS","units":2,"missing_numbers":[1],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["coop-housing-authority-1982-am-1985:s2","SECTION","2",null,[],null,556,957,1,1,null,"7c5788f8a6d9dc929ccd6d582b33e8012a61f1a08e2025f2eb7ed7d9b9bbf255","en","NATIVE_TEXT",[]],
+["coop-housing-authority-1982-am-1985:s3","SECTION","3",null,[],"In the said Ordinance, after section 14, the following section 14-A shall be inserted",958,1352,1,1,null,"c894d7d1e5cc9b5624c5d7eb34280ef40ec524023acb4c0f055c310e37345188","en","NATIVE_TEXT",[]],
+["coop-housing-authority-1982-am-1985:s3.1","SUBSECTION","1","coop-housing-authority-1982-am-1985:s3",[],null,1332,1352,1,1,null,"b0b78243467209a8ae8483e63e67ea9a626136fe75f391d8a7e5a8d2bb041623","en","NATIVE_TEXT",[]]
+]}

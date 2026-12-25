@@ -1,0 +1,6 @@
+{"document_id":"civil-courts-1962-am-1996","instrument_id":"civil-courts-1962-am-1996","document_sha256":"2eba79e720b71ea4f4682fc2f41f05a927cc7608480f2ea7fed86a9d4a2ead46","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["civil-courts-1962-am-1996:s1","SECTION","1",null,[],null,302,446,1,1,null,"bd6410850ddd912acc3b245d69528d1ed7d894da046eba3414b09ae6424ff1e9","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1996:s1.1","SUBSECTION","1","civil-courts-1962-am-1996:s1",[],null,305,378,1,1,null,"071ebc21b793d16cce95c3c2201d82c030e0650ebc9d9bf39bde43086f514ade","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1996:s1.2","SUBSECTION","2","civil-courts-1962-am-1996:s1",[],null,379,446,1,1,null,"8874cdb4fb019d1f66a181e3c09c3722a8e1b5f86bf54e3ce50208c486321286","en","NATIVE_TEXT",[]],
+["civil-courts-1962-am-1996:s2","SECTION","2",null,[],"In the Sind Civil Courts Ordinance, 1962, in section 7, for the proviso, the following shall be substituted",447,950,1,1,null,"0b0a7526d55c0821d4de230c4e9066308662f77b24ba0d6a9e37284f7b6c5dd1","en","NATIVE_TEXT",["HAS_PROVISO"]]
+]}

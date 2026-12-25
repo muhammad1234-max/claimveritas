@@ -1,0 +1,1967 @@
+{
+ "instruments": [
+  {
+   "title": "Federal Laws (Revision and Declaration) Ordinance, 1981",
+   "mentions": 33,
+   "instruments": 15,
+   "examples": [
+    "antiquities-1975",
+    "court-fees-1870",
+    "easements-1882",
+    "evacuee-katchi-1972",
+    "evacuee-trust-1975"
+   ]
+  },
+  {
+   "title": "Leased Areas (Laws) Order, 1950",
+   "mentions": 13,
+   "instruments": 13,
+   "examples": [
+    "arbitration-1940",
+    "cpc-1908",
+    "general-clauses-1897",
+    "guardians-wards-1890",
+    "limitation-1908"
+   ]
+  },
+  {
+   "title": "Sindh Local Government Ordinance, 2001",
+   "mentions": 27,
+   "instruments": 12,
+   "examples": [
+    "colonization-1912-am-2005",
+    "disposal-urban-land-2002",
+    "encroachment-2010",
+    "goth-abad-1987",
+    "goth-abad-1987-am-2008"
+   ]
+  },
+  {
+   "title": "Companies Ordinance, 1984",
+   "mentions": 80,
+   "instruments": 11,
+   "examples": [
+    "benami-2017",
+    "colonization-1912-am-2005",
+    "competition-2010",
+    "constitution-1973",
+    "ito-2001"
+   ]
+  },
+  {
+   "title": "Customs Act, 1969",
+   "mentions": 76,
+   "instruments": 9,
+   "examples": [
+    "antiquities-1975",
+    "court-fees-1870",
+    "finance-act-2026",
+    "general-clauses-1897",
+    "ito-2001"
+   ]
+  },
+  {
+   "title": "Services Act, 2011",
+   "mentions": 8,
+   "instruments": 8,
+   "examples": [
+    "sindh-finance-am-2013",
+    "sindh-finance-am-2014",
+    "sindh-finance-am-2015",
+    "sindh-finance-am-2017",
+    "sindh-finance-am-2019"
+   ]
+  },
+  {
+   "title": "Pakistan Army Act, 1952",
+   "mentions": 12,
+   "instruments": 7,
+   "examples": [
+    "cantonments-1924",
+    "cantonments-ordinance-2002",
+    "cpc-1908",
+    "ppc-1860",
+    "stamp-1899"
+   ]
+  },
+  {
+   "title": "Central Laws (Statute Reform) Ordinance, 1960",
+   "mentions": 10,
+   "instruments": 7,
+   "examples": [
+    "cpc-1908",
+    "easements-1882",
+    "general-clauses-1897",
+    "limitation-1908",
+    "ppc-1860"
+   ]
+  },
+  {
+   "title": "Companies Act, 2017",
+   "mentions": 86,
+   "instruments": 6,
+   "examples": [
+    "ict-real-estate-2020",
+    "ito-2001",
+    "ito-2001-to-2025",
+    "sindh-coop-2020",
+    "stamp-1899"
+   ]
+  },
+  {
+   "title": "Chartered Accountants Ordinance, 1961",
+   "mentions": 21,
+   "instruments": 6,
+   "examples": [
+    "benami-2017",
+    "ito-2001",
+    "ito-2001-to-2025",
+    "kda-rules-1962-03-27",
+    "sindh-finance-am-2013"
+   ]
+  },
+  {
+   "title": "Banking Companies Ordinance, 1962",
+   "mentions": 20,
+   "instruments": 6,
+   "examples": [
+    "benami-2017",
+    "finance-act-2026",
+    "firo-2001",
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Pakistan Air Force Act, 1953",
+   "mentions": 8,
+   "instruments": 6,
+   "examples": [
+    "cantonments-1924",
+    "cantonments-ordinance-2002",
+    "ppc-1860",
+    "stamp-1899",
+    "stamp-sindh"
+   ]
+  },
+  {
+   "title": "Sind Local Government Ordinance, 1979",
+   "mentions": 8,
+   "instruments": 6,
+   "examples": [
+    "goth-abad-1987",
+    "goth-abad-1987-am-2008",
+    "katchi-abadis-1987",
+    "land-revenue-1967-am-1980",
+    "sbco-1979"
+   ]
+  },
+  {
+   "title": "Hyderabad Development Authority Act, 1976",
+   "mentions": 7,
+   "instruments": 6,
+   "examples": [
+    "coastal-1994",
+    "lyari-da-1993",
+    "lyari-da-1993-am-2013",
+    "malir-da-1993",
+    "malir-da-1993-am-2013"
+   ]
+  },
+  {
+   "title": "Land Improvement Loans Act, 1883",
+   "mentions": 7,
+   "instruments": 6,
+   "examples": [
+    "registration-1908",
+    "registration-sindh",
+    "stamp-1899",
+    "stamp-sindh",
+    "stamp-sindh-am-2002-4"
+   ]
+  },
+  {
+   "title": "CNG Safety Rules, 1992",
+   "mentions": 6,
+   "instruments": 6,
+   "examples": [
+    "clifton-bylaws-2007",
+    "dha-bctp-2020",
+    "dha-bctp-2020-approved",
+    "dha-bylaws-2020-revised",
+    "dha-city-bylaws"
+   ]
+  },
+  {
+   "title": "Companies Act, 1913",
+   "mentions": 6,
+   "instruments": 6,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025",
+    "kda-rules-1962-03-27",
+    "land-acquisition-1894",
+    "land-revenue-1967"
+   ]
+  },
+  {
+   "title": "Sales Tax Act, 1990",
+   "mentions": 112,
+   "instruments": 5,
+   "examples": [
+    "finance-act-2026",
+    "ito-2001",
+    "ito-2001-to-2025",
+    "sindh-finance-am-2013",
+    "sindh-finance-am-2025"
+   ]
+  },
+  {
+   "title": "Cost and Management Accountants Act, 1966",
+   "mentions": 19,
+   "instruments": 5,
+   "examples": [
+    "benami-2017",
+    "ito-2001",
+    "ito-2001-to-2025",
+    "sindh-finance-am-2013",
+    "sindh-finance-am-2015"
+   ]
+  },
+  {
+   "title": "Civil Servants Act, 1973",
+   "mentions": 17,
+   "instruments": 5,
+   "examples": [
+    "cantonments-1924",
+    "fcc-c-p-l-a-no-2799-of-2023",
+    "fcc-f-c-p-l-a-no-781-of-2026",
+    "kpt-1886",
+    "nphda-2020"
+   ]
+  },
+  {
+   "title": "Anti-Money Laundering Act, 2010",
+   "mentions": 15,
+   "instruments": 5,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025",
+    "sindh-coop-2020",
+    "sindh-trusts-2020",
+    "sindh-waqf-2020"
+   ]
+  },
+  {
+   "title": "Sindh Local Government Ordinance, 1979",
+   "mentions": 14,
+   "instruments": 5,
+   "examples": [
+    "goth-abad-1987-am-2023",
+    "kda-rules-1999",
+    "sbco-1979",
+    "shc-suit-2389-2014",
+    "shc-suit-754-2024"
+   ]
+  },
+  {
+   "title": "Federal Laws (Revision and Declaration) Act, 1951",
+   "mentions": 11,
+   "instruments": 5,
+   "examples": [
+    "cpc-1908",
+    "general-clauses-1897",
+    "guardians-wards-1890",
+    "majority-1875",
+    "ppc-1860"
+   ]
+  },
+  {
+   "title": "Repealing Act, 1938",
+   "mentions": 10,
+   "instruments": 5,
+   "examples": [
+    "guardians-wards-1890",
+    "land-acquisition-1894",
+    "railways-1890",
+    "registration-1908",
+    "revenue-jurisdiction-1876"
+   ]
+  },
+  {
+   "title": "First Schedule to the Customs Act, 1969",
+   "mentions": 9,
+   "instruments": 5,
+   "examples": [
+    "finance-act-2026",
+    "ito-2001",
+    "ito-2001-to-2025",
+    "sindh-finance-am-2017",
+    "sindh-finance-am-2025"
+   ]
+  },
+  {
+   "title": "Pakistan Navy Ordinance, 1961",
+   "mentions": 6,
+   "instruments": 5,
+   "examples": [
+    "cantonments-1924",
+    "cpc-1908",
+    "ppc-1860",
+    "stamp-1899",
+    "stamp-sindh"
+   ]
+  },
+  {
+   "title": "Repealing and Amending Act, 1914",
+   "mentions": 6,
+   "instruments": 5,
+   "examples": [
+    "cpc-1908",
+    "general-clauses-1897",
+    "land-acquisition-1894",
+    "stamp-1899",
+    "stamp-sindh"
+   ]
+  },
+  {
+   "title": "National Database and Registration Authority Ordinance, 2000",
+   "mentions": 5,
+   "instruments": 5,
+   "examples": [
+    "federal-succession-certificates-2020",
+    "ito-2001",
+    "ito-2001-to-2025",
+    "land-revenue-1967-am-2026",
+    "sindh-succession-2021"
+   ]
+  },
+  {
+   "title": "Finance Act, 2022",
+   "mentions": 231,
+   "instruments": 4,
+   "examples": [
+    "fcc-c-p-l-a-1442-k-of-2022",
+    "ito-2001",
+    "ito-2001-to-2025",
+    "shc-const-p-132-2019"
+   ]
+  },
+  {
+   "title": "Insurance Ordinance, 2000",
+   "mentions": 30,
+   "instruments": 4,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025",
+    "sindh-finance-am-2013",
+    "sindh-finance-am-2019"
+   ]
+  },
+  {
+   "title": "Elections Act, 2017",
+   "mentions": 18,
+   "instruments": 4,
+   "examples": [
+    "cantonments-1924",
+    "slga-2013",
+    "slga-2013-am-2019",
+    "slga-2013-am-2021-b"
+   ]
+  },
+  {
+   "title": "Law Reforms Ordinance, 1972",
+   "mentions": 14,
+   "instruments": 4,
+   "examples": [
+    "cpc-1908",
+    "limitation-1908",
+    "ppc-1860",
+    "shc-h-c-a-318-2017"
+   ]
+  },
+  {
+   "title": "National Accountability Ordinance, 1999",
+   "mentions": 10,
+   "instruments": 4,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025",
+    "shc-const-p-518-2020",
+    "shc-cr-rev-57-2021"
+   ]
+  },
+  {
+   "title": "Electronic Transactions Ordinance, 2002",
+   "mentions": 8,
+   "instruments": 4,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025",
+    "land-revenue-1967-am-2026",
+    "qanun-e-shahadat-1984"
+   ]
+  },
+  {
+   "title": "Federal Board of Revenue Act, 2007",
+   "mentions": 8,
+   "instruments": 4,
+   "examples": [
+    "benami-2017",
+    "ito-2001",
+    "ito-2001-to-2025",
+    "sindh-finance-am-2013"
+   ]
+  },
+  {
+   "title": "City of Karachi Municipal Act, 1933",
+   "mentions": 7,
+   "instruments": 4,
+   "examples": [
+    "karachi-rent-1953",
+    "kda-order-1957",
+    "kpt-1886",
+    "shc-suit-754-2024"
+   ]
+  },
+  {
+   "title": "Negotiable Instruments Act, 1881",
+   "mentions": 7,
+   "instruments": 4,
+   "examples": [
+    "cpc-1908",
+    "limitation-1908",
+    "stamp-1899",
+    "stamp-sindh"
+   ]
+  },
+  {
+   "title": "Ports Act, 1908",
+   "mentions": 6,
+   "instruments": 4,
+   "examples": [
+    "kpt-1886",
+    "port-lands-1962",
+    "stamp-1899",
+    "stamp-sindh"
+   ]
+  },
+  {
+   "title": "Securities and Exchange Ordinance, 1969",
+   "mentions": 6,
+   "instruments": 4,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025",
+    "sindh-finance-am-2013",
+    "sindh-finance-am-2014"
+   ]
+  },
+  {
+   "title": "Banking Tribunals Ordinance, 1984",
+   "mentions": 5,
+   "instruments": 4,
+   "examples": [
+    "registration-1908",
+    "sindh-coop-1925",
+    "sindh-coop-2020",
+    "tpa-1882"
+   ]
+  },
+  {
+   "title": "Societies Act, 1925",
+   "mentions": 5,
+   "instruments": 4,
+   "examples": [
+    "kbtpr-2002",
+    "sbco-1979",
+    "sbco-1979-am-1982",
+    "sindh-regional-tpr"
+   ]
+  },
+  {
+   "title": "Local Authorities Loans Act, 1914",
+   "mentions": 4,
+   "instruments": 4,
+   "examples": [
+    "cantonments-1924",
+    "kpt-1886",
+    "stamp-1899",
+    "stamp-sindh"
+   ]
+  },
+  {
+   "title": "Mussalman Waqf Validating Act, 1913",
+   "mentions": 4,
+   "instruments": 4,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025",
+    "shc-const-p-401-2022",
+    "sindh-waqf-2020"
+   ]
+  },
+  {
+   "title": "Pakistan Telecommunication (Re-organization) Act, 1996",
+   "mentions": 4,
+   "instruments": 4,
+   "examples": [
+    "fcc-f-c-p-l-a-no-781-of-2026",
+    "ito-2001",
+    "ito-2001-to-2025",
+    "sindh-finance-am-2013"
+   ]
+  },
+  {
+   "title": "Sindh Board of Revenue Act, 1957",
+   "mentions": 4,
+   "instruments": 4,
+   "examples": [
+    "goth-abad-1987-am-2023",
+    "registration-sindh-am-2024",
+    "stamp-sindh",
+    "stamp-sindh-am-2023"
+   ]
+  },
+  {
+   "title": "Finance Act, 2024",
+   "mentions": 137,
+   "instruments": 3,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025",
+    "stamp-1899"
+   ]
+  },
+  {
+   "title": "Federal Excise Act, 2005",
+   "mentions": 52,
+   "instruments": 3,
+   "examples": [
+    "finance-act-2026",
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Sind Laws (Adaptation, Revision, Repeal and Declaration) Ordinance, 1955",
+   "mentions": 21,
+   "instruments": 3,
+   "examples": [
+    "revenue-jurisdiction-1876",
+    "sindh-coop-1925",
+    "sindh-hindu-heirs-1866"
+   ]
+  },
+  {
+   "title": "Karachi Building and Town Planning Regulations, 1979",
+   "mentions": 18,
+   "instruments": 3,
+   "examples": [
+    "kbtpr-2002",
+    "shc-const-p-6115-2023",
+    "shc-suit-754-2024"
+   ]
+  },
+  {
+   "title": "Building Control & Town Planning Regulations, 2020",
+   "mentions": 12,
+   "instruments": 3,
+   "examples": [
+    "dha-bctp-2020",
+    "dha-bctp-2020-approved",
+    "dha-bylaws-2020-revised"
+   ]
+  },
+  {
+   "title": "Constitution (Twenty-fifth Amendment) Act, 2018",
+   "mentions": 9,
+   "instruments": 3,
+   "examples": [
+    "constitution-1973",
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "State Bank of Pakistan Act, 1956",
+   "mentions": 9,
+   "instruments": 3,
+   "examples": [
+    "cpc-1908",
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Government of India Act, 1935",
+   "mentions": 7,
+   "instruments": 3,
+   "examples": [
+    "fcc-c-p-l-a-1442-k-of-2022",
+    "general-clauses-1897",
+    "shc-const-p-132-2019"
+   ]
+  },
+  {
+   "title": "Modaraba Companies and Modaraba (Floatation and Control) Ordinance, 1980",
+   "mentions": 7,
+   "instruments": 3,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025",
+    "sindh-finance-am-2013"
+   ]
+  },
+  {
+   "title": "Securities Act, 2015",
+   "mentions": 7,
+   "instruments": 3,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025",
+    "sindh-finance-am-2015"
+   ]
+  },
+  {
+   "title": "Zakat and Ushr Ordinance, 1980",
+   "mentions": 7,
+   "instruments": 3,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025",
+    "land-revenue-1967-am-1983"
+   ]
+  },
+  {
+   "title": "Income Tax Ordinance, 1979",
+   "mentions": 6,
+   "instruments": 3,
+   "examples": [
+    "fcc-c-p-l-a-1442-k-of-2022",
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "PDOHA Building Regulations, 2020",
+   "mentions": 6,
+   "instruments": 3,
+   "examples": [
+    "dha-bctp-2020",
+    "dha-bctp-2020-approved",
+    "dha-bylaws-2020-revised"
+   ]
+  },
+  {
+   "title": "Sind Land Revenue Code, 1879",
+   "mentions": 6,
+   "instruments": 3,
+   "examples": [
+    "land-revenue-1967",
+    "registration-1908",
+    "sindh-coop-1925"
+   ]
+  },
+  {
+   "title": "Merchant Shipping Act, 1894",
+   "mentions": 5,
+   "instruments": 3,
+   "examples": [
+    "general-clauses-1897",
+    "stamp-1899",
+    "stamp-sindh"
+   ]
+  },
+  {
+   "title": "Amending Act, 1891",
+   "mentions": 4,
+   "instruments": 3,
+   "examples": [
+    "revenue-jurisdiction-1876",
+    "specific-relief-1877",
+    "trusts-1882"
+   ]
+  },
+  {
+   "title": "Bombay Act, 1915",
+   "mentions": 4,
+   "instruments": 3,
+   "examples": [
+    "sbco-1979",
+    "sbco-1979-am-2013",
+    "sbco-1979-am-2014"
+   ]
+  },
+  {
+   "title": "Factories Act, 1934",
+   "mentions": 4,
+   "instruments": 3,
+   "examples": [
+    "cantonments-1924",
+    "slga-2013",
+    "slga-2013-am-2013"
+   ]
+  },
+  {
+   "title": "Ordinance. (3) The Karachi Building and Town Planning Regulations, 1979",
+   "mentions": 4,
+   "instruments": 3,
+   "examples": [
+    "sbco-1979",
+    "sbco-1979-am-1982",
+    "shc-suit-754-2024"
+   ]
+  },
+  {
+   "title": "Partnership Act, 1932",
+   "mentions": 4,
+   "instruments": 3,
+   "examples": [
+    "benami-2017",
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Sindh Co-op Societies Act, 1925",
+   "mentions": 4,
+   "instruments": 3,
+   "examples": [
+    "kbtpr-2002",
+    "kbtpr-am-r-am-14-nov-2007",
+    "sindh-regional-tpr"
+   ]
+  },
+  {
+   "title": "Supplementary Act, 1929",
+   "mentions": 4,
+   "instruments": 3,
+   "examples": [
+    "cpc-1908",
+    "hindu-disposition-1916",
+    "specific-relief-1877"
+   ]
+  },
+  {
+   "title": "(Recovery of Finances) Ordinance, 2001",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025",
+    "nphda-2020"
+   ]
+  },
+  {
+   "title": "Administrator-General’s Act, 1913",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "stamp-1899",
+    "stamp-sindh",
+    "succession-1925"
+   ]
+  },
+  {
+   "title": "Asset Management Companies Rules, 1995",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025",
+    "trusts-1882"
+   ]
+  },
+  {
+   "title": "Baluchistan States Union (Federal Laws) (Extension) Order, 1953",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "guardians-wards-1890",
+    "registration-1908",
+    "succession-1925"
+   ]
+  },
+  {
+   "title": "Building Control and Town Planning Regulations, 2020",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "dha-bctp-2020",
+    "dha-bctp-2020-approved",
+    "dha-bylaws-2020-revised"
+   ]
+  },
+  {
+   "title": "Central Excises and Salt Act, 1944",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "court-fees-1870",
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Chapter XXI of BC & TP Regulations, 2020",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "dha-bctp-2020",
+    "dha-bctp-2020-approved",
+    "dha-bylaws-2020-revised"
+   ]
+  },
+  {
+   "title": "DHA Regulations, 2020",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "dha-bctp-2020",
+    "dha-bctp-2020-approved",
+    "dha-bylaws-2020-revised"
+   ]
+  },
+  {
+   "title": "Delimitation of Constituencies Act, 1974",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "cantonments-ordinance-2002",
+    "slga-2013-am-2015",
+    "slga-2013-am-2019"
+   ]
+  },
+  {
+   "title": "In the Sindh Development and Maintenance of Infrastructure Cess Act, 2017",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "sindh-finance-am-2019",
+    "sindh-finance-am-2024",
+    "sindh-finance-am-2025"
+   ]
+  },
+  {
+   "title": "In the Sindh Finance Act, 2010",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "sindh-finance-am-2014",
+    "sindh-finance-am-2015",
+    "sindh-finance-am-2019"
+   ]
+  },
+  {
+   "title": "In the Sindh Motor Vehicles Taxation Act, 1958",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "sindh-finance-am-2019",
+    "sindh-finance-am-2024",
+    "sindh-finance-am-2025"
+   ]
+  },
+  {
+   "title": "Indian Army Act, 1911",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "stamp-1899",
+    "stamp-sindh",
+    "stamp-sindh-am-2002-4"
+   ]
+  },
+  {
+   "title": "Khairpur (Federal Laws) (Extension) Order, 1953",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "guardians-wards-1890",
+    "registration-1908",
+    "succession-1925"
+   ]
+  },
+  {
+   "title": "Legal Practitioners and Bar Councils Act, 1973",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "sindh-finance-am-2013",
+    "stamp-1899",
+    "stamp-sindh"
+   ]
+  },
+  {
+   "title": "Pakistan Defence Officers Housing Authority Karachi Building Control & Town Planning Regulations, 2020",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "dha-bctp-2020",
+    "dha-bctp-2020-approved",
+    "dha-bylaws-2020-revised"
+   ]
+  },
+  {
+   "title": "Pakistan Defence Officers Housing Authority Order, 1980",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "clifton-bylaws-2007",
+    "dha-city-bylaws",
+    "dha-city-bylaws-2017"
+   ]
+  },
+  {
+   "title": "Pursuant to the Town Planning and Building Control Rules, 2014",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "dha-bctp-2020",
+    "dha-bctp-2020-approved",
+    "dha-bylaws-2020-revised"
+   ]
+  },
+  {
+   "title": "Repealing and Amending Act, 1927",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "limitation-1908",
+    "registration-1908",
+    "succession-1925"
+   ]
+  },
+  {
+   "title": "Scheduled Districts Act, 1874",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "general-clauses-1897",
+    "specific-relief-1877",
+    "succession-1925"
+   ]
+  },
+  {
+   "title": "Shahadat Order, 1984",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "shc-r-a-civil-revision-106-2024",
+    "shc-suit-1040-2009",
+    "shc-suit-754-2024"
+   ]
+  },
+  {
+   "title": "Sindh Land Revenue Code, 1879",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "fcc-c-p-l-a-no-1130-k-of-2024",
+    "registration-sindh",
+    "sindh-coop-1925"
+   ]
+  },
+  {
+   "title": "Wealth Tax Act, 1963",
+   "mentions": 3,
+   "instruments": 3,
+   "examples": [
+    "fcc-c-p-l-a-1442-k-of-2022",
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2021",
+   "mentions": 492,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2020",
+   "mentions": 273,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2025",
+   "mentions": 262,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2019",
+   "mentions": 181,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2014",
+   "mentions": 150,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2015",
+   "mentions": 141,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2002",
+   "mentions": 125,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2005",
+   "mentions": 125,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2003",
+   "mentions": 117,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Tax Laws (Second Amendment) Ordinance, 2021",
+   "mentions": 108,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2008",
+   "mentions": 106,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2023",
+   "mentions": 103,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2006",
+   "mentions": 101,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2010",
+   "mentions": 101,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2026",
+   "mentions": 98,
+   "instruments": 2,
+   "examples": [
+    "finance-act-2026",
+    "ito-2001"
+   ]
+  },
+  {
+   "title": "Finance (Amendment) Ordinance, 2009",
+   "mentions": 96,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance (Amendment) Ordinance, 2010",
+   "mentions": 93,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2013",
+   "mentions": 67,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2016",
+   "mentions": 65,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Income Tax (Amendment) Ordinance, 2021",
+   "mentions": 62,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2017",
+   "mentions": 60,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2018",
+   "mentions": 55,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2004",
+   "mentions": 50,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2012",
+   "mentions": 45,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Tax Laws (Amendment) Ordinance, 2021",
+   "mentions": 43,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Voluntary Pension System Rules, 2005",
+   "mentions": 41,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Division XXI of Part IV of the First Schedule to the Income Tax Ordinance, 2001",
+   "mentions": 39,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2009",
+   "mentions": 37,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Supplementary (Second Amendment) Act, 2019",
+   "mentions": 36,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2011",
+   "mentions": 34,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance (Supplementary) Act, 2022",
+   "mentions": 25,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Act, 2007",
+   "mentions": 25,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Real Estate Investment Trust Regulations, 2015",
+   "mentions": 16,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Real Estate Investment Trust Rules, 2006",
+   "mentions": 16,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Special Technology Zones Authority Act, 2021",
+   "mentions": 16,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Tax Laws (Amendment) Act, 2023",
+   "mentions": 14,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Export Processing Zones Authority Ordinance, 1980",
+   "mentions": 12,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Tax Laws (Amendment) Ordinance, 2020",
+   "mentions": 12,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Tax Laws (Second Amendment) Ordinance, 2022",
+   "mentions": 12,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Income Tax Rules, 2002",
+   "mentions": 10,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "International Finance Corporation Act, 1956",
+   "mentions": 10,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Pakistan Water and Power Development Authority Act, 1958",
+   "mentions": 10,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Tax Laws (Second Amendment) Ordinance, 2019",
+   "mentions": 10,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "The Tax Laws (Amendment) Act, 2024",
+   "mentions": 9,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Asian Development Bank Ordinance, 1971",
+   "mentions": 8,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Asset Backed Securitization Rules, 1999",
+   "mentions": 8,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Assets Declaration Act, 2019",
+   "mentions": 8,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Building Control & Town Planning Regulations, 2011",
+   "mentions": 8,
+   "instruments": 2,
+   "examples": [
+    "dha-city-bylaws",
+    "dha-city-bylaws-2017"
+   ]
+  },
+  {
+   "title": "Deposit Protection Corporation Act, 2016",
+   "mentions": 8,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Non-Banking Finance Companies (Establishment and Regulation) Rules, 2003",
+   "mentions": 8,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Pakistan Petroleum (Exploration and Production) Rules, 1986",
+   "mentions": 8,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Public Debt Act, 1944",
+   "mentions": 8,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Special Technology Zones Authority Ordinance, 2020",
+   "mentions": 8,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Tax Laws (Amendment) Act, 2024",
+   "mentions": 8,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "The Income Tax (Amendment) Act, 2025",
+   "mentions": 8,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Voluntary Declaration of Domestic Assets Act, 2018",
+   "mentions": 8,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Special Technology Zones Ordinance, 2020",
+   "mentions": 7,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Bombay Land Revenue Code, 1879",
+   "mentions": 6,
+   "instruments": 2,
+   "examples": [
+    "fcc-c-p-l-a-no-1130-k-of-2024",
+    "land-revenue-1967"
+   ]
+  },
+  {
+   "title": "Common Reporting Standard Rules in Chapter XIIA of Income Tax Rules, 2002",
+   "mentions": 6,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Control of Narcotics Substances Act, 1997",
+   "mentions": 6,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance (Supplementary) Act, 2023",
+   "mentions": 6,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Finance Supplementary (Amendment) Act, 2018",
+   "mentions": 6,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Pakistan Petroleum (Production) Rules, 1949",
+   "mentions": 6,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Provident Funds Act, 1925",
+   "mentions": 6,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Sales Tax Special Procedure Rules, 2007",
+   "mentions": 6,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Securities and Exchange Commission of Pakistan Act, 1997",
+   "mentions": 6,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Special US Dollar Bonds Rules, 1998",
+   "mentions": 6,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Stamps Act, 1899",
+   "mentions": 6,
+   "instruments": 2,
+   "examples": [
+    "stamp-1899",
+    "stamp-sindh"
+   ]
+  },
+  {
+   "title": "Constitution (Twenty-seventh Amendment) Act, 2025",
+   "mentions": 5,
+   "instruments": 2,
+   "examples": [
+    "constitution-1973",
+    "fcc-c-p-l-a-1442-k-of-2022"
+   ]
+  },
+  {
+   "title": "(Establishment and Regulation) Rules, 2003",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "(LVII of 1962), the Protection of Economic Reforms Act, 1992",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "(Second Amendment) Ordinance, 2019",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "(XII of 1992), the Foreign Exchange Regulation Act, 1947",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Act and of the Evidence Act, 1872",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "registration-1908",
+    "registration-sindh"
+   ]
+  },
+  {
+   "title": "Agriculturists Loans Act, 1884",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "stamp-1899",
+    "stamp-sindh"
+   ]
+  },
+  {
+   "title": "Anti Terrorism Act, 1997",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Chapter II of the Sales Tax Special Procedures Rules, 2007",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Charitable Endowments Act, 1890",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "sindh-coop-1925",
+    "sindh-coop-2020"
+   ]
+  },
+  {
+   "title": "Chartered Accountants’ Ordinance, 1961",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Co-operative Societies Act, 1912",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "land-acquisition-1894",
+    "sindh-coop-1925"
+   ]
+  },
+  {
+   "title": "Contempt of Court Ordinance, 2003",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "fcc-f-c-p-l-a-no-781-of-2026",
+    "shc-suit-2389-2014"
+   ]
+  },
+  {
+   "title": "Duty and Tax Remission for Export Rules, 2001",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Export Processing Zone Authority Ordinance, 1980",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Federal Public Service Commission Ordinance, 1977",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "First Schedule the Customs Act, 1969",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Foreign Assets (Declaration and Repatriation) Act, 2018",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "House Building Finance Corporation Act, 1952",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Indian Registration Act, 1877",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "registration-1908",
+    "trusts-1882"
+   ]
+  },
+  {
+   "title": "Modaraba Companies and Modarabas (Floatation and Control) Ordinance, 1980",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Mussalman Wakf Validating Act, 1913",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Non-Banking Finance Companies and Notified Entities Regulations, 2007",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Private Equity and Venture Capital Fund Rules, 2007",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Registration (Amendment) Ordinance, 1962",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "registration-1908",
+    "registration-sindh"
+   ]
+  },
+  {
+   "title": "S of the Income Tax Rules, 2002",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Special U.S. Dollar Bond Rules, 1998",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Third Schedule of the Sales Tax Act, 1990",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "United Nations (Privileges and Immunities) Act, 1948",
+   "mentions": 4,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "(XVIII of 1999), the Federal Investigation Agency Act, 1974",
+   "mentions": 3,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "Bombay District Municipal Act, 1901",
+   "mentions": 3,
+   "instruments": 2,
+   "examples": [
+    "karachi-rent-1953",
+    "shc-suit-754-2024"
+   ]
+  },
+  {
+   "title": "Cantonment Rent Restriction Act, 1963",
+   "mentions": 3,
+   "instruments": 2,
+   "examples": [
+    "shc-const-p-6115-2023",
+    "shc-f-r-a-31-2016"
+   ]
+  },
+  {
+   "title": "Displaced Persons (Compensation and Rehabilitation) Act, 1958",
+   "mentions": 3,
+   "instruments": 2,
+   "examples": [
+    "evacuee-katchi-1972",
+    "evacuee-trust-1975"
+   ]
+  },
+  {
+   "title": "Karachi Improvement Trust Act, 1950",
+   "mentions": 3,
+   "instruments": 2,
+   "examples": [
+    "kda-order-1957",
+    "shc-suit-754-2024"
+   ]
+  },
+  {
+   "title": "PEC Act, 1976",
+   "mentions": 3,
+   "instruments": 2,
+   "examples": [
+    "kbtpr-2002",
+    "sindh-regional-tpr"
+   ]
+  },
+  {
+   "title": "Post Office Act, 1898",
+   "mentions": 3,
+   "instruments": 2,
+   "examples": [
+    "land-acquisition-1894",
+    "railways-1890"
+   ]
+  },
+  {
+   "title": "Sale of Goods Act, 1930",
+   "mentions": 3,
+   "instruments": 2,
+   "examples": [
+    "consumer-2014",
+    "contract-1872"
+   ]
+  },
+  {
+   "title": "Workplace Act, 2010",
+   "mentions": 3,
+   "instruments": 2,
+   "examples": [
+    "fcc-c-p-l-a-143-q-of-2025",
+    "womens-property-ict-2020"
+   ]
+  },
+  {
+   "title": "(Amendment) Ordinance, 2010",
+   "mentions": 2,
+   "instruments": 2,
+   "examples": [
+    "encroachment-2010-am-2010",
+    "ito-2001"
+   ]
+  },
+  {
+   "title": "(I of 1944), the Estate Duty Act, 1950",
+   "mentions": 2,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "(LVII of 1962), the Foreign Exchange Regulation Act, 1947",
+   "mentions": 2,
+   "instruments": 2,
+   "examples": [
+    "ito-2001",
+    "ito-2001-to-2025"
+   ]
+  },
+  {
+   "title": "(LVII of 1962), the State Bank of Pakistan Act, 1956",
+   "mentions": 2,
+   "instruments": 2,
+   "examples": [
+    "finance-act-2026",
+    "ito-2001"
+   ]
+  }
+ ]
+}

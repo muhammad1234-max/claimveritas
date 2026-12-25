@@ -1,0 +1,9 @@
+{"document_id":"stamp-sindh-am-2001","instrument_id":"stamp-sindh-am-2001","document_sha256":"51366d94baaaaf538bb4977d762559ae10b96cf1205e4cdca53a1b27a2560cfa","report":{"structure":"SECTIONS","units":3,"missing_numbers":[3,4,5],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["stamp-sindh-am-2001:s1","SECTION","1",null,[],null,962,1083,1,1,null,"e33cd2f5a6b5ebccf07d56d0e242ab910c71464e3ee3d1a7b64c32527b934178","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2001:s1.1","SUBSECTION","1","stamp-sindh-am-2001:s1",[],null,965,1043,1,1,null,"b9a60f46e88a1a1d4f0c6a7cc3bc553cd0bc513518258710ccb2507ffe22f6c4","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2001:s1.2","SUBSECTION","2","stamp-sindh-am-2001:s1",[],null,1045,1083,1,1,null,"db67924edcc39b086dea6d9f24bc40317aa09f121c1e07a7c4b1c17fc6edea4d","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2001:s2","SECTION","2",null,[],"In the Stamp Act, 1899, in its application to the Province of Sindh, in\u0002Schedule I",1084,1243,1,1,null,"306e7759fb7bfa2d29733438513c56a777c41a23680a7e0e1a512d1097cd3a4a","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2001:s6-B","SECTION","6-B",null,[],"Article Ticket",1243,1539,1,1,null,"5fadd2935e5e1e665b2c64ffb8b244840c4be18549ad1e5273ac74782848ecf3","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2001:s6-B.a","CLAUSE","a","stamp-sindh-am-2001:s6-B",[],null,1265,1296,1,1,null,"50e43b1f5076c525161ba5bb56d1545c6fee49fd189e28f2a0e1938a275b3122","en","NATIVE_TEXT",[]],
+["stamp-sindh-am-2001:s6-B.b","CLAUSE","b","stamp-sindh-am-2001:s6-B",[],null,1297,1539,1,1,null,"8f92a2c8932102de6bcefb44ffabd30d9c04a4486271d9a081214c6371cbc0a7","en","NATIVE_TEXT",[]]
+]}

@@ -1,0 +1,7 @@
+{"document_id":"kbtpr-am-r-am-02-june-2020","instrument_id":"kbtpr-am-r-am-02-june-2020","document_sha256":"3e399681b642adc540d60818eeddf2786853359cef055d9dd61947dbac006936","report":{"structure":"SECTIONS","units":5,"missing_numbers":[3,5],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-02-june-2020:s1","SECTION","1",null,["PART-1"],"PS to Minister",1145,1278,1,1,null,"e053bc64e842b7ab40d5a0303fe650cbba9685d5dd487a42775b133cd124be1e","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-02-june-2020:s2","SECTION","2",null,["PART-1"],"PS to Chief Secretary, Sindh",1279,1311,1,1,null,"d88a896de0002148062ac6c7a510490b45384e0a9d847b1078879050ca4c7f03","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-02-june-2020:s4","SECTION","4",null,["PART-1"],"Additional Director General (All), SBCA 9",1312,1381,1,1,null,"ec5ccd213032788f091d500439a085cb85c630bd24afb599097fa21f057cab4a","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-02-june-2020:s6","SECTION","6",null,["PART-1"],"Members of the Standing Committee on KB& TPR",1382,1429,1,1,null,"ddec184c0f55d5b757d1551b95ba155e0da596586c3813a97904c17c111fad4f","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-02-june-2020:s7","SECTION","7",null,["PART-1"],null,1430,1636,1,1,null,"64f44e714e8bf368e30d7d26fb1e836c715227afafecc65114e193427fcc000e","en","OCR_UNVERIFIED",[]]
+]}

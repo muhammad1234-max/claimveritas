@@ -1,0 +1,16 @@
+{"document_id":"sbco-1979-am-2001","instrument_id":"sbco-1979-am-2001","document_sha256":"52611d240c0f5485870a3534d5e5529be3182b5b4e0f6cc27f69915c051db4b8","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["sbco-1979-am-2001:s1","SECTION","1",null,[],null,917,1153,1,1,null,"54a7309a4ddfc09090e8800bcd0db97ee793e41b4ace2dcadb48735f8d8217f0","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2001:s1.1","SUBSECTION","1","sbco-1979-am-2001:s1",[],null,920,1009,1,1,null,"5fd118791b72ec13d3e4946c28110f1922fe42acd7871dee119ea1b256860e1b","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2001:s1.2","SUBSECTION","2","sbco-1979-am-2001:s1",[],null,1010,1153,1,1,null,"b1a7de7f8cef96180865939ca681f94a1a9b06413c1febf31728540f38a0c926","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2001:s2","SECTION","2",null,[],"In the Sindh Buildings Control Ordinance, 1979, in section 19",1154,4260,1,2,null,"5404fbc46f961ec4301c4007b7573234fdd6d65adffdcb9542203c2949913da9","en","NATIVE_TEXT",["HAS_PROVISO","HAS_EXPLANATION"]],
+["sbco-1979-am-2001:s2.1-A","SUBSECTION","1-A","sbco-1979-am-2001:s2",[],null,1241,1295,1,1,null,"b735105ce97a7ff8545d5cd77c64d4de13225d1d953d58912aff037904d8e486","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2001:s2.1-A~2","SUBSECTION","1-A","sbco-1979-am-2001:s2",[],null,1296,1305,1,1,null,"c24c58273f9f3daec504e1f9d07c8a514ef0af4386b91fd6353b0571b8e2abf6","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2001:s2.1-B","SUBSECTION","1-B","sbco-1979-am-2001:s2",[],null,1306,1472,1,1,null,"94677812003d433523ef778e82a1293010407a5f5eeee342c48328d4b276569b","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2001:s2.1-A~3","SUBSECTION","1-A","sbco-1979-am-2001:s2",[],null,1473,1502,1,1,null,"cac585c0ce2afb72f47ff9f4e369452927be09e76c0df7d0b2feff7ecbfa4ec9","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2001:s2.1-A~4","SUBSECTION","1-A","sbco-1979-am-2001:s2",[],null,1503,3072,1,2,null,"8ffa95acea2a445c0019d5a92c41575b3d55a6e4cd625286a4005fccdbb219c5","en","NATIVE_TEXT",["HAS_PROVISO","HAS_EXPLANATION"]],
+["sbco-1979-am-2001:s2.1-B~2","SUBSECTION","1-B","sbco-1979-am-2001:s2",[],null,3073,3663,2,2,null,"d758cc0a0cbe23f0cb806e90470c61417c00e90f8293afe110f442b2e1276778","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2001:s2.1-B~3","SUBSECTION","1-B","sbco-1979-am-2001:s2",[],null,3664,4260,2,2,null,"42c0e94c25df3dc91d8b3b491ebc41434435b346ac7c675340f4fd76ba2d3c07","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2001:s2.1-B~2.a","CLAUSE","a","sbco-1979-am-2001:s2.1-B~2",[],null,3192,3395,2,2,null,"05f9ff02c3f1c8885815467efef66b6c8b5e90f9a1c5d52abc85b3fb7366bce7","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2001:s2.1-B~2.b","CLAUSE","b","sbco-1979-am-2001:s2.1-B~2",[],null,3396,3501,2,2,null,"9eb1c218b256058554316454258decb65aa96e6f9ab23ec3efc75fff5d41812e","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2001:s2.1-B~2.c","CLAUSE","c","sbco-1979-am-2001:s2.1-B~2",[],null,3502,3663,2,2,null,"81230f6128e91e5875105f5f8819be5c8ea8adce9f74f3632bb0d31253be433c","en","NATIVE_TEXT",[]]
+]}

@@ -1,0 +1,6 @@
+{"document_id":"dha-surrender-deed","instrument_id":"dha-surrender-deed","document_sha256":"f0bbfbf99dd0262e09a1e999748f99fbc78229aa148dc514b8d2032c84c43a7d","report":{"structure":"PAGES","units":4,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["dha-surrender-deed:p1","PAGE","1",null,[],null,0,2218,1,1,null,"9aa7d92723e9ca91fc6c754999303b1b81b0fbad65f9e75e31d08edf7df469d5","en","NATIVE_TEXT",[]],
+["dha-surrender-deed:p2","PAGE","2",null,[],null,2220,2735,2,2,null,"907085032e2431ea71c7f03bd829d37e2b4b4f1089536db142bccc7d2a2194b4","en","NATIVE_TEXT",[]],
+["dha-surrender-deed:p3","PAGE","3",null,[],null,2738,3683,3,3,null,"9528e30fa001018957c7cded510acd0d843a2b92efc6d0b6e03515cc9755c005","en","NATIVE_TEXT",[]],
+["dha-surrender-deed:p4","PAGE","4",null,[],null,3685,3944,4,4,null,"8505a6a570de75344cb22f6830b4d7430ef61c7032c0f33fc08bdcb617d6b28d","en","NATIVE_TEXT",[]]
+]}

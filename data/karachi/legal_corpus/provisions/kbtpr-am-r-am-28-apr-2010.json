@@ -1,0 +1,8 @@
+{"document_id":"kbtpr-am-r-am-28-apr-2010","instrument_id":"kbtpr-am-r-am-28-apr-2010","document_sha256":"bbd64fcda25e93915beca63f52e6c8dad36590c013737fef764248c82f271f72","report":{"structure":"SECTIONS","units":6,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-28-apr-2010:s1","SECTION","1",null,[],"Chief Secretary, Sindh,",1194,1220,1,1,null,"bebd9ac62dd03558ab63da513172a9454f07482247a7bd74a6801ce398c16822","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-28-apr-2010:s2","SECTION","2",null,[],"Secretary Local Government, Government of Sindh",1221,1271,1,1,null,"cd665a968b7a84a6a9a520459d4aba80b9ffa44c28af358d2a5201ebd903651a","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-28-apr-2010:s3","SECTION","3",null,[],"DCO, CDGK",1272,1284,1,1,null,"450f181a43442e2060fbc0604ea855103129d9d47ed328a3e7d42ffa7d220833","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-28-apr-2010:s4","SECTION","4",null,[],"Chief Controller of Buildings, KBCA",1285,1323,1,1,null,"8db0d042e64334c53a177cbf3273a4701ea5bdcafa1e19e01f9bf9b910129379","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-28-apr-2010:s5","SECTION","5",null,[],"The Director Information, Govt",1324,1376,1,1,null,"e5728c7db146d599f2702243213aa65a3b5cb0cd15c6ec89b53049547992f1d1","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-28-apr-2010:s6","SECTION","6",null,[],"Superintendent, Sindh Govt",1377,1508,1,1,null,"d329e4607d657696eca8d36fb0859cdc39171524459d6069c04b1c9037e11f69","en","OCR_UNVERIFIED",[]]
+]}

@@ -1,0 +1,13 @@
+{"document_id":"shc-const-p-160-2024","instrument_id":"shc-const-p-160-2024","document_sha256":"653bd9459bd2379c59f7dfb901ecd3d44a0035985a2150ba70f4ebff11aea9e0","report":{"structure":"SECTIONS","units":11,"missing_numbers":[1],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["shc-const-p-160-2024:para2","PARAGRAPH","2",null,[],null,1460,2291,1,2,null,"c4cec984e4ebecbfa33817411daf088332440fc507b1cbabbb2028bea17d420a","en","NATIVE_TEXT",[]],
+["shc-const-p-160-2024:para3","PARAGRAPH","3",null,[],null,2293,2711,2,2,null,"22beb043088d83e6ab3e86890420aef2f74e58896f7dec4b96b1899506dfb110","en","NATIVE_TEXT",[]],
+["shc-const-p-160-2024:para4","PARAGRAPH","4",null,[],null,2712,2760,2,2,null,"c53546ef4813bbdb446caa42d5b2b7953a7cda88da1dcab9f64ae6f82ba34001","en","NATIVE_TEXT",[]],
+["shc-const-p-160-2024:para5","PARAGRAPH","5",null,[],null,2761,3309,2,2,null,"b7739cd2cd20be9498e30db0f369caf3c65e09e513186e4778ec86e57371e1ab","en","NATIVE_TEXT",[]],
+["shc-const-p-160-2024:para6","PARAGRAPH","6",null,[],null,3311,4498,2,3,null,"f028d9088f42e15b5842d4e3ff84df61f90cff84849b81b7dc6cb78f7ee3710c","en","NATIVE_TEXT",[]],
+["shc-const-p-160-2024:para7","PARAGRAPH","7",null,[],null,4499,4643,3,3,null,"9b8b5c26b3b439ddfa6c073a87e8ef4019b897147b287c3b51b299346b024fc2","en","NATIVE_TEXT",[]],
+["shc-const-p-160-2024:para8","PARAGRAPH","8",null,[],null,4645,5188,3,3,null,"5d53956342e9707b852297eaaf49a89ade48216be08699cc83c395cd1766ab1e","en","NATIVE_TEXT",[]],
+["shc-const-p-160-2024:para9","PARAGRAPH","9",null,[],null,5189,6146,3,4,null,"13b544fb5e075ceef452391f4c6a9cc7cec5faccaa88d24358fb66956b8a5741","en","NATIVE_TEXT",[]],
+["shc-const-p-160-2024:para10","PARAGRAPH","10",null,[],null,6148,7115,4,4,null,"07dab5aa35dfd301c8476ee566c5080441bc8d6f360f372c7c85f36a0e16a3d1","en","NATIVE_TEXT",[]],
+["shc-const-p-160-2024:para11","PARAGRAPH","11",null,[],null,7117,8221,4,5,null,"29d2b23c232b41ad4bab0a6c7aa11f7f5849f592b83eda281046c1aeaebcbea7","en","NATIVE_TEXT",[]],
+["shc-const-p-160-2024:para12","PARAGRAPH","12",null,[],null,8222,8448,5,5,null,"989432e5f66546da096729485e6ff8a7a54c29f98402d95d3cc85d5027629a47","en","NATIVE_TEXT",[]]
+]}

@@ -1,0 +1,10 @@
+{"document_id":"kbtpr-am-r-am-09-sep-2016","instrument_id":"kbtpr-am-r-am-09-sep-2016","document_sha256":"a8ba9aa4f5ba6f966fac1b1ba319995396faa7ad195300d0b59ff8fc11817cd9","report":{"structure":"SECTIONS","units":8,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-09-sep-2016:s1","SECTION","1",null,[],"Engr",559,610,1,1,null,"c8d101162ea26ce97658593219bf0d414d46eb9cf693311ca61dfd2d2d16ffbe","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-09-sep-2016:s2","SECTION","2",null,[],"Engr",611,662,1,1,null,"ce9335c9b3d427f13f20732127294977f039541fb2c1203621278220d0f32b06","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-09-sep-2016:s3","SECTION","3",null,[],"Engr",663,736,1,1,null,"3e1a0918df7afda13ba4ba69195c01e3bdb0c66ccdab0199211f1807d89a0370","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-09-sep-2016:s4","SECTION","4",null,[],"Engr",737,785,1,1,null,"1f107ebb126bf06a73dbce6968a967dd4be8ab5c9f9e7eb7d6c0d70a81c99f70","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-09-sep-2016:s5","SECTION","5",null,[],"Mr. Hassan Bakshi (Rep",786,828,1,1,null,"3662aeebb7980eaa8d7b9a9f0d4e48dd770cef9aec36d268d9df0a031371bd80","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-09-sep-2016:s6","SECTION","6",null,[],"Deputy Director (Design Section Concerned) Member",829,881,1,1,null,"5d8421a7890abd70cf9b19911a5290caf462f982025704540e7bda46d506a84b","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-09-sep-2016:s7","SECTION","7",null,[],"Deputy Direetor (Coneerned Town SBCA) Member",882,929,1,1,null,"cc71a48879de04fc5dd3bf5d7000434f107da6c8e7854c33390082c6d81459b9","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-09-sep-2016:s8","SECTION","8",null,[],null,930,3098,1,2,null,"a4a0deda58b843a93e4af32c9254faa1f4ceb86f1ff24a243b6119e72fe893fd","en","OCR_UNVERIFIED",[]]
+]}

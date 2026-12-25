@@ -1,0 +1,7 @@
+{"document_id":"kbtpr-am-ps-ce-2018-06","instrument_id":"kbtpr-am-ps-ce-2018-06","document_sha256":"363ff87d6c41bbdb47ba60fb65c7bec16be8c4c9b78af456255e1e02aa13010a","report":{"structure":"SECTIONS","units":5,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-ps-ce-2018-06:s1","SECTION","1",null,[],"PS to Chief Secretary, Sindh",745,777,1,1,null,"dba888f25965363e2cff3805a1e6b993688d711cc3b49a0d51f1be691544506b","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-ps-ce-2018-06:s2","SECTION","2",null,[],"PS to Minister, Local Government, Government of Sindh",778,835,1,1,null,"af63d084928ea5ce6141baddab4587d0ea70ced7aa766d7d3b6aedf98fb42e36","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-ps-ce-2018-06:s3","SECTION","3",null,[],"PS to Secretary to Local Government, Sindh",836,882,1,1,null,"32a24b07fe2d4d2e840e3a88b470fea5afff983093ee8f6bbf8384b463af8e6f","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-ps-ce-2018-06:s4","SECTION","4",null,[],"All Directors, SBCA",883,906,1,1,null,"7d2a3abdacbffcd60c2d437b5325dd187bcfba5179407b9ad63c8577e4076c63","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-ps-ce-2018-06:s5","SECTION","5",null,[],"All Regional Directors, SBCA. 7",907,1180,1,1,null,"648a3a176107475ddc4f0dd0cb0a0531e1766135b09c2626d168c540f658125a","en","OCR_UNVERIFIED",[]]
+]}

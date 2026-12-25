@@ -1,0 +1,6 @@
+{"document_id":"land-acquisition-1894-am-2012","instrument_id":"land-acquisition-1894-am-2012","document_sha256":"c03280b4bcf6a7f76709a3d01e29ef5687e92250296aa4ff74e957bfa0df74da","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["land-acquisition-1894-am-2012:s1","SECTION","1",null,[],null,758,986,1,1,null,"5b26ff3ac01aa2134504022e6ed863f7c4d40162d3301b29b5dbf6e88d3603be","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-2012:s1.1","SUBSECTION","1","land-acquisition-1894-am-2012:s1",[],null,761,844,1,1,null,"f838c4dbcfae8b3b44c62726d7fccef0488ce44634802cdd8d5cc18816d6ed6b","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-2012:s1.2","SUBSECTION","2","land-acquisition-1894-am-2012:s1",[],null,845,986,1,1,null,"b442967ec18405dd5a073222dcd1693919b8cfacdb30b6c6606253431200c17b","en","NATIVE_TEXT",[]],
+["land-acquisition-1894-am-2012:s2","SECTION","2",null,[],null,987,1282,1,1,null,"83d78efa7ff009e5f0758c4b174a5317030aa84902665e5f61149e103ae5d756","en","NATIVE_TEXT",[]]
+]}

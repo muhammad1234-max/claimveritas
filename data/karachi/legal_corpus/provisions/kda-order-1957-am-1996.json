@@ -1,0 +1,6 @@
+{"document_id":"kda-order-1957-am-1996","instrument_id":"kda-order-1957-am-1996","document_sha256":"3479de3a38b2d40065e285b67cdba06b6378585ed7965a2d110f62374065d581","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-order-1957-am-1996:s1","SECTION","1",null,[],null,733,871,1,1,null,"58399c2781f30fb0e273909ec98b94f84ca0c697bcb389c4bccd73f1d7eec719","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1996:s1.1","SUBSECTION","1","kda-order-1957-am-1996:s1",[],null,736,832,1,1,null,"42fa0eba7dc89a8a2919a2e843509d38458e037a525baaa3244c2d1d7a782efd","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1996:s1.2","SUBSECTION","2","kda-order-1957-am-1996:s1",[],null,834,871,1,1,null,"e36af6e2e6940105bf85fab732eb24727560837b2099aafce4f8b78a55364134","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1996:s2","SECTION","2",null,[],null,872,1332,1,1,null,"225f0888f235907dc8142afb5e0b01db2835a82a666dd5050b47924c1b09108f","en","NATIVE_TEXT",["HAS_PROVISO"]]
+]}

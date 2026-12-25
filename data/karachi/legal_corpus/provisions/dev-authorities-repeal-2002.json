@@ -1,0 +1,5 @@
+{"document_id":"dev-authorities-repeal-2002","instrument_id":"dev-authorities-repeal-2002","document_sha256":"a571bd663eed496b397876bb66e018a460433500c400513b024a9099d74868ad","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["dev-authorities-repeal-2002:s1","SECTION","1",null,[],"Short title and commencement",127,159,1,1,null,"f10ba30de48e6bbb66fcf2b4aca52f007cde2526a2694335bc5e9c43c12eb392","en","NATIVE_TEXT",[]],
+["dev-authorities-repeal-2002:s2","SECTION","2",null,[],"Repeal of certain laws. SINDH ORDINANCE NO",160,1442,1,2,null,"20894b3bccfc84996d6ce89558963b875bfc0bd1a67fef02029ec815d783d377","en","NATIVE_TEXT",[]],
+["dev-authorities-repeal-2002:s3","SECTION","3",null,[],"S C H E D U L E Enactments Repeal (see section 2 ) Year No",1443,1985,2,2,null,"bb5cf213e1c2a73a956f02316c9da29cdc5bd1d9b87961c47fa3698a17940049","en","NATIVE_TEXT",[]]
+]}

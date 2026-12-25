@@ -1,0 +1,12 @@
+{"document_id":"shc-const-p-1198-2026","instrument_id":"shc-const-p-1198-2026","document_sha256":"0d25dd288d4b6bac0f1355ccd468d91d16e1e0415e798f6f9bd48775d02844cf","report":{"structure":"SECTIONS","units":10,"missing_numbers":[1],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["shc-const-p-1198-2026:para2","PARAGRAPH","2",null,[],null,857,2484,1,2,null,"b3d8cd48919382f2397c710044561bc75eb2cab7a5c443181b00337b7c97afca","en","NATIVE_TEXT",[]],
+["shc-const-p-1198-2026:para3","PARAGRAPH","3",null,[],null,2485,3782,2,2,null,"5c0638d7911eb48b5268fd4d7510d0f96d56c5c773233881a07a1dd269b57091","en","NATIVE_TEXT",[]],
+["shc-const-p-1198-2026:para4","PARAGRAPH","4",null,[],null,3783,4337,2,2,null,"445ea9cecc3c8ae9cc7294d39523979c1f3b7b24fa1bb95a6469e94030794a7e","en","NATIVE_TEXT",[]],
+["shc-const-p-1198-2026:para5","PARAGRAPH","5",null,[],null,4338,4791,2,3,null,"411827ffba7396921a47ae18f3940f03d82f6cd99cde1f6b7f7e3927fb5a4417","en","NATIVE_TEXT",[]],
+["shc-const-p-1198-2026:para6","PARAGRAPH","6",null,[],null,4792,5882,3,3,null,"3346e2949d7036fb529417ac5e4d4a3270de5c55f46287df48208fd837fb563c","en","NATIVE_TEXT",[]],
+["shc-const-p-1198-2026:para7","PARAGRAPH","7",null,[],null,5883,7331,3,4,null,"bef3a807bd8f43e458a4082f3f8de652acdc293f40a048d699f3e25f950cc8cd","en","NATIVE_TEXT",[]],
+["shc-const-p-1198-2026:para8","PARAGRAPH","8",null,[],null,7332,8299,4,4,null,"7db7aee0b92729bafe6e85504b06e0730d0d3f7c33639862165321f2a910b199","en","NATIVE_TEXT",[]],
+["shc-const-p-1198-2026:para9","PARAGRAPH","9",null,[],null,8300,9053,4,4,null,"5deb75c0836200011993ff9e62cdc250d752e93eda943b627815d84be5b315a4","en","NATIVE_TEXT",[]],
+["shc-const-p-1198-2026:para10","PARAGRAPH","10",null,[],null,9054,10025,4,5,null,"352293e8136eede5e3dff640ba659b157fdac48dbcd84e92a319193f3035907e","en","NATIVE_TEXT",[]],
+["shc-const-p-1198-2026:para11","PARAGRAPH","11",null,[],null,10026,10672,5,5,null,"90a4d79f6be7dbfda739c58878db9b71869e450be98ce41e398183faedab09c5","en","NATIVE_TEXT",[]]
+]}

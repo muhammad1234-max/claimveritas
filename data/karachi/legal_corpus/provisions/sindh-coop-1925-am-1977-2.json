@@ -1,0 +1,6 @@
+{"document_id":"sindh-coop-1925-am-1977-2","instrument_id":"sindh-coop-1925-am-1977-2","document_sha256":"91629f191a17299da3d74051ca2cc17cb4bbe5cb999135011261db35236777dc","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["sindh-coop-1925-am-1977-2:s1","SECTION","1",null,[],null,603,841,1,1,null,"0a4bf1acda0a86b2a52f728b141bd6b22b6f5da039491adf2afbed064edb223d","en","NATIVE_TEXT",[]],
+["sindh-coop-1925-am-1977-2:s1.1","SUBSECTION","1","sindh-coop-1925-am-1977-2:s1",[],null,606,708,1,1,null,"0c2c6da44d7a9275cd2a7620b7caf1a84eb29f1873c2c10e581e6b7e8ad838ca","en","NATIVE_TEXT",[]],
+["sindh-coop-1925-am-1977-2:s1.2","SUBSECTION","2","sindh-coop-1925-am-1977-2:s1",[],null,709,841,1,1,null,"43c8e155dcc731e17524790c4010f867dcebec6c5bff54812ffff29de7604ca1","en","NATIVE_TEXT",[]],
+["sindh-coop-1925-am-1977-2:s2","SECTION","2",null,[],null,842,1089,1,1,null,"5c6810e3c80cf444d279be1f45585cd9d17c7922d7ea4cbcb84aed7cab375c2e","en","NATIVE_TEXT",[]]
+]}

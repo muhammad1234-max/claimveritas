@@ -1,0 +1,7 @@
+{"document_id":"land-revenue-1967-am-1983-b","instrument_id":"land-revenue-1967-am-1983-b","document_sha256":"6f7b37c4a842048a3173ff99fe07815a42bf03ad936d3703d498068feebdd13d","report":{"structure":"PAGES","units":5,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["land-revenue-1967-am-1983-b:p1","PAGE","1",null,[],null,0,573,1,1,"1","80e6fc9a7156211d3abf6bdfb1f79ec153da12d25b20d97725929ccd1fe88401","ur","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1983-b:p2","PAGE","2",null,[],null,575,1859,2,2,"2","5d32e7b9400c96979b72565aea39ae07beb8a1ca825c987fae5418cfa4e3d6ad","ur","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1983-b:p3","PAGE","3",null,[],null,1862,2815,3,3,"3","aaade00f07baa1ac55eb7c7806bab4a4874e312a1de34363b062801741b9fad8","ur","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1983-b:p4","PAGE","4",null,[],null,2817,3734,4,4,"4","86d8a529443da4236f42b2572c2e433b065b04ebad964a693d1716a9278f7218","ur","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1983-b:p5","PAGE","5",null,[],null,3736,4452,5,5,"5","03097d41e9fea94ea8c2acc93f91bf00ccea69449aa73a2a946df03c1ab34dc5","ur","NATIVE_TEXT",[]]
+]}

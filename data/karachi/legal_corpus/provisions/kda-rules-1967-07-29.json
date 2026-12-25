@@ -1,0 +1,8 @@
+{"document_id":"kda-rules-1967-07-29","instrument_id":"kda-rules-1967-07-29","document_sha256":"7333eae8353e5a94bed55bcc4bf527b83981e7142cf0b7c4dc9bc77e2fad1825","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-rules-1967-07-29:s1","SECTION","1",null,[],"This Aet may be called the Karachi Development Authority Short title. (Amendment) Aet, 1963",943,1038,1,1,"49","36a037b36cbb923c92a932606f311e3c3e71e456146340aec58e59fc26c25d6c","en","REQUIRES_REVIEW",[]],
+["kda-rules-1967-07-29:s2","SECTION","2",null,[],null,1039,2708,1,1,"49","57e05184b40a5c0fef85a0f9f4c86d8d6278b3a67a3e42586b92c02da30e83a0","en","REQUIRES_REVIEW",[]],
+["kda-rules-1967-07-29:s2.1","SUBSECTION","1","kda-rules-1967-07-29:s2",[],null,1213,1281,1,1,"49","70646d479a65dd60fcd05787f32c1ced8709196fd4b251ba4832c63eb1c19b3a","en","REQUIRES_REVIEW",[]],
+["kda-rules-1967-07-29:s2.2","SUBSECTION","2","kda-rules-1967-07-29:s2",[],null,1282,1426,1,1,"49","b7f45b74c9c6274ebe71049b0d4747b9a60e99c5e3272ab0f1564e8363a1f621","en","REQUIRES_REVIEW",[]],
+["kda-rules-1967-07-29:s2.3","SUBSECTION","3","kda-rules-1967-07-29:s2",[],null,1427,2357,1,1,"49","08dddb247e1f9accdd9376b07095686d158946fb4bd711e590f74eb057a70d0c","en","REQUIRES_REVIEW",[]],
+["kda-rules-1967-07-29:s2.4","SUBSECTION","4","kda-rules-1967-07-29:s2",[],null,2358,2708,1,1,"49","cf96d26bfb2fcebcc9f73a3d6df86a59107c9f3f86f483084e7a5061268bc764","en","REQUIRES_REVIEW",[]]
+]}

@@ -1,0 +1,5 @@
+{"document_id":"colonization-1912-am-2010-2","instrument_id":"colonization-1912-am-2010-2","document_sha256":"5824a70fca4e8a24c2be878d8640ba4cf692b619dfb76062455bbc282ddcfa35","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["colonization-1912-am-2010-2:s1","SECTION","1",null,[],null,0,865,1,1,null,"266016781edbaf593272e348aba82b222f227fe648d83fec6f466aecf3252add","en","NATIVE_TEXT",[]],
+["colonization-1912-am-2010-2:s1.1","SUBSECTION","1","colonization-1912-am-2010-2:s1",[],null,3,865,1,1,null,"c8250f65738da03b18560b63c4967b0c65fa3e4f8b859693362e5ee205434f61","en","NATIVE_TEXT",[]],
+["colonization-1912-am-2010-2:s2","SECTION","2",null,[],null,866,1398,1,1,null,"f0e2d46a8a7aed68d8eec072a2754c84012e4ec8af75703c5c0b4091576e5db4","en","NATIVE_TEXT",["HAS_PROVISO"]]
+]}

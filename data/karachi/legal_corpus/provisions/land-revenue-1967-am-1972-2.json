@@ -1,0 +1,8 @@
+{"document_id":"land-revenue-1967-am-1972-2","instrument_id":"land-revenue-1967-am-1972-2","document_sha256":"d2908caeb24cf6d822dc7c4c1be6d1fa0b7ef940dec7ccf6985de8a44d93cc26","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["land-revenue-1967-am-1972-2:s1","SECTION","1",null,[],null,424,607,1,1,"1972","636ef631ac266e91b737329e6b87ac45ec4da7f19d2f980d33cd7eaeb753d71e","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972-2:s1.1","SUBSECTION","1","land-revenue-1967-am-1972-2:s1",[],null,427,607,1,1,"1972","569e044870e002284721fe758b2583e72fe469ea45eb55f847e90c7b00bdca59","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972-2:s2","SECTION","2",null,[],"In the West Pakistan Land Revenue Act, 1967, in its application to the Province of Sind, in section 164",608,934,1,1,"1972","a4e2544560f6a6a4088725211c0b72cba6c2ef7566a6ccd72045619f903b592b","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972-2:s2.a","CLAUSE","a","land-revenue-1967-am-1972-2:s2",[],null,718,822,1,1,"1972","f9a8272a2d8226371ea66d809dd23f0386c86af95cc8c773be7d9774cac41cfc","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972-2:s2.b","CLAUSE","b","land-revenue-1967-am-1972-2:s2",[],null,823,934,1,1,"1972","834380463aa0fb04d8d5df6bbffb0562ddf43eb5227b2d315404574f1a39a60e","en","NATIVE_TEXT",[]],
+["land-revenue-1967-am-1972-2:s3","SECTION","3",null,[],null,935,1166,1,1,"1972","d19b5474c34cf52d6b9ed955dfae7cdaa24e73e910e93bd966fc30a5cee25957","en","NATIVE_TEXT",[]]
+]}

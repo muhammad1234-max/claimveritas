@@ -1,0 +1,5 @@
+{"document_id":"kbtpr-am-r-am-19-mar-2013","instrument_id":"kbtpr-am-r-am-19-mar-2013","document_sha256":"023cb78a67c0ac0f95a3bf756c397dbcf96a944ed6e5995f49b1b0a31bdf7df4","report":{"structure":"SECTIONS","units":3,"missing_numbers":[1,3,4],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-19-mar-2013:s2","SECTION","2",null,["PART-I"],"Secretary to Local Government. 34 Secretary to Chief Secretary. Administrator, KMC, Karachi",1396,1490,2,2,"2","6c6e02f1b462978dca781e96162a53ead58b9216f2b130d03a78f81dc711ebff","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-19-mar-2013:s5","SECTION","5",null,["PART-I"],"Director General, SBCA",1491,1516,2,2,"2","877e128ffe6a98cc2438af4fa77f6c4d9315c84a9d029b631f30f328a2f38cf9","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-19-mar-2013:s6","SECTION","6",null,["PART-I"],"All Regional Director, SBCA Copy to Superintendent Govt",1517,1686,2,2,"2","4a5c9202fcd42d5337a49b3f438bd2514e01c9b705c4507b1bf12b4f9b658533","en","OCR_UNVERIFIED",[]]
+]}

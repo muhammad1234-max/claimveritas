@@ -1,0 +1,10 @@
+{"document_id":"sindh-finance-am-2017","instrument_id":"sindh-finance-am-2017","document_sha256":"365a540bc30dc1c3c45830c0a9dbeea978e95721b93cfb5bf21bfc318f03583e","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":2,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["sindh-finance-am-2017:s1","SECTION","1",null,[],"Short title and Commencement",562,650,2,2,"2","3d5f2c194cbdcb99082fd85bf22f1d5fb55ffdb3a36d170d32c81f27de875998","en","NATIVE_TEXT",[]],
+["sindh-finance-am-2017:s1.1","SUBSECTION","1","sindh-finance-am-2017:s1",[],null,565,650,2,2,"2","2a813a55fdfd670f4c7c46430733969b0e74d2b52e4b97d364adb36007232b61","en","NATIVE_TEXT",[]],
+["sindh-finance-am-2017:s2","SECTION","2",null,[],"Amendment in Sindh Act No",651,9324,2,6,"2","a88b40f6769963148828c8d3d2d2ddf376354f1b29f92ec312e7d0427a30f214","en","NATIVE_TEXT",["HAS_PROVISO","HAS_EXPLANATION"]],
+["sindh-finance-am-2017:s2.1","SUBSECTION","1","sindh-finance-am-2017:s2",[],null,2735,4386,3,4,"3","3a559142b22b77639d061a66d56e4956d9f66716966000b8d9bb146eaa8d49fd","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["sindh-finance-am-2017:s2.2","SUBSECTION","2","sindh-finance-am-2017:s2",[],null,4387,6989,4,5,"4","2c19f11e2da8bd1833d4b747bf0d7dcf076717989115ec4d03b22b2736b534ad","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["sindh-finance-am-2017:s2.3","SUBSECTION","3","sindh-finance-am-2017:s2",[],null,6990,9324,5,6,"5","54e355e5cddf88eda7e79c01e3f9598e5d74d1b1556fca8f579084ee529f16c9","en","NATIVE_TEXT",["HAS_PROVISO","HAS_EXPLANATION"]],
+["sindh-finance-am-2017:s2.2.a","CLAUSE","a","sindh-finance-am-2017:s2.2",[],null,5779,5868,5,5,"5","d863e2e3753b90575015961969729878a592a5ed63b041185511fbc021f338e0","en","NATIVE_TEXT",[]],
+["sindh-finance-am-2017:s2.2.b","CLAUSE","b","sindh-finance-am-2017:s2.2",[],null,5869,6989,5,5,"5","51a38df96965312b98e9ddf9381d5022c7c7ab1b647d9f9e72f63be91df4d4aa","en","NATIVE_TEXT",[]]
+]}

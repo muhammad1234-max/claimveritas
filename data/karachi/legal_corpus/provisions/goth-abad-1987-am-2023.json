@@ -1,0 +1,9 @@
+{"document_id":"goth-abad-1987-am-2023","instrument_id":"goth-abad-1987-am-2023","document_sha256":"d9c2250e92c9211fb37bd26eb516620f0563db08b447c0fd4ccfcfd27e240a8b","report":{"structure":"SECTIONS","units":4,"missing_numbers":[],"contents_entries":4,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["goth-abad-1987-am-2023:s1","SECTION","1",null,[],"Short title and commencement",660,819,2,2,"2","76ece58335ecdb947c52ad660e2d38942148b5e7c10bea849d7b5df74889e950","en","NATIVE_TEXT",[]],
+["goth-abad-1987-am-2023:s1.1","SUBSECTION","1","goth-abad-1987-am-2023:s1",[],null,663,750,2,2,"2","068f7bcbd86e4a27f4ea45a6974240573c0251612d8efce5e8205227729e1c10","en","NATIVE_TEXT",[]],
+["goth-abad-1987-am-2023:s1.2","SUBSECTION","2","goth-abad-1987-am-2023:s1",[],null,751,819,2,2,"2","85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["goth-abad-1987-am-2023:s2","SECTION","2",null,[],"Amendment of section 2 of Sindh Act No.VII of 1987",820,1568,2,2,"2","cd874f693071e27b4278298ba747e2d0d11ff1cb9a24e75151e4f8ed8ce53df3","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["goth-abad-1987-am-2023:s2.1","SUBSECTION","1","goth-abad-1987-am-2023:s2",[],null,946,1568,2,2,"2","82b516edeb7c64463f58dc5a1d487c777aa34c48370e80ac706f7d6a66a7ffdd","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["goth-abad-1987-am-2023:s3","SECTION","3",null,[],"Amendment of section 3 of Sindh Act No.VII of 1987",1569,1717,2,2,"2","4bec92fb4780b6b2c616a1efab4a71e951c4a9d013a51889677dc67799441da7","en","NATIVE_TEXT",[]],
+["goth-abad-1987-am-2023:s4","SECTION","4",null,[],"Amendment of section 9 of Sindh Act No.VII of 1987",1718,2773,2,3,"2","ec475e923beadeeafe0c5064b0b15f05291098a44b84f10e477def5305aeb91c","en","NATIVE_TEXT",["HAS_PROVISO"]]
+]}

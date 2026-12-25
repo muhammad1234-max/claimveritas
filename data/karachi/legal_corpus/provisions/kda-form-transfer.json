@@ -1,0 +1,9 @@
+{"document_id":"kda-form-transfer","instrument_id":"kda-form-transfer","document_sha256":"44fe649c4a6810a4532f676b3b52f31501110427f29ba944c4dd1c88742b3b67","report":{"structure":"PAGES","units":7,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-form-transfer:p1","PAGE","1",null,[],null,0,316,1,1,null,"556cde1755eb4d718cddc88593e696c457cddcd061a8232db57b1538dc2e79b5","en","OCR_UNVERIFIED",[]],
+["kda-form-transfer:p2","PAGE","2",null,[],null,318,2676,2,2,null,"917282a7035af0f3527fb9e124c62f0b7f31640090101e8b5a65d53519008ff7","en","OCR_UNVERIFIED",[]],
+["kda-form-transfer:p3","PAGE","3",null,[],null,2678,3778,3,3,null,"69edc9bb720907d6d4324ce98806a33a6d97dddc6925347d94ff9177d16adbd3","en","OCR_UNVERIFIED",[]],
+["kda-form-transfer:p4","PAGE","4",null,[],null,3780,6509,4,4,null,"5e560564a49fb2d6d9cab8182e2772e7e037b9cb45e81182a96f9d56c32879e6","en","OCR_UNVERIFIED",[]],
+["kda-form-transfer:p5","PAGE","5",null,[],null,6511,9240,5,5,null,"5e560564a49fb2d6d9cab8182e2772e7e037b9cb45e81182a96f9d56c32879e6","en","OCR_UNVERIFIED",[]],
+["kda-form-transfer:p6","PAGE","6",null,[],null,9242,12809,6,6,null,"e9ed5fb01f50556387037feec48331a6a4a577490a294c134c6df3d23aef54fd","en","OCR_UNVERIFIED",[]],
+["kda-form-transfer:p7","PAGE","7",null,[],null,12811,13985,7,7,null,"b775357544fe956f5cb63b7a397238696b18ba7080df441897658ff04f6e0707","en","OCR_UNVERIFIED",[]]
+]}

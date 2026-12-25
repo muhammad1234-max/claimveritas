@@ -1,0 +1,6 @@
+{"document_id":"uipt-1958-am-1976","instrument_id":"uipt-1958-am-1976","document_sha256":"a0a50e348da44450c352cccc9310b37b1e7cfa9838f97e1ec7fe458a7206d848","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["uipt-1958-am-1976:s1","SECTION","1",null,[],null,346,504,1,1,null,"5d4dbf2258e334de9ea3b92deaa093c320d28792d8236e9f1c5aa0155d1530b3","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1976:s1.1","SUBSECTION","1","uipt-1958-am-1976:s1",[],null,349,436,1,1,null,"668dfbd3d0ea948ad4992c72d164a660fbb0bb0e0e07ec676c8cc1d52470b02d","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1976:s1.2","SUBSECTION","2","uipt-1958-am-1976:s1",[],null,437,504,1,1,null,"8874cdb4fb019d1f66a181e3c09c3722a8e1b5f86bf54e3ce50208c486321286","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1976:s2","SECTION","2",null,[],null,505,722,1,1,null,"ff69a58e09da362a06c524befbd3a1916b366a2f226cb246749c709286aec518","en","NATIVE_TEXT",[]]
+]}

@@ -1,0 +1,12 @@
+{"document_id":"shc-c-p-s-850-2025","instrument_id":"shc-c-p-s-850-2025","document_sha256":"c6bdd69fa15ec9d4d5d47e043100a0169d904464bcca882b9102d4ec5efcf5a3","report":{"structure":"SECTIONS","units":10,"missing_numbers":[1],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["shc-c-p-s-850-2025:para2","PARAGRAPH","2",null,[],null,675,1558,1,1,"1","1061428030d111682a968034992c15bd2419c2e5c728ca1f4be50006dcd743bc","en","NATIVE_TEXT",[]],
+["shc-c-p-s-850-2025:para3","PARAGRAPH","3",null,[],null,1560,2254,1,2,"1","0a6b90df0745b69a3c2ade61ffbc0b1ae4fea9c4e94f7b03652b778fb9592746","en","NATIVE_TEXT",[]],
+["shc-c-p-s-850-2025:para4","PARAGRAPH","4",null,[],null,2255,3226,2,2,"2","979434f7041338fd230ea44118b1365246e2f555772751a35b6c440df3d81cd1","en","NATIVE_TEXT",[]],
+["shc-c-p-s-850-2025:para5","PARAGRAPH","5",null,[],null,3227,4761,2,3,"2","7f68e149509ebd25d5e0f23c28063ba7e6ce1ec210e9645058dc607ae3ed08cd","en","NATIVE_TEXT",[]],
+["shc-c-p-s-850-2025:para6","PARAGRAPH","6",null,[],null,4762,5345,3,3,"3","b81149593eb5150943c0f97db7cf20098674400114db9798a61033b4e60e878d","en","NATIVE_TEXT",[]],
+["shc-c-p-s-850-2025:para7","PARAGRAPH","7",null,[],null,5346,6973,3,3,"3","e1d09589f7d7e7962db13bb04c7285676c367fb346301ed30cb673df0ba2c68c","en","NATIVE_TEXT",[]],
+["shc-c-p-s-850-2025:para8","PARAGRAPH","8",null,[],null,6974,8107,3,4,"3","5d9b903cc7439fcee85841400eb3841bf43453a7a2dd4a2a48807f82419df30f","en","NATIVE_TEXT",[]],
+["shc-c-p-s-850-2025:para9","PARAGRAPH","9",null,[],null,8108,9044,4,4,"4","50cf38c1733b683b31f3da40b6115f6918bbeb37fb7bb38f6ac5f5772606257d","en","NATIVE_TEXT",[]],
+["shc-c-p-s-850-2025:para10","PARAGRAPH","10",null,[],null,9045,9858,4,5,"4","b1a0c7f70ccb5b5d8840a97690d4bd4abc085ac7796a57ba969b127570398ae4","en","NATIVE_TEXT",[]],
+["shc-c-p-s-850-2025:para11","PARAGRAPH","11",null,[],null,9859,10027,5,5,"5","83f47aae43c3e074f42a7dcc2945549d54d84e7a711c756bd35532f5a59501eb","en","NATIVE_TEXT",[]]
+]}

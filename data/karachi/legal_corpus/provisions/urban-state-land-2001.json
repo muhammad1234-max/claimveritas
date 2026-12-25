@@ -1,0 +1,12 @@
+{"document_id":"urban-state-land-2001","instrument_id":"urban-state-land-2001","document_sha256":"25d8c70c29b87ef50e55c4575caf816d87eea4fed345af75ec6c1a363a75bfe1","report":{"structure":"SECTIONS","units":6,"missing_numbers":[],"contents_entries":6,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["urban-state-land-2001:s1","SECTION","1",null,[],"Short title and commencement",1755,2049,2,2,null,"be4be85ee80c139315241b0096904537e85a72b052a98e66c7e483086c62be21","en","NATIVE_TEXT",[]],
+["urban-state-land-2001:s1.1","SUBSECTION","1","urban-state-land-2001:s1",[],null,1758,1891,2,2,null,"55155f10a6f34859b7700dba4c85c95708a9c4b47aeb7b93e87d6f8f0e844c85","en","NATIVE_TEXT",[]],
+["urban-state-land-2001:s1.2","SUBSECTION","2","urban-state-land-2001:s1",[],null,1893,2049,2,2,null,"4a11ea7574273ca72881a198dea94269cb051916a9da972445f39522ab0d67db","en","NATIVE_TEXT",[]],
+["urban-state-land-2001:s2","SECTION","2",null,[],"Definitions",2051,2885,2,3,null,"89dc73b2484ac56d9e7462c3f52d8f4d3900fb92c7b963bf50f3799ffe535b25","en","NATIVE_TEXT",[]],
+["urban-state-land-2001:s3","SECTION","3",null,[],"Cancelations of allotments, conversions and exchanges",2887,3378,3,3,null,"bd349c6f2e5ff0c072cb177155176d8f3c7e2f772c11d2a898be1ba49b014653","en","NATIVE_TEXT",[]],
+["urban-state-land-2001:s4","SECTION","4",null,[],"Assessment of loss",3380,3927,3,3,null,"c158a8201749eeeb854060ed99262dd932a0d8d555753ca976721182607622cc","en","NATIVE_TEXT",[]],
+["urban-state-land-2001:s4.1","SUBSECTION","1","urban-state-land-2001:s4",[],null,3383,3471,3,3,null,"29938b9b11fac03f62966be75f54c5f3a4fb3dfe85a34bba263838eeaf978a9f","en","NATIVE_TEXT",[]],
+["urban-state-land-2001:s4.2","SUBSECTION","2","urban-state-land-2001:s4",[],null,3473,3927,3,3,null,"9ea0a6738803ec1a877358dae8ae12d711005240659ffad07cf644e3250ef04a","en","NATIVE_TEXT",[]],
+["urban-state-land-2001:s5","SECTION","5",null,[],"Regularization of allotments conversions and",3929,4175,3,3,null,"468be40ce882c7d3ed89db069fafe5266180720448d15f322876ae9d323e67df","en","NATIVE_TEXT",[]],
+["urban-state-land-2001:s6","SECTION","6",null,[],"Rules",4176,4262,3,3,null,"20e80ac10a820329fadd330dd72c7eb9aa69fced857756cba6b03d596886faff","en","NATIVE_TEXT",[]]
+]}

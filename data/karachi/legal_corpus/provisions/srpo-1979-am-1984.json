@@ -1,0 +1,11 @@
+{"document_id":"srpo-1979-am-1984","instrument_id":"srpo-1979-am-1984","document_sha256":"b33901269ab776ac89ee5246c498ed3879cbe3a8058c1d77c3454e18192ce054","report":{"structure":"SECTIONS","units":6,"missing_numbers":[6,7,8,9,10,11,12,13,14],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["srpo-1979-am-1984:s1","SECTION","1",null,[],null,503,662,1,1,null,"8127754f5267afaff178daffa6484aac29c85d39af27e376778932fcece25792","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1984:s1.1","SUBSECTION","1","srpo-1979-am-1984:s1",[],null,506,593,1,1,null,"3413de3ad47a6590f7aaab0eccf3a083c91d907da1aca87c047bca35892b9a7e","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1984:s1.2","SUBSECTION","2","srpo-1979-am-1984:s1",[],null,594,662,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1984:s2","SECTION","2",null,[],null,663,880,1,1,null,"2efcd1b6c436d72f59bdcb235359925eee35084ae4c06b5634cffe88be45c108","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1984:s2.1","SUBSECTION","1","srpo-1979-am-1984:s2",[],null,801,880,1,1,null,"9e28deaa834d8ef35f38314d220e78e52c51dcdabde2eecd8cdc7a60a814badb","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1984:s3","SECTION","3",null,[],null,881,1018,1,1,null,"346692d2628e40a66bdd743ffb9b1aa67e8dbb6a0f68a9f8e29fd1744723caea","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1984:s4","SECTION","4",null,[],"In the Said Ordinance, in section 15",1019,2044,1,2,null,"403948f964d072b19a2cd869ccbf78c949d95a1b423f7f0552c8f07503edbe38","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1984:s5","SECTION","5",null,[],"In the said Ordinance, for section 15-A, the following shall be substituted",2045,2129,2,2,null,"c98465187b221ba5bd86388ad3bd5171b6780b8bb4babc21c25be4081c0e0415","en","NATIVE_TEXT",[]],
+["srpo-1979-am-1984:s15-A","SECTION","15-A",null,[],null,2129,2915,2,2,null,"2040aadddc527804ef68b34c9714bd48ae1736b24c54aefb98b3f49a795d73dc","en","NATIVE_TEXT",[]]
+]}

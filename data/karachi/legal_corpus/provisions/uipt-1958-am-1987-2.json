@@ -1,0 +1,9 @@
+{"document_id":"uipt-1958-am-1987-2","instrument_id":"uipt-1958-am-1987-2","document_sha256":"065a4c068068f9fe107c399437320453ca3e6a900df0f9adcddef1128dc04db0","report":{"structure":"SECTIONS","units":3,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["uipt-1958-am-1987-2:s1","SECTION","1",null,[],null,727,903,1,1,null,"1ae21e0032fe93829b95c7265e86f7107c4328292110302d8252db551748ab6f","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1987-2:s1.1","SUBSECTION","1","uipt-1958-am-1987-2:s1",[],null,730,830,1,1,null,"6daecf9cc5d04f354f604bbfaaf20ba2aa996b77311b6a73928d39343c7333b9","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1987-2:s1.2","SUBSECTION","2","uipt-1958-am-1987-2:s1",[],null,832,903,1,1,null,"0186c6e0347dc9b52a1182e0465477d392b730c1c7ecc7ca11c9f11a0a772c62","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1987-2:s2","SECTION","2",null,[],null,905,1704,1,2,null,"1d070491fcd918adcd2569881f45b3a43aecaa5535accfbfbb113466abd6c664","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1987-2:s2.a","CLAUSE","a","uipt-1958-am-1987-2:s2",[],null,1020,1082,1,1,null,"e16543c13b46810afec515494bd4770c3db9e641751a9d33f019ef408ed7ef25","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1987-2:s2.b","CLAUSE","b","uipt-1958-am-1987-2:s2",[],null,1084,1704,1,2,null,"a6ec1c62532be6190a29b01f78f7a7c18f13d44ad5b3bf460ff9ce1d4c3e5688","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1987-2:s3","SECTION","3",null,[],"In the said Act, for section 8-A, the following section shall be substituted",1706,2449,2,2,null,"1f9adca17249f1e5acc43b22b8ee2b1adfb1dba47a8bfdf5ab00690591484056","en","NATIVE_TEXT",[]]
+]}

@@ -1,0 +1,9 @@
+{"document_id":"kda-order-1957-am-1980","instrument_id":"kda-order-1957-am-1980","document_sha256":"a4512ecd079860df9e5611c527792e2539f6dc2ec8ca28b17ecc03d53fb1988d","report":{"structure":"SECTIONS","units":5,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-order-1957-am-1980:s1","SECTION","1",null,[],null,528,701,1,1,null,"5f6d85590d99d8441c97223dee5227e03f7d8399c148f6b8041bc053769282a8","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1980:s1.1","SUBSECTION","1","kda-order-1957-am-1980:s1",[],null,531,632,1,1,null,"0c94b5ef43116024b9105ad3ec692714115029e0f8e7515ab341e98628104315","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1980:s1.2","SUBSECTION","2","kda-order-1957-am-1980:s1",[],null,633,701,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1980:s2","SECTION","2",null,[],null,702,1066,1,1,null,"1e7b766bdd919ee7640da006802d77fa8a7c7115b223904e4d4dc924be67cde4","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1980:s3","SECTION","3",null,[],null,1067,1210,1,1,null,"d437dad82f56057826c89a50dd0cbd4e5e1dba10c80e5f1c88b47fffa10a91ed","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1980:s4","SECTION","4",null,[],"In the said Order, for Article 115, the following shall be substituted",1211,1503,1,1,null,"8ceb457aeb28fca86011a05970690c3fd4a2340271adc70803033542fb88d419","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1980:s5","SECTION","5",null,[],"In the said Order, for Article 116, the following shall be substituted",1504,2119,1,2,null,"84806dfd59cf9258ad8be8f8a4f29f601efd7ab66c288a4ddba9bdc75499a3ad","en","NATIVE_TEXT",[]]
+]}

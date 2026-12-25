@@ -1,0 +1,6 @@
+{"document_id":"uipt-1958-am-1978","instrument_id":"uipt-1958-am-1978","document_sha256":"069baec4a8b47a415f04e018a904ae709b61cb2ee2c7a59e47823993cc9e40c2","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["uipt-1958-am-1978:s1","SECTION","1",null,[],null,544,716,1,1,null,"f7314b951c7a488694baf7af6991d713bb46a18e8f9b5f655fd585fd97911d8a","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1978:s1.1","SUBSECTION","1","uipt-1958-am-1978:s1",[],null,547,647,1,1,null,"d009ba5ff0724de681dfeeb550db9b8430b6de536a097fffa8c015d5a0ce16bd","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1978:s1.2","SUBSECTION","2","uipt-1958-am-1978:s1",[],null,648,716,1,1,null,"85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1978:s2","SECTION","2",null,[],"In the Sind Urban Immovable Property Tax Act, 1958, after section 7, the following section 7-A shall be inserted",717,1323,1,1,null,"b3052d512028657c14acc7e1051113edc7319d272267e9590560fdce76311cc8","en","NATIVE_TEXT",[]]
+]}

@@ -1,0 +1,6 @@
+{"document_id":"kda-rules-1972-03-17","instrument_id":"kda-rules-1972-03-17","document_sha256":"fc97daae2a218f91ff367f81489e844fb391035f2523dceed206f70196d6f6ad","report":{"structure":"SECTIONS","units":2,"missing_numbers":[2],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-rules-1972-03-17:s1","SECTION","1",null,["PART-1"],null,872,1771,1,1,"512","affe411977289bb2fbbfb9c2b1abbe12c3cb22f9a5822e987bd0c82be90be200","en","REQUIRES_REVIEW",[]],
+["kda-rules-1972-03-17:s1.1","SUBSECTION","1","kda-rules-1972-03-17:s1",["PART-1"],null,875,1771,1,1,"512","ab27c52b2af4ea00ca9f6395fd6df29852f324bff098250eb924f287f5427531","en","REQUIRES_REVIEW",[]],
+["kda-rules-1972-03-17:s3","SECTION","3",null,["PART-1"],null,1772,2506,1,2,"512","e5276016e2e5e20168264c1fdec0ebf2e567903d48d6388056cf18b3d61ada59","en","REQUIRES_REVIEW",["HAS_EXPLANATION"]],
+["kda-rules-1972-03-17:schedule","SCHEDULE","schedule",null,[],"SCHEDULE",2507,2600,2,2,"54","0fc9506cc85f4cb624cadfa426cadd2f44d6e631352ec4f7453b78773a278594","en","REQUIRES_REVIEW",[]]
+]}

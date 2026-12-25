@@ -1,0 +1,6 @@
+{"document_id":"fcc-c-p-l-a-no-136-l-of-2021","instrument_id":"fcc-c-p-l-a-no-136-l-of-2021","document_sha256":"76f4d74559ec0d37f62607c0c7c8667bd49547442b62ef49a7558ee09332a979","report":{"structure":"SECTIONS","units":4,"missing_numbers":[1],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["fcc-c-p-l-a-no-136-l-of-2021:para2","PARAGRAPH","2",null,[],null,1210,2573,2,2,null,"cf1bbd70ccc660509e27a207f69df442c926d3e2d5fa4a1a1fe0997b1d7c9f62","en","NATIVE_TEXT",[]],
+["fcc-c-p-l-a-no-136-l-of-2021:para3","PARAGRAPH","3",null,[],null,2574,3870,2,3,null,"70e548213e50f8360e35d9d8828f3879e636793cda28abe67fc87454b65acf55","en","NATIVE_TEXT",[]],
+["fcc-c-p-l-a-no-136-l-of-2021:para4","PARAGRAPH","4",null,[],null,3871,4483,3,3,null,"a675613d52391e4c2a0cdf0aa9e922cd0dee2b877f74fdd57372b7c53ea2c1ab","en","NATIVE_TEXT",[]],
+["fcc-c-p-l-a-no-136-l-of-2021:para5","PARAGRAPH","5",null,[],null,4484,4576,3,3,null,"1bd379e3f1494133c4a82d24a5a21a75e5ae85f64dad53955de0de5163badc3d","en","NATIVE_TEXT",[]]
+]}

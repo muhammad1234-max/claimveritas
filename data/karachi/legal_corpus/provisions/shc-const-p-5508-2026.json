@@ -1,0 +1,4 @@
+{"document_id":"shc-const-p-5508-2026","instrument_id":"shc-const-p-5508-2026","document_sha256":"bc0753e96d942e845ed18df8daf868c0599fde0909f933b1d017ebb7e5cd240b","report":{"structure":"PAGES","units":2,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["shc-const-p-5508-2026:p1","PAGE","1",null,[],null,0,2087,1,1,null,"4007fb7a083f3d1431776536f8a172e035b730a10455a136b1e70424f2f50caf","en","NATIVE_TEXT",[]],
+["shc-const-p-5508-2026:p2","PAGE","2",null,[],null,2090,3234,2,2,null,"2a5ac340301fe1412e9489ff61484e0ae353e39eb07e62882ac0c83a599425e9","en","NATIVE_TEXT",[]]
+]}

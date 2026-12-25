@@ -1,0 +1,17 @@
+{"document_id":"kda-rules-1962-03-27","instrument_id":"kda-rules-1962-03-27","document_sha256":"a94b0a01e269838bbb759a486d458f4564ed6748400933ddcaf35b8b279c4da2","report":{"structure":"SECTIONS","units":8,"missing_numbers":[1,2],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-rules-1962-03-27:s3","SECTION","3",null,[],"Amendment ef Article 8, President's Order No",781,996,1,1,"44","d792d0ffb8515d8dc89c4526f96fde316e9e8db025a1a4d799619b9abf83efef","en","REQUIRES_REVIEW",[]],
+["kda-rules-1962-03-27:s4","SECTION","4",null,[],"Inzertion of nwe Arricle 13A",997,2381,1,2,"44","afa3fde3aa3ea3bbf05438710b14b572a24989862937e12e157a509504960732","en","REQUIRES_REVIEW",[]],
+["kda-rules-1962-03-27:s4.1","SUBSECTION","1","kda-rules-1962-03-27:s4",[],null,1236,1489,1,1,"44","a1d8d3620544e1e4a81f1b0c5dcccd36e4275bd1212ab301c7d0dd921b4cd808","en","REQUIRES_REVIEW",[]],
+["kda-rules-1962-03-27:s4.2","SUBSECTION","2","kda-rules-1962-03-27:s4",[],null,1490,1639,1,1,"44","e44f133fe9a6428afa9334172fefd984b4a61ffd3871e730d21b39254381b33e","en","REQUIRES_REVIEW",[]],
+["kda-rules-1962-03-27:s4.3","SUBSECTION","3","kda-rules-1962-03-27:s4",[],null,1640,1801,1,1,"44","b1405d3dfd31f09749c5e8229e92f1d8c62e608cae204934d591483e14f9efaa","en","REQUIRES_REVIEW",[]],
+["kda-rules-1962-03-27:s4.4","SUBSECTION","4","kda-rules-1962-03-27:s4",[],null,1802,1922,1,1,"44","dff6dbbacf0f42b4d5a50aa7439601835922e394103c85622fa46b05310e326e","en","REQUIRES_REVIEW",[]],
+["kda-rules-1962-03-27:s4.5","SUBSECTION","5","kda-rules-1962-03-27:s4",[],null,1923,2162,1,1,"44","e7a940ebe98a9a59b9a4c4c81620e0565c24b6ae57c622629da21dee0479858f","en","REQUIRES_REVIEW",[]],
+["kda-rules-1962-03-27:s4.6","SUBSECTION","6","kda-rules-1962-03-27:s4",[],null,2163,2381,1,2,"44","def53d7b550174668fecbe7b88f37ca4a11448b840e93fc7fd15d9c5e5e3187c","en","REQUIRES_REVIEW",[]],
+["kda-rules-1962-03-27:s5","SECTION","5",null,[],"Amendment uf Article 17, President's Order No",2382,2504,2,2,"45","f3f371f9866bebd2f8d4efa0d159e07b6dff5b50850d761d333033e83594793c","en","REQUIRES_REVIEW",[]],
+["kda-rules-1962-03-27:s6","SECTION","6",null,[],"Amemiment of Article 20",2505,2712,2,2,"45","5ae24eea7270b50cbb9c0a16dd960cbf98853879aba1f427c826cf7a6aa01305","en","REQUIRES_REVIEW",[]],
+["kda-rules-1962-03-27:s7","SECTION","7",null,[],"Amendment of Article 25",2713,3104,2,2,"45","e5230cca03ad912dedae200b7b9b5a5e4399b503a7c573c26ff29b1c9c41876b","en","REQUIRES_REVIEW",[]],
+["kda-rules-1962-03-27:s8","SECTION","8",null,[],"Amendment of Article 87",3105,3600,2,2,"45","cf127dc76fde56913e0f771fd555028f6136db1c8e41532266ff857e1de9b407","en","REQUIRES_REVIEW",[]],
+["kda-rules-1962-03-27:s8.1","SUBSECTION","1","kda-rules-1962-03-27:s8",[],null,3303,3600,2,2,"45","391ffa61c8de5221889e0e790558ecf655df1a599260385549660e5ecd73f1ae","en","REQUIRES_REVIEW",[]],
+["kda-rules-1962-03-27:s9","SECTION","9",null,[],"Amendment of Article 9",3601,3913,2,2,"45","5a50124cf012bd884e93c9a1caead79d3d3b093df0194c1ce570647e56ffa7bd","en","REQUIRES_REVIEW",[]],
+["kda-rules-1962-03-27:s10","SECTION","10",null,[],"Amendmen of Aeticle 204, Pretident's Order No",3914,4943,2,2,"45","5005d364267625c3acdd0fdfc7eb38887379dee4d672f54cb9ca8a93eeb1ff24","en","REQUIRES_REVIEW",[]]
+]}

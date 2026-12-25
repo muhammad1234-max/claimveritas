@@ -1,0 +1,16 @@
+{"document_id":"fcc-f-c-p-l-a-no-423-of-2025","instrument_id":"fcc-f-c-p-l-a-no-423-of-2025","document_sha256":"64e17b06c4474c0c162138fb68546b969cc600f9948f45902bfff8f618582fba","report":{"structure":"SECTIONS","units":14,"missing_numbers":[1],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["fcc-f-c-p-l-a-no-423-of-2025:para2","PARAGRAPH","2",null,[],null,1275,2499,1,2,null,"e08475a8d39262ce3633f9eea511a486054cac89a4177a9916a7c0eefd373682","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-423-of-2025:para3","PARAGRAPH","3",null,[],null,2500,3965,2,3,null,"609f045d17df69a71e65574dc448228d56605523665af17234aa16ec6a3635cf","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-423-of-2025:para4","PARAGRAPH","4",null,[],null,3966,5182,3,3,null,"d4ec8bc6a84e95671349c1b50fb89cb3304753cbe1fb67c050da5115677cf22c","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-423-of-2025:para5","PARAGRAPH","5",null,[],null,5183,6548,3,4,null,"23e85810c22c66e40a615c215adef15d0c64e897349ae2385e765c0529ff8c01","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-423-of-2025:para6","PARAGRAPH","6",null,[],null,6550,7461,4,4,null,"8fbcefa3bffced61dd75d2bb9657aa54baacfb661908bb0a966a3439c0bfa592","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-423-of-2025:para7","PARAGRAPH","7",null,[],null,7462,9037,4,5,null,"1a3fdb6e2f1aba5f49f68742fcf4bea7121b1ad4bb6a6b3d0d509e9be6e08b02","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-423-of-2025:para8","PARAGRAPH","8",null,[],null,9038,11132,5,6,null,"83fd04b99645158ab0b9bad71a2d156bca4783eff089d024f29d5c95f63ffec4","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-423-of-2025:para9","PARAGRAPH","9",null,[],null,11133,13016,6,7,null,"a3653970566afbe0cf938dc8ce025dfc90d170cc9ea0dbc7cb1fba66610c2da3","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-423-of-2025:para10","PARAGRAPH","10",null,[],null,13017,14414,7,8,null,"f5d5a54412110d434097349f4fe4542124588097d668377854f009d43bdb842a","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-423-of-2025:para11","PARAGRAPH","11",null,[],null,14415,16064,8,8,null,"d1af914ddbc08a1e0f7cc332688cfd119de93fb88ad47e220e65b27488bb90a0","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-423-of-2025:para12","PARAGRAPH","12",null,[],null,16065,17295,8,9,null,"120aa4db62d90b803db1a58b0aa78c5417f7f66369e887267143469f1e1bc6af","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-423-of-2025:para13","PARAGRAPH","13",null,[],null,17296,18707,9,10,null,"291e364b23330d2446de013749f67bb315fa48c426fa9514e868b22d9bebd89f","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-423-of-2025:para14","PARAGRAPH","14",null,[],null,18708,19362,10,10,null,"6451ca9a55b520a1f8680a16f2b38770c36f33e81370c28ddfb2c4e61a5a12c4","en","NATIVE_TEXT",[]],
+["fcc-f-c-p-l-a-no-423-of-2025:para15","PARAGRAPH","15",null,[],null,19363,19772,10,10,null,"760310724acb189f6efa312c833f31cd162482b0836463946d5265af03eeac13","en","NATIVE_TEXT",[]]
+]}

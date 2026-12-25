@@ -1,0 +1,11 @@
+{"document_id":"uipt-1958-am-1971","instrument_id":"uipt-1958-am-1971","document_sha256":"b51220c911035e11c578ceb91828a27bcb95890b2eadd3d26ff8c8e643fe7cb9","report":{"structure":"SECTIONS","units":5,"missing_numbers":[1,5],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["uipt-1958-am-1971:s2","SECTION","2",null,[],null,878,1185,1,1,null,"552dd791595234c18d5c58286cb0cb5f1805cf4d11b974bf0e8c5c9c116aa82e","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1971:s3","SECTION","3",null,[],null,1186,1497,1,1,null,"1abbfe444106d3991ff97ec3d626c507c943a6a1735a7c0882168e521db25b64","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1971:s3.a","CLAUSE","a","uipt-1958-am-1971:s3",[],null,1219,1315,1,1,null,"908b1bbd6efda9e9471464cbb3b9caed6d4400ba73aefbf5e0a323e45bf9054d","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1971:s3.b","CLAUSE","b","uipt-1958-am-1971:s3",[],null,1316,1497,1,1,null,"89c7a011bb34e7f9e17c789faee4a59b115b62d6855f1de317e52faf85623ca0","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1971:s4","SECTION","4",null,[],"In section 2 of the said Act",1498,2205,1,2,null,"6544c7d55695c73d38f73fd985ccf5ece73bd804a12fe8d763c2df6834870ab5","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1971:s4.a","CLAUSE","a","uipt-1958-am-1971:s4",[],null,1531,1622,1,1,null,"ed0d749d02a9a981fde43babb1f7a10e86337c1464bb7409e89406bfd1d11c52","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1971:s4.b","CLAUSE","b","uipt-1958-am-1971:s4",[],null,1623,2205,1,2,null,"88126f14ba666d6ba034b6ff736142bd3c5312120541ef60e522b9ae22d486e2","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1971:s6","SECTION","6",null,[],null,2206,2351,2,2,null,"1212b75046d2907b8150dd4b5da4059abf9bec8be234bd49a4489b549dd39e9c","en","NATIVE_TEXT",[]],
+["uipt-1958-am-1971:s7","SECTION","7",null,[],"Section 24 of the said Act shall be omitted",2352,2444,2,2,null,"ae0423bb818d2d3ed994c53447105e581ec461df3a107422afa51cd07f3435ea","en","NATIVE_TEXT",[]]
+]}

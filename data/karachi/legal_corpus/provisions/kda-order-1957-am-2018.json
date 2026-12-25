@@ -1,0 +1,6 @@
+{"document_id":"kda-order-1957-am-2018","instrument_id":"kda-order-1957-am-2018","document_sha256":"ed1fc4c25a2b556ae2b4f12779e7f9bbf2f924f511019cd1558c1c3da48c74fb","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":2,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-order-1957-am-2018:s1","SECTION","1",null,[],"Short title and commencement",537,699,2,2,"2","d32980b56f27e236aeabb6b634ad05bd3357b9df48861fec945044fba9edbf96","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-2018:s1.1","SUBSECTION","1","kda-order-1957-am-2018:s1",[],null,540,630,2,2,"2","5ad464d85749179dc22602e3cdcac6ca11b4039b9ddf12aa12810e0bbca1d37b","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-2018:s1.2","SUBSECTION","2","kda-order-1957-am-2018:s1",[],null,631,699,2,2,"2","85fb136a795471f9b658b3f3dcbbf550a2bd6b4a549a497a59d7e78c1a35576b","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-2018:s2","SECTION","2",null,[],"Amendment of Article 52-A of KDA Order of 1957",700,1421,2,2,"2","1606beed18773d7e9ad9e36e9d99b7ef590a3d9a768f5c6339e6cedd84e8434d","en","NATIVE_TEXT",["HAS_PROVISO"]]
+]}

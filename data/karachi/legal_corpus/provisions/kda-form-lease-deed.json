@@ -1,0 +1,8 @@
+{"document_id":"kda-form-lease-deed","instrument_id":"kda-form-lease-deed","document_sha256":"359f3346f560a359a7fb92260655b06f8c3d08a0f0fbabeb4f2a35f8c12bf011","report":{"structure":"PAGES","units":6,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-form-lease-deed:p1","PAGE","1",null,[],null,0,229,1,1,"451","02490c7ea74540cebba129f10eb9479a6aa5fd9ac48baf1934204d12d1f95606","en","OCR_UNVERIFIED",[]],
+["kda-form-lease-deed:p2","PAGE","2",null,[],null,231,2669,2,2,null,"21bfd84a874b494f54868e85b964a4533eff4eb8a6a079008ee082d55297ea1c","en","OCR_UNVERIFIED",[]],
+["kda-form-lease-deed:p3","PAGE","3",null,[],null,2671,4843,3,3,null,"d153eb5ec4b8a5b27525149ceaf10653d4e1117937a809773e4331e5cbca0a29","en","OCR_UNVERIFIED",[]],
+["kda-form-lease-deed:p4","PAGE","4",null,[],null,4845,5624,4,4,null,"20514d8e0a604e83c44d21e320d70ac8a2431546a6165ec266438acbc79bcae5","en","OCR_UNVERIFIED",[]],
+["kda-form-lease-deed:p5","PAGE","5",null,[],null,5626,6681,5,5,null,"8d23c4bd4d7d19e04a24dd9c9b28ccf4b1b32fb39f228356034e1e007859ed37","en","OCR_UNVERIFIED",[]],
+["kda-form-lease-deed:p6","PAGE","6",null,[],null,6683,7748,6,6,null,"d975dc666e588ac248a3240c9c200be6a8dce180a3e17cd1dc50394a22814c93","en","OCR_UNVERIFIED",[]]
+]}

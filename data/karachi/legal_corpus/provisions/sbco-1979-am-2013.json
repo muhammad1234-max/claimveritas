@@ -1,0 +1,22 @@
+{"document_id":"sbco-1979-am-2013","instrument_id":"sbco-1979-am-2013","document_sha256":"866de83de13cca7b157f92a53e317862c590bd436224a257d4339871f74b9681","report":{"structure":"SECTIONS","units":5,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["sbco-1979-am-2013:s1","SECTION","1",null,[],null,295,453,1,1,null,"167de220c2a87d72c7dd6d290d09daf1477b2fa468fef6c176789f280af04d2a","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s1.1","SUBSECTION","1","sbco-1979-am-2013:s1",[],null,298,374,1,1,null,"6b94843536cfd43c1e9fcbbad5e5e41117ef35513504147a4960b4f214e13966","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s1.2","SUBSECTION","2","sbco-1979-am-2013:s1",[],null,375,453,1,1,null,"39d4c2f824bd854d96acb8fa704174e3735e0008c2c9851cfb2966387adf242a","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s2","SECTION","2",null,[],null,454,686,1,1,null,"38d823b8e26ec7c51fe2e41894e9d5e20fe7fad4167e462efd0d875d900a1e22","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s3","SECTION","3",null,[],"In the said Ordinance, after section 7-A, the following shall be inserted",687,8014,1,4,null,"f5148a334b2258fe95ac25ac3371535bc96552ac7107ae80103d6ac1793bd25e","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["sbco-1979-am-2013:s3.1","SUBSECTION","1","sbco-1979-am-2013:s3",[],null,1495,2091,1,2,null,"4cc82c755c628bdb8a00955bbf1645b8b9b80a735a815293a982d5b303448279","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s3.2","SUBSECTION","2","sbco-1979-am-2013:s3",[],null,2092,3504,2,2,null,"033abd6c788514b129e019304248b4f4ac3b017b8825e3fa939c6d5b4171ba45","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s3.3","SUBSECTION","3","sbco-1979-am-2013:s3",[],null,3505,5070,2,3,null,"9565a9397e0d211f22fd8f9024eee44c261324901f22e66f4f6404dc15ed00e5","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s3.4","SUBSECTION","4","sbco-1979-am-2013:s3",[],null,5071,5336,3,3,null,"967b1b3d8e6c8b0616af13cce16a74faadfd4797ea6c2ca5214cc1281fac208c","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s3.5","SUBSECTION","5","sbco-1979-am-2013:s3",[],null,5337,5487,3,3,null,"995afaff7053bbc64e24fcdf40ccf465fae65799f308363afa0f7ebb25f98ec0","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s3.6","SUBSECTION","6","sbco-1979-am-2013:s3",[],null,5488,8014,3,4,null,"6c268f443c5032b79502911abeab50ec0283b75593e6fd9bd84abbb84b03bb55","en","NATIVE_TEXT",["HAS_PROVISO"]],
+["sbco-1979-am-2013:s3.2.a","CLAUSE","a","sbco-1979-am-2013:s3.2",[],null,2157,2197,2,2,null,"e179df65babb181baedb93c1b67e6b0e09579cc987c28d9c21637ff24ae338a9","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s3.2.b","CLAUSE","b","sbco-1979-am-2013:s3.2",[],null,2198,2254,2,2,null,"a71aabe2a987cb7b65f6b5dab62f5d60f19ccec2efcf22dbded3bf1b23f3cc24","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s3.2.c","CLAUSE","c","sbco-1979-am-2013:s3.2",[],null,2255,2351,2,2,null,"fb5e159c9367dd56a151e308bed8ca7f712300b01eb23cf74895e5b39bae12ac","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s3.2.d","CLAUSE","d","sbco-1979-am-2013:s3.2",[],null,2352,2406,2,2,null,"a2b37974323fe9846fc1669c192e16e532cdad36064c3c86d723d130339a39bc","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s3.2.e","CLAUSE","e","sbco-1979-am-2013:s3.2",[],null,2407,2492,2,2,null,"febf0707840d59587b030ce0e51f6bba519c8a4c3feb061d48622d959cdc3f2e","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s3.2.f","CLAUSE","f","sbco-1979-am-2013:s3.2",[],null,2493,2516,2,2,null,"e755caf34f2fa1870055b92725701b9dcca0c56b1e0543ed85c85fe17b86a7dd","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s3.2.g","CLAUSE","g","sbco-1979-am-2013:s3.2",[],null,2517,3504,2,2,null,"f6714ade14109b05c4608ed5049b3312d35ef9f4e6f972435f6058be07fccb94","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s4","SECTION","4",null,[],"In the said Ordinance, in section 21-A, in sub-section (2), after clause (k), the following shall be substituted",8015,8232,4,4,null,"2c56fc4942192ad39b349d8c91950ef594de8aa6199e6deb5f3d6ccd301181f9","en","NATIVE_TEXT",[]],
+["sbco-1979-am-2013:s5","SECTION","5",null,[],null,8233,8461,4,4,null,"381a9e808c83cb60e749b4d2af29cff9b9c04bcd830e469b93771c822aeb67f2","en","NATIVE_TEXT",[]]
+]}

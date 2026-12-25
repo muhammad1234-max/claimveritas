@@ -1,0 +1,22 @@
+{"document_id":"partition-1893","instrument_id":"partition-1893","document_sha256":"ff5b9eb24b40220a205abb3151a680cf0785f87f9d49ac55258231cea41714d9","report":{"structure":"SECTIONS","units":10,"missing_numbers":[],"contents_entries":10,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["partition-1893:s1","SECTION","1",null,[],"Title, extents and saving",749,1051,2,2,"2","836a82f7133bcd0d5a062789943dc8ca3929d7e3cd17d6ded7ea5d8cbb06bfbf","en","NATIVE_TEXT",["OMITTED_TEXT"]],
+["partition-1893:s1.1","SUBSECTION","1","partition-1893:s1",[],null,781,836,2,2,"2","6069d2fdb33e3876160b2b77bd6823abc26037b8b170d2eee9d60f10e50c6eb9","en","NATIVE_TEXT",[]],
+["partition-1893:s1.2","SUBSECTION","2","partition-1893:s1",[],null,836,1051,2,2,"2","f06873fa9396439c3f12938d4cebebd9e447666db4fd3612a801f6f24f14c1a1","en","NATIVE_TEXT",["OMITTED_TEXT"]],
+["partition-1893:s2","SECTION","2",null,[],"Power to Court to order sale instead of division in partition suits",1052,1856,2,2,"2","4d9c678649f128d77bcb0046ca2c2e110c9a4ded11e7de5a86c92c7fdbee01c0","en","NATIVE_TEXT",[]],
+["partition-1893:s3","SECTION","3",null,[],"Procedure when sharer undertakes to buy",1857,3381,2,3,"2","06bbe697d8892ea61b9243b0dadeea118076fbbeaedb74f7fb84e2a75bd38c64","en","NATIVE_TEXT",["EDITOR_NOTE_INSIDE"]],
+["partition-1893:s3.1","SUBSECTION","1","partition-1893:s3",[],null,1903,2363,2,2,"2","2aa3dd38a589b6e131a26c93762b7fabaf15c3eb9f3a4c1efaf16b13014f7f12","en","NATIVE_TEXT",[]],
+["partition-1893:s3.2","SUBSECTION","2","partition-1893:s3",[],null,2364,2607,2,2,"2","1f1cee64fd5c05b1d4e51ad81d28a124799b5f4a45a7e987b8b10adde6d8aa8d","en","NATIVE_TEXT",[]],
+["partition-1893:s3.3","SUBSECTION","3","partition-1893:s3",[],null,2608,3381,2,3,"2","103a798e1a0ba73b9d567376f9269bcfc53e7bef243d75dd6441547fa346c3a4","en","NATIVE_TEXT",["EDITOR_NOTE_INSIDE"]],
+["partition-1893:s4","SECTION","4",null,[],"Partition suit by transferee of share in dewelling house",3382,4167,3,3,"3","1dde84c7736fcac6950c042b645b9614ecd87779b3e58c23a42b8579474d9e14","en","NATIVE_TEXT",[]],
+["partition-1893:s4.1","SUBSECTION","1","partition-1893:s4",[],null,3445,3924,3,3,"3","ab3e29c53733459d7ca93c0006fc6fe50becbddf9dc552854b97aa5e32fec37e","en","NATIVE_TEXT",[]],
+["partition-1893:s4.2","SUBSECTION","2","partition-1893:s4",[],null,3925,4167,3,3,"3","5b27203fb9d7988b49edf1b71a6aab030fc286493887787893b96def84f60e24","en","NATIVE_TEXT",[]],
+["partition-1893:s5","SECTION","5",null,[],"Representation of parties under disability",4168,4657,3,3,"3","ec49f978c9c42a556d6d8b0f7d552c06fb76a5a7dfcd4f969ea206437d401612","en","NATIVE_TEXT",[]],
+["partition-1893:s6","SECTION","6",null,[],"Reserved bidding and bidding by shareholder",4658,5384,3,3,"3","7d50f57d0efced04fa22794d0bd1f3fe75b39179b7b0b6b5b9d99a7ce57a230c","en","NATIVE_TEXT",[]],
+["partition-1893:s6.1","SUBSECTION","1","partition-1893:s6",[],null,4709,4911,3,3,"3","47f4ce238b8966313262270a1679e0349082a92f19307533f3f4145017996a07","en","NATIVE_TEXT",[]],
+["partition-1893:s6.2","SUBSECTION","2","partition-1893:s6",[],null,4912,5180,3,3,"3","3dae46235d7697abab1918c7c5e4805e52242c9ff54bada9476315e9cc887d46","en","NATIVE_TEXT",[]],
+["partition-1893:s6.3","SUBSECTION","3","partition-1893:s6",[],null,5181,5384,3,3,"3","41d6d8c4718bbcea74508973986414d738d45b19ad4b234144d0161d95f06371","en","NATIVE_TEXT",[]],
+["partition-1893:s7","SECTION","7",null,[],"Procedure to be followed in case of sales",5385,5929,3,3,"3","5b93403ca69f6227475a2095ac8d7f58c5ecaf564170a438da72ffcedcfa1de4","en","NATIVE_TEXT",["HAS_PROVISO","OMITTED_TEXT"]],
+["partition-1893:s8","SECTION","8",null,[],"Orders for sale to be deemed decrees",5930,6315,3,4,"3","d68149ea60e91a3705783497eb94ca8799bb1dd1e7de7150cc0af49000d623b2","en","NATIVE_TEXT",["EDITOR_NOTE_INSIDE"]],
+["partition-1893:s9","SECTION","9",null,[],"Saving of power to order partly partition and partly sale",6316,6568,4,4,"4","fb7279418930cf33e73a0b0f02ed5dbb3894df27e1cc2dad5590bd87aa6f2ecc","en","NATIVE_TEXT",[]],
+["partition-1893:s10","SECTION","10",null,[],"Application of Act to pending suits",6569,6805,4,4,"4","bc3580e7bf4fece1d82ad60fdb7df34fa1c748feb3262154c1545a138d5ca1ab","en","NATIVE_TEXT",[]]
+]}

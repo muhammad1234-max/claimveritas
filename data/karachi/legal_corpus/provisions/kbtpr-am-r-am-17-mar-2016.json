@@ -1,0 +1,12 @@
+{"document_id":"kbtpr-am-r-am-17-mar-2016","instrument_id":"kbtpr-am-r-am-17-mar-2016","document_sha256":"9c25b50cd9b864218b7e5c40dc504591fdf2a3017d0c70b5cd10fe226b72ad4a","report":{"structure":"SECTIONS","units":5,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kbtpr-am-r-am-17-mar-2016:s1","SECTION","1",null,[],null,452,659,1,1,null,"15be56c7d9b9bc69b8b99968bf444cf8e169c0cce91a80330bd50e879120208b","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-17-mar-2016:s2","SECTION","2",null,[],null,660,1093,1,1,null,"025f5da17a2b74024b8ff3e430c90b61b746b4ce21e40fb0e1a73be375bb2c7d","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-17-mar-2016:s3","SECTION","3",null,[],"All Regional Director, SBCA",1094,1125,1,1,null,"c131489e9fc6b2fe84be3c58e0c050dc514190fc8e384be70c04995a06eb10bd","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-17-mar-2016:s4","SECTION","4",null,[],"Incharge Public Counter, SBCA",1126,1158,1,1,null,"21a8db2c0a4f53544ba7b844e21a16476b9f0dba7e954df7205504a83d7f55d5","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-17-mar-2016:s5","SECTION","5",null,[],null,1159,2832,1,3,null,"1f814ccf2b2aeca627a4cbbc592495c8056603e9654dc001c9696b4c88a09e22","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-17-mar-2016:part2-s1","SECTION","1",null,["PART 2 OF THE FILE"],"Minister Local Government, Govt",2833,2878,3,3,"2","f38247942a4edfb3c5f73c5f84ba74f939ca6b675d5208671b3543eee6bb9610","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-17-mar-2016:part2-s2","SECTION","2",null,["PART 2 OF THE FILE"],"Chief Secretary, Sindh",2879,2905,3,3,"2","16dcc0e8d10c9940853495347db24bc9986fcb0b4e9ce33a12b24221c1f98bb2","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-17-mar-2016:part2-s3","SECTION","3",null,["PART 2 OF THE FILE"],"Secretary to Local Government",2906,2939,3,3,"2","48f33e1433a458e28549f5b7f63ed5450183a6ed107a83e2457ad79dda16cb39","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-17-mar-2016:part2-s4","SECTION","4",null,["PART 2 OF THE FILE"],"Administrator, KMC, Karachi",2940,2971,3,3,"2","f19c09202c464c06ccc55b879a93ea17d3c3a308ffc1e8a0661a647cfdd57d76","en","OCR_UNVERIFIED",[]],
+["kbtpr-am-r-am-17-mar-2016:part2-s5","SECTION","5",null,["PART 2 OF THE FILE"],"All Regional Director, SBCA. Copy to Superintendent Govt",2972,3142,3,3,"2","f2a84cedd446caf854a3ff0899dd600b910b03999cf0f1fb464bff3dfddd03a9","en","OCR_UNVERIFIED",[]]
+]}

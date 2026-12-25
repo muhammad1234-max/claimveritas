@@ -1,0 +1,6 @@
+{"document_id":"kda-order-1957-am-1979","instrument_id":"kda-order-1957-am-1979","document_sha256":"bd90358d3058471add914edd97068432ffb4c6d04d3fe3c10812aa10909192e9","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["kda-order-1957-am-1979:s1","SECTION","1",null,[],null,541,716,1,1,null,"6d0c6b00f6e13332386ff7d36b5d558ba15d1a0af42ff6d185764c83de67db48","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1979:s1.1","SUBSECTION","1","kda-order-1957-am-1979:s1",[],null,544,645,1,1,null,"ff907e5748611eeb867f67ce19f83e64f5ad320228f70cdc2a570328212c8d63","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1979:s1.2","SUBSECTION","2","kda-order-1957-am-1979:s1",[],null,647,716,1,1,null,"e3c63a596bbdaeeba7c0a64529536ac2f959524ed1e26b518baa9a99df415832","en","NATIVE_TEXT",[]],
+["kda-order-1957-am-1979:s2","SECTION","2",null,[],"In the Karachi Development Authority Order, 1957, in article 8",717,2171,1,2,null,"c4e7eb9bc3000cf9dab537ee35869ab62decbad22a9d388a820530b2f22d8edf","en","NATIVE_TEXT",[]]
+]}

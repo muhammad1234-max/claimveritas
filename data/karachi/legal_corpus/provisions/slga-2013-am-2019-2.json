@@ -1,0 +1,6 @@
+{"document_id":"slga-2013-am-2019-2","instrument_id":"slga-2013-am-2019-2","document_sha256":"b9e073bf6e9aff2776adaa640c8cbaed8c9d3bd5700edc7b35b1c374cf1f0013","report":{"structure":"SECTIONS","units":2,"missing_numbers":[],"contents_entries":0,"contents_not_found":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["slga-2013-am-2019-2:s1","SECTION","1",null,[],null,658,817,1,1,null,"e7d99bc8eb43c403312989be8281c298a782901dd17d727992a0c0a6ff7fc59e","en","NATIVE_TEXT",[]],
+["slga-2013-am-2019-2:s1.1","SUBSECTION","1","slga-2013-am-2019-2:s1",[],null,661,745,1,1,null,"8fff3fd852c1eb99d27f1bcaf43f46cd8fd640a9908591c563403d9b0ea6c9fb","en","NATIVE_TEXT",[]],
+["slga-2013-am-2019-2:s1.2","SUBSECTION","2","slga-2013-am-2019-2:s1",[],null,748,817,1,1,null,"e3c63a596bbdaeeba7c0a64529536ac2f959524ed1e26b518baa9a99df415832","en","NATIVE_TEXT",[]],
+["slga-2013-am-2019-2:s2","SECTION","2",null,[],"In the Sindh Local Government Act, 2013, in section 26",818,1399,1,1,null,"68890d6de0d6c9358bb07a5c025ad7997cd0975cbe9dbd6b806712320cc4e1a5","en","NATIVE_TEXT",[]]
+]}

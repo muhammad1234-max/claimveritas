@@ -24,7 +24,7 @@ The check also refuses other loopback ports, because a port forward can lead to 
 You need Docker Desktop, Python 3.11, uv, Node.js 24 and npm. `.env` is optional, because `.env.example` holds the defaults. Run these at the repository root.
 
 ```powershell
-uv sync --project backend --frozen --extra dev
+uv sync --project backend --frozen --extra dev --extra corpus
 ```
 
 ```powershell

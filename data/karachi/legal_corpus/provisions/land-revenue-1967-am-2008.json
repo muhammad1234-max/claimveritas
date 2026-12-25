@@ -1,0 +1,3 @@
+{"document_id":"land-revenue-1967-am-2008","instrument_id":"land-revenue-1967-am-2008","document_sha256":"00ca3b2d752392c94c270d60585c41c5b0dae58489bfd878bec8d6e53c6b3ea7","report":{"structure":"PAGES","units":1,"missing_numbers":[]},"columns":["id","kind","number","parent_id","path","heading","start","end","pdf_page","end_page","printed_page","text_sha256","language","text_status","flags"],"provisions":[
+["land-revenue-1967-am-2008:p1","PAGE","1",null,[],null,0,934,1,1,null,"7fc288609c41d6702bd62841a1641507687c32c3dfce7f4fc939dd69047e5a3b","en","NATIVE_TEXT",[]]
+]}

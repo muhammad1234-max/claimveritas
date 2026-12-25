@@ -1,7 +1,7 @@
 [project]
 name = "claimveritas-backend"
-version = "0.1.0"
-description = "ClaimVeritas source-grounded regulatory claim verification"
+version = "0.2.0"
+description = "Printed Karachi property rules, with their sources"
 requires-python = ">=3.11,<3.14"
 dependencies = [
   "fastapi==0.162.2",
@@ -10,10 +10,6 @@ dependencies = [
   "sqlalchemy==2.1.8",
   "alembic==1.20.1",
   "psycopg[binary]==3.3.8",
-  "langgraph==1.2.20",
-  "fastembed==0.9.1",
-  "tokenizers==0.23.3",
-  "tiktoken==0.14.0",
 ]
 
 [project.optional-dependencies]

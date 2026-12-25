@@ -1,9 +1,5 @@
-export function BrandMark({ className }: { className?: string }) {
-  return <svg className={className} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+export function BrandMark() {
+  return <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
     <path fill="currentColor" d="M11 3H6L2 7v10l4 4h5v-2.5H7l-2.5-2.5V8L7 5.5h4zm-1 5h2.8l3.2 8.9L20.8 3h2.7L17 21h-2.2z"/>
   </svg>;
-}
-
-export function Arrow({ up = false }: { up?: boolean }) {
-  return <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d={up ? "M12 19V5m-6 6 6-6 6 6" : "M5 12h14m-6-6 6 6-6 6"} stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"/></svg>;
 }

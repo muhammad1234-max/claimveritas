@@ -5,8 +5,8 @@ import { SiteNav } from "@/components/site-nav";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: { default: "ClaimVeritas — Regulatory intelligence", template: "%s · ClaimVeritas" },
-  description: "Investigate regulatory claims against a frozen EU AI Act corpus, with original quotations and reviewable verdicts.",
+  title: { default: "ClaimVeritas", template: "%s · ClaimVeritas" },
+  description: "Look up the printed zoning and building rules for a Karachi plot, with the official page each one comes from.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

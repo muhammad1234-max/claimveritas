@@ -1,4 +1,4 @@
-"""Export deterministic OpenAPI without starting servers, DB or model clients."""
+"""Export deterministic OpenAPI without starting a server or a database."""
 
 import argparse
 import json

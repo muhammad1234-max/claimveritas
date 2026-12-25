@@ -2,13 +2,13 @@
   "openapi": "3.1.0",
   "info": {
     "title": "ClaimVeritas",
-    "version": "0.1.0"
+    "version": "0.3.0"
   },
   "paths": {
     "/api/v1/health": {
       "get": {
         "summary": "Health",
-        "description": "Liveness only; does not claim DB, corpus or provider readiness.",
+        "description": "Liveness only. /ready also checks the database and the dataset.",
         "operationId": "health_api_v1_health_get",
         "responses": {
           "200": {
@@ -16,758 +16,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/HealthResponse"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/api/v1/investigate": {
-      "get": {
-        "summary": "Investigation Availability",
-        "operationId": "investigation_availability_api_v1_investigate_get",
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/InvestigationAvailability"
-                }
-              }
-            }
-          }
-        }
-      },
-      "post": {
-        "summary": "Investigate",
-        "operationId": "investigate_api_v1_investigate_post",
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/InvestigationRequest"
-              }
-            }
-          },
-          "required": true
-        },
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RunResponse"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "409": {
-            "description": "Conflict",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable Entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "429": {
-            "description": "Too Many Requests",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "500": {
-            "description": "Internal Server Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "503": {
-            "description": "Service Unavailable",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "202": {
-            "description": "Accepted",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RunResponse"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/api/v1/owner/session": {
-      "post": {
-        "summary": "Unlock Owner",
-        "operationId": "unlock_owner_api_v1_owner_session_post",
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/OwnerUnlock"
-              }
-            }
-          },
-          "required": true
-        },
-        "responses": {
-          "204": {
-            "description": "Successful Response"
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "409": {
-            "description": "Conflict",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable Entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "429": {
-            "description": "Too Many Requests",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "500": {
-            "description": "Internal Server Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "503": {
-            "description": "Service Unavailable",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/api/v1/verify": {
-      "post": {
-        "summary": "Verify",
-        "operationId": "verify_api_v1_verify_post",
-        "requestBody": {
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/VerifyRequest"
-              }
-            }
-          },
-          "required": true
-        },
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RunResponse"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "409": {
-            "description": "Conflict",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Unprocessable Entity",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "429": {
-            "description": "Too Many Requests",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "500": {
-            "description": "Internal Server Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "503": {
-            "description": "Service Unavailable",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "202": {
-            "description": "Accepted",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RunResponse"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/api/v1/mode": {
-      "get": {
-        "summary": "Mode",
-        "operationId": "mode_api_v1_mode_get",
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {}
-              }
-            }
-          }
-        }
-      }
-    },
-    "/api/v1/runs/{run_id}/accounting": {
-      "get": {
-        "summary": "Accounting",
-        "operationId": "accounting_api_v1_runs__run_id__accounting_get",
-        "parameters": [
-          {
-            "name": "run_id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "format": "uuid",
-              "title": "Run Id"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {}
-              }
-            }
-          },
-          "403": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Forbidden"
-          },
-          "404": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Not Found"
-          },
-          "409": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Conflict"
-          },
-          "422": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Unprocessable Entity"
-          },
-          "429": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Too Many Requests"
-          },
-          "500": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Internal Server Error"
-          },
-          "503": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Service Unavailable"
-          }
-        }
-      }
-    },
-    "/api/v1/runs/{run_id}": {
-      "get": {
-        "summary": "Get Run",
-        "operationId": "get_run_api_v1_runs__run_id__get",
-        "parameters": [
-          {
-            "name": "run_id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "format": "uuid",
-              "title": "Run Id"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/RunResponse"
-                }
-              }
-            }
-          },
-          "403": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Forbidden"
-          },
-          "404": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Not Found"
-          },
-          "409": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Conflict"
-          },
-          "422": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Unprocessable Entity"
-          },
-          "429": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Too Many Requests"
-          },
-          "500": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Internal Server Error"
-          },
-          "503": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Service Unavailable"
-          }
-        }
-      }
-    },
-    "/api/v1/runs/{run_id}/events": {
-      "get": {
-        "summary": "Run Events",
-        "operationId": "run_events_api_v1_runs__run_id__events_get",
-        "parameters": [
-          {
-            "name": "run_id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "format": "uuid",
-              "title": "Run Id"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "text/event-stream": {
-                "schema": {
-                  "type": "string"
-                }
-              }
-            }
-          },
-          "403": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Forbidden"
-          },
-          "404": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Not Found"
-          },
-          "409": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Conflict"
-          },
-          "422": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Unprocessable Entity"
-          },
-          "429": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Too Many Requests"
-          },
-          "500": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Internal Server Error"
-          },
-          "503": {
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            },
-            "description": "Service Unavailable"
-          }
-        },
-        "x-sse-data-schema": {
-          "properties": {
-            "id": {
-              "title": "Id",
-              "type": "integer"
-            },
-            "type": {
-              "enum": [
-                "run.started",
-                "stage",
-                "run.terminal"
-              ],
-              "title": "Type",
-              "type": "string"
-            },
-            "run_id": {
-              "format": "uuid",
-              "title": "Run Id",
-              "type": "string"
-            },
-            "timestamp": {
-              "title": "Timestamp",
-              "type": "string"
-            },
-            "status": {
-              "enum": [
-                "running",
-                "started",
-                "ok",
-                "error",
-                "rejected",
-                "completed",
-                "failed"
-              ],
-              "title": "Status",
-              "type": "string"
-            },
-            "stage": {
-              "anyOf": [
-                {
-                  "type": "string"
-                },
-                {
-                  "type": "null"
-                }
-              ],
-              "title": "Stage"
-            },
-            "claim_index": {
-              "anyOf": [
-                {
-                  "type": "integer"
-                },
-                {
-                  "type": "null"
-                }
-              ],
-              "title": "Claim Index"
-            }
-          },
-          "required": [
-            "id",
-            "type",
-            "run_id",
-            "timestamp",
-            "status"
-          ],
-          "title": "ProgressEvent",
-          "type": "object"
-        }
-      }
-    },
-    "/api/v1/runs/{run_id}/evidence": {
-      "get": {
-        "summary": "Evidence",
-        "operationId": "evidence_api_v1_runs__run_id__evidence_get",
-        "parameters": [
-          {
-            "name": "run_id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "format": "uuid",
-              "title": "Run Id"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/EvidenceSpan"
-                  },
-                  "title": "Response Evidence Api V1 Runs  Run Id  Evidence Get"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Validation Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
+                  "$ref": "#/components/schemas/StatusResponse"
                 }
               }
             }
@@ -777,58 +26,74 @@
     },
     "/api/v1/ready": {
       "get": {
-        "summary": "Readiness",
-        "operationId": "readiness_api_v1_ready_get",
+        "summary": "Ready",
+        "description": "Ready once the database answers and a dataset is active.",
+        "operationId": "ready_api_v1_ready_get",
         "responses": {
           "200": {
             "description": "Successful Response",
             "content": {
               "application/json": {
-                "schema": {}
+                "schema": {
+                  "$ref": "#/components/schemas/StatusResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
               }
             }
           }
         }
       }
     },
-    "/api/v1/presentation/art11": {
+    "/api/v1/domains": {
       "get": {
-        "summary": "Presentation",
-        "description": "Read one accepted historical hosted result; never authorizes inference.",
-        "operationId": "presentation_api_v1_presentation_art11_get",
+        "tags": [
+          "domains"
+        ],
+        "summary": "Domains",
+        "operationId": "domains_api_v1_domains_get",
         "responses": {
           "200": {
             "description": "Successful Response",
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/PresentationResponse"
+                  "$ref": "#/components/schemas/DomainsResponse"
                 }
               }
             }
-          },
-          "403": {
-            "description": "Forbidden",
+          }
+        }
+      }
+    },
+    "/api/v1/karachi/zoning/options": {
+      "get": {
+        "tags": [
+          "karachi zoning"
+        ],
+        "summary": "Options",
+        "operationId": "options_api_v1_karachi_zoning_options_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
+                  "$ref": "#/components/schemas/OptionsResponse"
                 }
               }
             }
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorResponse"
-                }
-              }
-            }
-          },
-          "409": {
-            "description": "Conflict",
             "content": {
               "application/json": {
                 "schema": {
@@ -880,31 +145,23 @@
         }
       }
     },
-    "/api/v1/results/{result_id}/reviews": {
+    "/api/v1/karachi/zoning/lookup": {
       "post": {
-        "summary": "Review",
-        "operationId": "review_api_v1_results__result_id__reviews_post",
-        "parameters": [
-          {
-            "name": "result_id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "format": "uuid",
-              "title": "Result Id"
-            }
-          }
+        "tags": [
+          "karachi zoning"
         ],
+        "summary": "Lookup",
+        "description": "Match printed rules to the answers given. This never approves a plot or a plan.",
+        "operationId": "lookup_api_v1_karachi_zoning_lookup_post",
         "requestBody": {
-          "required": true,
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/ReviewRequest"
+                "$ref": "#/components/schemas/LookupRequest-Input"
               }
             }
-          }
+          },
+          "required": true
         },
         "responses": {
           "200": {
@@ -912,20 +169,92 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/ReviewDecision"
+                  "$ref": "#/components/schemas/LookupResponse"
                 }
               }
             }
           },
-          "403": {
+          "404": {
+            "description": "Not Found",
             "content": {
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/ErrorResponse"
                 }
               }
-            },
-            "description": "Forbidden"
+            }
+          },
+          "422": {
+            "description": "Unprocessable Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/karachi/zoning/rules/{rule_id}": {
+      "get": {
+        "tags": [
+          "karachi zoning"
+        ],
+        "summary": "Rule",
+        "operationId": "rule_api_v1_karachi_zoning_rules__rule_id__get",
+        "parameters": [
+          {
+            "name": "rule_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Rule Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RuleView"
+                }
+              }
+            }
           },
           "404": {
             "content": {
@@ -937,7 +266,7 @@
             },
             "description": "Not Found"
           },
-          "409": {
+          "422": {
             "content": {
               "application/json": {
                 "schema": {
@@ -945,7 +274,151 @@
                 }
               }
             },
-            "description": "Conflict"
+            "description": "Unprocessable Entity"
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Too Many Requests"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Internal Server Error"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Service Unavailable"
+          }
+        }
+      }
+    },
+    "/api/v1/karachi/zoning/sources": {
+      "get": {
+        "tags": [
+          "karachi zoning"
+        ],
+        "summary": "Sources",
+        "description": "What the rules come from, and what is still unclear or missing.",
+        "operationId": "sources_api_v1_karachi_zoning_sources_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SourcesResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Unprocessable Entity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/karachi/zoning/sources/{source_id}": {
+      "get": {
+        "tags": [
+          "karachi zoning"
+        ],
+        "summary": "Source",
+        "operationId": "source_api_v1_karachi_zoning_sources__source_id__get",
+        "parameters": [
+          {
+            "name": "source_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Source Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SourceResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            },
+            "description": "Not Found"
           },
           "422": {
             "content": {
@@ -993,97 +466,502 @@
   },
   "components": {
     "schemas": {
-      "AtomicResult": {
+      "CalculationStep": {
         "properties": {
-          "result_id": {
+          "kind": {
             "type": "string",
-            "format": "uuid",
-            "title": "Result Id"
+            "enum": [
+              "CONVERSION",
+              "RANGE_CHECK",
+              "ROAD_WIDTH_CHECK"
+            ],
+            "title": "Kind"
           },
-          "ordinal": {
-            "type": "integer",
-            "minimum": 0.0,
-            "title": "Ordinal"
-          },
-          "atomic_claim": {
+          "description": {
             "type": "string",
-            "maxLength": 1500,
-            "minLength": 1,
-            "title": "Atomic Claim"
+            "title": "Description"
           },
-          "machine_verdict": {
-            "$ref": "#/components/schemas/Verdict"
-          },
-          "needs_review": {
-            "type": "boolean",
-            "title": "Needs Review"
-          },
-          "reasoning": {
+          "result": {
             "type": "string",
-            "maxLength": 2000,
-            "minLength": 1,
-            "title": "Reasoning"
-          },
-          "answer": {
-            "anyOf": [
-              {
-                "$ref": "#/components/schemas/ProductAnswer"
-              },
-              {
-                "type": "null"
-              }
-            ]
-          },
-          "retry_count": {
-            "type": "integer",
-            "maximum": 1.0,
-            "minimum": 0.0,
-            "title": "Retry Count"
-          },
-          "evidence": {
-            "items": {
-              "$ref": "#/components/schemas/EvidenceSpan"
-            },
-            "type": "array",
-            "maxItems": 15,
-            "title": "Evidence"
-          },
-          "review_decision": {
-            "anyOf": [
-              {
-                "$ref": "#/components/schemas/ReviewDecision"
-              },
-              {
-                "type": "null"
-              }
-            ]
-          },
-          "review_history": {
-            "items": {
-              "$ref": "#/components/schemas/ReviewDecision"
-            },
-            "type": "array",
-            "title": "Review History"
-          },
-          "workflow_metadata": {
-            "additionalProperties": true,
-            "type": "object",
-            "title": "Workflow Metadata"
+            "title": "Result"
           }
         },
         "additionalProperties": false,
         "type": "object",
         "required": [
-          "result_id",
-          "ordinal",
-          "atomic_claim",
-          "machine_verdict",
-          "needs_review",
-          "reasoning",
-          "retry_count",
-          "evidence"
+          "kind",
+          "description",
+          "result"
         ],
-        "title": "AtomicResult"
+        "title": "CalculationStep"
+      },
+      "Choice": {
+        "properties": {
+          "value": {
+            "type": "string",
+            "title": "Value"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "help": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Help"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "value",
+          "label"
+        ],
+        "title": "Choice"
+      },
+      "Citation": {
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "title": "Source Id"
+          },
+          "rule_id": {
+            "type": "string",
+            "title": "Rule Id"
+          },
+          "authority": {
+            "type": "string",
+            "title": "Authority"
+          },
+          "instrument": {
+            "type": "string",
+            "title": "Instrument"
+          },
+          "regulation": {
+            "type": "string",
+            "title": "Regulation"
+          },
+          "printed_page": {
+            "type": "string",
+            "title": "Printed Page"
+          },
+          "pdf_page": {
+            "type": "integer",
+            "title": "Pdf Page"
+          },
+          "document_version": {
+            "type": "string",
+            "title": "Document Version"
+          },
+          "file_last_modified": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "File Last Modified"
+          },
+          "date_checked": {
+            "type": "string",
+            "format": "date",
+            "title": "Date Checked"
+          },
+          "page_url": {
+            "type": "string",
+            "title": "Page Url"
+          },
+          "document_url": {
+            "type": "string",
+            "title": "Document Url"
+          },
+          "document_bytes": {
+            "type": "integer",
+            "title": "Document Bytes"
+          },
+          "listing_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Listing Url"
+          },
+          "document_sha256": {
+            "type": "string",
+            "title": "Document Sha256"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source_id",
+          "rule_id",
+          "authority",
+          "instrument",
+          "regulation",
+          "printed_page",
+          "pdf_page",
+          "document_version",
+          "file_last_modified",
+          "date_checked",
+          "page_url",
+          "document_url",
+          "document_bytes",
+          "listing_url",
+          "document_sha256"
+        ],
+        "title": "Citation"
+      },
+      "ConflictView": {
+        "properties": {
+          "field": {
+            "type": "string",
+            "title": "Field"
+          },
+          "values": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Values"
+          },
+          "explanation": {
+            "type": "string",
+            "title": "Explanation"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "field",
+          "values",
+          "explanation"
+        ],
+        "title": "ConflictView"
+      },
+      "ContactView": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "contact": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Contact"
+          },
+          "website": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Website"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "contact",
+          "website"
+        ],
+        "title": "ContactView"
+      },
+      "Coverage": {
+        "properties": {
+          "rules": {
+            "type": "integer",
+            "title": "Rules"
+          },
+          "roads": {
+            "type": "integer",
+            "title": "Roads"
+          },
+          "regulations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Regulations"
+          },
+          "summary": {
+            "type": "string",
+            "title": "Summary"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "rules",
+          "roads",
+          "regulations",
+          "summary"
+        ],
+        "title": "Coverage"
+      },
+      "DatasetTotals": {
+        "properties": {
+          "rules_in_use": {
+            "type": "integer",
+            "title": "Rules In Use"
+          },
+          "rules_replaced": {
+            "type": "integer",
+            "title": "Rules Replaced"
+          },
+          "declared_roads": {
+            "type": "integer",
+            "title": "Declared Roads"
+          },
+          "source_documents": {
+            "type": "integer",
+            "title": "Source Documents"
+          },
+          "recorded_gaps": {
+            "type": "integer",
+            "title": "Recorded Gaps"
+          },
+          "unresolved_conflicts": {
+            "type": "integer",
+            "title": "Unresolved Conflicts"
+          },
+          "records_needing_review": {
+            "type": "integer",
+            "title": "Records Needing Review"
+          },
+          "documents_not_found": {
+            "type": "integer",
+            "title": "Documents Not Found"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "rules_in_use",
+          "rules_replaced",
+          "declared_roads",
+          "source_documents",
+          "recorded_gaps",
+          "unresolved_conflicts",
+          "records_needing_review",
+          "documents_not_found"
+        ],
+        "title": "DatasetTotals",
+        "description": "Every number is counted from the active dataset."
+      },
+      "DocumentSummary": {
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "title": "Source Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "reference": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reference"
+          },
+          "published_on": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Published On"
+          },
+          "date_checked": {
+            "type": "string",
+            "format": "date",
+            "title": "Date Checked"
+          },
+          "rules_in_use": {
+            "type": "integer",
+            "title": "Rules In Use"
+          },
+          "status_note": {
+            "type": "string",
+            "title": "Status Note"
+          },
+          "source_url": {
+            "type": "string",
+            "title": "Source Url"
+          },
+          "listing_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Listing Url"
+          },
+          "byte_size": {
+            "type": "integer",
+            "title": "Byte Size"
+          },
+          "page_count": {
+            "type": "integer",
+            "title": "Page Count"
+          },
+          "sha256": {
+            "type": "string",
+            "title": "Sha256"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source_id",
+          "title",
+          "label",
+          "reference",
+          "published_on",
+          "date_checked",
+          "rules_in_use",
+          "status_note",
+          "source_url",
+          "listing_url",
+          "byte_size",
+          "page_count",
+          "sha256"
+        ],
+        "title": "DocumentSummary"
+      },
+      "DomainSource": {
+        "properties": {
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "version": {
+            "type": "string",
+            "title": "Version"
+          },
+          "url": {
+            "type": "string",
+            "title": "Url"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "title",
+          "version",
+          "url"
+        ],
+        "title": "DomainSource"
+      },
+      "DomainView": {
+        "properties": {
+          "identifier": {
+            "type": "string",
+            "title": "Identifier"
+          },
+          "display_name": {
+            "type": "string",
+            "title": "Display Name"
+          },
+          "jurisdiction": {
+            "type": "string",
+            "title": "Jurisdiction"
+          },
+          "description": {
+            "type": "string",
+            "title": "Description"
+          },
+          "source_types": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Source Types"
+          },
+          "capabilities": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Capabilities"
+          },
+          "sources": {
+            "items": {
+              "$ref": "#/components/schemas/DomainSource"
+            },
+            "type": "array",
+            "title": "Sources"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "identifier",
+          "display_name",
+          "jurisdiction",
+          "description",
+          "source_types",
+          "capabilities",
+          "sources"
+        ],
+        "title": "DomainView"
+      },
+      "DomainsResponse": {
+        "properties": {
+          "domains": {
+            "items": {
+              "$ref": "#/components/schemas/DomainView"
+            },
+            "type": "array",
+            "title": "Domains"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "domains"
+        ],
+        "title": "DomainsResponse"
       },
       "ErrorDetail": {
         "properties": {
@@ -1091,9 +969,9 @@
             "type": "string",
             "enum": [
               "INVALID_INPUT",
-              "NOT_IMPLEMENTED",
               "NOT_FOUND",
               "METHOD_NOT_ALLOWED",
+              "CAPACITY_LIMIT",
               "INTERNAL_ERROR"
             ],
             "title": "Code"
@@ -1124,982 +1002,1795 @@
         ],
         "title": "ErrorResponse"
       },
-      "EvidenceSpan": {
+      "Example": {
         "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "request": {
+            "$ref": "#/components/schemas/LookupRequest-Output"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "request"
+        ],
+        "title": "Example"
+      },
+      "Flag": {
+        "type": "string",
+        "enum": [
+          "AS_PRINTED",
+          "CURRENT_STATUS_UNCONFIRMED",
+          "AMENDMENT_INFORMATION_MISSING",
+          "AUTHORITY_CONFIRMATION_REQUIRED",
+          "USER_DECLARED_CLASSIFICATION",
+          "MANUAL_REVIEW_REQUIRED"
+        ],
+        "title": "Flag"
+      },
+      "InstrumentSummary": {
+        "properties": {
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "authority": {
+            "type": "string",
+            "title": "Authority"
+          },
+          "jurisdiction": {
+            "type": "string",
+            "title": "Jurisdiction"
+          },
+          "documents": {
+            "items": {
+              "$ref": "#/components/schemas/DocumentSummary"
+            },
+            "type": "array",
+            "title": "Documents"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "title",
+          "authority",
+          "jurisdiction",
+          "documents"
+        ],
+        "title": "InstrumentSummary"
+      },
+      "JurisdictionSummary": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "covered": {
+            "type": "boolean",
+            "title": "Covered"
+          },
+          "note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Note"
+          },
+          "website": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Website"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "covered",
+          "note",
+          "website"
+        ],
+        "title": "JurisdictionSummary"
+      },
+      "LookupRequest-Input": {
+        "properties": {
+          "investigation": {
+            "type": "string",
+            "enum": [
+              "building_limits",
+              "height",
+              "change_of_use",
+              "road"
+            ],
+            "title": "Investigation"
+          },
+          "authority": {
+            "type": "string",
+            "enum": [
+              "sbca",
+              "cantonment",
+              "dha",
+              "site",
+              "other_agency",
+              "unknown"
+            ],
+            "title": "Authority",
+            "default": "unknown"
+          },
+          "area_name": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 80
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Area Name"
+          },
+          "special_area": {
+            "type": "string",
+            "enum": [
+              "none",
+              "old_city",
+              "clifton_high_density",
+              "other_high_density",
+              "katchi_abadi",
+              "unknown"
+            ],
+            "title": "Special Area",
+            "default": "unknown"
+          },
+          "old_city_zone": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "A",
+                  "B",
+                  "C",
+                  "D",
+                  "E"
+                ]
+              },
+              {
+                "type": "string",
+                "const": "unknown"
+              }
+            ],
+            "title": "Old City Zone",
+            "default": "unknown"
+          },
+          "classification": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "residential_house",
+                  "commercial",
+                  "flat_site",
+                  "amenity",
+                  "industrial",
+                  "residential_cum_commercial"
+                ]
+              },
+              {
+                "type": "string",
+                "const": "unknown"
+              }
+            ],
+            "title": "Classification",
+            "default": "unknown"
+          },
+          "residential_category": {
+            "type": "string",
+            "enum": [
+              "G",
+              "H",
+              "neither",
+              "unknown"
+            ],
+            "title": "Residential Category",
+            "default": "unknown"
+          },
+          "proposed_use": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "residential",
+                  "flats",
+                  "commercial",
+                  "industrial",
+                  "petrol_or_cng",
+                  "primary_school",
+                  "secondary_school",
+                  "college",
+                  "university",
+                  "clinic",
+                  "hospital",
+                  "other"
+                ]
+              },
+              {
+                "type": "string",
+                "const": "unknown"
+              }
+            ],
+            "title": "Proposed Use",
+            "default": "unknown"
+          },
+          "plot_area": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000.0,
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Plot Area"
+          },
+          "plot_area_unit": {
+            "type": "string",
+            "enum": [
+              "sq_yd",
+              "sq_ft",
+              "sq_m"
+            ],
+            "title": "Plot Area Unit",
+            "default": "sq_yd"
+          },
+          "road_name": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Road Name"
+          },
+          "road_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^(none|[a-z0-9.-]{1,80})$",
+                "description": "A listed road picked by the user, or “none” if no listed road fits."
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Road Id"
+          },
+          "road_width": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 2000.0,
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Road Width"
+          },
+          "road_width_unit": {
+            "type": "string",
+            "enum": [
+              "ft",
+              "m"
+            ],
+            "title": "Road Width Unit",
+            "default": "ft"
+          },
+          "rear_boundary": {
+            "type": "string",
+            "enum": [
+              "public_street_or_open_space",
+              "another_plot",
+              "unknown"
+            ],
+            "title": "Rear Boundary",
+            "default": "unknown"
+          },
+          "rear_street_width": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 2000.0,
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rear Street Width",
+            "description": "In `road_width_unit`."
+          },
+          "side_street_width": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 2000.0,
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Side Street Width",
+            "description": "For a corner plot. In `road_width_unit`."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "investigation"
+        ],
+        "title": "LookupRequest",
+        "description": "Everything except the question itself may be left unknown."
+      },
+      "LookupRequest-Output": {
+        "properties": {
+          "investigation": {
+            "type": "string",
+            "enum": [
+              "building_limits",
+              "height",
+              "change_of_use",
+              "road"
+            ],
+            "title": "Investigation"
+          },
+          "authority": {
+            "type": "string",
+            "enum": [
+              "sbca",
+              "cantonment",
+              "dha",
+              "site",
+              "other_agency",
+              "unknown"
+            ],
+            "title": "Authority",
+            "default": "unknown"
+          },
+          "area_name": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 80
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Area Name"
+          },
+          "special_area": {
+            "type": "string",
+            "enum": [
+              "none",
+              "old_city",
+              "clifton_high_density",
+              "other_high_density",
+              "katchi_abadi",
+              "unknown"
+            ],
+            "title": "Special Area",
+            "default": "unknown"
+          },
+          "old_city_zone": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "A",
+                  "B",
+                  "C",
+                  "D",
+                  "E"
+                ]
+              },
+              {
+                "type": "string",
+                "const": "unknown"
+              }
+            ],
+            "title": "Old City Zone",
+            "default": "unknown"
+          },
+          "classification": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "residential_house",
+                  "commercial",
+                  "flat_site",
+                  "amenity",
+                  "industrial",
+                  "residential_cum_commercial"
+                ]
+              },
+              {
+                "type": "string",
+                "const": "unknown"
+              }
+            ],
+            "title": "Classification",
+            "default": "unknown"
+          },
+          "residential_category": {
+            "type": "string",
+            "enum": [
+              "G",
+              "H",
+              "neither",
+              "unknown"
+            ],
+            "title": "Residential Category",
+            "default": "unknown"
+          },
+          "proposed_use": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "residential",
+                  "flats",
+                  "commercial",
+                  "industrial",
+                  "petrol_or_cng",
+                  "primary_school",
+                  "secondary_school",
+                  "college",
+                  "university",
+                  "clinic",
+                  "hospital",
+                  "other"
+                ]
+              },
+              {
+                "type": "string",
+                "const": "unknown"
+              }
+            ],
+            "title": "Proposed Use",
+            "default": "unknown"
+          },
+          "plot_area": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Plot Area"
+          },
+          "plot_area_unit": {
+            "type": "string",
+            "enum": [
+              "sq_yd",
+              "sq_ft",
+              "sq_m"
+            ],
+            "title": "Plot Area Unit",
+            "default": "sq_yd"
+          },
+          "road_name": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 120
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Road Name"
+          },
+          "road_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^(none|[a-z0-9.-]{1,80})$",
+                "description": "A listed road picked by the user, or “none” if no listed road fits."
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Road Id"
+          },
+          "road_width": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Road Width"
+          },
+          "road_width_unit": {
+            "type": "string",
+            "enum": [
+              "ft",
+              "m"
+            ],
+            "title": "Road Width Unit",
+            "default": "ft"
+          },
+          "rear_boundary": {
+            "type": "string",
+            "enum": [
+              "public_street_or_open_space",
+              "another_plot",
+              "unknown"
+            ],
+            "title": "Rear Boundary",
+            "default": "unknown"
+          },
+          "rear_street_width": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rear Street Width",
+            "description": "In `road_width_unit`."
+          },
+          "side_street_width": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Side Street Width",
+            "description": "For a corner plot. In `road_width_unit`."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "investigation"
+        ],
+        "title": "LookupRequest",
+        "description": "Everything except the question itself may be left unknown."
+      },
+      "LookupResponse": {
+        "properties": {
+          "outcome": {
+            "$ref": "#/components/schemas/Outcome"
+          },
+          "headline": {
+            "type": "string",
+            "title": "Headline"
+          },
+          "explanation": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Explanation"
+          },
+          "flags": {
+            "items": {
+              "$ref": "#/components/schemas/Flag"
+            },
+            "type": "array",
+            "title": "Flags"
+          },
+          "original_inputs": {
+            "$ref": "#/components/schemas/LookupRequest-Output"
+          },
+          "normalized_inputs": {
+            "$ref": "#/components/schemas/NormalizedInputs"
+          },
+          "matching_rules": {
+            "items": {
+              "$ref": "#/components/schemas/RuleView"
+            },
+            "type": "array",
+            "title": "Matching Rules"
+          },
+          "roads": {
+            "items": {
+              "$ref": "#/components/schemas/RoadView"
+            },
+            "type": "array",
+            "title": "Roads"
+          },
+          "calculation_steps": {
+            "items": {
+              "$ref": "#/components/schemas/CalculationStep"
+            },
+            "type": "array",
+            "title": "Calculation Steps"
+          },
+          "missing_information": {
+            "items": {
+              "$ref": "#/components/schemas/MissingInput"
+            },
+            "type": "array",
+            "title": "Missing Information"
+          },
+          "optional_information": {
+            "items": {
+              "$ref": "#/components/schemas/MissingInput"
+            },
+            "type": "array",
+            "title": "Optional Information",
+            "description": "Answers that would settle a printed condition. The result stands without them."
+          },
+          "source_limitations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Source Limitations"
+          },
+          "confirm_with_authority": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Confirm With Authority"
+          },
+          "unresolved_notices": {
+            "items": {
+              "$ref": "#/components/schemas/NoticeView"
+            },
+            "type": "array",
+            "title": "Unresolved Notices"
+          },
+          "contacts": {
+            "items": {
+              "$ref": "#/components/schemas/ContactView"
+            },
+            "type": "array",
+            "title": "Contacts"
+          },
+          "next_action": {
+            "type": "string",
+            "title": "Next Action"
+          },
+          "date_checked": {
+            "type": "string",
+            "format": "date",
+            "title": "Date Checked"
+          },
           "document_version": {
             "type": "string",
-            "minLength": 1,
             "title": "Document Version"
           },
-          "canonical_section_id": {
+          "dataset_version": {
             "type": "string",
-            "minLength": 1,
-            "title": "Canonical Section Id"
-          },
-          "source_url": {
-            "type": "string",
-            "maxLength": 2083,
-            "minLength": 1,
-            "format": "uri",
-            "title": "Source Url"
-          },
-          "quote": {
-            "type": "string",
-            "minLength": 1,
-            "title": "Quote"
-          },
-          "start": {
-            "type": "integer",
-            "minimum": 0.0,
-            "title": "Start"
-          },
-          "end": {
-            "type": "integer",
-            "exclusiveMinimum": 0.0,
-            "title": "End"
-          },
-          "verified": {
-            "type": "boolean",
-            "const": true,
-            "title": "Verified"
-          },
-          "role": {
-            "type": "string",
-            "enum": [
-              "supports",
-              "contradicts",
-              "context"
-            ],
-            "title": "Role"
-          },
-          "retrieval_method": {
-            "type": "string",
-            "enum": [
-              "lexical",
-              "semantic",
-              "hybrid",
-              "reference_hop",
-              "fixture"
-            ],
-            "title": "Retrieval Method"
-          },
-          "retrieval_path": {
-            "items": {
-              "$ref": "#/components/schemas/ReferenceStep"
-            },
-            "type": "array",
-            "maxItems": 128,
-            "title": "Retrieval Path"
-          },
-          "retrieval_metadata": {
-            "additionalProperties": true,
-            "type": "object",
-            "title": "Retrieval Metadata"
-          },
-          "source_provenance": {
-            "additionalProperties": true,
-            "type": "object",
-            "title": "Source Provenance"
+            "title": "Dataset Version"
           }
         },
         "additionalProperties": false,
         "type": "object",
         "required": [
+          "outcome",
+          "headline",
+          "explanation",
+          "flags",
+          "original_inputs",
+          "normalized_inputs",
+          "matching_rules",
+          "roads",
+          "calculation_steps",
+          "missing_information",
+          "optional_information",
+          "source_limitations",
+          "confirm_with_authority",
+          "unresolved_notices",
+          "contacts",
+          "next_action",
+          "date_checked",
           "document_version",
-          "canonical_section_id",
-          "source_url",
-          "quote",
-          "start",
-          "end",
-          "verified",
-          "role",
-          "retrieval_method",
-          "retrieval_path"
+          "dataset_version"
         ],
-        "title": "EvidenceSpan"
+        "title": "LookupResponse"
       },
-      "GroundedStatement": {
+      "MissingInput": {
         "properties": {
-          "text": {
+          "field": {
             "type": "string",
-            "maxLength": 390,
-            "minLength": 1,
-            "title": "Text"
+            "title": "Field"
           },
-          "evidence_ids": {
-            "items": {
-              "type": "string",
-              "enum": [
-                "e1",
-                "e2"
-              ]
-            },
-            "type": "array",
-            "maxItems": 2,
-            "minItems": 1,
-            "title": "Evidence Ids"
+          "question": {
+            "type": "string",
+            "title": "Question"
           }
         },
         "additionalProperties": false,
         "type": "object",
         "required": [
-          "text",
-          "evidence_ids"
+          "field",
+          "question"
         ],
-        "title": "GroundedStatement"
+        "title": "MissingInput"
       },
-      "HTTPValidationError": {
+      "NormalizedInputs": {
         "properties": {
-          "detail": {
-            "items": {
-              "$ref": "#/components/schemas/ValidationError"
-            },
-            "type": "array",
-            "title": "Detail"
-          }
-        },
-        "type": "object",
-        "title": "HTTPValidationError"
-      },
-      "HealthResponse": {
-        "properties": {
-          "status": {
-            "type": "string",
-            "const": "ok",
-            "title": "Status",
-            "default": "ok"
-          },
-          "stage": {
-            "type": "string",
-            "const": "G0",
-            "title": "Stage",
-            "default": "G0"
-          }
-        },
-        "additionalProperties": false,
-        "type": "object",
-        "title": "HealthResponse"
-      },
-      "HistoricalRetrieval": {
-        "properties": {
-          "section_id": {
-            "type": "string",
-            "title": "Section Id"
-          },
-          "origin": {
-            "type": "string",
-            "enum": [
-              "initial_search",
-              "reference_hop"
+          "plot_area_sq_yd": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
             ],
-            "title": "Origin"
+            "title": "Plot Area Sq Yd"
           },
-          "path": {
-            "items": {
-              "$ref": "#/components/schemas/ReferenceStep"
-            },
-            "type": "array",
-            "title": "Path"
+          "plot_area_rounded": {
+            "type": "boolean",
+            "title": "Plot Area Rounded",
+            "default": false
+          },
+          "road_width_ft": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Road Width Ft"
+          },
+          "road_width_rounded": {
+            "type": "boolean",
+            "title": "Road Width Rounded",
+            "default": false
+          },
+          "rear_street_width_ft": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rear Street Width Ft"
+          },
+          "side_street_width_ft": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Side Street Width Ft"
+          },
+          "road_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Road Id"
+          },
+          "road_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Road Name"
           }
         },
         "additionalProperties": false,
         "type": "object",
-        "required": [
-          "section_id",
-          "origin",
-          "path"
-        ],
-        "title": "HistoricalRetrieval"
+        "title": "NormalizedInputs"
       },
-      "Interpretation": {
+      "NoticeView": {
         "properties": {
           "kind": {
             "type": "string",
             "enum": [
-              "claim",
-              "question",
-              "situational",
-              "compound",
-              "ambiguous",
-              "outside_corpus"
+              "PRESS_REPORT",
+              "OFFICIAL_NOTICE"
             ],
             "title": "Kind"
           },
-          "target": {
-            "type": "string",
-            "maxLength": 380,
-            "title": "Target"
+          "operative": {
+            "type": "boolean",
+            "title": "Operative"
           },
-          "query": {
+          "event_date": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Event Date"
+          },
+          "headline": {
             "type": "string",
-            "maxLength": 380,
-            "title": "Query"
+            "title": "Headline"
+          },
+          "body": {
+            "type": "string",
+            "title": "Body"
+          },
+          "publisher": {
+            "type": "string",
+            "title": "Publisher"
+          },
+          "url": {
+            "type": "string",
+            "title": "Url"
+          },
+          "date_checked": {
+            "type": "string",
+            "format": "date",
+            "title": "Date Checked"
           }
         },
         "additionalProperties": false,
         "type": "object",
         "required": [
           "kind",
-          "target",
-          "query"
+          "operative",
+          "event_date",
+          "headline",
+          "body",
+          "publisher",
+          "url",
+          "date_checked"
         ],
-        "title": "Interpretation"
+        "title": "NoticeView"
       },
-      "InvestigationAvailability": {
+      "OpenQuestion": {
         "properties": {
-          "available": {
-            "type": "boolean",
-            "title": "Available"
-          },
-          "authorized": {
-            "type": "boolean",
-            "title": "Authorized"
-          },
-          "budgets": {
-            "anyOf": [
-              {
-                "items": {
-                  "$ref": "#/components/schemas/ProviderBudget"
-                },
-                "type": "array"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Budgets"
-          }
-        },
-        "additionalProperties": false,
-        "type": "object",
-        "required": [
-          "available",
-          "authorized"
-        ],
-        "title": "InvestigationAvailability"
-      },
-      "InvestigationRequest": {
-        "properties": {
-          "text": {
+          "id": {
             "type": "string",
-            "maxLength": 1500,
-            "minLength": 1,
-            "title": "Text"
-          },
-          "request_id": {
-            "anyOf": [
-              {
-                "type": "string",
-                "format": "uuid"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Request Id"
-          }
-        },
-        "additionalProperties": false,
-        "type": "object",
-        "required": [
-          "text"
-        ],
-        "title": "InvestigationRequest"
-      },
-      "OwnerUnlock": {
-        "properties": {
-          "access_key": {
-            "type": "string",
-            "maxLength": 150,
-            "minLength": 32,
-            "title": "Access Key"
-          }
-        },
-        "additionalProperties": false,
-        "type": "object",
-        "required": [
-          "access_key"
-        ],
-        "title": "OwnerUnlock"
-      },
-      "PresentationResponse": {
-        "properties": {
-          "kind": {
-            "type": "string",
-            "const": "historical_live_read_only",
-            "title": "Kind",
-            "default": "historical_live_read_only"
-          },
-          "run": {
-            "$ref": "#/components/schemas/ScopedResponse"
-          },
-          "stages": {
-            "items": {
-              "$ref": "#/components/schemas/StageUsage"
-            },
-            "type": "array",
-            "maxItems": 3,
-            "minItems": 3,
-            "title": "Stages"
-          },
-          "input_tokens": {
-            "type": "integer",
-            "minimum": 0.0,
-            "title": "Input Tokens"
-          },
-          "output_tokens": {
-            "type": "integer",
-            "minimum": 0.0,
-            "title": "Output Tokens"
-          },
-          "total_tokens": {
-            "type": "integer",
-            "minimum": 0.0,
-            "title": "Total Tokens"
-          },
-          "reasoning_tokens": {
-            "anyOf": [
-              {
-                "type": "integer",
-                "minimum": 0.0
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Reasoning Tokens"
-          },
-          "standard_estimated_micro_usd": {
-            "type": "integer",
-            "minimum": 0.0,
-            "title": "Standard Estimated Micro Usd"
-          },
-          "retrieval": {
-            "items": {
-              "$ref": "#/components/schemas/HistoricalRetrieval"
-            },
-            "type": "array",
-            "title": "Retrieval"
-          }
-        },
-        "additionalProperties": false,
-        "type": "object",
-        "required": [
-          "run",
-          "stages",
-          "input_tokens",
-          "output_tokens",
-          "total_tokens",
-          "reasoning_tokens",
-          "standard_estimated_micro_usd",
-          "retrieval"
-        ],
-        "title": "PresentationResponse"
-      },
-      "ProductAnswer": {
-        "properties": {
-          "interpretation": {
-            "$ref": "#/components/schemas/Interpretation"
-          },
-          "direct": {
-            "anyOf": [
-              {
-                "$ref": "#/components/schemas/GroundedStatement"
-              },
-              {
-                "type": "null"
-              }
-            ]
-          },
-          "conditions": {
-            "anyOf": [
-              {
-                "$ref": "#/components/schemas/GroundedStatement"
-              },
-              {
-                "type": "null"
-              }
-            ]
-          },
-          "unresolved": {
-            "type": "string",
-            "maxLength": 300,
-            "title": "Unresolved"
-          },
-          "clarification": {
-            "type": "string",
-            "maxLength": 300,
-            "title": "Clarification"
-          }
-        },
-        "additionalProperties": false,
-        "type": "object",
-        "required": [
-          "interpretation",
-          "unresolved",
-          "clarification"
-        ],
-        "title": "ProductAnswer"
-      },
-      "ProviderBudget": {
-        "properties": {
-          "provider": {
-            "type": "string",
-            "enum": [
-              "groq",
-              "gemini",
-              "openrouter"
-            ],
-            "title": "Provider"
-          },
-          "tokens_accounted": {
-            "type": "integer",
-            "minimum": 0.0,
-            "title": "Tokens Accounted"
-          },
-          "token_limit": {
-            "type": "integer",
-            "exclusiveMinimum": 0.0,
-            "title": "Token Limit"
-          },
-          "requests_accounted": {
-            "type": "integer",
-            "minimum": 0.0,
-            "title": "Requests Accounted"
-          },
-          "request_limit": {
-            "type": "integer",
-            "exclusiveMinimum": 0.0,
-            "title": "Request Limit"
-          }
-        },
-        "additionalProperties": false,
-        "type": "object",
-        "required": [
-          "provider",
-          "tokens_accounted",
-          "token_limit",
-          "requests_accounted",
-          "request_limit"
-        ],
-        "title": "ProviderBudget"
-      },
-      "ReferenceStep": {
-        "properties": {
-          "from_section_id": {
-            "type": "string",
-            "minLength": 1,
-            "title": "From Section Id"
-          },
-          "to_section_id": {
-            "type": "string",
-            "minLength": 1,
-            "title": "To Section Id"
-          },
-          "reference_label": {
-            "type": "string",
-            "minLength": 1,
-            "title": "Reference Label"
-          },
-          "verified": {
-            "type": "boolean",
-            "const": true,
-            "title": "Verified"
-          },
-          "kind": {
-            "type": "string",
-            "enum": [
-              "reference",
-              "containment"
-            ],
-            "title": "Kind",
-            "default": "reference"
-          },
-          "reference_id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Reference Id"
-          }
-        },
-        "additionalProperties": false,
-        "type": "object",
-        "required": [
-          "from_section_id",
-          "to_section_id",
-          "reference_label",
-          "verified"
-        ],
-        "title": "ReferenceStep"
-      },
-      "ReviewDecision": {
-        "properties": {
-          "final_verdict": {
-            "$ref": "#/components/schemas/Verdict"
-          },
-          "note": {
-            "type": "string",
-            "maxLength": 1000,
-            "title": "Note"
-          },
-          "review_id": {
-            "type": "string",
-            "format": "uuid",
-            "title": "Review Id"
-          },
-          "result_id": {
-            "type": "string",
-            "format": "uuid",
-            "title": "Result Id"
-          },
-          "original_machine_verdict": {
-            "$ref": "#/components/schemas/Verdict"
-          },
-          "created_at": {
-            "type": "string",
-            "format": "date-time",
-            "title": "Created At"
-          }
-        },
-        "additionalProperties": false,
-        "type": "object",
-        "required": [
-          "final_verdict",
-          "note",
-          "review_id",
-          "result_id",
-          "original_machine_verdict",
-          "created_at"
-        ],
-        "title": "ReviewDecision"
-      },
-      "ReviewRequest": {
-        "properties": {
-          "final_verdict": {
-            "$ref": "#/components/schemas/Verdict"
-          },
-          "note": {
-            "type": "string",
-            "maxLength": 1000,
-            "title": "Note"
-          }
-        },
-        "additionalProperties": false,
-        "type": "object",
-        "required": [
-          "final_verdict",
-          "note"
-        ],
-        "title": "ReviewRequest"
-      },
-      "RunResponse": {
-        "properties": {
-          "run_id": {
-            "type": "string",
-            "format": "uuid",
-            "title": "Run Id"
-          },
-          "input_text": {
-            "type": "string",
-            "maxLength": 1500,
-            "minLength": 1,
-            "title": "Input Text"
-          },
-          "status": {
-            "type": "string",
-            "enum": [
-              "running",
-              "completed",
-              "failed"
-            ],
-            "title": "Status"
-          },
-          "document_version": {
-            "type": "string",
-            "minLength": 1,
-            "title": "Document Version"
-          },
-          "corpus_sha256": {
-            "type": "string",
-            "pattern": "^[0-9a-f]{64}$",
-            "title": "Corpus Sha256"
-          },
-          "model_id": {
-            "type": "string",
-            "minLength": 1,
-            "title": "Model Id"
-          },
-          "started_at": {
-            "type": "string",
-            "format": "date-time",
-            "title": "Started At"
-          },
-          "completed_at": {
-            "anyOf": [
-              {
-                "type": "string",
-                "format": "date-time"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Completed At"
-          },
-          "duration_ms": {
-            "type": "integer",
-            "minimum": 0.0,
-            "title": "Duration Ms"
-          },
-          "atomic_results": {
-            "items": {
-              "$ref": "#/components/schemas/AtomicResult"
-            },
-            "type": "array",
-            "maxItems": 5,
-            "title": "Atomic Results"
-          },
-          "assessment_mode": {
-            "type": "string",
-            "enum": [
-              "mock",
-              "hosted"
-            ],
-            "title": "Assessment Mode",
-            "default": "mock"
-          },
-          "mock_scenario": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Mock Scenario",
-            "default": "legacy_fixture"
-          },
-          "trace": {
-            "items": {
-              "additionalProperties": true,
-              "type": "object"
-            },
-            "type": "array",
-            "title": "Trace"
-          },
-          "usage": {
-            "additionalProperties": {
-              "type": "integer"
-            },
-            "type": "object",
-            "title": "Usage"
-          },
-          "errors": {
-            "items": {
-              "type": "string"
-            },
-            "type": "array",
-            "title": "Errors"
-          }
-        },
-        "additionalProperties": false,
-        "type": "object",
-        "required": [
-          "run_id",
-          "input_text",
-          "status",
-          "document_version",
-          "corpus_sha256",
-          "model_id",
-          "started_at",
-          "completed_at",
-          "duration_ms",
-          "atomic_results"
-        ],
-        "title": "RunResponse"
-      },
-      "ScopedResponse": {
-        "properties": {
-          "run_id": {
-            "type": "string",
-            "format": "uuid",
-            "title": "Run Id"
-          },
-          "input_text": {
-            "type": "string",
-            "maxLength": 1500,
-            "minLength": 1,
-            "title": "Input Text"
-          },
-          "status": {
-            "type": "string",
-            "enum": [
-              "running",
-              "completed",
-              "failed"
-            ],
-            "title": "Status"
-          },
-          "document_version": {
-            "type": "string",
-            "minLength": 1,
-            "title": "Document Version"
-          },
-          "corpus_sha256": {
-            "type": "string",
-            "pattern": "^[0-9a-f]{64}$",
-            "title": "Corpus Sha256"
-          },
-          "model_id": {
-            "type": "string",
-            "minLength": 1,
-            "title": "Model Id"
-          },
-          "started_at": {
-            "type": "string",
-            "format": "date-time",
-            "title": "Started At"
-          },
-          "completed_at": {
-            "anyOf": [
-              {
-                "type": "string",
-                "format": "date-time"
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Completed At"
-          },
-          "duration_ms": {
-            "type": "integer",
-            "minimum": 0.0,
-            "title": "Duration Ms"
-          },
-          "atomic_results": {
-            "items": {
-              "$ref": "#/components/schemas/AtomicResult"
-            },
-            "type": "array",
-            "maxItems": 5,
-            "title": "Atomic Results"
-          },
-          "assessment_mode": {
-            "type": "string",
-            "enum": [
-              "mock",
-              "hosted"
-            ],
-            "title": "Assessment Mode"
-          },
-          "trace": {
-            "items": {
-              "additionalProperties": true,
-              "type": "object"
-            },
-            "type": "array",
-            "title": "Trace"
-          },
-          "usage": {
-            "additionalProperties": {
-              "type": "integer"
-            },
-            "type": "object",
-            "title": "Usage"
-          },
-          "errors": {
-            "items": {
-              "type": "string"
-            },
-            "type": "array",
-            "title": "Errors"
-          },
-          "notice": {
-            "type": "string",
-            "title": "Notice",
-            "default": "Quotations require deterministic source verification; not legal advice."
-          }
-        },
-        "additionalProperties": false,
-        "type": "object",
-        "required": [
-          "run_id",
-          "input_text",
-          "status",
-          "document_version",
-          "corpus_sha256",
-          "model_id",
-          "started_at",
-          "completed_at",
-          "duration_ms",
-          "atomic_results",
-          "assessment_mode"
-        ],
-        "title": "ScopedResponse"
-      },
-      "StageUsage": {
-        "properties": {
-          "operation": {
-            "type": "string",
-            "enum": [
-              "Decomposition",
-              "Selection",
-              "Assessment"
-            ],
-            "title": "Operation"
-          },
-          "http_status": {
-            "type": "integer",
-            "const": 200,
-            "title": "Http Status"
-          },
-          "input_tokens": {
-            "type": "integer",
-            "minimum": 0.0,
-            "title": "Input Tokens"
-          },
-          "output_tokens": {
-            "type": "integer",
-            "minimum": 0.0,
-            "title": "Output Tokens"
-          },
-          "reasoning_tokens": {
-            "anyOf": [
-              {
-                "type": "integer",
-                "minimum": 0.0
-              },
-              {
-                "type": "null"
-              }
-            ],
-            "title": "Reasoning Tokens"
-          },
-          "latency_ms": {
-            "type": "number",
-            "minimum": 0.0,
-            "title": "Latency Ms"
-          }
-        },
-        "additionalProperties": false,
-        "type": "object",
-        "required": [
-          "operation",
-          "http_status",
-          "input_tokens",
-          "output_tokens",
-          "latency_ms"
-        ],
-        "title": "StageUsage"
-      },
-      "ValidationError": {
-        "properties": {
-          "loc": {
-            "items": {
-              "anyOf": [
-                {
-                  "type": "string"
-                },
-                {
-                  "type": "integer"
-                }
-              ]
-            },
-            "type": "array",
-            "title": "Location"
-          },
-          "msg": {
-            "type": "string",
-            "title": "Message"
+            "title": "Id"
           },
           "type": {
             "type": "string",
-            "title": "Error Type"
+            "title": "Type"
           },
-          "input": {
-            "title": "Input"
-          },
-          "ctx": {
-            "type": "object",
-            "title": "Context"
-          }
-        },
-        "type": "object",
-        "required": [
-          "loc",
-          "msg",
-          "type"
-        ],
-        "title": "ValidationError"
-      },
-      "Verdict": {
-        "type": "string",
-        "enum": [
-          "SUPPORTED",
-          "CONTRADICTED",
-          "INSUFFICIENT_EVIDENCE",
-          "NEEDS_REVIEW"
-        ],
-        "title": "Verdict"
-      },
-      "VerifyRequest": {
-        "properties": {
-          "text": {
+          "explanation": {
             "type": "string",
-            "maxLength": 1500,
-            "minLength": 1,
-            "title": "Text"
+            "title": "Explanation"
           },
-          "request_id": {
+          "printed_values": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Printed Values"
+          },
+          "regulation": {
             "anyOf": [
               {
-                "type": "string",
-                "format": "uuid"
+                "type": "string"
               },
               {
                 "type": "null"
               }
             ],
-            "title": "Request Id"
+            "title": "Regulation"
           },
-          "mock_scenario": {
-            "type": "string",
-            "enum": [
-              "insufficient",
-              "supported",
-              "contradicted",
-              "review",
-              "linked",
-              "retry_success",
-              "retry_abstain"
+          "printed_page": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
             ],
-            "title": "Mock Scenario",
-            "default": "insufficient"
+            "title": "Printed Page"
           },
-          "inference_mode": {
-            "type": "string",
-            "enum": [
-              "mock",
-              "openai",
-              "groq"
+          "page_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
             ],
-            "title": "Inference Mode",
-            "default": "mock"
+            "title": "Page Url"
+          },
+          "next_step": {
+            "type": "string",
+            "title": "Next Step"
           }
         },
         "additionalProperties": false,
         "type": "object",
         "required": [
-          "text"
+          "id",
+          "type",
+          "explanation",
+          "printed_values",
+          "regulation",
+          "printed_page",
+          "page_url",
+          "next_step"
         ],
-        "title": "VerifyRequest"
+        "title": "OpenQuestion"
+      },
+      "OptionsResponse": {
+        "properties": {
+          "investigations": {
+            "items": {
+              "$ref": "#/components/schemas/Choice"
+            },
+            "type": "array",
+            "title": "Investigations"
+          },
+          "authorities": {
+            "items": {
+              "$ref": "#/components/schemas/Choice"
+            },
+            "type": "array",
+            "title": "Authorities"
+          },
+          "special_areas": {
+            "items": {
+              "$ref": "#/components/schemas/Choice"
+            },
+            "type": "array",
+            "title": "Special Areas"
+          },
+          "old_city_zones": {
+            "items": {
+              "$ref": "#/components/schemas/Choice"
+            },
+            "type": "array",
+            "title": "Old City Zones"
+          },
+          "rear_boundaries": {
+            "items": {
+              "$ref": "#/components/schemas/Choice"
+            },
+            "type": "array",
+            "title": "Rear Boundaries"
+          },
+          "classifications": {
+            "items": {
+              "$ref": "#/components/schemas/Choice"
+            },
+            "type": "array",
+            "title": "Classifications"
+          },
+          "residential_categories": {
+            "items": {
+              "$ref": "#/components/schemas/Choice"
+            },
+            "type": "array",
+            "title": "Residential Categories"
+          },
+          "proposed_uses": {
+            "items": {
+              "$ref": "#/components/schemas/Choice"
+            },
+            "type": "array",
+            "title": "Proposed Uses"
+          },
+          "area_units": {
+            "items": {
+              "$ref": "#/components/schemas/Choice"
+            },
+            "type": "array",
+            "title": "Area Units"
+          },
+          "width_units": {
+            "items": {
+              "$ref": "#/components/schemas/Choice"
+            },
+            "type": "array",
+            "title": "Width Units"
+          },
+          "roads": {
+            "items": {
+              "$ref": "#/components/schemas/RoadChoice"
+            },
+            "type": "array",
+            "title": "Roads"
+          },
+          "examples": {
+            "items": {
+              "$ref": "#/components/schemas/Example"
+            },
+            "type": "array",
+            "title": "Examples"
+          },
+          "coverage": {
+            "$ref": "#/components/schemas/Coverage"
+          },
+          "dataset_version": {
+            "type": "string",
+            "title": "Dataset Version"
+          },
+          "document_version": {
+            "type": "string",
+            "title": "Document Version"
+          },
+          "date_checked": {
+            "type": "string",
+            "format": "date",
+            "title": "Date Checked"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "investigations",
+          "authorities",
+          "special_areas",
+          "old_city_zones",
+          "rear_boundaries",
+          "classifications",
+          "residential_categories",
+          "proposed_uses",
+          "area_units",
+          "width_units",
+          "roads",
+          "examples",
+          "coverage",
+          "dataset_version",
+          "document_version",
+          "date_checked"
+        ],
+        "title": "OptionsResponse"
+      },
+      "Outcome": {
+        "type": "string",
+        "enum": [
+          "RULE_FOUND",
+          "MULTIPLE_RULES_FOUND",
+          "MORE_INFORMATION_REQUIRED",
+          "NO_MATCHING_RULE",
+          "SOURCE_GAP",
+          "SOURCE_CONFLICT",
+          "OUTSIDE_JURISDICTION",
+          "OUTSIDE_COVERAGE"
+        ],
+        "title": "Outcome"
+      },
+      "PageNote": {
+        "properties": {
+          "regulation": {
+            "type": "string",
+            "title": "Regulation"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "printed_page": {
+            "type": "string",
+            "title": "Printed Page"
+          },
+          "pdf_page": {
+            "type": "integer",
+            "title": "Pdf Page"
+          },
+          "page_url": {
+            "type": "string",
+            "title": "Page Url"
+          },
+          "source_id": {
+            "type": "string",
+            "title": "Source Id"
+          },
+          "evaluation": {
+            "type": "string",
+            "enum": [
+              "DETERMINISTIC",
+              "NEEDS_USER_INPUT",
+              "NEEDS_OFFICIAL_RECORD",
+              "LEGAL_INTERPRETATION",
+              "REFERENCE_ONLY"
+            ],
+            "title": "Evaluation"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "SATISFIED",
+              "NOT_SATISFIED",
+              "NOT_EVALUATED",
+              "MORE_INFORMATION_REQUIRED",
+              "AUTHORITY_CONFIRMATION_REQUIRED"
+            ],
+            "title": "Status"
+          },
+          "missing": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Missing",
+            "description": "Answers that would settle the condition."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "regulation",
+          "text",
+          "printed_page",
+          "pdf_page",
+          "page_url",
+          "source_id",
+          "evaluation",
+          "status",
+          "missing"
+        ],
+        "title": "PageNote"
+      },
+      "PrintedValue": {
+        "properties": {
+          "key": {
+            "type": "string",
+            "title": "Key"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "printed": {
+            "type": "string",
+            "title": "Printed"
+          },
+          "value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Value"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          },
+          "note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Note"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "key",
+          "label",
+          "printed"
+        ],
+        "title": "PrintedValue",
+        "description": "One value from the source. `value` is empty when the source prints none."
+      },
+      "RoadChoice": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name"
+        ],
+        "title": "RoadChoice"
+      },
+      "RoadView": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "number": {
+            "type": "integer",
+            "title": "Number"
+          },
+          "printed_name": {
+            "type": "string",
+            "title": "Printed Name"
+          },
+          "printed_limits": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Printed Limits"
+          },
+          "floors_note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Floors Note"
+          },
+          "note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Note"
+          },
+          "match": {
+            "type": "string",
+            "enum": [
+              "EXACT",
+              "CHOSEN",
+              "CANDIDATE"
+            ],
+            "title": "Match"
+          },
+          "verification_status": {
+            "type": "string",
+            "enum": [
+              "VERIFIED_TRANSCRIPTION",
+              "REFERENCE_ONLY",
+              "SOURCE_CONFLICT",
+              "INCOMPLETE_SOURCE",
+              "REQUIRES_REVIEW"
+            ],
+            "title": "Verification Status"
+          },
+          "amendment_note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Amendment Note"
+          },
+          "citation": {
+            "$ref": "#/components/schemas/Citation"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "number",
+          "printed_name",
+          "printed_limits",
+          "floors_note",
+          "note",
+          "match",
+          "verification_status",
+          "amendment_note",
+          "citation"
+        ],
+        "title": "RoadView"
+      },
+      "RuleView": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "APPLIES",
+              "CONDITIONAL",
+              "ALTERNATIVE",
+              "CONFLICTING",
+              "RELATED"
+            ],
+            "title": "Role"
+          },
+          "regulation": {
+            "type": "string",
+            "title": "Regulation"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "source_text": {
+            "type": "string",
+            "title": "Source Text"
+          },
+          "plain_explanation": {
+            "type": "string",
+            "title": "Plain Explanation"
+          },
+          "values": {
+            "items": {
+              "$ref": "#/components/schemas/PrintedValue"
+            },
+            "type": "array",
+            "title": "Values"
+          },
+          "not_printed": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Not Printed"
+          },
+          "conditions": {
+            "items": {
+              "$ref": "#/components/schemas/PageNote"
+            },
+            "type": "array",
+            "title": "Conditions"
+          },
+          "exceptions": {
+            "items": {
+              "$ref": "#/components/schemas/PageNote"
+            },
+            "type": "array",
+            "title": "Exceptions"
+          },
+          "conflicts": {
+            "items": {
+              "$ref": "#/components/schemas/ConflictView"
+            },
+            "type": "array",
+            "title": "Conflicts"
+          },
+          "verification_status": {
+            "type": "string",
+            "enum": [
+              "VERIFIED_TRANSCRIPTION",
+              "REFERENCE_ONLY",
+              "SOURCE_CONFLICT",
+              "INCOMPLETE_SOURCE",
+              "REQUIRES_REVIEW"
+            ],
+            "title": "Verification Status"
+          },
+          "applicability_status": {
+            "type": "string",
+            "title": "Applicability Status"
+          },
+          "amendment_note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Amendment Note"
+          },
+          "replaced_by": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Replaced By",
+            "description": "The later notification, if the text is old."
+          },
+          "citation": {
+            "$ref": "#/components/schemas/Citation"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "role",
+          "regulation",
+          "title",
+          "source_text",
+          "plain_explanation",
+          "values",
+          "not_printed",
+          "conditions",
+          "exceptions",
+          "conflicts",
+          "verification_status",
+          "applicability_status",
+          "amendment_note",
+          "replaced_by",
+          "citation"
+        ],
+        "title": "RuleView"
+      },
+      "SearchRecord": {
+        "properties": {
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "authority": {
+            "type": "string",
+            "title": "Authority"
+          },
+          "reference": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reference"
+          },
+          "legal_status": {
+            "type": "string",
+            "title": "Legal Status"
+          },
+          "outcome": {
+            "type": "string",
+            "title": "Outcome"
+          },
+          "publication_date": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Publication Date"
+          },
+          "date_accessed": {
+            "type": "string",
+            "format": "date",
+            "title": "Date Accessed"
+          },
+          "geographic_scope": {
+            "type": "string",
+            "title": "Geographic Scope"
+          },
+          "uncertainty": {
+            "type": "string",
+            "title": "Uncertainty"
+          },
+          "url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Url"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "title",
+          "authority",
+          "reference",
+          "legal_status",
+          "outcome",
+          "publication_date",
+          "date_accessed",
+          "geographic_scope",
+          "uncertainty",
+          "url"
+        ],
+        "title": "SearchRecord",
+        "description": "A document that was looked for, including the ones that were not found."
+      },
+      "SourceResponse": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "authority": {
+            "type": "string",
+            "title": "Authority"
+          },
+          "instrument": {
+            "type": "string",
+            "title": "Instrument"
+          },
+          "document_version": {
+            "type": "string",
+            "title": "Document Version"
+          },
+          "status_note": {
+            "type": "string",
+            "title": "Status Note"
+          },
+          "amendment_status": {
+            "type": "string",
+            "title": "Amendment Status"
+          },
+          "latest_amendment_seen": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Latest Amendment Seen"
+          },
+          "effective_date": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Effective Date"
+          },
+          "file_last_modified": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "File Last Modified"
+          },
+          "date_checked": {
+            "type": "string",
+            "format": "date",
+            "title": "Date Checked"
+          },
+          "source_url": {
+            "type": "string",
+            "title": "Source Url"
+          },
+          "listing_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Listing Url"
+          },
+          "sha256": {
+            "type": "string",
+            "title": "Sha256"
+          },
+          "byte_size": {
+            "type": "integer",
+            "title": "Byte Size"
+          },
+          "page_count": {
+            "type": "integer",
+            "title": "Page Count"
+          },
+          "verified_pages": {
+            "items": {
+              "type": "integer"
+            },
+            "type": "array",
+            "title": "Verified Pages"
+          },
+          "reuse_note": {
+            "type": "string",
+            "title": "Reuse Note"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "authority",
+          "instrument",
+          "document_version",
+          "status_note",
+          "amendment_status",
+          "latest_amendment_seen",
+          "effective_date",
+          "file_last_modified",
+          "date_checked",
+          "source_url",
+          "listing_url",
+          "sha256",
+          "byte_size",
+          "page_count",
+          "verified_pages",
+          "reuse_note"
+        ],
+        "title": "SourceResponse"
+      },
+      "SourcesResponse": {
+        "properties": {
+          "dataset_version": {
+            "type": "string",
+            "title": "Dataset Version"
+          },
+          "date_checked": {
+            "type": "string",
+            "format": "date",
+            "title": "Date Checked"
+          },
+          "totals": {
+            "$ref": "#/components/schemas/DatasetTotals"
+          },
+          "instruments": {
+            "items": {
+              "$ref": "#/components/schemas/InstrumentSummary"
+            },
+            "type": "array",
+            "title": "Instruments"
+          },
+          "open_questions": {
+            "items": {
+              "$ref": "#/components/schemas/OpenQuestion"
+            },
+            "type": "array",
+            "title": "Open Questions"
+          },
+          "searches": {
+            "items": {
+              "$ref": "#/components/schemas/SearchRecord"
+            },
+            "type": "array",
+            "title": "Searches"
+          },
+          "jurisdictions": {
+            "items": {
+              "$ref": "#/components/schemas/JurisdictionSummary"
+            },
+            "type": "array",
+            "title": "Jurisdictions"
+          },
+          "covered_areas": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Covered Areas"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "dataset_version",
+          "date_checked",
+          "totals",
+          "instruments",
+          "open_questions",
+          "searches",
+          "jurisdictions",
+          "covered_areas"
+        ],
+        "title": "SourcesResponse"
+      },
+      "StatusResponse": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "const": "ok",
+            "title": "Status",
+            "default": "ok"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "StatusResponse"
       }
     }
   }

@@ -13,146 +13,9 @@ export interface paths {
         };
         /**
          * Health
-         * @description Liveness only; does not claim DB, corpus or provider readiness.
+         * @description Liveness only. /ready also checks the database and the dataset.
          */
         get: operations["health_api_v1_health_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/investigate": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Investigation Availability */
-        get: operations["investigation_availability_api_v1_investigate_get"];
-        put?: never;
-        /** Investigate */
-        post: operations["investigate_api_v1_investigate_post"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/owner/session": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** Unlock Owner */
-        post: operations["unlock_owner_api_v1_owner_session_post"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/verify": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** Verify */
-        post: operations["verify_api_v1_verify_post"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/mode": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Mode */
-        get: operations["mode_api_v1_mode_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/runs/{run_id}/accounting": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Accounting */
-        get: operations["accounting_api_v1_runs__run_id__accounting_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/runs/{run_id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Get Run */
-        get: operations["get_run_api_v1_runs__run_id__get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/runs/{run_id}/events": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Run Events */
-        get: operations["run_events_api_v1_runs__run_id__events_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/runs/{run_id}/evidence": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Evidence */
-        get: operations["evidence_api_v1_runs__run_id__evidence_get"];
         put?: never;
         post?: never;
         delete?: never;
@@ -168,8 +31,11 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        /** Readiness */
-        get: operations["readiness_api_v1_ready_get"];
+        /**
+         * Ready
+         * @description Ready once the database answers and a dataset is active.
+         */
+        get: operations["ready_api_v1_ready_get"];
         put?: never;
         post?: never;
         delete?: never;
@@ -178,18 +44,15 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
-    "/api/v1/presentation/art11": {
+    "/api/v1/domains": {
         parameters: {
             query?: never;
             header?: never;
             path?: never;
             cookie?: never;
         };
-        /**
-         * Presentation
-         * @description Read one accepted historical hosted result; never authorizes inference.
-         */
-        get: operations["presentation_api_v1_presentation_art11_get"];
+        /** Domains */
+        get: operations["domains_api_v1_domains_get"];
         put?: never;
         post?: never;
         delete?: never;
@@ -198,7 +61,24 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
-    "/api/v1/results/{result_id}/reviews": {
+    "/api/v1/karachi/zoning/options": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Options */
+        get: operations["options_api_v1_karachi_zoning_options_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/karachi/zoning/lookup": {
         parameters: {
             query?: never;
             header?: never;
@@ -207,8 +87,65 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        /** Review */
-        post: operations["review_api_v1_results__result_id__reviews_post"];
+        /**
+         * Lookup
+         * @description Match printed rules to the answers given. This never approves a plot or a plan.
+         */
+        post: operations["lookup_api_v1_karachi_zoning_lookup_post"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/karachi/zoning/rules/{rule_id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Rule */
+        get: operations["rule_api_v1_karachi_zoning_rules__rule_id__get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/karachi/zoning/sources": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Sources
+         * @description What the rules come from, and what is still unclear or missing.
+         */
+        get: operations["sources_api_v1_karachi_zoning_sources_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/karachi/zoning/sources/{source_id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Source */
+        get: operations["source_api_v1_karachi_zoning_sources__source_id__get"];
+        put?: never;
+        post?: never;
         delete?: never;
         options?: never;
         head?: never;
@@ -219,34 +156,176 @@ export interface paths {
 export type webhooks = Record<string, never>;
 export interface components {
     schemas: {
-        /** AtomicResult */
-        AtomicResult: {
+        /** CalculationStep */
+        CalculationStep: {
             /**
-             * Result Id
-             * Format: uuid
+             * Kind
+             * @enum {string}
              */
-            result_id: string;
-            /** Ordinal */
-            ordinal: number;
-            /** Atomic Claim */
-            atomic_claim: string;
-            machine_verdict: components["schemas"]["Verdict"];
-            /** Needs Review */
-            needs_review: boolean;
-            /** Reasoning */
-            reasoning: string;
-            answer?: components["schemas"]["ProductAnswer"] | null;
-            /** Retry Count */
-            retry_count: number;
-            /** Evidence */
-            evidence: components["schemas"]["EvidenceSpan"][];
-            review_decision?: components["schemas"]["ReviewDecision"] | null;
-            /** Review History */
-            review_history?: components["schemas"]["ReviewDecision"][];
-            /** Workflow Metadata */
-            workflow_metadata?: {
-                [key: string]: unknown;
-            };
+            kind: "CONVERSION" | "RANGE_CHECK" | "ROAD_WIDTH_CHECK";
+            /** Description */
+            description: string;
+            /** Result */
+            result: string;
+        };
+        /** Choice */
+        Choice: {
+            /** Value */
+            value: string;
+            /** Label */
+            label: string;
+            /** Help */
+            help?: string | null;
+        };
+        /** Citation */
+        Citation: {
+            /** Source Id */
+            source_id: string;
+            /** Rule Id */
+            rule_id: string;
+            /** Authority */
+            authority: string;
+            /** Instrument */
+            instrument: string;
+            /** Regulation */
+            regulation: string;
+            /** Printed Page */
+            printed_page: string;
+            /** Pdf Page */
+            pdf_page: number;
+            /** Document Version */
+            document_version: string;
+            /** File Last Modified */
+            file_last_modified: string | null;
+            /**
+             * Date Checked
+             * Format: date
+             */
+            date_checked: string;
+            /** Page Url */
+            page_url: string;
+            /** Document Url */
+            document_url: string;
+            /** Document Bytes */
+            document_bytes: number;
+            /** Listing Url */
+            listing_url: string | null;
+            /** Document Sha256 */
+            document_sha256: string;
+        };
+        /** ConflictView */
+        ConflictView: {
+            /** Field */
+            field: string;
+            /** Values */
+            values: string[];
+            /** Explanation */
+            explanation: string;
+        };
+        /** ContactView */
+        ContactView: {
+            /** Name */
+            name: string;
+            /** Contact */
+            contact: string | null;
+            /** Website */
+            website: string | null;
+        };
+        /** Coverage */
+        Coverage: {
+            /** Rules */
+            rules: number;
+            /** Roads */
+            roads: number;
+            /** Regulations */
+            regulations: string[];
+            /** Summary */
+            summary: string;
+        };
+        /**
+         * DatasetTotals
+         * @description Every number is counted from the active dataset.
+         */
+        DatasetTotals: {
+            /** Rules In Use */
+            rules_in_use: number;
+            /** Rules Replaced */
+            rules_replaced: number;
+            /** Declared Roads */
+            declared_roads: number;
+            /** Source Documents */
+            source_documents: number;
+            /** Recorded Gaps */
+            recorded_gaps: number;
+            /** Unresolved Conflicts */
+            unresolved_conflicts: number;
+            /** Records Needing Review */
+            records_needing_review: number;
+            /** Documents Not Found */
+            documents_not_found: number;
+        };
+        /** DocumentSummary */
+        DocumentSummary: {
+            /** Source Id */
+            source_id: string;
+            /** Title */
+            title: string;
+            /** Label */
+            label: string;
+            /** Reference */
+            reference: string | null;
+            /** Published On */
+            published_on: string | null;
+            /**
+             * Date Checked
+             * Format: date
+             */
+            date_checked: string;
+            /** Rules In Use */
+            rules_in_use: number;
+            /** Status Note */
+            status_note: string;
+            /** Source Url */
+            source_url: string;
+            /** Listing Url */
+            listing_url: string | null;
+            /** Byte Size */
+            byte_size: number;
+            /** Page Count */
+            page_count: number;
+            /** Sha256 */
+            sha256: string;
+        };
+        /** DomainSource */
+        DomainSource: {
+            /** Title */
+            title: string;
+            /** Version */
+            version: string;
+            /** Url */
+            url: string;
+        };
+        /** DomainView */
+        DomainView: {
+            /** Identifier */
+            identifier: string;
+            /** Display Name */
+            display_name: string;
+            /** Jurisdiction */
+            jurisdiction: string;
+            /** Description */
+            description: string;
+            /** Source Types */
+            source_types: string[];
+            /** Capabilities */
+            capabilities: string[];
+            /** Sources */
+            sources: components["schemas"]["DomainSource"][];
+        };
+        /** DomainsResponse */
+        DomainsResponse: {
+            /** Domains */
+            domains: components["schemas"]["DomainView"][];
         };
         /** ErrorDetail */
         ErrorDetail: {
@@ -254,7 +333,7 @@ export interface components {
              * Code
              * @enum {string}
              */
-            code: "INVALID_INPUT" | "NOT_IMPLEMENTED" | "NOT_FOUND" | "METHOD_NOT_ALLOWED" | "INTERNAL_ERROR";
+            code: "INVALID_INPUT" | "NOT_FOUND" | "METHOD_NOT_ALLOWED" | "CAPACITY_LIMIT" | "INTERNAL_ERROR";
             /** Message */
             message: string;
         };
@@ -262,383 +341,593 @@ export interface components {
         ErrorResponse: {
             error: components["schemas"]["ErrorDetail"];
         };
-        /** EvidenceSpan */
-        EvidenceSpan: {
+        /** Example */
+        Example: {
+            /** Id */
+            id: string;
+            /** Label */
+            label: string;
+            request: components["schemas"]["LookupRequest-Output"];
+        };
+        /**
+         * Flag
+         * @enum {string}
+         */
+        Flag: "AS_PRINTED" | "CURRENT_STATUS_UNCONFIRMED" | "AMENDMENT_INFORMATION_MISSING" | "AUTHORITY_CONFIRMATION_REQUIRED" | "USER_DECLARED_CLASSIFICATION" | "MANUAL_REVIEW_REQUIRED";
+        /** InstrumentSummary */
+        InstrumentSummary: {
+            /** Title */
+            title: string;
+            /** Authority */
+            authority: string;
+            /** Jurisdiction */
+            jurisdiction: string;
+            /** Documents */
+            documents: components["schemas"]["DocumentSummary"][];
+        };
+        /** JurisdictionSummary */
+        JurisdictionSummary: {
+            /** Name */
+            name: string;
+            /** Covered */
+            covered: boolean;
+            /** Note */
+            note: string | null;
+            /** Website */
+            website: string | null;
+        };
+        /**
+         * LookupRequest
+         * @description Everything except the question itself may be left unknown.
+         */
+        "LookupRequest-Input": {
+            /**
+             * Investigation
+             * @enum {string}
+             */
+            investigation: "building_limits" | "height" | "change_of_use" | "road";
+            /**
+             * Authority
+             * @default unknown
+             * @enum {string}
+             */
+            authority: "sbca" | "cantonment" | "dha" | "site" | "other_agency" | "unknown";
+            /** Area Name */
+            area_name?: string | null;
+            /**
+             * Special Area
+             * @default unknown
+             * @enum {string}
+             */
+            special_area: "none" | "old_city" | "clifton_high_density" | "other_high_density" | "katchi_abadi" | "unknown";
+            /**
+             * Old City Zone
+             * @default unknown
+             */
+            old_city_zone: ("A" | "B" | "C" | "D" | "E") | "unknown";
+            /**
+             * Classification
+             * @default unknown
+             */
+            classification: ("residential_house" | "commercial" | "flat_site" | "amenity" | "industrial" | "residential_cum_commercial") | "unknown";
+            /**
+             * Residential Category
+             * @default unknown
+             * @enum {string}
+             */
+            residential_category: "G" | "H" | "neither" | "unknown";
+            /**
+             * Proposed Use
+             * @default unknown
+             */
+            proposed_use: ("residential" | "flats" | "commercial" | "industrial" | "petrol_or_cng" | "primary_school" | "secondary_school" | "college" | "university" | "clinic" | "hospital" | "other") | "unknown";
+            /** Plot Area */
+            plot_area?: number | string | null;
+            /**
+             * Plot Area Unit
+             * @default sq_yd
+             * @enum {string}
+             */
+            plot_area_unit: "sq_yd" | "sq_ft" | "sq_m";
+            /** Road Name */
+            road_name?: string | null;
+            /** Road Id */
+            road_id?: string | null;
+            /** Road Width */
+            road_width?: number | string | null;
+            /**
+             * Road Width Unit
+             * @default ft
+             * @enum {string}
+             */
+            road_width_unit: "ft" | "m";
+            /**
+             * Rear Boundary
+             * @default unknown
+             * @enum {string}
+             */
+            rear_boundary: "public_street_or_open_space" | "another_plot" | "unknown";
+            /**
+             * Rear Street Width
+             * @description In `road_width_unit`.
+             */
+            rear_street_width?: number | string | null;
+            /**
+             * Side Street Width
+             * @description For a corner plot. In `road_width_unit`.
+             */
+            side_street_width?: number | string | null;
+        };
+        /**
+         * LookupRequest
+         * @description Everything except the question itself may be left unknown.
+         */
+        "LookupRequest-Output": {
+            /**
+             * Investigation
+             * @enum {string}
+             */
+            investigation: "building_limits" | "height" | "change_of_use" | "road";
+            /**
+             * Authority
+             * @default unknown
+             * @enum {string}
+             */
+            authority: "sbca" | "cantonment" | "dha" | "site" | "other_agency" | "unknown";
+            /** Area Name */
+            area_name?: string | null;
+            /**
+             * Special Area
+             * @default unknown
+             * @enum {string}
+             */
+            special_area: "none" | "old_city" | "clifton_high_density" | "other_high_density" | "katchi_abadi" | "unknown";
+            /**
+             * Old City Zone
+             * @default unknown
+             */
+            old_city_zone: ("A" | "B" | "C" | "D" | "E") | "unknown";
+            /**
+             * Classification
+             * @default unknown
+             */
+            classification: ("residential_house" | "commercial" | "flat_site" | "amenity" | "industrial" | "residential_cum_commercial") | "unknown";
+            /**
+             * Residential Category
+             * @default unknown
+             * @enum {string}
+             */
+            residential_category: "G" | "H" | "neither" | "unknown";
+            /**
+             * Proposed Use
+             * @default unknown
+             */
+            proposed_use: ("residential" | "flats" | "commercial" | "industrial" | "petrol_or_cng" | "primary_school" | "secondary_school" | "college" | "university" | "clinic" | "hospital" | "other") | "unknown";
+            /** Plot Area */
+            plot_area?: string | null;
+            /**
+             * Plot Area Unit
+             * @default sq_yd
+             * @enum {string}
+             */
+            plot_area_unit: "sq_yd" | "sq_ft" | "sq_m";
+            /** Road Name */
+            road_name?: string | null;
+            /** Road Id */
+            road_id?: string | null;
+            /** Road Width */
+            road_width?: string | null;
+            /**
+             * Road Width Unit
+             * @default ft
+             * @enum {string}
+             */
+            road_width_unit: "ft" | "m";
+            /**
+             * Rear Boundary
+             * @default unknown
+             * @enum {string}
+             */
+            rear_boundary: "public_street_or_open_space" | "another_plot" | "unknown";
+            /**
+             * Rear Street Width
+             * @description In `road_width_unit`.
+             */
+            rear_street_width?: string | null;
+            /**
+             * Side Street Width
+             * @description For a corner plot. In `road_width_unit`.
+             */
+            side_street_width?: string | null;
+        };
+        /** LookupResponse */
+        LookupResponse: {
+            outcome: components["schemas"]["Outcome"];
+            /** Headline */
+            headline: string;
+            /** Explanation */
+            explanation: string[];
+            /** Flags */
+            flags: components["schemas"]["Flag"][];
+            original_inputs: components["schemas"]["LookupRequest-Output"];
+            normalized_inputs: components["schemas"]["NormalizedInputs"];
+            /** Matching Rules */
+            matching_rules: components["schemas"]["RuleView"][];
+            /** Roads */
+            roads: components["schemas"]["RoadView"][];
+            /** Calculation Steps */
+            calculation_steps: components["schemas"]["CalculationStep"][];
+            /** Missing Information */
+            missing_information: components["schemas"]["MissingInput"][];
+            /**
+             * Optional Information
+             * @description Answers that would settle a printed condition. The result stands without them.
+             */
+            optional_information: components["schemas"]["MissingInput"][];
+            /** Source Limitations */
+            source_limitations: string[];
+            /** Confirm With Authority */
+            confirm_with_authority: string[];
+            /** Unresolved Notices */
+            unresolved_notices: components["schemas"]["NoticeView"][];
+            /** Contacts */
+            contacts: components["schemas"]["ContactView"][];
+            /** Next Action */
+            next_action: string;
+            /**
+             * Date Checked
+             * Format: date
+             */
+            date_checked: string;
             /** Document Version */
             document_version: string;
-            /** Canonical Section Id */
-            canonical_section_id: string;
+            /** Dataset Version */
+            dataset_version: string;
+        };
+        /** MissingInput */
+        MissingInput: {
+            /** Field */
+            field: string;
+            /** Question */
+            question: string;
+        };
+        /** NormalizedInputs */
+        NormalizedInputs: {
+            /** Plot Area Sq Yd */
+            plot_area_sq_yd?: string | null;
             /**
-             * Source Url
-             * Format: uri
+             * Plot Area Rounded
+             * @default false
              */
-            source_url: string;
-            /** Quote */
-            quote: string;
-            /** Start */
-            start: number;
-            /** End */
-            end: number;
+            plot_area_rounded: boolean;
+            /** Road Width Ft */
+            road_width_ft?: string | null;
             /**
-             * Verified
-             * @constant
+             * Road Width Rounded
+             * @default false
              */
-            verified: true;
+            road_width_rounded: boolean;
+            /** Rear Street Width Ft */
+            rear_street_width_ft?: string | null;
+            /** Side Street Width Ft */
+            side_street_width_ft?: string | null;
+            /** Road Id */
+            road_id?: string | null;
+            /** Road Name */
+            road_name?: string | null;
+        };
+        /** NoticeView */
+        NoticeView: {
+            /**
+             * Kind
+             * @enum {string}
+             */
+            kind: "PRESS_REPORT" | "OFFICIAL_NOTICE";
+            /** Operative */
+            operative: boolean;
+            /** Event Date */
+            event_date: string | null;
+            /** Headline */
+            headline: string;
+            /** Body */
+            body: string;
+            /** Publisher */
+            publisher: string;
+            /** Url */
+            url: string;
+            /**
+             * Date Checked
+             * Format: date
+             */
+            date_checked: string;
+        };
+        /** OpenQuestion */
+        OpenQuestion: {
+            /** Id */
+            id: string;
+            /** Type */
+            type: string;
+            /** Explanation */
+            explanation: string;
+            /** Printed Values */
+            printed_values: string[];
+            /** Regulation */
+            regulation: string | null;
+            /** Printed Page */
+            printed_page: string | null;
+            /** Page Url */
+            page_url: string | null;
+            /** Next Step */
+            next_step: string;
+        };
+        /** OptionsResponse */
+        OptionsResponse: {
+            /** Investigations */
+            investigations: components["schemas"]["Choice"][];
+            /** Authorities */
+            authorities: components["schemas"]["Choice"][];
+            /** Special Areas */
+            special_areas: components["schemas"]["Choice"][];
+            /** Old City Zones */
+            old_city_zones: components["schemas"]["Choice"][];
+            /** Rear Boundaries */
+            rear_boundaries: components["schemas"]["Choice"][];
+            /** Classifications */
+            classifications: components["schemas"]["Choice"][];
+            /** Residential Categories */
+            residential_categories: components["schemas"]["Choice"][];
+            /** Proposed Uses */
+            proposed_uses: components["schemas"]["Choice"][];
+            /** Area Units */
+            area_units: components["schemas"]["Choice"][];
+            /** Width Units */
+            width_units: components["schemas"]["Choice"][];
+            /** Roads */
+            roads: components["schemas"]["RoadChoice"][];
+            /** Examples */
+            examples: components["schemas"]["Example"][];
+            coverage: components["schemas"]["Coverage"];
+            /** Dataset Version */
+            dataset_version: string;
+            /** Document Version */
+            document_version: string;
+            /**
+             * Date Checked
+             * Format: date
+             */
+            date_checked: string;
+        };
+        /**
+         * Outcome
+         * @enum {string}
+         */
+        Outcome: "RULE_FOUND" | "MULTIPLE_RULES_FOUND" | "MORE_INFORMATION_REQUIRED" | "NO_MATCHING_RULE" | "SOURCE_GAP" | "SOURCE_CONFLICT" | "OUTSIDE_JURISDICTION" | "OUTSIDE_COVERAGE";
+        /** PageNote */
+        PageNote: {
+            /** Regulation */
+            regulation: string;
+            /** Text */
+            text: string;
+            /** Printed Page */
+            printed_page: string;
+            /** Pdf Page */
+            pdf_page: number;
+            /** Page Url */
+            page_url: string;
+            /** Source Id */
+            source_id: string;
+            /**
+             * Evaluation
+             * @enum {string}
+             */
+            evaluation: "DETERMINISTIC" | "NEEDS_USER_INPUT" | "NEEDS_OFFICIAL_RECORD" | "LEGAL_INTERPRETATION" | "REFERENCE_ONLY";
+            /**
+             * Status
+             * @enum {string}
+             */
+            status: "SATISFIED" | "NOT_SATISFIED" | "NOT_EVALUATED" | "MORE_INFORMATION_REQUIRED" | "AUTHORITY_CONFIRMATION_REQUIRED";
+            /**
+             * Missing
+             * @description Answers that would settle the condition.
+             */
+            missing: string[];
+        };
+        /**
+         * PrintedValue
+         * @description One value from the source. `value` is empty when the source prints none.
+         */
+        PrintedValue: {
+            /** Key */
+            key: string;
+            /** Label */
+            label: string;
+            /** Printed */
+            printed: string;
+            /** Value */
+            value?: string | null;
+            /** Unit */
+            unit?: string | null;
+            /** Note */
+            note?: string | null;
+        };
+        /** RoadChoice */
+        RoadChoice: {
+            /** Id */
+            id: string;
+            /** Name */
+            name: string;
+        };
+        /** RoadView */
+        RoadView: {
+            /** Id */
+            id: string;
+            /** Number */
+            number: number;
+            /** Printed Name */
+            printed_name: string;
+            /** Printed Limits */
+            printed_limits: string | null;
+            /** Floors Note */
+            floors_note: string | null;
+            /** Note */
+            note: string | null;
+            /**
+             * Match
+             * @enum {string}
+             */
+            match: "EXACT" | "CHOSEN" | "CANDIDATE";
+            /**
+             * Verification Status
+             * @enum {string}
+             */
+            verification_status: "VERIFIED_TRANSCRIPTION" | "REFERENCE_ONLY" | "SOURCE_CONFLICT" | "INCOMPLETE_SOURCE" | "REQUIRES_REVIEW";
+            /** Amendment Note */
+            amendment_note: string | null;
+            citation: components["schemas"]["Citation"];
+        };
+        /** RuleView */
+        RuleView: {
+            /** Id */
+            id: string;
             /**
              * Role
              * @enum {string}
              */
-            role: "supports" | "contradicts" | "context";
+            role: "APPLIES" | "CONDITIONAL" | "ALTERNATIVE" | "CONFLICTING" | "RELATED";
+            /** Regulation */
+            regulation: string;
+            /** Title */
+            title: string;
+            /** Source Text */
+            source_text: string;
+            /** Plain Explanation */
+            plain_explanation: string;
+            /** Values */
+            values: components["schemas"]["PrintedValue"][];
+            /** Not Printed */
+            not_printed: string[];
+            /** Conditions */
+            conditions: components["schemas"]["PageNote"][];
+            /** Exceptions */
+            exceptions: components["schemas"]["PageNote"][];
+            /** Conflicts */
+            conflicts: components["schemas"]["ConflictView"][];
             /**
-             * Retrieval Method
+             * Verification Status
              * @enum {string}
              */
-            retrieval_method: "lexical" | "semantic" | "hybrid" | "reference_hop" | "fixture";
-            /** Retrieval Path */
-            retrieval_path: components["schemas"]["ReferenceStep"][];
-            /** Retrieval Metadata */
-            retrieval_metadata?: {
-                [key: string]: unknown;
-            };
-            /** Source Provenance */
-            source_provenance?: {
-                [key: string]: unknown;
-            };
+            verification_status: "VERIFIED_TRANSCRIPTION" | "REFERENCE_ONLY" | "SOURCE_CONFLICT" | "INCOMPLETE_SOURCE" | "REQUIRES_REVIEW";
+            /** Applicability Status */
+            applicability_status: string;
+            /** Amendment Note */
+            amendment_note: string | null;
+            /**
+             * Replaced By
+             * @description The later notification, if the text is old.
+             */
+            replaced_by: string | null;
+            citation: components["schemas"]["Citation"];
         };
-        /** GroundedStatement */
-        GroundedStatement: {
-            /** Text */
-            text: string;
-            /** Evidence Ids */
-            evidence_ids: ("e1" | "e2")[];
+        /**
+         * SearchRecord
+         * @description A document that was looked for, including the ones that were not found.
+         */
+        SearchRecord: {
+            /** Title */
+            title: string;
+            /** Authority */
+            authority: string;
+            /** Reference */
+            reference: string | null;
+            /** Legal Status */
+            legal_status: string;
+            /** Outcome */
+            outcome: string;
+            /** Publication Date */
+            publication_date: string | null;
+            /**
+             * Date Accessed
+             * Format: date
+             */
+            date_accessed: string;
+            /** Geographic Scope */
+            geographic_scope: string;
+            /** Uncertainty */
+            uncertainty: string;
+            /** Url */
+            url: string | null;
         };
-        /** HTTPValidationError */
-        HTTPValidationError: {
-            /** Detail */
-            detail?: components["schemas"]["ValidationError"][];
+        /** SourceResponse */
+        SourceResponse: {
+            /** Id */
+            id: string;
+            /** Title */
+            title: string;
+            /** Authority */
+            authority: string;
+            /** Instrument */
+            instrument: string;
+            /** Document Version */
+            document_version: string;
+            /** Status Note */
+            status_note: string;
+            /** Amendment Status */
+            amendment_status: string;
+            /** Latest Amendment Seen */
+            latest_amendment_seen: string | null;
+            /** Effective Date */
+            effective_date: string | null;
+            /** File Last Modified */
+            file_last_modified: string | null;
+            /**
+             * Date Checked
+             * Format: date
+             */
+            date_checked: string;
+            /** Source Url */
+            source_url: string;
+            /** Listing Url */
+            listing_url: string | null;
+            /** Sha256 */
+            sha256: string;
+            /** Byte Size */
+            byte_size: number;
+            /** Page Count */
+            page_count: number;
+            /** Verified Pages */
+            verified_pages: number[];
+            /** Reuse Note */
+            reuse_note: string;
         };
-        /** HealthResponse */
-        HealthResponse: {
+        /** SourcesResponse */
+        SourcesResponse: {
+            /** Dataset Version */
+            dataset_version: string;
+            /**
+             * Date Checked
+             * Format: date
+             */
+            date_checked: string;
+            totals: components["schemas"]["DatasetTotals"];
+            /** Instruments */
+            instruments: components["schemas"]["InstrumentSummary"][];
+            /** Open Questions */
+            open_questions: components["schemas"]["OpenQuestion"][];
+            /** Searches */
+            searches: components["schemas"]["SearchRecord"][];
+            /** Jurisdictions */
+            jurisdictions: components["schemas"]["JurisdictionSummary"][];
+            /** Covered Areas */
+            covered_areas: string[];
+        };
+        /** StatusResponse */
+        StatusResponse: {
             /**
              * Status
              * @default ok
              * @constant
              */
             status: "ok";
-            /**
-             * Stage
-             * @default G0
-             * @constant
-             */
-            stage: "G0";
-        };
-        /** HistoricalRetrieval */
-        HistoricalRetrieval: {
-            /** Section Id */
-            section_id: string;
-            /**
-             * Origin
-             * @enum {string}
-             */
-            origin: "initial_search" | "reference_hop";
-            /** Path */
-            path: components["schemas"]["ReferenceStep"][];
-        };
-        /** Interpretation */
-        Interpretation: {
-            /**
-             * Kind
-             * @enum {string}
-             */
-            kind: "claim" | "question" | "situational" | "compound" | "ambiguous" | "outside_corpus";
-            /** Target */
-            target: string;
-            /** Query */
-            query: string;
-        };
-        /** InvestigationAvailability */
-        InvestigationAvailability: {
-            /** Available */
-            available: boolean;
-            /** Authorized */
-            authorized: boolean;
-            /** Budgets */
-            budgets?: components["schemas"]["ProviderBudget"][] | null;
-        };
-        /** InvestigationRequest */
-        InvestigationRequest: {
-            /** Text */
-            text: string;
-            /** Request Id */
-            request_id?: string | null;
-        };
-        /** OwnerUnlock */
-        OwnerUnlock: {
-            /** Access Key */
-            access_key: string;
-        };
-        /** PresentationResponse */
-        PresentationResponse: {
-            /**
-             * Kind
-             * @default historical_live_read_only
-             * @constant
-             */
-            kind: "historical_live_read_only";
-            run: components["schemas"]["ScopedResponse"];
-            /** Stages */
-            stages: components["schemas"]["StageUsage"][];
-            /** Input Tokens */
-            input_tokens: number;
-            /** Output Tokens */
-            output_tokens: number;
-            /** Total Tokens */
-            total_tokens: number;
-            /** Reasoning Tokens */
-            reasoning_tokens: number | null;
-            /** Standard Estimated Micro Usd */
-            standard_estimated_micro_usd: number;
-            /** Retrieval */
-            retrieval: components["schemas"]["HistoricalRetrieval"][];
-        };
-        /** ProductAnswer */
-        ProductAnswer: {
-            interpretation: components["schemas"]["Interpretation"];
-            direct?: components["schemas"]["GroundedStatement"] | null;
-            conditions?: components["schemas"]["GroundedStatement"] | null;
-            /** Unresolved */
-            unresolved: string;
-            /** Clarification */
-            clarification: string;
-        };
-        /** ProviderBudget */
-        ProviderBudget: {
-            /**
-             * Provider
-             * @enum {string}
-             */
-            provider: "groq" | "gemini" | "openrouter";
-            /** Tokens Accounted */
-            tokens_accounted: number;
-            /** Token Limit */
-            token_limit: number;
-            /** Requests Accounted */
-            requests_accounted: number;
-            /** Request Limit */
-            request_limit: number;
-        };
-        /** ReferenceStep */
-        ReferenceStep: {
-            /** From Section Id */
-            from_section_id: string;
-            /** To Section Id */
-            to_section_id: string;
-            /** Reference Label */
-            reference_label: string;
-            /**
-             * Verified
-             * @constant
-             */
-            verified: true;
-            /**
-             * Kind
-             * @default reference
-             * @enum {string}
-             */
-            kind: "reference" | "containment";
-            /** Reference Id */
-            reference_id?: string | null;
-        };
-        /** ReviewDecision */
-        ReviewDecision: {
-            final_verdict: components["schemas"]["Verdict"];
-            /** Note */
-            note: string;
-            /**
-             * Review Id
-             * Format: uuid
-             */
-            review_id: string;
-            /**
-             * Result Id
-             * Format: uuid
-             */
-            result_id: string;
-            original_machine_verdict: components["schemas"]["Verdict"];
-            /**
-             * Created At
-             * Format: date-time
-             */
-            created_at: string;
-        };
-        /** ReviewRequest */
-        ReviewRequest: {
-            final_verdict: components["schemas"]["Verdict"];
-            /** Note */
-            note: string;
-        };
-        /** RunResponse */
-        RunResponse: {
-            /**
-             * Run Id
-             * Format: uuid
-             */
-            run_id: string;
-            /** Input Text */
-            input_text: string;
-            /**
-             * Status
-             * @enum {string}
-             */
-            status: "running" | "completed" | "failed";
-            /** Document Version */
-            document_version: string;
-            /** Corpus Sha256 */
-            corpus_sha256: string;
-            /** Model Id */
-            model_id: string;
-            /**
-             * Started At
-             * Format: date-time
-             */
-            started_at: string;
-            /** Completed At */
-            completed_at: string | null;
-            /** Duration Ms */
-            duration_ms: number;
-            /** Atomic Results */
-            atomic_results: components["schemas"]["AtomicResult"][];
-            /**
-             * Assessment Mode
-             * @default mock
-             * @enum {string}
-             */
-            assessment_mode: "mock" | "hosted";
-            /**
-             * Mock Scenario
-             * @default legacy_fixture
-             */
-            mock_scenario: string | null;
-            /** Trace */
-            trace?: {
-                [key: string]: unknown;
-            }[];
-            /** Usage */
-            usage?: {
-                [key: string]: number;
-            };
-            /** Errors */
-            errors?: string[];
-        };
-        /** ScopedResponse */
-        ScopedResponse: {
-            /**
-             * Run Id
-             * Format: uuid
-             */
-            run_id: string;
-            /** Input Text */
-            input_text: string;
-            /**
-             * Status
-             * @enum {string}
-             */
-            status: "running" | "completed" | "failed";
-            /** Document Version */
-            document_version: string;
-            /** Corpus Sha256 */
-            corpus_sha256: string;
-            /** Model Id */
-            model_id: string;
-            /**
-             * Started At
-             * Format: date-time
-             */
-            started_at: string;
-            /** Completed At */
-            completed_at: string | null;
-            /** Duration Ms */
-            duration_ms: number;
-            /** Atomic Results */
-            atomic_results: components["schemas"]["AtomicResult"][];
-            /**
-             * Assessment Mode
-             * @enum {string}
-             */
-            assessment_mode: "mock" | "hosted";
-            /** Trace */
-            trace?: {
-                [key: string]: unknown;
-            }[];
-            /** Usage */
-            usage?: {
-                [key: string]: number;
-            };
-            /** Errors */
-            errors?: string[];
-            /**
-             * Notice
-             * @default Quotations require deterministic source verification; not legal advice.
-             */
-            notice: string;
-        };
-        /** StageUsage */
-        StageUsage: {
-            /**
-             * Operation
-             * @enum {string}
-             */
-            operation: "Decomposition" | "Selection" | "Assessment";
-            /**
-             * Http Status
-             * @constant
-             */
-            http_status: 200;
-            /** Input Tokens */
-            input_tokens: number;
-            /** Output Tokens */
-            output_tokens: number;
-            /** Reasoning Tokens */
-            reasoning_tokens?: number | null;
-            /** Latency Ms */
-            latency_ms: number;
-        };
-        /** ValidationError */
-        ValidationError: {
-            /** Location */
-            loc: (string | number)[];
-            /** Message */
-            msg: string;
-            /** Error Type */
-            type: string;
-            /** Input */
-            input?: unknown;
-            /** Context */
-            ctx?: Record<string, never>;
-        };
-        /**
-         * Verdict
-         * @enum {string}
-         */
-        Verdict: "SUPPORTED" | "CONTRADICTED" | "INSUFFICIENT_EVIDENCE" | "NEEDS_REVIEW";
-        /** VerifyRequest */
-        VerifyRequest: {
-            /** Text */
-            text: string;
-            /** Request Id */
-            request_id?: string | null;
-            /**
-             * Mock Scenario
-             * @default insufficient
-             * @enum {string}
-             */
-            mock_scenario: "insufficient" | "supported" | "contradicted" | "review" | "linked" | "retry_success" | "retry_abstain";
-            /**
-             * Inference Mode
-             * @default mock
-             * @enum {string}
-             */
-            inference_mode: "mock" | "openai" | "groq";
         };
     };
     responses: never;
@@ -664,12 +953,12 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["HealthResponse"];
+                    "application/json": components["schemas"]["StatusResponse"];
                 };
             };
         };
     };
-    investigation_availability_api_v1_investigate_get: {
+    ready_api_v1_ready_get: {
         parameters: {
             query?: never;
             header?: never;
@@ -684,23 +973,28 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["InvestigationAvailability"];
+                    "application/json": components["schemas"]["StatusResponse"];
+                };
+            };
+            /** @description Service Unavailable */
+            503: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
         };
     };
-    investigate_api_v1_investigate_post: {
+    domains_api_v1_domains_get: {
         parameters: {
             query?: never;
             header?: never;
             path?: never;
             cookie?: never;
         };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["InvestigationRequest"];
-            };
-        };
+        requestBody?: never;
         responses: {
             /** @description Successful Response */
             200: {
@@ -708,123 +1002,31 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["RunResponse"];
-                };
-            };
-            /** @description Accepted */
-            202: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RunResponse"];
-                };
-            };
-            /** @description Forbidden */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Not Found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Conflict */
-            409: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Unprocessable Entity */
-            422: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Too Many Requests */
-            429: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Internal Server Error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Service Unavailable */
-            503: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
+                    "application/json": components["schemas"]["DomainsResponse"];
                 };
             };
         };
     };
-    unlock_owner_api_v1_owner_session_post: {
+    options_api_v1_karachi_zoning_options_get: {
         parameters: {
             query?: never;
             header?: never;
             path?: never;
             cookie?: never;
         };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["OwnerUnlock"];
-            };
-        };
+        requestBody?: never;
         responses: {
             /** @description Successful Response */
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Forbidden */
-            403: {
+            200: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
+                    "application/json": components["schemas"]["OptionsResponse"];
                 };
             };
             /** @description Not Found */
             404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Conflict */
-            409: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -870,7 +1072,7 @@ export interface operations {
             };
         };
     };
-    verify_api_v1_verify_post: {
+    lookup_api_v1_karachi_zoning_lookup_post: {
         parameters: {
             query?: never;
             header?: never;
@@ -879,7 +1081,7 @@ export interface operations {
         };
         requestBody: {
             content: {
-                "application/json": components["schemas"]["VerifyRequest"];
+                "application/json": components["schemas"]["LookupRequest-Input"];
             };
         };
         responses: {
@@ -889,38 +1091,11 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["RunResponse"];
-                };
-            };
-            /** @description Accepted */
-            202: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RunResponse"];
-                };
-            };
-            /** @description Forbidden */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
+                    "application/json": components["schemas"]["LookupResponse"];
                 };
             };
             /** @description Not Found */
             404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Conflict */
-            409: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -966,7 +1141,74 @@ export interface operations {
             };
         };
     };
-    mode_api_v1_mode_get: {
+    rule_api_v1_karachi_zoning_rules__rule_id__get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                rule_id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RuleView"];
+                };
+            };
+            /** @description Not Found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description Unprocessable Entity */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description Too Many Requests */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description Internal Server Error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+            /** @description Service Unavailable */
+            503: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ErrorResponse"];
+                };
+            };
+        };
+    };
+    sources_api_v1_karachi_zoning_sources_get: {
         parameters: {
             query?: never;
             header?: never;
@@ -981,51 +1223,11 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": unknown;
-                };
-            };
-        };
-    };
-    accounting_api_v1_runs__run_id__accounting_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                run_id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful Response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": unknown;
-                };
-            };
-            /** @description Forbidden */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
+                    "application/json": components["schemas"]["SourcesResponse"];
                 };
             };
             /** @description Not Found */
             404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Conflict */
-            409: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -1071,12 +1273,12 @@ export interface operations {
             };
         };
     };
-    get_run_api_v1_runs__run_id__get: {
+    source_api_v1_karachi_zoning_sources__source_id__get: {
         parameters: {
             query?: never;
             header?: never;
             path: {
-                run_id: string;
+                source_id: string;
             };
             cookie?: never;
         };
@@ -1088,337 +1290,11 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["RunResponse"];
-                };
-            };
-            /** @description Forbidden */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
+                    "application/json": components["schemas"]["SourceResponse"];
                 };
             };
             /** @description Not Found */
             404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Conflict */
-            409: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Unprocessable Entity */
-            422: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Too Many Requests */
-            429: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Internal Server Error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Service Unavailable */
-            503: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-        };
-    };
-    run_events_api_v1_runs__run_id__events_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                run_id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful Response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "text/event-stream": string;
-                };
-            };
-            /** @description Forbidden */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Not Found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Conflict */
-            409: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Unprocessable Entity */
-            422: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Too Many Requests */
-            429: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Internal Server Error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Service Unavailable */
-            503: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-        };
-    };
-    evidence_api_v1_runs__run_id__evidence_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                run_id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful Response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["EvidenceSpan"][];
-                };
-            };
-            /** @description Validation Error */
-            422: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["HTTPValidationError"];
-                };
-            };
-        };
-    };
-    readiness_api_v1_ready_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful Response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": unknown;
-                };
-            };
-        };
-    };
-    presentation_api_v1_presentation_art11_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful Response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PresentationResponse"];
-                };
-            };
-            /** @description Forbidden */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Not Found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Conflict */
-            409: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Unprocessable Entity */
-            422: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Too Many Requests */
-            429: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Internal Server Error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Service Unavailable */
-            503: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-        };
-    };
-    review_api_v1_results__result_id__reviews_post: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                result_id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["ReviewRequest"];
-            };
-        };
-        responses: {
-            /** @description Successful Response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ReviewDecision"];
-                };
-            };
-            /** @description Forbidden */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Not Found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Conflict */
-            409: {
                 headers: {
                     [name: string]: unknown;
                 };

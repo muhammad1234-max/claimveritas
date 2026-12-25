@@ -20,8 +20,11 @@ services:
       context: .
       dockerfile: backend/Dockerfile
     environment:
-      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-claimveritas}:${POSTGRES_PASSWORD:-local-demo-only}@db:5432/${POSTGRES_DB:-claimveritas}
-    command: ["alembic", "upgrade", "head"]
+      CLAIMVERITAS_ENV: local
+      LOCAL_DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-claimveritas}:${POSTGRES_PASSWORD:-local-demo-only}@db:5432/${POSTGRES_DB:-claimveritas}
+    command: ["sh", "-ec", "alembic upgrade head && python scripts/zoning_db.py import"]
+    volumes:
+      - ./data:/app/data:ro
     depends_on:
       db:
         condition: service_healthy
@@ -30,25 +33,17 @@ services:
       context: .
       dockerfile: backend/Dockerfile
     environment:
-      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-claimveritas}:${POSTGRES_PASSWORD:-local-demo-only}@db:5432/${POSTGRES_DB:-claimveritas}
-      LIVE_LLM_ENABLED: "false"
-      LOCAL_REVIEW_ENABLED: "true"
-      LOCAL_PROGRESS_DIRECTORY: /app/artifacts/progress
-      LLM_MAX_CALLS: "0"
-      LLM_MAX_TOTAL_TOKENS: "0"
-      HF_HUB_OFFLINE: "1"
-      HF_HUB_DISABLE_TELEMETRY: "1"
+      CLAIMVERITAS_ENV: local
+      LOCAL_DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-claimveritas}:${POSTGRES_PASSWORD:-local-demo-only}@db:5432/${POSTGRES_DB:-claimveritas}
     volumes:
       - ./data:/app/data:ro
-      - ./.cache/fastembed:/app/.cache/fastembed:ro
-      - ./artifacts/progress:/app/artifacts/progress
     ports:
       - "127.0.0.1:8000:8000"
     depends_on:
       migrate:
         condition: service_completed_successfully
     healthcheck:
-      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health')"]
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/ready')"]
       interval: 5s
       timeout: 3s
       retries: 12

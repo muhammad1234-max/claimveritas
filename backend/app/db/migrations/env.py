@@ -1,39 +1,30 @@
-"""Alembic configuration for extension and immutable corpus migrations."""
-
-from pathlib import Path
+"""Alembic configuration. A hosted database needs `-x target=<environment>` as well."""
 
 from alembic import context
-from sqlalchemy import create_engine, pool
+from sqlalchemy import pool
 
-from app.core.config import Settings
+from app.core.database import confirm_change, database_engine, database_target
+
+
+def run(**options) -> None:
+    context.configure(**options)
+    with context.begin_transaction():
+        context.run_migrations()
 
 
 def run_migrations() -> None:
-    supplied = context.config.attributes.get("connection")
-    if supplied is not None:
-        context.configure(
-            connection=supplied,
-            version_table_schema=context.config.attributes.get("version_table_schema"),
-        )
-        with context.begin_transaction():
-            context.run_migrations()
-        return
-    # Local ini lives in backend/; Compose supplies DATABASE_URL through environment.
-    env_file = Path(context.config.config_file_name).resolve().parent.parent / ".env"
-    url = Settings(_env_file=env_file).database_url.get_secret_value()
     if context.is_offline_mode():
-        context.configure(url=url, literal_binds=True, dialect_opts={"paramstyle": "named"})
-        with context.begin_transaction():
-            context.run_migrations()
-    else:
-        engine = create_engine(
-            url, poolclass=pool.NullPool, connect_args={"connect_timeout": 5}, hide_parameters=True
-        )
-        with engine.connect() as connection:
-            context.configure(connection=connection)
-            with context.begin_transaction():
-                context.run_migrations()
-        engine.dispose()
+        # Prints SQL only, so no database is chosen.
+        run(dialect_name="postgresql", literal_binds=True, dialect_opts={"paramstyle": "named"})
+        return
+    target = context.config.attributes.get("target")
+    if target is None:
+        target = database_target()
+        confirm_change(target, context.get_x_argument(as_dictionary=True).get("target"))
+    engine = database_engine(target, poolclass=pool.NullPool)
+    with engine.connect() as connection:
+        run(connection=connection)
+    engine.dispose()
 
 
 run_migrations()

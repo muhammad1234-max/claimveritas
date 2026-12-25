@@ -1,6 +1,6 @@
 # ClaimVeritas Phase 1B report: Karachi property law corpus
 
-For the supervisor. Date: 25 December 2026. Dataset `2026.12.25-1`, fingerprint `46e383e0bdfc2333`.
+For the supervisor. Date: 25 December 2026. Dataset `2026.12.25-1`, fingerprint `4e24735093170119`.
 
 **Outcome.** Phase 1B is complete as a machine-built corpus. It holds readable text for 454 of 459 identified legal instruments, split into 40,840 provisions with page-level citations. No lawyer has reviewed it, and no provision is marked as confirmed current law. Phase 2 has not started. The website and the zoning dataset are unchanged.
 
@@ -90,13 +90,13 @@ Single steps are `discover`, `acquire`, `extract`, `parse`, `references`, `valid
 **26. Risks and debt.**
 
 - OCR is weak on old scans. Clear scans had 0% to 1.6% wrong words. The two worst had 20% and 40%, and lost words such as "not". Pages with OCR confidence below 0.95 cannot be quoted. The OCR sample was only six passages.
-- Amendment links and question labels were made by software or drafted with AI help. They need a legal check.
+- Amendment links and question labels were made by software or drafted with AI help. They need a check by a person, and the project has no legal reviewer.
 - In the 2002 building regulations, 27 amended entries, mostly definitions, are still joined to the entry before them.
 - Margin headings and footnotes sometimes sit inside a section's text. Known cases are flagged.
 - Fee and tax tables were kept as text. Their columns were not checked.
 - Reuse rights for the source texts are unclear, so the full text is not in the public repository. A deployed assistant needs a private store or a decision on rights.
 
-**27. Recommended next milestone.** Phase 2A: retrieval only, with no generated answers. Build the search on this corpus and measure it on the question bank. Add the writing model only after the right provision is found reliably. In parallel, request the documents in item 21 and have a lawyer check 60 question links.
+**27. Recommended next milestone.** Phase 2A: retrieval only, with no generated answers. Build the search on this corpus and measure it on the question bank. Add the writing model only after the right provision is found reliably. In parallel, request the documents in item 21 and have two team members check 60 question links against the page images. A lawyer's check of the same links would be better, if one can be found.
 
 ## Answers to the closing questions
 
@@ -122,7 +122,7 @@ Single steps are `discover`, `acquire`, `extract`, `parse`, `references`, `valid
 - The Finance Act, 2026 (179 scanned pages) was not read by OCR. The Income Tax Ordinance copy, amended to 30 June 2026, is held.
 - Full text is not published. The public files hold identifiers, positions and fingerprints.
 - I suggest splitting Phase 2 into retrieval first and answers second. A wrong retrieval would otherwise look like a wrong model.
-- I suggest a legal reviewer before any public release. Software checks cannot replace that.
+- The project has no legal reviewer. Until it has one, two team members should check key provisions against the page images, and the assistant should say that no lawyer has reviewed it. A law teacher or legal clinic could check a small sample before any public release.
 
 ## Ten demonstrations
 

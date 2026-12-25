@@ -1,7 +1,7 @@
 {
  "dataset": "karachi-legal-corpus",
  "version": "2026.12.25-1",
- "sha256": "46e383e0bdfc233337b254f0c078fbc4abad88e3104d9cd856bebcca7a650ace",
+ "sha256": "4e2473509317011968ab0f8af94c497c435427e9cd3b88c996f21ab1e3f263d7",
  "files": {
   "acquisition_manifest.json": "c6b562b48eff8d0b823493aa3a3867cf1c240e2ecf56ff6c0cdb189127bb2967",
   "amendments/footnotes.json": "3ead94239ea954dc5f370101f3c8548f865774b316e8741d2821bf65080b4bc2",
@@ -13,7 +13,7 @@
   "coverage/question_bank.json": "2d0ff2de82ade884dc1fc139a4a18f9e0d31a342beac6897ec03779ee1a6b21a",
   "instrument_registry.json": "4e58d9af2a689d54b9e15ad08856e9fdf36e6127a66fd765b36cde1a15e791b6",
   "instruments/instrument_records.json": "7eaa2bfd8bd2a4bfa9cc1631afd16030880064c4ce1d4edc0f30c72be1d59e9e",
-  "progress_manifest.json": "d0fd89be31d669317c3e39c3d88d5ca572d926116384abd29f30db430d6cfba0",
+  "progress_manifest.json": "5607bdb80fdd77b21eaf7e7710a4fbe670863cb0fc5ef01a80bfec59e8d23f81",
   "provisions/aga-khan-succession-2025.json": "58743e3da54c1db543b3c3c4fce3b50f44d1a70e3120bb3b92a8b6842e72dadf",
   "provisions/antiquities-1975.json": "7edcb038b6fbe326f7ca7d4e137bf519dbb4db40302b2ca3cc8598ded265cc25",
   "provisions/arbitration-1940.json": "d3788bf8767789de7bab822509ba3f3073f7a5929a4d4a1d8284ab0770b9e349",

@@ -34,4 +34,4 @@ They were not tried again after that. [Missing documents](13_MISSING_DOCUMENTS.m
 Raw files and full text stay in `data/raw/legal_corpus/`, which Git ignores. The repository holds only addresses, fingerprints, offsets, headings and status. Each file is stored under its SHA-256, so a changed file never overwrites an old one.
 
 
-_Numbers come from dataset `2026.12.25-1` (`46e383e0bdfc2333`), built on 25 December 2026._
+_Numbers come from dataset `2026.12.25-1` (`4e24735093170119`), built on 25 December 2026._

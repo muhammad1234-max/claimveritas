@@ -44,5 +44,5 @@ The zoning tool should be called as a function. Floors and ratios must come from
 
 ## Before that phase
 
-- A lawyer should check at least 60 question-to-provision links.
+- Two team members should check at least 60 question-to-provision links against the page images. A lawyer's check would be better, but the project has no legal reviewer yet.
 - The first group of missing documents should be requested now, because offices are slow.

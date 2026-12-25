@@ -41,4 +41,4 @@ The weakest are cantonment and DHA building rules, current commercial roads, tax
 Yes, for a limited assistant that quotes provisions, asks for missing facts and refuses when a source is absent. It must show the status of each source. See [future retrieval design](15_FUTURE_RETRIEVAL_ARCHITECTURE.md).
 
 
-_Numbers come from dataset `2026.12.25-1` (`46e383e0bdfc2333`), built on 25 December 2026._
+_Numbers come from dataset `2026.12.25-1` (`4e24735093170119`), built on 25 December 2026._

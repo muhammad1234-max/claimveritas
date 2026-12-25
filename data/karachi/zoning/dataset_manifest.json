@@ -1,0 +1,32 @@
+{
+  "dataset": "karachi_zoning",
+  "dataset_version": "2026.12.25-2",
+  "schema_version": 2,
+  "domain": "karachi_property",
+  "date_checked": "2026-12-25",
+  "files": {
+    "sources.json": "d33749c480c4070bf4be7adb1069184c12975ef629acf3e71cf7ffc9445c5217",
+    "rules.json": "1c0c6887fa3b0b82673e6aef3938879e202133df1ec58156cd0c10d6709e9059",
+    "roads.json": "cbc5d5e45413da299a4035fcd002c4ae6078ca3f9b738007c38f71ee27dec094"
+  },
+  "counts": {
+    "rules": 129,
+    "superseded_rules": 19,
+    "roads": 26,
+    "documents": 6,
+    "pages": 48,
+    "acquisitions": 27
+  },
+  "phase0_reconciliation": {
+    "source": "Phase 0 zoning_rules.csv",
+    "source_rows": 56,
+    "imported_rows": 56,
+    "excluded_rows": 0,
+    "by_status": {
+      "REQUIRES_REVIEW": 2,
+      "SOURCE_CONFLICT": 3,
+      "VERIFIED_TRANSCRIPTION": 51
+    },
+    "supplementary_rules": 99
+  }
+}

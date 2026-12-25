@@ -1,0 +1,1017 @@
+{
+  "authorities": [
+    {
+      "id": "sbca",
+      "name": "Sindh Building Control Authority",
+      "short_name": "SBCA",
+      "jurisdiction": "Karachi",
+      "selection_label": "SBCA (most of Karachi)",
+      "lookup_status": "COVERED",
+      "notice": null,
+      "contact": "Civic Centre, Gulshan-e-Iqbal, Karachi",
+      "website": "https://www.sbca.gos.pk/",
+      "basis_rule_id": null
+    },
+    {
+      "id": "cantonment",
+      "name": "Cantonment boards",
+      "short_name": "Cantonment board",
+      "jurisdiction": "Karachi cantonments",
+      "selection_label": "Cantonment board area",
+      "lookup_status": "OUTSIDE_JURISDICTION",
+      "notice": "Regulation 1-1.3 says these regulations do not apply to the cantonment area. The SBCA tables are not shown for this plot.",
+      "contact": "Ask the cantonment board that issued your property papers",
+      "website": null,
+      "basis_rule_id": "kbtpr-1-1.3"
+    },
+    {
+      "id": "dha",
+      "name": "Defence Housing Authority Karachi",
+      "short_name": "DHA Karachi",
+      "jurisdiction": "DHA Karachi",
+      "selection_label": "DHA Karachi",
+      "lookup_status": "OUTSIDE_COVERAGE",
+      "notice": "This tool holds no verified DHA building rules. The SBCA regulations exclude cantonment areas, so the SBCA tables are not shown for a DHA plot.",
+      "contact": "Ask DHA Karachi building control and the cantonment board",
+      "website": "https://www.dhakarachi.org/",
+      "basis_rule_id": "kbtpr-1-1.3"
+    },
+    {
+      "id": "site",
+      "name": "Sindh Industrial Trading Estates",
+      "short_name": "SITE",
+      "jurisdiction": "SITE industrial estate",
+      "selection_label": "SITE industrial estate",
+      "lookup_status": "OUTSIDE_JURISDICTION",
+      "notice": "SBCA's own history page says its Karachi jurisdiction excluded cantonment areas and SITE. The SBCA tables are not shown for this plot.",
+      "contact": "Ask SITE Limited",
+      "website": "https://www.sbca.gos.pk/History",
+      "basis_rule_id": null
+    },
+    {
+      "id": "other_agency",
+      "name": "Another land-owning agency",
+      "short_name": "Other agency",
+      "jurisdiction": "Port, railway and other agency land",
+      "selection_label": "Port, railway or other agency land",
+      "lookup_status": "OUTSIDE_COVERAGE",
+      "notice": "Schedule 1A of the regulations gives other public agencies powers over their own land. This tool holds no verified rules for them.",
+      "contact": "Ask the agency named on your lease or allotment",
+      "website": null,
+      "basis_rule_id": null
+    },
+    {
+      "id": "smpa",
+      "name": "Sindh Master Plan Authority",
+      "short_name": "SMPA",
+      "jurisdiction": "Sindh",
+      "selection_label": null,
+      "lookup_status": "CONTACT_ONLY",
+      "notice": null,
+      "contact": "9th Floor, Civic Centre, University Road, Gulshan-e-Iqbal, Karachi",
+      "website": "https://smpa.gos.pk/",
+      "basis_rule_id": null
+    }
+  ],
+  "instruments": [
+    {
+      "id": "kbtpr-2002",
+      "domain": "karachi_property",
+      "authority_id": "sbca",
+      "jurisdiction": "Karachi",
+      "title": "Karachi Building and Town Planning Regulations, 2002",
+      "short_title": "KB&TPR 2002",
+      "instrument_date": "2002-04-04"
+    }
+  ],
+  "instrument_versions": [
+    {
+      "id": "kbtpr-2002-sbca-online-2022",
+      "instrument_id": "kbtpr-2002",
+      "label": "SBCA online scan, file dated 24 November 2022",
+      "published_on": null,
+      "effective_date": null,
+      "latest_amendment_seen": "2020",
+      "amendment_status": "AMENDMENT_INFORMATION_MISSING",
+      "status_note": "The scanned book prints amendments up to about 2020. SBCA amendments listed after that were checked on 25 December 2026, and the tables they replace are marked. No complete official list was found."
+    },
+    {
+      "id": "kbtpr-amendment-2023-01-10",
+      "instrument_id": "kbtpr-2002",
+      "label": "Amendment of 10 January 2023, Sindh Government Gazette of 26 January 2023",
+      "published_on": "2023-01-26",
+      "effective_date": null,
+      "latest_amendment_seen": "No. Chief Executive/SBCA/2023/01",
+      "amendment_status": "AMENDMENT_INFORMATION_MISSING",
+      "status_note": "No. Chief Executive/SBCA/2023/01 was published in the Sindh Government Gazette on 26 January 2023 and says it has immediate effect. It prints the new text in a column headed “Proposed”. No later change to the parts used here was found in the files on SBCA's laws page on 25 December 2026, but SBCA does not publish a complete list."
+    },
+    {
+      "id": "kbtpr-amendment-2023-05-03",
+      "instrument_id": "kbtpr-2002",
+      "label": "Amendment of 3 May 2023, Sindh Government Gazette of 11 May 2023",
+      "published_on": "2023-05-11",
+      "effective_date": null,
+      "latest_amendment_seen": "No. Chief Executive/SBCA/2023/27",
+      "amendment_status": "AMENDMENT_INFORMATION_MISSING",
+      "status_note": "No. Chief Executive/SBCA/2023/27 was published in the Sindh Government Gazette on 11 May 2023 and says it has immediate effect. It prints the new text in a column headed “Proposed”. No later change to the parts used here was found in the files on SBCA's laws page on 25 December 2026, but SBCA does not publish a complete list."
+    },
+    {
+      "id": "kbtpr-amendment-2023-06-05",
+      "instrument_id": "kbtpr-2002",
+      "label": "Amendment of 5 June 2023, Sindh Government Gazette of 8 June 2023",
+      "published_on": "2023-06-08",
+      "effective_date": null,
+      "latest_amendment_seen": "No. Chief Executive/SBCA/2023/47",
+      "amendment_status": "AMENDMENT_INFORMATION_MISSING",
+      "status_note": "No. Chief Executive/SBCA/2023/47 was published in the Sindh Government Gazette on 8 June 2023 and says it has immediate effect. It prints the new text in a column headed “Proposed”. No later change to the parts used here was found in the files on SBCA's laws page on 25 December 2026, but SBCA does not publish a complete list."
+    },
+    {
+      "id": "kbtpr-amendment-2023-07-13",
+      "instrument_id": "kbtpr-2002",
+      "label": "Amendment of 13 July 2023, Sindh Government Gazette of 20 July 2023",
+      "published_on": "2023-07-20",
+      "effective_date": null,
+      "latest_amendment_seen": "No. Chief Executive/SBCA/2023/56",
+      "amendment_status": "AMENDMENT_INFORMATION_MISSING",
+      "status_note": "No. Chief Executive/SBCA/2023/56 was published in the Sindh Government Gazette on 20 July 2023 and says it has immediate effect. It prints the new text in a column headed “Proposed”. No later change to the parts used here was found in the files on SBCA's laws page on 25 December 2026, but SBCA does not publish a complete list."
+    },
+    {
+      "id": "kbtpr-amendment-2019-06-13",
+      "instrument_id": "kbtpr-2002",
+      "label": "Amendment of 13 June 2019, Sindh Government Gazette of 20 June 2019",
+      "published_on": "2019-06-20",
+      "effective_date": null,
+      "latest_amendment_seen": "No. Chief Executive/SBCA 2019/03",
+      "amendment_status": "AMENDMENT_INFORMATION_MISSING",
+      "status_note": "No. Chief Executive/SBCA 2019/03 was published in the Sindh Government Gazette on 20 June 2019 and says it has immediate effect. It prints the new text in a column headed “Proposed”. No later change to the parts used here was found in the files on SBCA's laws page on 25 December 2026, but SBCA does not publish a complete list."
+    }
+  ],
+  "documents": [
+    {
+      "id": "kbtpr-2002-sbca-scan",
+      "instrument_version_id": "kbtpr-2002-sbca-online-2022",
+      "authority_id": "sbca",
+      "title": "Karachi Building and Town Planning Regulations, 2002 (scanned book)",
+      "source_url": "https://www.sbca.gos.pk/pdf/KB_TPR.pdf",
+      "parent_url": "https://www.sbca.gos.pk/By_Laws_Ordinance",
+      "sha256": "212af643c77d9fcaee29a87ec0776e3642729ab35be4d249b182435d009628eb",
+      "byte_size": 167495533,
+      "page_count": 390,
+      "media_type": "application/pdf",
+      "file_last_modified": "2022-11-24",
+      "date_checked": "2026-12-25",
+      "reuse_note": "No reuse terms were found on the SBCA site. This dataset links to the official file and stores short quotations and facts only."
+    },
+    {
+      "id": "kbtpr-amendment-2023-01-10-gazette",
+      "instrument_version_id": "kbtpr-amendment-2023-01-10",
+      "authority_id": "sbca",
+      "title": "Sindh Government Gazette, 26 January 2023: KB&TPR amendment 2023/01",
+      "source_url": "https://www.sbca.gos.pk/pdf/The_Sindh_Govt_Gazette.pdf",
+      "parent_url": "https://www.sbca.gos.pk/By_Laws_Ordinance",
+      "sha256": "599d7a3f8d3642029a8f50da978980ba770b1e7d9d5bd1ddc912f1dc54639daa",
+      "byte_size": 2677816,
+      "page_count": 10,
+      "media_type": "application/pdf",
+      "file_last_modified": "2023-06-07",
+      "date_checked": "2026-12-25",
+      "reuse_note": "No reuse terms were found on the SBCA site. This dataset links to the official file and stores short quotations and facts only."
+    },
+    {
+      "id": "kbtpr-amendment-2023-05-03-gazette",
+      "instrument_version_id": "kbtpr-amendment-2023-05-03",
+      "authority_id": "sbca",
+      "title": "Sindh Government Gazette, 11 May 2023: KB&TPR amendment 2023/27",
+      "source_url": "https://www.sbca.gos.pk/pdf/20230524.pdf",
+      "parent_url": "https://www.sbca.gos.pk/By_Laws_Ordinance",
+      "sha256": "e85a62037313ed1a611c92c47c1d8e9fd89845c04113ec48d773bf85734e0bf6",
+      "byte_size": 4015367,
+      "page_count": 5,
+      "media_type": "application/pdf",
+      "file_last_modified": "2023-05-24",
+      "date_checked": "2026-12-25",
+      "reuse_note": "No reuse terms were found on the SBCA site. This dataset links to the official file and stores short quotations and facts only."
+    },
+    {
+      "id": "kbtpr-amendment-2023-06-05-gazette",
+      "instrument_version_id": "kbtpr-amendment-2023-06-05",
+      "authority_id": "sbca",
+      "title": "Sindh Government Gazette, 8 June 2023: KB&TPR amendment 2023/47",
+      "source_url": "https://www.sbca.gos.pk/pdf/R-AM-05-June-2023.pdf",
+      "parent_url": "https://www.sbca.gos.pk/By_Laws_Ordinance",
+      "sha256": "21d0c695bf7d279de09aae41af62260c10a99ca79803b70b41e9b3b922d3621a",
+      "byte_size": 10522873,
+      "page_count": 20,
+      "media_type": "application/pdf",
+      "file_last_modified": "2023-11-28",
+      "date_checked": "2026-12-25",
+      "reuse_note": "No reuse terms were found on the SBCA site. This dataset links to the official file and stores short quotations and facts only."
+    },
+    {
+      "id": "kbtpr-amendment-2023-07-13-gazette",
+      "instrument_version_id": "kbtpr-amendment-2023-07-13",
+      "authority_id": "sbca",
+      "title": "Sindh Government Gazette, 20 July 2023: KB&TPR amendment 2023/56",
+      "source_url": "https://www.sbca.gos.pk/pdf/13072023_The_Sindh_Govt_Gazette.pdf",
+      "parent_url": "https://www.sbca.gos.pk/By_Laws_Ordinance",
+      "sha256": "eb4484abe4c6a48ba09a6018bd8161ff7dc3183568353c0116541f3755e3a94a",
+      "byte_size": 2281759,
+      "page_count": 5,
+      "media_type": "application/pdf",
+      "file_last_modified": "2023-08-03",
+      "date_checked": "2026-12-25",
+      "reuse_note": "No reuse terms were found on the SBCA site. This dataset links to the official file and stores short quotations and facts only."
+    },
+    {
+      "id": "kbtpr-amendment-2019-06-13-gazette",
+      "instrument_version_id": "kbtpr-amendment-2019-06-13",
+      "authority_id": "sbca",
+      "title": "Sindh Government Gazette, 20 June 2019: KB&TPR amendment 2019/03",
+      "source_url": "https://www.sbca.gos.pk/pdf/20190705195042.pdf",
+      "parent_url": "https://www.sbca.gos.pk/By_Laws_Ordinance",
+      "sha256": "6b11f90dec6bd70105b3d3017f5394a924db601003922dcdae556633054a0762",
+      "byte_size": 992333,
+      "page_count": 16,
+      "media_type": "application/pdf",
+      "file_last_modified": "2023-06-23",
+      "date_checked": "2026-12-25",
+      "reuse_note": "No reuse terms were found on the SBCA site. This dataset links to the official file and stores short quotations and facts only."
+    }
+  ],
+  "pages": [
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 1,
+      "printed_page": "15",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 13,
+      "printed_page": "27",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 250,
+      "printed_page": "250",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 251,
+      "printed_page": "251",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 252,
+      "printed_page": "252",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 253,
+      "printed_page": "253",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 262,
+      "printed_page": "262",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 263,
+      "printed_page": "263",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 264,
+      "printed_page": "264",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 265,
+      "printed_page": "265",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 339,
+      "printed_page": "337",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 341,
+      "printed_page": "339",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 342,
+      "printed_page": "340",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 343,
+      "printed_page": "341",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 344,
+      "printed_page": "342",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 345,
+      "printed_page": "343",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 346,
+      "printed_page": "344",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 347,
+      "printed_page": "345",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 348,
+      "printed_page": "346",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 349,
+      "printed_page": "347",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 350,
+      "printed_page": "348",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 355,
+      "printed_page": "353",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 381,
+      "printed_page": "375",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-amendment-2023-01-10-gazette",
+      "pdf_page": 5,
+      "printed_page": "52",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-amendment-2023-01-10-gazette",
+      "pdf_page": 6,
+      "printed_page": "53",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-amendment-2023-01-10-gazette",
+      "pdf_page": 8,
+      "printed_page": "55",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-amendment-2023-01-10-gazette",
+      "pdf_page": 9,
+      "printed_page": "56",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-amendment-2023-01-10-gazette",
+      "pdf_page": 10,
+      "printed_page": "57",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-amendment-2023-05-03-gazette",
+      "pdf_page": 4,
+      "printed_page": "351",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-amendment-2023-05-03-gazette",
+      "pdf_page": 5,
+      "printed_page": "352",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-amendment-2023-06-05-gazette",
+      "pdf_page": 2,
+      "printed_page": "488",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-amendment-2023-06-05-gazette",
+      "pdf_page": 3,
+      "printed_page": "489",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-amendment-2023-06-05-gazette",
+      "pdf_page": 5,
+      "printed_page": "491",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-amendment-2023-07-13-gazette",
+      "pdf_page": 3,
+      "printed_page": "657",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-amendment-2023-07-13-gazette",
+      "pdf_page": 4,
+      "printed_page": "658",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-amendment-2023-07-13-gazette",
+      "pdf_page": 5,
+      "printed_page": "659",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-amendment-2019-06-13-gazette",
+      "pdf_page": 6,
+      "printed_page": "446",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-amendment-2019-06-13-gazette",
+      "pdf_page": 7,
+      "printed_page": "447",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-amendment-2019-06-13-gazette",
+      "pdf_page": 8,
+      "printed_page": "448",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 356,
+      "printed_page": "354",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 357,
+      "printed_page": "355",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 358,
+      "printed_page": "356",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 359,
+      "printed_page": "357",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 360,
+      "printed_page": "358",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 361,
+      "printed_page": "359",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 382,
+      "printed_page": "376",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 385,
+      "printed_page": "377",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    },
+    {
+      "document_id": "kbtpr-2002-sbca-scan",
+      "pdf_page": 386,
+      "printed_page": "378",
+      "verified_on": "2026-12-25",
+      "verification_method": "Read from the rendered page image"
+    }
+  ],
+  "notices": [
+    {
+      "id": "press-2026-08-smpa-withdrawal",
+      "kind": "PRESS_REPORT",
+      "operative": false,
+      "event_date": "2026-08-28",
+      "investigations": [
+        "change_of_use",
+        "road"
+      ],
+      "headline": "The 2019 freeze on change of land use was reported lifted in August 2026",
+      "body": "News reports say the Sindh Master Plan Authority withdrew the 2019 freeze after a Federal Constitutional Court order, and that each plot still needs approval. The official notification was searched for and not found, so its scope, conditions, fees and current road list are unknown. This report changes nothing in the printed rules shown.",
+      "url": "https://www.dawn.com/news/2025836",
+      "publisher": "Dawn",
+      "date_checked": "2026-12-25"
+    },
+    {
+      "id": "press-2025-05-sbca-reversal",
+      "kind": "PRESS_REPORT",
+      "operative": false,
+      "event_date": "2025-05-01",
+      "investigations": [
+        "change_of_use"
+      ],
+      "headline": "A 2025 SBCA change on commercial use of homes was reported withdrawn",
+      "body": "News reports say SBCA widened commercial use of residential plots in 2025 and then reversed it. Neither paper is on the SBCA amendments page checked for this tool.",
+      "url": "https://www.dawn.com/news/1911239/sbca-decision-on-commercial-use-of-residential-spaces-reversed",
+      "publisher": "Dawn",
+      "date_checked": "2026-12-25"
+    }
+  ],
+  "acquisitions": [
+    {
+      "id": "acq-kbtpr-2002",
+      "title": "Karachi Building and Town Planning Regulations, 2002 (scanned book)",
+      "authority": "Sindh Building Control Authority",
+      "reference": null,
+      "legal_status": "CONSOLIDATED_COPY",
+      "outcome": "OBTAINED",
+      "document_id": "kbtpr-2002-sbca-scan",
+      "source_url": "https://www.sbca.gos.pk/pdf/KB_TPR.pdf",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": "212af643c77d9fcaee29a87ec0776e3642729ab35be4d249b182435d009628eb",
+      "geographic_scope": "Karachi, except cantonment areas",
+      "uncertainty": "Consolidated to about 2020 only. The scan repeats some pages and omits others."
+    },
+    {
+      "id": "acq-amendment-2023-01-10",
+      "title": "KB&TPR amendment of 10 January 2023",
+      "authority": "Sindh Building Control Authority",
+      "reference": "No. Chief Executive/SBCA/2023/01",
+      "legal_status": "PUBLISHED_AMENDMENT",
+      "outcome": "OBTAINED",
+      "document_id": "kbtpr-amendment-2023-01-10-gazette",
+      "source_url": "https://www.sbca.gos.pk/pdf/The_Sindh_Govt_Gazette.pdf",
+      "publication_date": "2023-01-26",
+      "date_accessed": "2026-12-25",
+      "sha256": "599d7a3f8d3642029a8f50da978980ba770b1e7d9d5bd1ddc912f1dc54639daa",
+      "geographic_scope": "Karachi, except cantonment areas",
+      "uncertainty": "Whether a later amendment not listed by SBCA changes it is unknown."
+    },
+    {
+      "id": "acq-amendment-2023-05-03",
+      "title": "KB&TPR amendment of 3 May 2023",
+      "authority": "Sindh Building Control Authority",
+      "reference": "No. Chief Executive/SBCA/2023/27",
+      "legal_status": "PUBLISHED_AMENDMENT",
+      "outcome": "OBTAINED",
+      "document_id": "kbtpr-amendment-2023-05-03-gazette",
+      "source_url": "https://www.sbca.gos.pk/pdf/20230524.pdf",
+      "publication_date": "2023-05-11",
+      "date_accessed": "2026-12-25",
+      "sha256": "e85a62037313ed1a611c92c47c1d8e9fd89845c04113ec48d773bf85734e0bf6",
+      "geographic_scope": "Karachi, except cantonment areas",
+      "uncertainty": "Whether a later amendment not listed by SBCA changes it is unknown."
+    },
+    {
+      "id": "acq-amendment-2023-06-05",
+      "title": "KB&TPR amendment of 5 June 2023",
+      "authority": "Sindh Building Control Authority",
+      "reference": "No. Chief Executive/SBCA/2023/47",
+      "legal_status": "PUBLISHED_AMENDMENT",
+      "outcome": "OBTAINED",
+      "document_id": "kbtpr-amendment-2023-06-05-gazette",
+      "source_url": "https://www.sbca.gos.pk/pdf/R-AM-05-June-2023.pdf",
+      "publication_date": "2023-06-08",
+      "date_accessed": "2026-12-25",
+      "sha256": "21d0c695bf7d279de09aae41af62260c10a99ca79803b70b41e9b3b922d3621a",
+      "geographic_scope": "Karachi, except cantonment areas",
+      "uncertainty": "Whether a later amendment not listed by SBCA changes it is unknown."
+    },
+    {
+      "id": "acq-amendment-2023-07-13",
+      "title": "KB&TPR amendment of 13 July 2023",
+      "authority": "Sindh Building Control Authority",
+      "reference": "No. Chief Executive/SBCA/2023/56",
+      "legal_status": "PUBLISHED_AMENDMENT",
+      "outcome": "OBTAINED",
+      "document_id": "kbtpr-amendment-2023-07-13-gazette",
+      "source_url": "https://www.sbca.gos.pk/pdf/13072023_The_Sindh_Govt_Gazette.pdf",
+      "publication_date": "2023-07-20",
+      "date_accessed": "2026-12-25",
+      "sha256": "eb4484abe4c6a48ba09a6018bd8161ff7dc3183568353c0116541f3755e3a94a",
+      "geographic_scope": "Karachi, except cantonment areas",
+      "uncertainty": "Whether a later amendment not listed by SBCA changes it is unknown."
+    },
+    {
+      "id": "acq-amendment-2019-06-13",
+      "title": "KB&TPR amendment of 13 June 2019",
+      "authority": "Sindh Building Control Authority",
+      "reference": "No. Chief Executive/SBCA 2019/03",
+      "legal_status": "PUBLISHED_AMENDMENT",
+      "outcome": "OBTAINED",
+      "document_id": "kbtpr-amendment-2019-06-13-gazette",
+      "source_url": "https://www.sbca.gos.pk/pdf/20190705195042.pdf",
+      "publication_date": "2019-06-20",
+      "date_accessed": "2026-12-25",
+      "sha256": "6b11f90dec6bd70105b3d3017f5394a924db601003922dcdae556633054a0762",
+      "geographic_scope": "Karachi, except cantonment areas",
+      "uncertainty": "Whether a later amendment not listed by SBCA changes it is unknown."
+    },
+    {
+      "id": "acq-sbca-25-sep-2023",
+      "title": "SBCA notification file of 25 September 2023 (R-AM-25-Sep-2023.pdf)",
+      "authority": "Sindh Building Control Authority",
+      "reference": null,
+      "legal_status": "PUBLISHED_AMENDMENT",
+      "outcome": "OBTAINED",
+      "document_id": null,
+      "source_url": "https://www.sbca.gos.pk/pdf/R-AM-25-Sep-2023.pdf",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": "ece1055e620eb6dbb7603bdd0d264e7e777ed058cbaddf73f3d1f69cdd341f57",
+      "geographic_scope": "Karachi or other Sindh regions, by file",
+      "uncertainty": "Read with text recognition. No change to the chapter 18 clauses or chapter 25 tables used here was found."
+    },
+    {
+      "id": "acq-sbca-08-apr-2024",
+      "title": "SBCA notification file of 8 April 2024 (R-AM-08-Apr-2024.pdf)",
+      "authority": "Sindh Building Control Authority",
+      "reference": null,
+      "legal_status": "PUBLISHED_AMENDMENT",
+      "outcome": "OBTAINED",
+      "document_id": null,
+      "source_url": "https://www.sbca.gos.pk/pdf/R-AM-08-Apr-2024.pdf",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": "38dd8d358f25ec061ea2e967d40f3e73e088f586d9721689f01eb3b3fb0ef1b8",
+      "geographic_scope": "Karachi or other Sindh regions, by file",
+      "uncertainty": "Read with text recognition. No change to the chapter 18 clauses or chapter 25 tables used here was found."
+    },
+    {
+      "id": "acq-sbca-07-aug-2025-01",
+      "title": "SBCA notification file of 7 August 2025 (R-AM-07-Aug-2025-01.pdf)",
+      "authority": "Sindh Building Control Authority",
+      "reference": null,
+      "legal_status": "PUBLISHED_AMENDMENT",
+      "outcome": "OBTAINED",
+      "document_id": null,
+      "source_url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-01.pdf",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": "f197aceb780cc527f3eecbfad3274fecc10a00a0d407019d2f5f3c50a2ff6c40",
+      "geographic_scope": "Karachi or other Sindh regions, by file",
+      "uncertainty": "Read with text recognition. No change to the chapter 18 clauses or chapter 25 tables used here was found."
+    },
+    {
+      "id": "acq-sbca-07-aug-2025-02",
+      "title": "SBCA notification file of 7 August 2025 (R-AM-07-Aug-2025-02.pdf)",
+      "authority": "Sindh Building Control Authority",
+      "reference": null,
+      "legal_status": "PUBLISHED_AMENDMENT",
+      "outcome": "OBTAINED",
+      "document_id": null,
+      "source_url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-02.pdf",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": "53242dfe0cfc67046484288511b7f058344efcfade1c2675417c0519a81dcf72",
+      "geographic_scope": "Karachi or other Sindh regions, by file",
+      "uncertainty": "Read with text recognition. No change to the chapter 18 clauses or chapter 25 tables used here was found."
+    },
+    {
+      "id": "acq-sbca-07-aug-2025-03",
+      "title": "SBCA notification file of 7 August 2025 (R-AM-07-Aug-2025-03.pdf)",
+      "authority": "Sindh Building Control Authority",
+      "reference": null,
+      "legal_status": "PUBLISHED_AMENDMENT",
+      "outcome": "OBTAINED",
+      "document_id": null,
+      "source_url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-03.pdf",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": "88d471bc04a470b8a18bfda18a33bca2556b360b2ef4c07f366f5832da978c7d",
+      "geographic_scope": "Karachi or other Sindh regions, by file",
+      "uncertainty": "Read with text recognition. No change to the chapter 18 clauses or chapter 25 tables used here was found."
+    },
+    {
+      "id": "acq-sbca-07-aug-2025-04",
+      "title": "SBCA notification file of 7 August 2025 (R-AM-07-Aug-2025-04.pdf)",
+      "authority": "Sindh Building Control Authority",
+      "reference": null,
+      "legal_status": "PUBLISHED_AMENDMENT",
+      "outcome": "OBTAINED",
+      "document_id": null,
+      "source_url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-04.pdf",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": "a118f9d2c1a41cbf69299b417897cf3f1d3faed2e1ae2571994cc66b3c15714b",
+      "geographic_scope": "Karachi or other Sindh regions, by file",
+      "uncertainty": "Read with text recognition. No change to the chapter 18 clauses or chapter 25 tables used here was found."
+    },
+    {
+      "id": "acq-sbca-07-aug-2025-05",
+      "title": "SBCA notification file of 7 August 2025 (R-AM-07-Aug-2025-05.pdf)",
+      "authority": "Sindh Building Control Authority",
+      "reference": null,
+      "legal_status": "PUBLISHED_AMENDMENT",
+      "outcome": "OBTAINED",
+      "document_id": null,
+      "source_url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-05.pdf",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": "dcfb659df69d9d04f8db044e7147f0666ad4d164b44a1b85d5997dfc8e63f9f1",
+      "geographic_scope": "Karachi or other Sindh regions, by file",
+      "uncertainty": "Read with text recognition. No change to the chapter 18 clauses or chapter 25 tables used here was found."
+    },
+    {
+      "id": "acq-sbca-07-aug-2025-06",
+      "title": "SBCA notification file of 7 August 2025 (R-AM-07-Aug-2025-06.pdf)",
+      "authority": "Sindh Building Control Authority",
+      "reference": null,
+      "legal_status": "PUBLISHED_AMENDMENT",
+      "outcome": "OBTAINED",
+      "document_id": null,
+      "source_url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-06.pdf",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": "3782f9496f69ac2450d99ac75df0c89504103629f0486a0d4269ec2d25e9d186",
+      "geographic_scope": "Karachi or other Sindh regions, by file",
+      "uncertainty": "Read with text recognition. No change to the chapter 18 clauses or chapter 25 tables used here was found."
+    },
+    {
+      "id": "acq-sbca-07-aug-2025-07",
+      "title": "SBCA notification file of 7 August 2025 (R-AM-07-Aug-2025-07.pdf)",
+      "authority": "Sindh Building Control Authority",
+      "reference": null,
+      "legal_status": "PUBLISHED_AMENDMENT",
+      "outcome": "OBTAINED",
+      "document_id": null,
+      "source_url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-07.pdf",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": "8a117a47e3524ce08f30841f69bf7858dc3806b6201f6e69de745859214fb85e",
+      "geographic_scope": "Karachi or other Sindh regions, by file",
+      "uncertainty": "Read with text recognition. No change to the chapter 18 clauses or chapter 25 tables used here was found."
+    },
+    {
+      "id": "acq-sbca-07-aug-2025-08",
+      "title": "SBCA notification file of 7 August 2025 (R-AM-07-Aug-2025-08.pdf)",
+      "authority": "Sindh Building Control Authority",
+      "reference": null,
+      "legal_status": "PUBLISHED_AMENDMENT",
+      "outcome": "OBTAINED",
+      "document_id": null,
+      "source_url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-08.pdf",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": "5bcb614f32b0175f51e0c37e97736f492ab9a054d393b4d53798358a3a6e1370",
+      "geographic_scope": "Karachi or other Sindh regions, by file",
+      "uncertainty": "Read with text recognition. No change to the chapter 18 clauses or chapter 25 tables used here was found."
+    },
+    {
+      "id": "acq-sbca-07-aug-2025-09",
+      "title": "SBCA notification file of 7 August 2025 (R-AM-07-Aug-2025-09.pdf)",
+      "authority": "Sindh Building Control Authority",
+      "reference": null,
+      "legal_status": "PUBLISHED_AMENDMENT",
+      "outcome": "OBTAINED",
+      "document_id": null,
+      "source_url": "https://www.sbca.gos.pk/pdf/R-AM-07-Aug-2025-09.pdf",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": "aba4ad1b9d3d62af019291f30ed121b36f66f5cb1fb4324c08dae8c2d0d62749",
+      "geographic_scope": "Karachi or other Sindh regions, by file",
+      "uncertainty": "Read with text recognition. No change to the chapter 18 clauses or chapter 25 tables used here was found."
+    },
+    {
+      "id": "acq-kbtpr-2005",
+      "title": "KB&TPR amendment of 4 August 2005, digital copy",
+      "authority": "Sindh Building Control Authority",
+      "reference": null,
+      "legal_status": "HISTORICAL",
+      "outcome": "OBTAINED",
+      "document_id": null,
+      "source_url": "https://www.sbca.gos.pk/pdf/rlco/Annexure_I.pdf",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": "3914d305505abcfcc50d01bb7188fa342f9324a87c1aa1b9b076b97900c67333",
+      "geographic_scope": "Karachi, except cantonment areas",
+      "uncertainty": "Older text. Used only to explain the 25 ft and 10.66 m height conflict."
+    },
+    {
+      "id": "acq-smpa-2026-08",
+      "title": "Withdrawal of the freeze on change of land use, August 2026",
+      "authority": "Sindh Master Plan Authority",
+      "reference": null,
+      "legal_status": "PRESS_ONLY",
+      "outcome": "UNAVAILABLE",
+      "document_id": null,
+      "source_url": "https://www.dawn.com/news/2025836",
+      "publication_date": "2026-08-28",
+      "date_accessed": "2026-12-25",
+      "sha256": null,
+      "geographic_scope": "Sindh, reported for Karachi",
+      "uncertainty": "The official text was not found on the authority's site or by web search. Number, exact scope, plot categories and conditions are unknown. Only news reports describe it."
+    },
+    {
+      "id": "acq-sbca-2019-01",
+      "title": "Freeze on change of land use, 24 January 2019",
+      "authority": "Sindh Building Control Authority",
+      "reference": "SBCA/PS-CE/2019/01",
+      "legal_status": "PRESS_ONLY",
+      "outcome": "UNAVAILABLE",
+      "document_id": null,
+      "source_url": "https://www.dawn.com/news/2025836",
+      "publication_date": "2019-01-24",
+      "date_accessed": "2026-12-25",
+      "sha256": null,
+      "geographic_scope": "Karachi",
+      "uncertainty": "The official text was not found on the authority's site or by web search. The number comes from news reports."
+    },
+    {
+      "id": "acq-road-list",
+      "title": "Current list of declared commercial roads",
+      "authority": "Sindh Master Plan Authority",
+      "reference": null,
+      "legal_status": "UNKNOWN",
+      "outcome": "UNAVAILABLE",
+      "document_id": null,
+      "source_url": "https://smpa.gos.pk/",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": null,
+      "geographic_scope": "Karachi",
+      "uncertainty": "The official text was not found on the authority's site or by web search. The printed list of 26 roads dates from 2016."
+    },
+    {
+      "id": "acq-ksdp-2020",
+      "title": "Karachi Strategic Development Plan 2020, final notified text",
+      "authority": "Sindh Master Plan Authority",
+      "reference": null,
+      "legal_status": "UNKNOWN",
+      "outcome": "UNAVAILABLE",
+      "document_id": null,
+      "source_url": "https://www.dawn.com/news/1995862",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": null,
+      "geographic_scope": "Karachi",
+      "uncertainty": "Only a draft of January 2007 was found. News reports say a court treats the 2020 plan as in force until a new one is notified."
+    },
+    {
+      "id": "acq-ksdp-draft-2007",
+      "title": "Karachi Master Plan 2020, draft final report, January 2007",
+      "authority": "City District Government Karachi, copy held by Urban Resource Centre",
+      "reference": null,
+      "legal_status": "DRAFT",
+      "outcome": "OBTAINED",
+      "document_id": null,
+      "source_url": "https://urckarachi.org/wp-content/uploads/2020/07/KMP-2020-Draft-Final-Report.pdf",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": "45b6fd49670c1bec027d55ff69884f3f8de60ba29509a709dc7265eeb33bb5c3",
+      "geographic_scope": "Karachi",
+      "uncertainty": "A draft on a non-government website. It is never cited as the approved plan, and no rule uses it."
+    },
+    {
+      "id": "acq-smpa-maps",
+      "title": "Land use plan maps on the SMPA website",
+      "authority": "Sindh Master Plan Authority",
+      "reference": null,
+      "legal_status": "PUBLIC_MAP",
+      "outcome": "UNAVAILABLE",
+      "document_id": null,
+      "source_url": "https://smpa.gos.pk/land-use-plans-map/",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": null,
+      "geographic_scope": "Karachi and other Sindh cities",
+      "uncertainty": "The page links to files on another host, which returned an error. A public map would not be the authoritative zoning record of a plot."
+    },
+    {
+      "id": "acq-hdz-2013",
+      "title": "High Density Zones notification, 29 March 2013",
+      "authority": "Sindh High Density Development Board",
+      "reference": "SBCA/DG/SBCA/2013/65",
+      "legal_status": "UNKNOWN",
+      "outcome": "UNAVAILABLE",
+      "document_id": null,
+      "source_url": "https://www.sbca.gos.pk/By_Laws_Ordinance",
+      "publication_date": "2013-03-29",
+      "date_accessed": "2026-12-25",
+      "sha256": null,
+      "geographic_scope": "Declared High Density Zones in Karachi",
+      "uncertainty": "The official text was not found on the authority's site or by web search. Only later amendments to regulation 25-16 were found."
+    },
+    {
+      "id": "acq-sbca-2025-03",
+      "title": "Change on commercial use of homes, March 2025, reported withdrawn",
+      "authority": "Sindh Building Control Authority",
+      "reference": null,
+      "legal_status": "PRESS_ONLY",
+      "outcome": "UNAVAILABLE",
+      "document_id": null,
+      "source_url": "https://www.dawn.com/news/1911239/sbca-decision-on-commercial-use-of-residential-spaces-reversed",
+      "publication_date": "2025-03-13",
+      "date_accessed": "2026-12-25",
+      "sha256": null,
+      "geographic_scope": "Karachi",
+      "uncertainty": "The official text was not found on the authority's site or by web search. News reports say it was withdrawn in 2025."
+    },
+    {
+      "id": "acq-sbca-2026-fire",
+      "title": "Fire safety changes for commercial buildings, 2026",
+      "authority": "Sindh Building Control Authority",
+      "reference": null,
+      "legal_status": "PRESS_ONLY",
+      "outcome": "UNAVAILABLE",
+      "document_id": null,
+      "source_url": "https://propakistani.pk/2026/04/30/karachi-enforces-new-rules-for-commercial-buildings/",
+      "publication_date": null,
+      "date_accessed": "2026-12-25",
+      "sha256": null,
+      "geographic_scope": "Karachi",
+      "uncertainty": "The official text was not found on the authority's site or by web search."
+    }
+  ]
+}

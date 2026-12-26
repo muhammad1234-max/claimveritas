@@ -4,6 +4,8 @@ For the supervisor. Date: 26 December 2026. Dataset `2026.12.25-2`. Settings `67
 
 **Outcome.** The search is clearly better on questions it was not tuned for, and it is still not good enough for written answers. A right provision is in the first five for 62% of development questions measured as new ones (Phase 2A: 47%), and for 55% of the 31 old held-out questions (Phase 2A: 45%). The target is 80%.
 
+"As unseen" means: for each development question, the patterns of the old term list that were made for it are ignored, and the weights come from other questions. It is an estimate for new questions, not a test with new questions.
+
 **The weakest point is the statement about evidence.** On development questions the share of wrong "relevant" statements fell from 50% to 16%. On the old held-out questions it stayed at 59% (Phase 2A: 61%). So the new check is not proven, and nothing should rely on it.
 
 **The release gate is not demonstrated.** There is no blind set, because no independent person has written questions yet. No lawyer has checked a label. Nothing was deployed, no hosted database was used, no language model was called, and no legal answer is written.
@@ -12,7 +14,7 @@ For the supervisor. Date: 26 December 2026. Dataset `2026.12.25-2`. Settings `67
 
 **1. Has the search become better on new questions?** Yes. On 167 development questions as unseen, 29 are won and 3 are lost. The gain is 15.6 points, with a 95% range of 9.6 to 21.6. The held-out result points the same way (14 to 17 of 31), but that set is small and not fresh.
 
-**2. Which improvement helped most?** Better search signals: knowledge about each law, a general dictionary, and weights fitted on data. Together they bring 46.7% to 59.9%. The dictionary alone brings 44.3% to 55.1% when there is no list. The local reranker adds 2 more points in the first five and most of the better order (MRR 0.454 to 0.501).
+**2. Which improvement helped most?** Better search signals: knowledge about each law, a general dictionary, and weights fitted on data. Together they bring 46.7% to 59.9%. The dictionary alone brings 44.3% to 55.1% when there is no list. The local reranker adds 2 more points in the first five and improves the order (MRR 0.454 to 0.501, after 0.370 in Phase 2A).
 
 **3. Is the hand-written list still a major dependency?** Less, but yes. Without the topic list and with the reranker the search reaches 58.7%, against 62.3% with it. For topics that the list knows it still adds about 15 points. The new dictionary is hand-written too. It holds ordinary words and no question patterns.
 
@@ -32,7 +34,7 @@ For the supervisor. Date: 26 December 2026. Dataset `2026.12.25-2`. Settings `67
 
 **2. Files.** New in `retrieval/`: `general`, `vocabulary`, `terminology`, `jurisdiction`, `planner`, `sufficiency`, `representation`, `questions`. New scripts: `retrieval_experiments.py`, `representation_experiment.py`, `question_set.py`. Extended: the evidence package, the local API, the explorer page, the browser test. Data and results in `data/karachi/retrieval/`, documents in `docs/karachi/retrieval/phase-2b/`. No migration.
 
-**3. Baseline.** Phase 2A was reproduced: all 220 development questions gave the same order and status. Its results on the 43 held-out questions are also the same as in its report. Its files are unchanged.
+**3. Baseline.** Phase 2A was reproduced: all 220 development questions gave the same order and status. Its results on the 43 held-out questions are also the same as in its report. Its stored results and settings are unchanged. A few of its code files were extended, and it still gives the same results.
 
 **4. Causes of the weak result.** The term list was written after reading the questions and explains 33 points. For 28% of the legal points no search had the provision in its first fifty, for Urdu 55%. Joining lost another 9%, and a neighbouring section came first for 9%. See [diagnosis](02_BASELINE_DIAGNOSIS.md).
 

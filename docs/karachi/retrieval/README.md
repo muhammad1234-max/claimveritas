@@ -1,5 +1,7 @@
 # Legal retrieval engine (Phase 2A)
 
+**[Phase 2B](phase-2b/README.md) builds on this and is better on new questions.** This page describes Phase 2A, which still runs unchanged as the baseline.
+
 It takes a question about Karachi property, finds provisions of law and returns them with source, page, status and limits. It does not answer the question, and it is not part of the website.
 
 **It is not ready for public answers.** On new questions it put a right provision in the first five results for 45% (14 of 31). The target was 80%.

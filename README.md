@@ -14,6 +14,7 @@ It does not approve a plan, confirm ownership, or give legal advice. Later amend
 | [Local development](docs/karachi/local-development.md) | Setup, database environments and tests |
 | [Karachi Zoning Explorer](docs/karachi/phase-1a-zoning-explorer.md) | How the lookup works and what each outcome means |
 | [Legal retrieval engine](docs/karachi/retrieval/README.md) | Phase 2A: how provisions of law are found, and how well. Local only, not on the website |
+| [Search on new questions](docs/karachi/retrieval/phase-2b/README.md) | Phase 2B: better search, area rules, evidence statements and question collection. Local only |
 | [Dataset](data/karachi/zoning/README.md) | The source, how each value was checked, and known conflicts |
 
 ## Run locally

@@ -1,0 +1,361 @@
+{
+ "method": "A right result has an expected provision in the first five. Logistic rule on six features of the results, fitted without the fold it is tested on.",
+ "phase_2a_status": {
+  "development": {
+   "questions": 188,
+   "called_relevant": 148,
+   "of_these_right": 74,
+   "positive_predictive_value": 0.5,
+   "false_relevance_share": 0.5,
+   "false_relevance_95": [
+    0.4189,
+    0.5811
+   ],
+   "unsupported_questions": 21,
+   "unsupported_called_relevant": 1,
+   "right_evidence_held_back": 0.0513,
+   "coverage": 0.7872
+  },
+  "unsupported": {
+   "questions": 40,
+   "called_relevant": 17
+  },
+  "unsupported_test_half": {
+   "questions": 20,
+   "called_relevant": 9
+  }
+ },
+ "phase_2b": {
+  "0.8": {
+   "development_other_folds": {
+    "questions": 188,
+    "called_relevant": 104,
+    "of_these_right": 86,
+    "positive_predictive_value": 0.8269,
+    "false_relevance_share": 0.1731,
+    "false_relevance_95": [
+     0.1058,
+     0.25
+    ],
+    "unsupported_questions": 21,
+    "unsupported_called_relevant": 1,
+    "right_evidence_held_back": 0.1731,
+    "coverage": 0.5532
+   },
+   "with_hard_negatives": {
+    "questions": 208,
+    "called_relevant": 107,
+    "of_these_right": 86,
+    "positive_predictive_value": 0.8037,
+    "false_relevance_share": 0.1963,
+    "false_relevance_95": [
+     0.1215,
+     0.271
+    ],
+    "unsupported_questions": 41,
+    "unsupported_called_relevant": 4,
+    "right_evidence_held_back": 0.1731,
+    "coverage": 0.5144
+   },
+   "by_language": {
+    "en": {
+     "questions": 157,
+     "called_relevant": 88,
+     "of_these_right": 73,
+     "positive_predictive_value": 0.8295,
+     "false_relevance_share": 0.1705,
+     "false_relevance_95": [
+      0.0909,
+      0.25
+     ],
+     "unsupported_questions": 20,
+     "unsupported_called_relevant": 1,
+     "right_evidence_held_back": 0.1512,
+     "coverage": 0.5605
+    },
+    "roman-ur": {
+     "questions": 21,
+     "called_relevant": 10,
+     "of_these_right": 8,
+     "positive_predictive_value": 0.8,
+     "false_relevance_share": 0.2,
+     "false_relevance_95": [
+      0.0,
+      0.5
+     ],
+     "unsupported_questions": 1,
+     "unsupported_called_relevant": 0,
+     "right_evidence_held_back": 0.2727,
+     "coverage": 0.4762
+    },
+    "ur": {
+     "questions": 10,
+     "called_relevant": 6,
+     "of_these_right": 5,
+     "positive_predictive_value": 0.8333,
+     "false_relevance_share": 0.1667,
+     "false_relevance_95": [
+      0.0,
+      0.5
+     ],
+     "unsupported_questions": 0,
+     "unsupported_called_relevant": 0,
+     "right_evidence_held_back": 0.2857,
+     "coverage": 0.6
+    }
+   },
+   "unsupported_test_half": {
+    "questions": 20,
+    "called_likely": 4
+   },
+   "right_but_called_insufficient": 0.1058
+  },
+  "0.85": {
+   "development_other_folds": {
+    "questions": 188,
+    "called_relevant": 89,
+    "of_these_right": 75,
+    "positive_predictive_value": 0.8427,
+    "false_relevance_share": 0.1573,
+    "false_relevance_95": [
+     0.0899,
+     0.236
+    ],
+    "unsupported_questions": 21,
+    "unsupported_called_relevant": 1,
+    "right_evidence_held_back": 0.2788,
+    "coverage": 0.4734
+   },
+   "with_hard_negatives": {
+    "questions": 208,
+    "called_relevant": 90,
+    "of_these_right": 75,
+    "positive_predictive_value": 0.8333,
+    "false_relevance_share": 0.1667,
+    "false_relevance_95": [
+     0.0889,
+     0.2444
+    ],
+    "unsupported_questions": 41,
+    "unsupported_called_relevant": 2,
+    "right_evidence_held_back": 0.2788,
+    "coverage": 0.4327
+   },
+   "by_language": {
+    "en": {
+     "questions": 157,
+     "called_relevant": 76,
+     "of_these_right": 64,
+     "positive_predictive_value": 0.8421,
+     "false_relevance_share": 0.1579,
+     "false_relevance_95": [
+      0.0789,
+      0.25
+     ],
+     "unsupported_questions": 20,
+     "unsupported_called_relevant": 1,
+     "right_evidence_held_back": 0.2558,
+     "coverage": 0.4841
+    },
+    "roman-ur": {
+     "questions": 21,
+     "called_relevant": 8,
+     "of_these_right": 7,
+     "positive_predictive_value": 0.875,
+     "false_relevance_share": 0.125,
+     "false_relevance_95": [
+      0.0,
+      0.375
+     ],
+     "unsupported_questions": 1,
+     "unsupported_called_relevant": 0,
+     "right_evidence_held_back": 0.3636,
+     "coverage": 0.381
+    },
+    "ur": {
+     "questions": 10,
+     "called_relevant": 5,
+     "of_these_right": 4,
+     "positive_predictive_value": 0.8,
+     "false_relevance_share": 0.2,
+     "false_relevance_95": [
+      0.0,
+      0.6
+     ],
+     "unsupported_questions": 0,
+     "unsupported_called_relevant": 0,
+     "right_evidence_held_back": 0.4286,
+     "coverage": 0.5
+    }
+   },
+   "unsupported_test_half": {
+    "questions": 20,
+    "called_likely": 1
+   },
+   "right_but_called_insufficient": 0.125
+  },
+  "0.9": {
+   "development_other_folds": {
+    "questions": 188,
+    "called_relevant": 45,
+    "of_these_right": 38,
+    "positive_predictive_value": 0.8444,
+    "false_relevance_share": 0.1556,
+    "false_relevance_95": [
+     0.0667,
+     0.2667
+    ],
+    "unsupported_questions": 21,
+    "unsupported_called_relevant": 1,
+    "right_evidence_held_back": 0.6346,
+    "coverage": 0.2394
+   },
+   "with_hard_negatives": {
+    "questions": 208,
+    "called_relevant": 45,
+    "of_these_right": 38,
+    "positive_predictive_value": 0.8444,
+    "false_relevance_share": 0.1556,
+    "false_relevance_95": [
+     0.0667,
+     0.2667
+    ],
+    "unsupported_questions": 41,
+    "unsupported_called_relevant": 1,
+    "right_evidence_held_back": 0.6346,
+    "coverage": 0.2163
+   },
+   "by_language": {
+    "en": {
+     "questions": 157,
+     "called_relevant": 41,
+     "of_these_right": 35,
+     "positive_predictive_value": 0.8537,
+     "false_relevance_share": 0.1463,
+     "false_relevance_95": [
+      0.0488,
+      0.2683
+     ],
+     "unsupported_questions": 20,
+     "unsupported_called_relevant": 1,
+     "right_evidence_held_back": 0.593,
+     "coverage": 0.2611
+    },
+    "roman-ur": {
+     "questions": 21,
+     "called_relevant": 4,
+     "of_these_right": 3,
+     "positive_predictive_value": 0.75,
+     "false_relevance_share": 0.25,
+     "false_relevance_95": [
+      0.0,
+      0.75
+     ],
+     "unsupported_questions": 1,
+     "unsupported_called_relevant": 0,
+     "right_evidence_held_back": 0.7273,
+     "coverage": 0.1905
+    },
+    "ur": {
+     "questions": 10,
+     "called_relevant": 0,
+     "of_these_right": 0,
+     "positive_predictive_value": null,
+     "false_relevance_share": null,
+     "false_relevance_95": null,
+     "unsupported_questions": 0,
+     "unsupported_called_relevant": 0,
+     "right_evidence_held_back": 1.0,
+     "coverage": 0.0
+    }
+   },
+   "unsupported_test_half": {
+    "questions": 20,
+    "called_likely": 0
+   },
+   "right_but_called_insufficient": 0.125
+  },
+  "0.95": {
+   "development_other_folds": {
+    "questions": 188,
+    "called_relevant": 12,
+    "of_these_right": 9,
+    "positive_predictive_value": 0.75,
+    "false_relevance_share": 0.25,
+    "false_relevance_95": [
+     0.0,
+     0.5
+    ],
+    "unsupported_questions": 21,
+    "unsupported_called_relevant": 0,
+    "right_evidence_held_back": 0.9135,
+    "coverage": 0.0638
+   },
+   "with_hard_negatives": {
+    "questions": 208,
+    "called_relevant": 12,
+    "of_these_right": 9,
+    "positive_predictive_value": 0.75,
+    "false_relevance_share": 0.25,
+    "false_relevance_95": [
+     0.0,
+     0.5
+    ],
+    "unsupported_questions": 41,
+    "unsupported_called_relevant": 0,
+    "right_evidence_held_back": 0.9135,
+    "coverage": 0.0577
+   },
+   "by_language": {
+    "en": {
+     "questions": 157,
+     "called_relevant": 10,
+     "of_these_right": 8,
+     "positive_predictive_value": 0.8,
+     "false_relevance_share": 0.2,
+     "false_relevance_95": [
+      0.0,
+      0.5
+     ],
+     "unsupported_questions": 20,
+     "unsupported_called_relevant": 0,
+     "right_evidence_held_back": 0.907,
+     "coverage": 0.0637
+    },
+    "roman-ur": {
+     "questions": 21,
+     "called_relevant": 2,
+     "of_these_right": 1,
+     "positive_predictive_value": 0.5,
+     "false_relevance_share": 0.5,
+     "false_relevance_95": [
+      0.0,
+      1.0
+     ],
+     "unsupported_questions": 1,
+     "unsupported_called_relevant": 0,
+     "right_evidence_held_back": 0.9091,
+     "coverage": 0.0952
+    },
+    "ur": {
+     "questions": 10,
+     "called_relevant": 0,
+     "of_these_right": 0,
+     "positive_predictive_value": null,
+     "false_relevance_share": null,
+     "false_relevance_95": null,
+     "unsupported_questions": 0,
+     "unsupported_called_relevant": 0,
+     "right_evidence_held_back": 1.0,
+     "coverage": 0.0
+    }
+   },
+   "unsupported_test_half": {
+    "questions": 20,
+    "called_likely": 0
+   },
+   "right_but_called_insufficient": 0.125
+  }
+ },
+ "chosen": "0.85"
+}

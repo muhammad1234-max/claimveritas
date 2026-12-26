@@ -1,0 +1,734 @@
+{
+ "schema_version": 1,
+ "origin": "SYNTHETIC_AI",
+ "note": "Written by an AI to test spelling and mixed language. Expected provisions were taken from development questions on the same subject. Nobody who speaks Roman Urdu as a user has checked them, so results show robustness to spelling and not real performance.",
+ "questions": [
+  {
+   "id": "M-eviction-1",
+   "scenario": "eviction",
+   "form": "en",
+   "question": "The landlord wants to throw the tenant out of the house, when is that allowed?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s13",
+     "srpo-1979:s15"
+    ]
+   ]
+  },
+  {
+   "id": "M-eviction-2",
+   "scenario": "eviction",
+   "form": "roman-ur",
+   "question": "Makan malik kirayedar se ghar khali karwana chahta hai, kab karwa sakta hai?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s13",
+     "srpo-1979:s15"
+    ]
+   ]
+  },
+  {
+   "id": "M-eviction-3",
+   "scenario": "eviction",
+   "form": "roman-ur",
+   "question": "Makaan maalik kirayadar se makaan khaali karwana chahta hai",
+   "evidence_groups": [
+    [
+     "srpo-1979:s13",
+     "srpo-1979:s15"
+    ]
+   ]
+  },
+  {
+   "id": "M-eviction-4",
+   "scenario": "eviction",
+   "form": "roman-ur",
+   "question": "malik makaan ghar khali karwa raha he kirayedaar kya kare",
+   "evidence_groups": [
+    [
+     "srpo-1979:s13",
+     "srpo-1979:s15"
+    ]
+   ]
+  },
+  {
+   "id": "M-eviction-5",
+   "scenario": "eviction",
+   "form": "ur",
+   "question": "مالک مکان کرایہ دار سے گھر کب خالی کروا سکتا ہے؟",
+   "evidence_groups": [
+    [
+     "srpo-1979:s13",
+     "srpo-1979:s15"
+    ]
+   ]
+  },
+  {
+   "id": "M-eviction-6",
+   "scenario": "eviction",
+   "form": "mixed",
+   "question": "Landlord ghar khali karwana chahta hai without court order, allowed hai?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s13",
+     "srpo-1979:s15"
+    ]
+   ]
+  },
+  {
+   "id": "M-eviction-7",
+   "scenario": "eviction",
+   "form": "incomplete",
+   "question": "ghar khali karwana kirayedar",
+   "evidence_groups": [
+    [
+     "srpo-1979:s13",
+     "srpo-1979:s15"
+    ]
+   ]
+  },
+  {
+   "id": "M-rent_increase-1",
+   "scenario": "rent_increase",
+   "form": "en",
+   "question": "By how much can the landlord put the rent up?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s9"
+    ]
+   ]
+  },
+  {
+   "id": "M-rent_increase-2",
+   "scenario": "rent_increase",
+   "form": "roman-ur",
+   "question": "Makan malik kiraya kitna barha sakta he?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s9"
+    ]
+   ]
+  },
+  {
+   "id": "M-rent_increase-3",
+   "scenario": "rent_increase",
+   "form": "roman-ur",
+   "question": "maalik makaan kiraaya bohat ziada barha raha hai, had kya hai",
+   "evidence_groups": [
+    [
+     "srpo-1979:s9"
+    ]
+   ]
+  },
+  {
+   "id": "M-rent_increase-4",
+   "scenario": "rent_increase",
+   "form": "ur",
+   "question": "مالک مکان کرایہ کتنا بڑھا سکتا ہے؟",
+   "evidence_groups": [
+    [
+     "srpo-1979:s9"
+    ]
+   ]
+  },
+  {
+   "id": "M-rent_increase-5",
+   "scenario": "rent_increase",
+   "form": "mixed",
+   "question": "Rent kitna increase ho sakta hai per year?",
+   "evidence_groups": [
+    [
+     "srpo-1979:s9"
+    ]
+   ]
+  },
+  {
+   "id": "M-rent_increase-6",
+   "scenario": "rent_increase",
+   "form": "incomplete",
+   "question": "kiraya barhana limit",
+   "evidence_groups": [
+    [
+     "srpo-1979:s9"
+    ]
+   ]
+  },
+  {
+   "id": "M-grabbed_property-1",
+   "scenario": "grabbed_property",
+   "form": "en",
+   "question": "Some men have occupied my plot by force",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s3",
+     "specific-relief-1877:s9"
+    ]
+   ]
+  },
+  {
+   "id": "M-grabbed_property-2",
+   "scenario": "grabbed_property",
+   "form": "roman-ur",
+   "question": "Kuch logon ne mere plot par zabardasti qabza kar liya hai",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s3",
+     "specific-relief-1877:s9"
+    ]
+   ]
+  },
+  {
+   "id": "M-grabbed_property-3",
+   "scenario": "grabbed_property",
+   "form": "roman-ur",
+   "question": "mere makaan pe kabza ho gaya he kya karoon",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s3",
+     "specific-relief-1877:s9"
+    ]
+   ]
+  },
+  {
+   "id": "M-grabbed_property-4",
+   "scenario": "grabbed_property",
+   "form": "roman-ur",
+   "question": "Zameen par qabzaa kar lia, kahan jaoon",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s3",
+     "specific-relief-1877:s9"
+    ]
+   ]
+  },
+  {
+   "id": "M-grabbed_property-5",
+   "scenario": "grabbed_property",
+   "form": "ur",
+   "question": "میرے پلاٹ پر کچھ لوگوں نے زبردستی قبضہ کر لیا ہے",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s3",
+     "specific-relief-1877:s9"
+    ]
+   ]
+  },
+  {
+   "id": "M-grabbed_property-6",
+   "scenario": "grabbed_property",
+   "form": "mixed",
+   "question": "Illegal kabza on my plot, police ya court?",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s3",
+     "specific-relief-1877:s9"
+    ]
+   ]
+  },
+  {
+   "id": "M-grabbed_property-7",
+   "scenario": "grabbed_property",
+   "form": "incomplete",
+   "question": "plot kabza",
+   "evidence_groups": [
+    [
+     "illegal-dispossession-2005:s3",
+     "specific-relief-1877:s9"
+    ]
+   ]
+  },
+  {
+   "id": "M-registration-1",
+   "scenario": "registration",
+   "form": "en",
+   "question": "Must the sale of a house be registered?",
+   "evidence_groups": [
+    [
+     "registration-sindh:s17",
+     "registration-sindh:s49",
+     "registration-1908:s17",
+     "registration-1908:s49",
+     "tpa-1882:s54"
+    ]
+   ]
+  },
+  {
+   "id": "M-registration-2",
+   "scenario": "registration",
+   "form": "roman-ur",
+   "question": "Makan ki registry karwana zaroori hai kya?",
+   "evidence_groups": [
+    [
+     "registration-sindh:s17",
+     "registration-sindh:s49",
+     "registration-1908:s17",
+     "registration-1908:s49",
+     "tpa-1882:s54"
+    ]
+   ]
+  },
+  {
+   "id": "M-registration-3",
+   "scenario": "registration",
+   "form": "roman-ur",
+   "question": "ghar khareeda hai registery nahi karwai to kya hoga",
+   "evidence_groups": [
+    [
+     "registration-sindh:s17",
+     "registration-sindh:s49",
+     "registration-1908:s17",
+     "registration-1908:s49",
+     "tpa-1882:s54"
+    ]
+   ]
+  },
+  {
+   "id": "M-registration-4",
+   "scenario": "registration",
+   "form": "ur",
+   "question": "کیا مکان کی رجسٹری کروانا لازمی ہے؟",
+   "evidence_groups": [
+    [
+     "registration-sindh:s17",
+     "registration-sindh:s49",
+     "registration-1908:s17",
+     "registration-1908:s49",
+     "tpa-1882:s54"
+    ]
+   ]
+  },
+  {
+   "id": "M-registration-5",
+   "scenario": "registration",
+   "form": "mixed",
+   "question": "Sale deed ki registry karwana compulsory hai?",
+   "evidence_groups": [
+    [
+     "registration-sindh:s17",
+     "registration-sindh:s49",
+     "registration-1908:s17",
+     "registration-1908:s49",
+     "tpa-1882:s54"
+    ]
+   ]
+  },
+  {
+   "id": "M-registration-6",
+   "scenario": "registration",
+   "form": "incomplete",
+   "question": "registry ke baghair makan",
+   "evidence_groups": [
+    [
+     "registration-sindh:s17",
+     "registration-sindh:s49",
+     "registration-1908:s17",
+     "registration-1908:s49",
+     "tpa-1882:s54"
+    ]
+   ]
+  },
+  {
+   "id": "M-mutation-1",
+   "scenario": "mutation",
+   "form": "en",
+   "question": "How do I get the land record changed to my name after buying?",
+   "evidence_groups": [
+    [
+     "land-revenue-1967:s42"
+    ]
+   ]
+  },
+  {
+   "id": "M-mutation-2",
+   "scenario": "mutation",
+   "form": "roman-ur",
+   "question": "Plot ka inteqal apne naam kaise karwaun?",
+   "evidence_groups": [
+    [
+     "land-revenue-1967:s42"
+    ]
+   ]
+  },
+  {
+   "id": "M-mutation-3",
+   "scenario": "mutation",
+   "form": "roman-ur",
+   "question": "zameen ka intiqal mere naam par kaise hoga",
+   "evidence_groups": [
+    [
+     "land-revenue-1967:s42"
+    ]
+   ]
+  },
+  {
+   "id": "M-mutation-4",
+   "scenario": "mutation",
+   "form": "ur",
+   "question": "زمین کا انتقال میرے نام پر کیسے ہوگا؟",
+   "evidence_groups": [
+    [
+     "land-revenue-1967:s42"
+    ]
+   ]
+  },
+  {
+   "id": "M-mutation-5",
+   "scenario": "mutation",
+   "form": "mixed",
+   "question": "Mutation / inteqal ka process land record mein?",
+   "evidence_groups": [
+    [
+     "land-revenue-1967:s42"
+    ]
+   ]
+  },
+  {
+   "id": "M-mutation-6",
+   "scenario": "mutation",
+   "form": "incomplete",
+   "question": "zameen intiqal",
+   "evidence_groups": [
+    [
+     "land-revenue-1967:s42"
+    ]
+   ]
+  },
+  {
+   "id": "M-women_inheritance-1",
+   "scenario": "women_inheritance",
+   "form": "en",
+   "question": "My family refuses to give me my share as a daughter",
+   "evidence_groups": [
+    [
+     "ppc-1860:s498-A",
+     "shariat-application-1962:s2"
+    ]
+   ]
+  },
+  {
+   "id": "M-women_inheritance-2",
+   "scenario": "women_inheritance",
+   "form": "roman-ur",
+   "question": "Bhai behan ko wirasat mein hissa nahi de rahe",
+   "evidence_groups": [
+    [
+     "ppc-1860:s498-A",
+     "shariat-application-1962:s2"
+    ]
+   ]
+  },
+  {
+   "id": "M-women_inheritance-3",
+   "scenario": "women_inheritance",
+   "form": "roman-ur",
+   "question": "virasat me beti ka hisa nahi dia ja raha",
+   "evidence_groups": [
+    [
+     "ppc-1860:s498-A",
+     "shariat-application-1962:s2"
+    ]
+   ]
+  },
+  {
+   "id": "M-women_inheritance-4",
+   "scenario": "women_inheritance",
+   "form": "ur",
+   "question": "بھائی بہن کو وراثت میں حصہ نہیں دے رہے",
+   "evidence_groups": [
+    [
+     "ppc-1860:s498-A",
+     "shariat-application-1962:s2"
+    ]
+   ]
+  },
+  {
+   "id": "M-women_inheritance-5",
+   "scenario": "women_inheritance",
+   "form": "mixed",
+   "question": "Sisters ko wirasat ka share nahi mil raha, which law?",
+   "evidence_groups": [
+    [
+     "ppc-1860:s498-A",
+     "shariat-application-1962:s2"
+    ]
+   ]
+  },
+  {
+   "id": "M-women_inheritance-6",
+   "scenario": "women_inheritance",
+   "form": "incomplete",
+   "question": "wirasat behnon ka hissa",
+   "evidence_groups": [
+    [
+     "ppc-1860:s498-A",
+     "shariat-application-1962:s2"
+    ]
+   ]
+  },
+  {
+   "id": "M-construction-1",
+   "scenario": "construction",
+   "form": "en",
+   "question": "Can I start construction before the plan is passed?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s6"
+    ]
+   ]
+  },
+  {
+   "id": "M-construction-2",
+   "scenario": "construction",
+   "form": "roman-ur",
+   "question": "Naqsha pass karwaye baghair tameer shuru kar sakta hun?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s6"
+    ]
+   ]
+  },
+  {
+   "id": "M-construction-3",
+   "scenario": "construction",
+   "form": "roman-ur",
+   "question": "bina naksha manzoori tameer karna jaiz hai kia",
+   "evidence_groups": [
+    [
+     "sbco-1979:s6"
+    ]
+   ]
+  },
+  {
+   "id": "M-construction-4",
+   "scenario": "construction",
+   "form": "ur",
+   "question": "نقشہ پاس کروائے بغیر تعمیر شروع کر سکتے ہیں؟",
+   "evidence_groups": [
+    [
+     "sbco-1979:s6"
+    ]
+   ]
+  },
+  {
+   "id": "M-construction-5",
+   "scenario": "construction",
+   "form": "mixed",
+   "question": "Construction start without naqsha approval, theek hai?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s6"
+    ]
+   ]
+  },
+  {
+   "id": "M-construction-6",
+   "scenario": "construction",
+   "form": "incomplete",
+   "question": "naqsha baghair tameer",
+   "evidence_groups": [
+    [
+     "sbco-1979:s6"
+    ]
+   ]
+  },
+  {
+   "id": "M-late_possession-1",
+   "scenario": "late_possession",
+   "form": "en",
+   "question": "The builder has not handed over my flat on time",
+   "evidence_groups": [
+    [
+     "sbco-1979:s13",
+     "sbco-1979:s12"
+    ]
+   ]
+  },
+  {
+   "id": "M-late_possession-2",
+   "scenario": "late_possession",
+   "form": "roman-ur",
+   "question": "Builder ne waqt par flat ka qabza nahi diya",
+   "evidence_groups": [
+    [
+     "sbco-1979:s13",
+     "sbco-1979:s12"
+    ]
+   ]
+  },
+  {
+   "id": "M-late_possession-3",
+   "scenario": "late_possession",
+   "form": "roman-ur",
+   "question": "bilder flat nahi de raha time guzar gaya",
+   "evidence_groups": [
+    [
+     "sbco-1979:s13",
+     "sbco-1979:s12"
+    ]
+   ]
+  },
+  {
+   "id": "M-late_possession-4",
+   "scenario": "late_possession",
+   "form": "ur",
+   "question": "بلڈر نے وقت پر فلیٹ نہیں دیا",
+   "evidence_groups": [
+    [
+     "sbco-1979:s13",
+     "sbco-1979:s12"
+    ]
+   ]
+  },
+  {
+   "id": "M-late_possession-5",
+   "scenario": "late_possession",
+   "form": "mixed",
+   "question": "Builder possession delay kar raha hai, remedy kya hai?",
+   "evidence_groups": [
+    [
+     "sbco-1979:s13",
+     "sbco-1979:s12"
+    ]
+   ]
+  },
+  {
+   "id": "M-late_possession-6",
+   "scenario": "late_possession",
+   "form": "incomplete",
+   "question": "builder flat late",
+   "evidence_groups": [
+    [
+     "sbco-1979:s13",
+     "sbco-1979:s12"
+    ]
+   ]
+  },
+  {
+   "id": "M-property_tax-1",
+   "scenario": "property_tax",
+   "form": "en",
+   "question": "What yearly tax is charged on a house?",
+   "evidence_groups": [
+    [
+     "uipt-1958:s3"
+    ]
+   ]
+  },
+  {
+   "id": "M-property_tax-2",
+   "scenario": "property_tax",
+   "form": "roman-ur",
+   "question": "Makan par saalana tax kis qanoon se lagta hai?",
+   "evidence_groups": [
+    [
+     "uipt-1958:s3"
+    ]
+   ]
+  },
+  {
+   "id": "M-property_tax-3",
+   "scenario": "property_tax",
+   "form": "ur",
+   "question": "مکان پر سالانہ پراپرٹی ٹیکس کیسے لگتا ہے؟",
+   "evidence_groups": [
+    [
+     "uipt-1958:s3"
+    ]
+   ]
+  },
+  {
+   "id": "M-property_tax-4",
+   "scenario": "property_tax",
+   "form": "mixed",
+   "question": "Ghar ka property tax kis basis par?",
+   "evidence_groups": [
+    [
+     "uipt-1958:s3"
+    ]
+   ]
+  },
+  {
+   "id": "M-property_tax-5",
+   "scenario": "property_tax",
+   "form": "incomplete",
+   "question": "makan saalana tax",
+   "evidence_groups": [
+    [
+     "uipt-1958:s3"
+    ]
+   ]
+  },
+  {
+   "id": "M-tenant_police-1",
+   "scenario": "tenant_police",
+   "form": "en",
+   "question": "Do I have to tell the police about my new tenant?",
+   "evidence_groups": [
+    [
+     "temporary-residents-act-2015:s3",
+     "temporary-residents-act-2015:s11"
+    ]
+   ]
+  },
+  {
+   "id": "M-tenant_police-2",
+   "scenario": "tenant_police",
+   "form": "roman-ur",
+   "question": "Kirayadar ki ittila thane mein deni zaroori hai?",
+   "evidence_groups": [
+    [
+     "temporary-residents-act-2015:s3",
+     "temporary-residents-act-2015:s11"
+    ]
+   ]
+  },
+  {
+   "id": "M-tenant_police-3",
+   "scenario": "tenant_police",
+   "form": "roman-ur",
+   "question": "kirayedaar ka police mai indraj na karwaya to saza",
+   "evidence_groups": [
+    [
+     "temporary-residents-act-2015:s3",
+     "temporary-residents-act-2015:s11"
+    ]
+   ]
+  },
+  {
+   "id": "M-tenant_police-4",
+   "scenario": "tenant_police",
+   "form": "ur",
+   "question": "کیا کرایہ دار کی اطلاع تھانے میں دینا ضروری ہے؟",
+   "evidence_groups": [
+    [
+     "temporary-residents-act-2015:s3",
+     "temporary-residents-act-2015:s11"
+    ]
+   ]
+  },
+  {
+   "id": "M-tenant_police-5",
+   "scenario": "tenant_police",
+   "form": "mixed",
+   "question": "Tenant ki information police ko dena must hai?",
+   "evidence_groups": [
+    [
+     "temporary-residents-act-2015:s3",
+     "temporary-residents-act-2015:s11"
+    ]
+   ]
+  },
+  {
+   "id": "M-tenant_police-6",
+   "scenario": "tenant_police",
+   "form": "incomplete",
+   "question": "kirayedar thana form",
+   "evidence_groups": [
+    [
+     "temporary-residents-act-2015:s3",
+     "temporary-residents-act-2015:s11"
+    ]
+   ]
+  }
+ ]
+}

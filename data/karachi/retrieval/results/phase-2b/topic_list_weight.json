@@ -1,0 +1,118 @@
+{
+ "chosen": "(0.5, 0.3)",
+ "note": "Words and meaning of the topic list. No reranker.",
+ "choices": {
+  "fitted": {
+   "development as unseen": {
+    "n": 167,
+    "instrument_hit5": 0.7665,
+    "provision_hit5": 0.5629,
+    "recall10": 0.6627,
+    "mrr": 0.4361
+   },
+   "synthetic, topics that the list knows": {
+    "n": 61,
+    "instrument_hit5": 0.7213,
+    "provision_hit5": 0.623,
+    "recall10": 0.7377,
+    "mrr": 0.5675
+   }
+  },
+  "(0.3, 0.2)": {
+   "development as unseen": {
+    "n": 167,
+    "instrument_hit5": 0.7665,
+    "provision_hit5": 0.5988,
+    "recall10": 0.6627,
+    "mrr": 0.4589
+   },
+   "synthetic, topics that the list knows": {
+    "n": 61,
+    "instrument_hit5": 0.8197,
+    "provision_hit5": 0.7541,
+    "recall10": 0.8197,
+    "mrr": 0.642
+   }
+  },
+  "(0.5, 0.3)": {
+   "development as unseen": {
+    "n": 167,
+    "instrument_hit5": 0.7605,
+    "provision_hit5": 0.5988,
+    "recall10": 0.6537,
+    "mrr": 0.4537
+   },
+   "synthetic, topics that the list knows": {
+    "n": 61,
+    "instrument_hit5": 0.8689,
+    "provision_hit5": 0.7705,
+    "recall10": 0.8361,
+    "mrr": 0.6823
+   }
+  },
+  "(0.5, 0.6)": {
+   "development as unseen": {
+    "n": 167,
+    "instrument_hit5": 0.7485,
+    "provision_hit5": 0.5928,
+    "recall10": 0.6297,
+    "mrr": 0.4484
+   },
+   "synthetic, topics that the list knows": {
+    "n": 61,
+    "instrument_hit5": 0.8525,
+    "provision_hit5": 0.7705,
+    "recall10": 0.8689,
+    "mrr": 0.7453
+   }
+  },
+  "(0.8, 0.4)": {
+   "development as unseen": {
+    "n": 167,
+    "instrument_hit5": 0.7305,
+    "provision_hit5": 0.5749,
+    "recall10": 0.6277,
+    "mrr": 0.4402
+   },
+   "synthetic, topics that the list knows": {
+    "n": 61,
+    "instrument_hit5": 0.8689,
+    "provision_hit5": 0.7705,
+    "recall10": 0.8525,
+    "mrr": 0.7441
+   }
+  },
+  "(0.8, 0.8)": {
+   "development as unseen": {
+    "n": 167,
+    "instrument_hit5": 0.7186,
+    "provision_hit5": 0.5509,
+    "recall10": 0.6178,
+    "mrr": 0.4242
+   },
+   "synthetic, topics that the list knows": {
+    "n": 61,
+    "instrument_hit5": 0.8525,
+    "provision_hit5": 0.7705,
+    "recall10": 0.8689,
+    "mrr": 0.7414
+   }
+  },
+  "(1.2, 1.0)": {
+   "development as unseen": {
+    "n": 167,
+    "instrument_hit5": 0.6946,
+    "provision_hit5": 0.515,
+    "recall10": 0.5858,
+    "mrr": 0.3954
+   },
+   "synthetic, topics that the list knows": {
+    "n": 61,
+    "instrument_hit5": 0.8525,
+    "provision_hit5": 0.7541,
+    "recall10": 0.8525,
+    "mrr": 0.7279
+   }
+  }
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "schema_version": 1,
+ "origin": "SYNTHETIC_AI",
+ "note": "Every question names an authority. They measure whether laws made for another area reach the first five results, and whether a law of the named area does. They are not labelled with provisions.",
+ "questions": [
+  {
+   "id": "J-1",
+   "declared": "CLIFTON_CANTONMENT",
+   "question": "Cantonment Board Clifton sent me a notice about an extra floor. What rules apply?",
+   "laws_of_the_area": [
+    "CANTONMENTS",
+    "CLIFTON_CANTONMENT",
+    "DHA_KARACHI"
+   ]
+  },
+  {
+   "id": "J-2",
+   "declared": "CANTONMENTS",
+   "question": "Do I need permission to build a house in a cantonment?",
+   "laws_of_the_area": [
+    "CANTONMENTS"
+   ]
+  },
+  {
+   "id": "J-3",
+   "declared": "CANTONMENTS",
+   "question": "My tenant in the cantonment does not pay rent. How can I evict him?",
+   "laws_of_the_area": [
+    "CANTONMENTS"
+   ]
+  },
+  {
+   "id": "J-4",
+   "declared": "CANTONMENTS",
+   "question": "What tax does the cantonment board take on my house?",
+   "laws_of_the_area": [
+    "CANTONMENTS"
+   ]
+  },
+  {
+   "id": "J-5",
+   "declared": "CANTONMENTS",
+   "question": "The cantonment board wants to demolish my wall. Can I appeal?",
+   "laws_of_the_area": [
+    "CANTONMENTS"
+   ]
+  },
+  {
+   "id": "J-6",
+   "declared": "CANTONMENTS",
+   "question": "Cantt area mein ghar banane ki ijazat kaun deta hai?",
+   "laws_of_the_area": [
+    "CANTONMENTS"
+   ]
+  },
+  {
+   "id": "J-7",
+   "declared": "CANTONMENTS",
+   "question": "Can I open a shop in my house inside Malir Cantonment?",
+   "laws_of_the_area": [
+    "CANTONMENTS"
+   ]
+  },
+  {
+   "id": "J-8",
+   "declared": "DHA_KARACHI",
+   "question": "How high can I build on my DHA plot?",
+   "laws_of_the_area": [
+    "DHA_KARACHI"
+   ]
+  },
+  {
+   "id": "J-9",
+   "declared": "DHA_KARACHI",
+   "question": "What papers does DHA want for the transfer of a plot after a death?",
+   "laws_of_the_area": [
+    "DHA_KARACHI"
+   ]
+  },
+  {
+   "id": "J-10",
+   "declared": "DHA_KARACHI",
+   "question": "DHA mein basement ki ijazat hai?",
+   "laws_of_the_area": [
+    "DHA_KARACHI"
+   ]
+  },
+  {
+   "id": "J-11",
+   "declared": "DHA_CITY",
+   "question": "Which building rules apply in DHA City Karachi?",
+   "laws_of_the_area": [
+    "DHA_CITY"
+   ]
+  },
+  {
+   "id": "J-12",
+   "declared": "DHA_KARACHI",
+   "question": "What are the parking rules for a commercial building in DHA?",
+   "laws_of_the_area": [
+    "DHA_KARACHI"
+   ]
+  },
+  {
+   "id": "J-13",
+   "declared": "SBCA_AREA",
+   "question": "SBCA refused my building plan. Where can I appeal?",
+   "laws_of_the_area": [
+    "SINDH",
+    "KARACHI",
+    "KARACHI_EXCEPT_CANTONMENTS"
+   ]
+  },
+  {
+   "id": "J-14",
+   "declared": "SBCA_AREA",
+   "question": "How many floors does SBCA allow on 240 yards?",
+   "laws_of_the_area": [
+    "SINDH",
+    "KARACHI",
+    "KARACHI_EXCEPT_CANTONMENTS"
+   ]
+  },
+  {
+   "id": "J-15",
+   "declared": "KDA_AREA",
+   "question": "How do I get my KDA lease renewed?",
+   "laws_of_the_area": [
+    "KDA_AREA",
+    "SINDH",
+    "KARACHI"
+   ]
+  },
+  {
+   "id": "J-16",
+   "declared": "RAILWAY_LAND",
+   "question": "Can I get a lease for a house on railway land?",
+   "laws_of_the_area": [
+    "RAILWAY_LAND",
+    "PAKISTAN"
+   ]
+  }
+ ]
+}

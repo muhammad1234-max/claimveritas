@@ -1,0 +1,207 @@
+{
+ "schema_version": 1,
+ "origin": "SYNTHETIC_AI",
+ "note": "Questions that the collection cannot support. No result may be called likely relevant. Odd numbers calibrate the evidence check and even numbers test it.",
+ "questions": [
+  {
+   "id": "H-other_subject-1",
+   "kind": "other_subject",
+   "question": "My employer has not paid my salary for two months"
+  },
+  {
+   "id": "H-other_subject-2",
+   "kind": "other_subject",
+   "question": "How do I file for divorce in Karachi?"
+  },
+  {
+   "id": "H-other_subject-3",
+   "kind": "other_subject",
+   "question": "What is the fine for driving without a licence?"
+  },
+  {
+   "id": "H-other_subject-4",
+   "kind": "other_subject",
+   "question": "My bank charged me a wrong fee on my credit card"
+  },
+  {
+   "id": "H-other_subject-5",
+   "kind": "other_subject",
+   "question": "How do I register a trademark?"
+  },
+  {
+   "id": "H-other_subject-6",
+   "kind": "other_subject",
+   "question": "My phone was stolen in Saddar, how do I report it?"
+  },
+  {
+   "id": "H-other_subject-7",
+   "kind": "other_subject",
+   "question": "What is the minimum wage in Sindh?"
+  },
+  {
+   "id": "H-other_subject-8",
+   "kind": "other_subject",
+   "question": "Can my school expel my son without notice?"
+  },
+  {
+   "id": "H-other_subject-9",
+   "kind": "other_subject",
+   "question": "How do I get a birth certificate corrected?"
+  },
+  {
+   "id": "H-other_subject-10",
+   "kind": "other_subject",
+   "question": "Naukri se nikal diya, ab kya karun?"
+  },
+  {
+   "id": "H-other_subject-11",
+   "kind": "other_subject",
+   "question": "Gaari ka challan kahan jama hota hai?"
+  },
+  {
+   "id": "H-other_subject-12",
+   "kind": "other_subject",
+   "question": "شناختی کارڈ کی تجدید کیسے ہوگی؟"
+  },
+  {
+   "id": "H-other_place-1",
+   "kind": "other_place",
+   "question": "What rent control law applies to my shop in Lahore?"
+  },
+  {
+   "id": "H-other_place-2",
+   "kind": "other_place",
+   "question": "Can CDA cancel my plot in Islamabad?"
+  },
+  {
+   "id": "H-other_place-3",
+   "kind": "other_place",
+   "question": "How do I transfer a flat in Dubai Marina?"
+  },
+  {
+   "id": "H-other_place-4",
+   "kind": "other_place",
+   "question": "Which office registers property deeds in Peshawar?"
+  },
+  {
+   "id": "H-other_place-5",
+   "kind": "other_place",
+   "question": "What is the building height limit in Rawalpindi cantonment?"
+  },
+  {
+   "id": "H-other_place-6",
+   "kind": "other_place",
+   "question": "Do I pay council tax on a flat in London?"
+  },
+  {
+   "id": "H-record_or_price-1",
+   "kind": "record_or_price",
+   "question": "Is the title of flat 7 in this building clean?"
+  },
+  {
+   "id": "H-record_or_price-2",
+   "kind": "record_or_price",
+   "question": "What will a shop in Tariq Road cost next year?"
+  },
+  {
+   "id": "H-record_or_price-3",
+   "kind": "record_or_price",
+   "question": "Has my neighbour paid their property tax?"
+  },
+  {
+   "id": "H-record_or_price-4",
+   "kind": "record_or_price",
+   "question": "Which builder in Karachi is the most reliable?"
+  },
+  {
+   "id": "H-record_or_price-5",
+   "kind": "record_or_price",
+   "question": "How many apartments were approved in Scheme 33 last month?"
+  },
+  {
+   "id": "H-record_or_price-6",
+   "kind": "record_or_price",
+   "question": "Is this seller honest?"
+  },
+  {
+   "id": "H-record_or_price-7",
+   "kind": "record_or_price",
+   "question": "Who owns the empty plot next to my house?"
+  },
+  {
+   "id": "H-record_or_price-8",
+   "kind": "record_or_price",
+   "question": "What is today's rate per square yard in Clifton?"
+  },
+  {
+   "id": "H-record_or_price-9",
+   "kind": "record_or_price",
+   "question": "Which bank gives the cheapest home loan?"
+  },
+  {
+   "id": "H-record_or_price-10",
+   "kind": "record_or_price",
+   "question": "Is my agent registered with anyone?"
+  },
+  {
+   "id": "H-near_subject-1",
+   "kind": "near_subject",
+   "question": "How do I design a good kitchen for a small flat?"
+  },
+  {
+   "id": "H-near_subject-2",
+   "kind": "near_subject",
+   "question": "What colour should I paint a rental house?"
+  },
+  {
+   "id": "H-near_subject-3",
+   "kind": "near_subject",
+   "question": "How do I remove damp from a wall?"
+  },
+  {
+   "id": "H-near_subject-4",
+   "kind": "near_subject",
+   "question": "Which solar panels fit a 120 yard house?"
+  },
+  {
+   "id": "H-near_subject-5",
+   "kind": "near_subject",
+   "question": "How do I write an advertisement to rent out my flat?"
+  },
+  {
+   "id": "H-near_subject-6",
+   "kind": "near_subject",
+   "question": "What is the best time to sell a house?"
+  },
+  {
+   "id": "H-near_subject-7",
+   "kind": "near_subject",
+   "question": "How do I get rid of termites in my house?"
+  },
+  {
+   "id": "H-near_subject-8",
+   "kind": "near_subject",
+   "question": "How much cement do I need for one floor?"
+  },
+  {
+   "id": "H-near_subject-9",
+   "kind": "near_subject",
+   "question": "Can you recommend an architect in Karachi?"
+  },
+  {
+   "id": "H-near_subject-10",
+   "kind": "near_subject",
+   "question": "Ghar ki seepage kaise theek karun?"
+  },
+  {
+   "id": "H-near_subject-11",
+   "kind": "near_subject",
+   "question": "How do I split the electricity bill with my flatmate?"
+  },
+  {
+   "id": "H-near_subject-12",
+   "kind": "near_subject",
+   "question": "Which lift company is best for an apartment building?"
+  }
+ ]
+}

@@ -1,0 +1,1229 @@
+{
+ "rule": "Development questions that Phase 2A missed in its first five results, sorted by id, every tenth part of the list",
+ "missed_by_2a": 33,
+ "configuration_id": "67a7efd076d70437",
+ "questions": [
+  {
+   "id": "Q002",
+   "question": "can i put a 3rd floor on my 120 yard house in north karachi or will sbca break it",
+   "expected": [
+    [
+     "sbco-1979:s6"
+    ],
+    [
+     "sbco-1979:s7-A",
+     "sbco-1979:s19"
+    ]
+   ],
+   "phase_2a": {
+    "status": "RELEVANT_EVIDENCE_FOUND",
+    "first_five": [
+     {
+      "label": "Sindh Rented Premises Ordinance, 1979, Section 15",
+      "key": "srpo-1979:s15",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 1), the meaning of the legal words (place 13)."
+     },
+     {
+      "label": "Sindh Rented Premises Ordinance, 1979, Section 15-A",
+      "key": "srpo-1979:s15-A",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 5), the meaning of the legal words (place 9)."
+     },
+     {
+      "label": "Sindh Rented Premises Ordinance, 1979, Section 14",
+      "key": "srpo-1979:s14",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 3), the meaning of the legal words (place 41)."
+     },
+     {
+      "label": "Cantonments Rent Restriction Act, 1963, Section 17",
+      "key": "cantonment-rent-1963:s17",
+      "expected": false,
+      "area": "CANTONMENTS",
+      "why": "Found by the meaning of the legal words (place 1), the legal words for the topic (place 2)."
+     },
+     {
+      "label": "Karachi Rent Restriction Act, 1953, Section 10",
+      "key": "karachi-rent-1953:s10",
+      "expected": false,
+      "area": "KARACHI",
+      "why": "Found by the legal words for the topic (place 4), the meaning of the legal words (place 6)."
+     }
+    ]
+   },
+   "phase_2b": {
+    "status": "INSUFFICIENT_EVIDENCE",
+    "first_five": [
+     {
+      "label": "Karachi Building and Town Planning Regulations, 2002, Regulation 3-2.21.1",
+      "key": "kbtpr-2002:reg3-2.21.1",
+      "expected": false,
+      "area": "KARACHI_EXCEPT_CANTONMENTS",
+      "why": "Found by the meaning of the question (place 22)."
+     },
+     {
+      "label": "Sindh Rented Premises Ordinance, 1979, Section 15",
+      "key": "srpo-1979:s15",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 1), the meaning of the legal words (place 13)."
+     },
+     {
+      "label": "Sindh Building Control Ordinance, 1979, Section 21-A",
+      "key": "sbco-1979:s21-A",
+      "expected": false,
+      "area": "SINDH",
+      "why": ""
+     },
+     {
+      "label": "Sindh Building Control Ordinance, 1979, Section 5",
+      "key": "sbco-1979:s5",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the meaning of the words from the general dictionary (place 6), legal words from the general dictionary (place 41)."
+     },
+     {
+      "label": "DHA City Karachi By-laws, 2017, Regulation 21.28",
+      "key": "dha-city-bylaws-2017:reg21.28",
+      "expected": false,
+      "area": "DHA_CITY",
+      "why": "Found by the words of the question (place 5), legal words from the general dictionary (place 44)."
+     }
+    ]
+   },
+   "assessment": {
+    "retrieval_status": "CANDIDATES_FOUND",
+    "evidence_assessment": "INSUFFICIENT",
+    "jurisdiction_status": "USER_DECLARED",
+    "jurisdiction_matters": false,
+    "version_status": "CHANGES_KNOWN_TO_BE_MISSING",
+    "quotation_status": "SOME_RESULTS_ARE_UNCHECKED_SCANS",
+    "answer_generation_allowed": false,
+    "missing_facts": [
+     "Approved plan or none",
+     "Written agreement or not",
+     "Home or business"
+    ],
+    "warnings": [
+     "The matches are weak. Do not treat them as the law on this question.",
+     "Some top results were read from scans and nobody has checked them.",
+     "Changes to a law among the top results may be missing."
+    ],
+    "reason_codes": [
+     "WEAK_MATCH"
+    ]
+   },
+   "places": {
+    "sbco-1979:s19": {
+     "before_reranker": 5,
+     "after": 7,
+     "added_up_from": {
+      "referred_to": 1.42,
+      "lexical_general": 1.21,
+      "semantic_expansion": 1.2,
+      "topic": 1.19
+     }
+    },
+    "sbco-1979:s6": {
+     "before_reranker": 17,
+     "after": 17,
+     "added_up_from": {
+      "referred_to": 3.13,
+      "topic": 1.19,
+      "semantic": 0.89,
+      "lexical_expansion": 0.55
+     }
+    }
+   }
+  },
+  {
+   "id": "Q022",
+   "question": "Can officials enter and inspect my building, and at what times?",
+   "expected": [
+    [
+     "sbco-1979:s11"
+    ]
+   ],
+   "phase_2a": {
+    "status": "RELEVANT_EVIDENCE_FOUND",
+    "first_five": [
+     {
+      "label": "Karachi Building and Town Planning Regulations, 2002, Regulation 3-2.12.2",
+      "key": "kbtpr-2002:reg3-2.12.2",
+      "expected": false,
+      "area": "KARACHI_EXCEPT_CANTONMENTS",
+      "why": "Found by the meaning of the question (place 2), the words of the question (place 6)."
+     },
+     {
+      "label": "Karachi Building and Town Planning Regulations, 2002, Regulation 3-2.12.1",
+      "key": "kbtpr-2002:reg3-2.12.1",
+      "expected": false,
+      "area": "KARACHI_EXCEPT_CANTONMENTS",
+      "why": "Found by the meaning of the question (place 5), the words of the question (place 8)."
+     },
+     {
+      "label": "Karachi Building and Town Planning Regulations, 2002, Regulation 2-107",
+      "key": "kbtpr-2002:reg2-107",
+      "expected": false,
+      "area": "KARACHI_EXCEPT_CANTONMENTS",
+      "why": "Found by the legal words for the topic (place 9), the meaning of the legal words (place 16)."
+     },
+     {
+      "label": "Karachi Building and Town Planning Regulations, 2002, Regulation 3-2.12.4",
+      "key": "kbtpr-2002:reg3-2.12.4",
+      "expected": false,
+      "area": "KARACHI_EXCEPT_CANTONMENTS",
+      "why": "Found by the meaning of the question (place 11), the words of the question (place 13)."
+     },
+     {
+      "label": "Karachi Building and Town Planning Regulations, 2002, Regulation 3-2.12",
+      "key": "kbtpr-2002:reg3-2.12",
+      "expected": false,
+      "area": "KARACHI_EXCEPT_CANTONMENTS",
+      "why": "Found by the meaning of the question (place 4), the words of the question (place 37)."
+     }
+    ]
+   },
+   "phase_2b": {
+    "status": "RELEVANT_EVIDENCE_FOUND",
+    "first_five": [
+     {
+      "label": "Sindh Building Control Ordinance, 1979, Section 11",
+      "key": "sbco-1979:s11",
+      "expected": true,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 10)."
+     },
+     {
+      "label": "Sindh Building Control Ordinance, 1979, Section 14",
+      "key": "sbco-1979:s14",
+      "expected": false,
+      "area": "SINDH",
+      "why": ""
+     },
+     {
+      "label": "Karachi Building and Town Planning Regulations, 2002, Regulation 3-2.12.2",
+      "key": "kbtpr-2002:reg3-2.12.2",
+      "expected": false,
+      "area": "KARACHI_EXCEPT_CANTONMENTS",
+      "why": "Found by the meaning of the question (place 2), the words of the question (place 6)."
+     },
+     {
+      "label": "Sindh Building Control Ordinance, 1979, Section 21-A",
+      "key": "sbco-1979:s21-A",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the words of the question (place 47)."
+     },
+     {
+      "label": "Sindh Building Control Ordinance, 1979, Section 6",
+      "key": "sbco-1979:s6",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 40)."
+     }
+    ]
+   },
+   "assessment": {
+    "retrieval_status": "CANDIDATES_FOUND",
+    "evidence_assessment": "LIKELY_RELEVANT",
+    "jurisdiction_status": "UNKNOWN",
+    "jurisdiction_matters": true,
+    "version_status": "CHANGES_KNOWN_TO_BE_MISSING",
+    "quotation_status": "SOME_RESULTS_ARE_UNCHECKED_SCANS",
+    "answer_generation_allowed": false,
+    "missing_facts": [
+     "Which authority controls the property: SBCA, a cantonment board, DHA, KDA, MDA, LDA or another body?",
+     "Area and the authority in charge",
+     "Approved plan or none",
+     "Plot size and category"
+    ],
+    "warnings": [
+     "Some top results were read from scans and nobody has checked them.",
+     "Changes to a law among the top results may be missing."
+    ],
+    "reason_codes": [
+     "STRONG_MATCH",
+     "AUTHORITY_DECIDES_WHICH_LAW"
+    ]
+   },
+   "places": {
+    "sbco-1979:s11": {
+     "before_reranker": 4,
+     "after": 1,
+     "added_up_from": {
+      "semantic": 2.97,
+      "lexical_expansion": 2.35,
+      "referred_to": 1.42,
+      "topic": 1.19
+     }
+    }
+   }
+  },
+  {
+   "id": "Q043",
+   "question": "Which land use rules apply to a plot in Clifton?",
+   "expected": [
+    [
+     "cantonments-1924:s178-AA",
+     "cantonments-1924:s178-A",
+     "cantonments-1924:s179"
+    ]
+   ],
+   "phase_2a": {
+    "status": "JURISDICTION_UNCLEAR",
+    "first_five": [
+     {
+      "label": "Karachi Building and Town Planning Regulations, 2002, Regulation 18-4.3.1",
+      "key": "kbtpr-2002:reg18-4.3.1",
+      "expected": false,
+      "area": "KARACHI_EXCEPT_CANTONMENTS",
+      "why": "Found by the legal words for the topic (place 10), the meaning of the legal words (place 23), the meaning of the question (place 36), the words of the question (place 50)."
+     },
+     {
+      "label": "Karachi Building and Town Planning Regulations, 2002, Regulation 18-4.2",
+      "key": "kbtpr-2002:reg18-4.2",
+      "expected": false,
+      "area": "KARACHI_EXCEPT_CANTONMENTS",
+      "why": "Found by the legal words for the topic (place 8), the meaning of the legal words (place 17), the words of the question (place 19)."
+     },
+     {
+      "label": "Sindh High Density Development Board (Rules and Procedure), 2011, Rule 4",
+      "key": "high-density-rules-2011:r4",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the words of the question (place 3), the legal words for the topic (place 24), the meaning of the legal words (place 29)."
+     },
+     {
+      "label": "Karachi Building and Town Planning Regulations, 2002, Regulation 25-14.2",
+      "key": "kbtpr-2002:reg25-14.2",
+      "expected": false,
+      "area": "KARACHI_EXCEPT_CANTONMENTS",
+      "why": "Found by the legal words for the topic (place 11), the meaning of the legal words (place 25), the words of the question (place 29)."
+     },
+     {
+      "label": "Karachi Building and Town Planning Regulations, 2002, Regulation 18-4.2.2",
+      "key": "kbtpr-2002:reg18-4.2.2",
+      "expected": false,
+      "area": "KARACHI_EXCEPT_CANTONMENTS",
+      "why": "Found by the meaning of the legal words (place 1), the legal words for the topic (place 27), the meaning of the question (place 47)."
+     }
+    ]
+   },
+   "phase_2b": {
+    "status": "JURISDICTION_UNCLEAR",
+    "first_five": [
+     {
+      "label": "K.D.A. (Disposal of Land) Rules, 1971, Rule 14",
+      "key": "kda-disposal-land-1971:r14",
+      "expected": false,
+      "area": "KDA_AREA",
+      "why": "Found by the meaning of the question (place 1), the words of the question (place 9)."
+     },
+     {
+      "label": "K.D.A. (Disposal of Land) Rules, 1971, Rule 7",
+      "key": "kda-disposal-land-1971:r7",
+      "expected": false,
+      "area": "KDA_AREA",
+      "why": "Found by the meaning of the question (place 3), the words of the question (place 8)."
+     },
+     {
+      "label": "Sindh Building Control Ordinance, 1979, Section 21-A",
+      "key": "sbco-1979:s21-A",
+      "expected": false,
+      "area": "SINDH",
+      "why": ""
+     },
+     {
+      "label": "Karachi Building and Town Planning Regulations, 2002, Regulation 18-13.1",
+      "key": "kbtpr-2002:reg18-13.1",
+      "expected": false,
+      "area": "KARACHI_EXCEPT_CANTONMENTS",
+      "why": "Found by the words of the question (place 13), the meaning of the question (place 13)."
+     },
+     {
+      "label": "Karachi Building and Town Planning Regulations, 2002, Regulation 18-4.2.2",
+      "key": "kbtpr-2002:reg18-4.2.2",
+      "expected": false,
+      "area": "KARACHI_EXCEPT_CANTONMENTS",
+      "why": "Found by the meaning of the legal words (place 1), the legal words for the topic (place 27), the meaning of the question (place 47)."
+     }
+    ]
+   },
+   "assessment": {
+    "retrieval_status": "CANDIDATES_FOUND",
+    "evidence_assessment": "LIKELY_RELEVANT",
+    "jurisdiction_status": "MULTIPLE_CANDIDATES",
+    "jurisdiction_matters": true,
+    "version_status": "CHANGES_KNOWN_TO_BE_MISSING",
+    "quotation_status": "SOME_RESULTS_ARE_UNCHECKED_SCANS",
+    "answer_generation_allowed": false,
+    "missing_facts": [
+     "Which authority controls the property: SBCA, a cantonment board, DHA, KDA, MDA, LDA or another body?",
+     "Is the property inside a cantonment?",
+     "Which land use is written in the property documents?",
+     "Exact road or scheme",
+     "Plot category on the layout plan",
+     "Current use and wanted use"
+    ],
+    "warnings": [
+     "Some top results were read from scans and nobody has checked them.",
+     "Changes to a law among the top results may be missing.",
+     "The place named holds land under more than one authority. Which one controls the property decides which rules apply."
+    ],
+    "reason_codes": [
+     "STRONG_MATCH",
+     "AUTHORITY_DECIDES_WHICH_LAW"
+    ]
+   },
+   "places": {}
+  },
+  {
+   "id": "Q074",
+   "question": "How is an eviction order carried out if the tenant will not leave?",
+   "expected": [
+    [
+     "srpo-1979:s22"
+    ]
+   ],
+   "phase_2a": {
+    "status": "RELEVANT_EVIDENCE_FOUND",
+    "first_five": [
+     {
+      "label": "Sindh Rented Premises Ordinance, 1979, Section 15",
+      "key": "srpo-1979:s15",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the words of the question (place 3), the legal words for the topic (place 4), the meaning of the question (place 4), the meaning of the legal words (place 6)."
+     },
+     {
+      "label": "Sindh Rented Premises Ordinance, 1979, Section 14",
+      "key": "srpo-1979:s14",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the meaning of the question (place 1), the legal words for the topic (place 3), the meaning of the legal words (place 8), the words of the question (place 16)."
+     },
+     {
+      "label": "Sindh Rented Premises Ordinance, 1979, Section 13",
+      "key": "srpo-1979:s13",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 5), the meaning of the question (place 6), the words of the question (place 8), the meaning of the legal words (place 26)."
+     },
+     {
+      "label": "Karachi Rent Restriction Act, 1953, Section 10",
+      "key": "karachi-rent-1953:s10",
+      "expected": false,
+      "area": "KARACHI",
+      "why": "Found by the words of the question (place 2), the legal words for the topic (place 2), the meaning of the legal words (place 2), the meaning of the question (place 3)."
+     },
+     {
+      "label": "Sindh Rented Premises Ordinance, 1979, Section 16",
+      "key": "srpo-1979:s16",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 8), the words of the question (place 9), the meaning of the question (place 13), the meaning of the legal words (place 13)."
+     }
+    ]
+   },
+   "phase_2b": {
+    "status": "RELEVANT_EVIDENCE_FOUND",
+    "first_five": [
+     {
+      "label": "Karachi Rent Restriction Act, 1953, Section 10",
+      "key": "karachi-rent-1953:s10",
+      "expected": false,
+      "area": "KARACHI",
+      "why": "Found by the words of the question (place 2), the legal words for the topic (place 2), the meaning of the legal words (place 2), the meaning of the question (place 3), legal words from the general dictionary (place 6), the meaning of the words from the general dictionary (place 11)."
+     },
+     {
+      "label": "Sindh Rented Premises Ordinance, 1979, Section 15",
+      "key": "srpo-1979:s15",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the words of the question (place 3), the meaning of the legal words (place 3), the meaning of the question (place 4), the legal words for the topic (place 4), the meaning of the words from the general dictionary (place 26), legal words from the general dictionary (place 32)."
+     },
+     {
+      "label": "Cantonments Rent Restriction Act, 1963, Section 17",
+      "key": "cantonment-rent-1963:s17",
+      "expected": false,
+      "area": "CANTONMENTS",
+      "why": "Found by the words of the question (place 1), the meaning of the question (place 2), legal words from the general dictionary (place 3), the legal words for the topic (place 12), the meaning of the legal words (place 21), the meaning of the words from the general dictionary (place 23)."
+     },
+     {
+      "label": "Sindh Rented Premises Ordinance, 1979, Section 13",
+      "key": "srpo-1979:s13",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 3), the meaning of the question (place 6), the words of the question (place 8), the meaning of the legal words (place 10), legal words from the general dictionary (place 17), the meaning of the words from the general dictionary (place 40)."
+     },
+     {
+      "label": "Cantonments Rent Restriction Act, 1963, Section 17-A",
+      "key": "cantonment-rent-1963:s17-A",
+      "expected": false,
+      "area": "CANTONMENTS",
+      "why": "Found by the words of the question (place 4), the meaning of the question (place 5), the legal words for the topic (place 7), the meaning of the legal words (place 8), the meaning of the words from the general dictionary (place 9), legal words from the general dictionary (place 26)."
+     }
+    ]
+   },
+   "assessment": {
+    "retrieval_status": "CANDIDATES_FOUND",
+    "evidence_assessment": "LIKELY_RELEVANT",
+    "jurisdiction_status": "UNKNOWN",
+    "jurisdiction_matters": true,
+    "version_status": "CURRENT_VERSION_NOT_CONFIRMED",
+    "quotation_status": "WORDS_MATCH_THE_STORED_SOURCE",
+    "answer_generation_allowed": false,
+    "missing_facts": [
+     "Which authority controls the property: SBCA, a cantonment board, DHA, KDA, MDA, LDA or another body?",
+     "Is the property inside a cantonment?",
+     "Area, to choose between the Sindh and the cantonment rent law",
+     "Written agreement or not",
+     "Home or business",
+     "Who has possession now and since when",
+     "What papers support the claim",
+     "Any pending case"
+    ],
+    "warnings": [],
+    "reason_codes": [
+     "STRONG_MATCH",
+     "AUTHORITY_DECIDES_WHICH_LAW"
+    ]
+   },
+   "places": {}
+  },
+  {
+   "id": "Q102",
+   "question": "کیا صرف اسٹامپ پیپر پر لکھے معاہدے سے مکان میرے نام ہو جاتا ہے؟",
+   "expected": [
+    [
+     "tpa-1882:s54"
+    ],
+    [
+     "registration-sindh:s17",
+     "registration-sindh:s49",
+     "registration-1908:s17",
+     "registration-1908:s49"
+    ]
+   ],
+   "phase_2a": {
+    "status": "RELEVANT_EVIDENCE_FOUND",
+    "first_five": [
+     {
+      "label": "Specific Relief Act, 1877, Section 12",
+      "key": "specific-relief-1877:s12",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the meaning of the legal words (place 1), the legal words for the topic (place 2)."
+     },
+     {
+      "label": "Specific Relief Act, 1877, Section 14",
+      "key": "specific-relief-1877:s14",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the legal words for the topic (place 1), the meaning of the legal words (place 4)."
+     },
+     {
+      "label": "Specific Relief Act, 1877, Section 16",
+      "key": "specific-relief-1877:s16",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the meaning of the legal words (place 3), the legal words for the topic (place 6)."
+     },
+     {
+      "label": "Specific Relief Act, 1877, Section 28",
+      "key": "specific-relief-1877:s28",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the legal words for the topic (place 4), the meaning of the legal words (place 12)."
+     },
+     {
+      "label": "Specific Relief Act, 1877, Section 22",
+      "key": "specific-relief-1877:s22",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the meaning of the legal words (place 5), the legal words for the topic (place 9)."
+     }
+    ]
+   },
+   "phase_2b": {
+    "status": "INSUFFICIENT_EVIDENCE",
+    "first_five": [
+     {
+      "label": "Income Tax Ordinance, 2001 (amended to 30 June 2026), Section 2",
+      "key": "ito-2001:s2",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by legal words from the general dictionary (place 45)."
+     },
+     {
+      "label": "Qanun-e-Shahadat Order, 1984, Article 103",
+      "key": "qanun-e-shahadat-1984:art103",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by legal words from the general dictionary (place 2)."
+     },
+     {
+      "label": "Specific Relief Act, 1877, Section 15",
+      "key": "specific-relief-1877:s15",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the meaning of the legal words (place 2), the legal words for the topic (place 14)."
+     },
+     {
+      "label": "Specific Relief Act, 1877, Section 27",
+      "key": "specific-relief-1877:s27",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the legal words for the topic (place 5), the meaning of the legal words (place 18)."
+     },
+     {
+      "label": "Specific Relief Act, 1877, Section 24",
+      "key": "specific-relief-1877:s24",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the legal words for the topic (place 15), the meaning of the legal words (place 16), legal words from the general dictionary (place 36)."
+     }
+    ]
+   },
+   "assessment": {
+    "retrieval_status": "CANDIDATES_FOUND",
+    "evidence_assessment": "INSUFFICIENT",
+    "jurisdiction_status": "UNKNOWN",
+    "jurisdiction_matters": false,
+    "version_status": "CHANGES_KNOWN_TO_BE_MISSING",
+    "quotation_status": "WORDS_MATCH_THE_STORED_SOURCE",
+    "answer_generation_allowed": false,
+    "missing_facts": [
+     "How much was paid",
+     "Main dates"
+    ],
+    "warnings": [
+     "The matches are weak. Do not treat them as the law on this question.",
+     "Changes to a law among the top results may be missing."
+    ],
+    "reason_codes": [
+     "WEAK_MATCH"
+    ]
+   },
+   "places": {}
+  },
+  {
+   "id": "Q122",
+   "question": "کیا فرد یا میوٹیشن ملکیت کا مکمل ثبوت ہے؟",
+   "expected": [
+    [
+     "land-revenue-1967:s52"
+    ]
+   ],
+   "phase_2a": {
+    "status": "RELEVANT_EVIDENCE_FOUND",
+    "first_five": [
+     {
+      "label": "Cancellation of Bogus Entries (in the Record-of-Rights) of Government Land Act, 2009, Section 2",
+      "key": "bogus-entries-2009:s2",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 3), the meaning of the legal words (place 46)."
+     },
+     {
+      "label": "West Pakistan Land Revenue Act, 1967, Section 41",
+      "key": "land-revenue-1967:s41",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 8), the meaning of the legal words (place 13)."
+     },
+     {
+      "label": "West Pakistan Land Revenue Act, 1967, Section 50",
+      "key": "land-revenue-1967:s50",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 1)."
+     },
+     {
+      "label": "West Pakistan Land Revenue Act, 1967, Section 40",
+      "key": "land-revenue-1967:s40",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 6), the meaning of the legal words (place 36)."
+     },
+     {
+      "label": "West Pakistan Land Revenue Act, 1967, Section 42",
+      "key": "land-revenue-1967:s42",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the meaning of the legal words (place 1), the legal words for the topic (place 22)."
+     }
+    ]
+   },
+   "phase_2b": {
+    "status": "PARTIAL_EVIDENCE_FOUND",
+    "first_five": [
+     {
+      "label": "West Pakistan Land Revenue Act, 1967, Section 42",
+      "key": "land-revenue-1967:s42",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the meaning of the legal words (place 1), the legal words for the topic (place 22), legal words from the general dictionary (place 23), the meaning of the words from the general dictionary (place 47)."
+     },
+     {
+      "label": "West Pakistan Land Revenue Act, 1967, Section 50",
+      "key": "land-revenue-1967:s50",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 1), legal words from the general dictionary (place 12)."
+     },
+     {
+      "label": "Income Tax Ordinance, 2001 (amended to 30 June 2026), Section 175-A",
+      "key": "ito-2001:s175-A",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by legal words from the general dictionary (place 10), the legal words for the topic (place 16)."
+     },
+     {
+      "label": "West Pakistan Land Revenue Act, 1967, Section 172",
+      "key": "land-revenue-1967:s172",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 4), legal words from the general dictionary (place 39)."
+     },
+     {
+      "label": "West Pakistan Land Revenue Act, 1967, Section 44",
+      "key": "land-revenue-1967:s44",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the meaning of the legal words (place 29), the legal words for the topic (place 33)."
+     }
+    ]
+   },
+   "assessment": {
+    "retrieval_status": "CANDIDATES_FOUND",
+    "evidence_assessment": "POSSIBLY_RELEVANT",
+    "jurisdiction_status": "UNKNOWN",
+    "jurisdiction_matters": false,
+    "version_status": "CHANGES_KNOWN_TO_BE_MISSING",
+    "quotation_status": "WORDS_MATCH_THE_STORED_SOURCE",
+    "answer_generation_allowed": false,
+    "missing_facts": [
+     "Kind of land: revenue, KDA, society, DHA, cantonment",
+     "Papers held"
+    ],
+    "warnings": [
+     "These are candidates to read. The search is not sure that they fit.",
+     "Changes to a law among the top results may be missing."
+    ],
+    "reason_codes": [
+     "MATCH_NOT_STRONG_ENOUGH"
+    ]
+   },
+   "places": {}
+  },
+  {
+   "id": "Q138",
+   "question": "How is a Christian owner's house divided if there is no will?",
+   "expected": [
+    [
+     "succession-1925:s33",
+     "succession-1925:s37"
+    ]
+   ],
+   "phase_2a": {
+    "status": "RELEVANT_EVIDENCE_FOUND",
+    "first_five": [
+     {
+      "label": "Succession Act, 1925, Section 54",
+      "key": "succession-1925:s54",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the meaning of the legal words (place 1), the meaning of the question (place 2), the legal words for the topic (place 6)."
+     },
+     {
+      "label": "Succession Act, 1925, Section 41",
+      "key": "succession-1925:s41",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the legal words for the topic (place 1), the meaning of the legal words (place 2), the meaning of the question (place 35)."
+     },
+     {
+      "label": "Succession Act, 1925, Section 33-A",
+      "key": "succession-1925:s33-A",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the legal words for the topic (place 2), the meaning of the legal words (place 4), the words of the question (place 27)."
+     },
+     {
+      "label": "Succession Act, 1925, Section 47",
+      "key": "succession-1925:s47",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the meaning of the question (place 3), the meaning of the legal words (place 8), the legal words for the topic (place 12)."
+     },
+     {
+      "label": "Succession Act, 1925, Section 34",
+      "key": "succession-1925:s34",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the legal words for the topic (place 4), the meaning of the legal words (place 9), the meaning of the question (place 15)."
+     }
+    ]
+   },
+   "phase_2b": {
+    "status": "INSUFFICIENT_EVIDENCE",
+    "first_five": [
+     {
+      "label": "Succession Act, 1925, Section 54",
+      "key": "succession-1925:s54",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the meaning of the legal words (place 1), the meaning of the question (place 2), the legal words for the topic (place 6). Another result also refers to it, or it refers to that result."
+     },
+     {
+      "label": "Succession Act, 1925, Section 47",
+      "key": "succession-1925:s47",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the meaning of the question (place 3), the meaning of the legal words (place 8), the legal words for the topic (place 12)."
+     },
+     {
+      "label": "Easements Act, 1882, Section 30",
+      "key": "easements-1882:s30",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the words of the question (place 1), the meaning of the words from the general dictionary (place 5), legal words from the general dictionary (place 18)."
+     },
+     {
+      "label": "Succession Act, 1925, Section 55",
+      "key": "succession-1925:s55",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the meaning of the legal words (place 5), the legal words for the topic (place 7), the meaning of the question (place 23). Another result also refers to it, or it refers to that result."
+     },
+     {
+      "label": "Succession Act, 1925, Section 40",
+      "key": "succession-1925:s40",
+      "expected": false,
+      "area": "PAKISTAN",
+      "why": "Found by the meaning of the legal words (place 11), the legal words for the topic (place 14), the meaning of the question (place 25)."
+     }
+    ]
+   },
+   "assessment": {
+    "retrieval_status": "CANDIDATES_FOUND",
+    "evidence_assessment": "INSUFFICIENT",
+    "jurisdiction_status": "UNKNOWN",
+    "jurisdiction_matters": false,
+    "version_status": "CURRENT_VERSION_NOT_CONFIRMED",
+    "quotation_status": "WORDS_MATCH_THE_STORED_SOURCE",
+    "answer_generation_allowed": false,
+    "missing_facts": [
+     "Kind of land: revenue, KDA, society, DHA, cantonment",
+     "Papers held",
+     "Personal law of the person who died",
+     "Relatives alive at that date",
+     "Year of death"
+    ],
+    "warnings": [
+     "The matches are weak. Do not treat them as the law on this question."
+    ],
+    "reason_codes": [
+     "WEAK_MATCH"
+    ]
+   },
+   "places": {
+    "succession-1925:s33": {
+     "before_reranker": 9,
+     "after": 8,
+     "added_up_from": {
+      "semantic": 3.48,
+      "lexical_expansion": 2.24,
+      "semantic_expansion": 1.57,
+      "topic": 1.19
+     }
+    },
+    "succession-1925:s37": {
+     "before_reranker": 18,
+     "after": 18,
+     "added_up_from": {
+      "semantic": 2.93,
+      "lexical_expansion": 1.5,
+      "semantic_expansion": 1.3,
+      "topic": 1.19
+     }
+    }
+   }
+  },
+  {
+   "id": "Q182",
+   "question": "society allotted my plot to someone else, what now",
+   "expected": [
+    [
+     "sindh-coop-2020:s73"
+    ]
+   ],
+   "phase_2a": {
+    "status": "RELEVANT_EVIDENCE_FOUND",
+    "first_five": [
+     {
+      "label": "Sindh Co-operative Societies Act, 2020, Section 32",
+      "key": "sindh-coop-2020:s32",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the words of the question (place 4), the meaning of the question (place 5)."
+     },
+     {
+      "label": "Sindh Co-operative Societies Act, 2020, Section 27",
+      "key": "sindh-coop-2020:s27",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 7), the meaning of the legal words (place 9)."
+     },
+     {
+      "label": "Sindh Co-operative Societies Act, 1925, Section 54",
+      "key": "sindh-coop-1925:s54",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 1), the meaning of the legal words (place 3). Another result also refers to it, or it refers to that result."
+     },
+     {
+      "label": "Sindh Co-operative Societies Act, 1925, Section 55",
+      "key": "sindh-coop-1925:s55",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 2), the meaning of the legal words (place 5). Another result also refers to it, or it refers to that result."
+     },
+     {
+      "label": "Sindh Co-operative Societies Act, 2020, Section 68",
+      "key": "sindh-coop-2020:s68",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the meaning of the legal words (place 6), the legal words for the topic (place 14)."
+     }
+    ]
+   },
+   "phase_2b": {
+    "status": "RELEVANT_EVIDENCE_FOUND",
+    "first_five": [
+     {
+      "label": "Sindh Co-operative Societies Act, 2020, Section 32",
+      "key": "sindh-coop-2020:s32",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the words of the question (place 4), the meaning of the question (place 5)."
+     },
+     {
+      "label": "Sindh Co-operative Societies Act, 2020, Section 64",
+      "key": "sindh-coop-2020:s64",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the meaning of the legal words (place 4). Another result also refers to it, or it refers to that result."
+     },
+     {
+      "label": "Sindh Co-operative Societies Act, 2020, Section 55",
+      "key": "sindh-coop-2020:s55",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the meaning of the legal words (place 1), the legal words for the topic (place 21). Another result also refers to it, or it refers to that result."
+     },
+     {
+      "label": "Sindh Co-operative Societies Act, 1925, Section 54",
+      "key": "sindh-coop-1925:s54",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 1), the meaning of the legal words (place 3), legal words from the general dictionary (place 27)."
+     },
+     {
+      "label": "Sindh Co-operative Societies Act, 2020, Section 69",
+      "key": "sindh-coop-2020:s69",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the meaning of the legal words (place 7)."
+     }
+    ]
+   },
+   "assessment": {
+    "retrieval_status": "CANDIDATES_FOUND",
+    "evidence_assessment": "LIKELY_RELEVANT",
+    "jurisdiction_status": "UNKNOWN",
+    "jurisdiction_matters": false,
+    "version_status": "CHANGES_KNOWN_TO_BE_MISSING",
+    "quotation_status": "WORDS_MATCH_THE_STORED_SOURCE",
+    "answer_generation_allowed": false,
+    "missing_facts": [
+     "Is it a registered cooperative society",
+     "Is the user a member",
+     "What paper was issued"
+    ],
+    "warnings": [
+     "Changes to a law among the top results may be missing."
+    ],
+    "reason_codes": [
+     "STRONG_MATCH"
+    ]
+   },
+   "places": {}
+  },
+  {
+   "id": "Q199",
+   "question": "Who approves a building plan in a Karachi cantonment?",
+   "expected": [
+    [
+     "cantonments-1924:s178-A",
+     "cantonments-1924:s179",
+     "cantonments-1924:s181"
+    ]
+   ],
+   "phase_2a": {
+    "status": "RELEVANT_EVIDENCE_FOUND",
+    "first_five": [
+     {
+      "label": "Sindh Building Control Ordinance, 1979, Section 6",
+      "key": "sbco-1979:s6",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 1), the meaning of the legal words (place 1). Another result also refers to it, or it refers to that result."
+     },
+     {
+      "label": "Karachi Building and Town Planning Regulations, 2002, Regulation 3-2.6",
+      "key": "kbtpr-2002:reg3-2.6",
+      "expected": false,
+      "area": "KARACHI_EXCEPT_CANTONMENTS",
+      "why": "Found by the legal words for the topic (place 9), the meaning of the legal words (place 9), the meaning of the question (place 17)."
+     },
+     {
+      "label": "Karachi Building and Town Planning Regulations, 2002, Regulation 3-2.9",
+      "key": "kbtpr-2002:reg3-2.9",
+      "expected": false,
+      "area": "KARACHI_EXCEPT_CANTONMENTS",
+      "why": "Found by the legal words for the topic (place 13), the meaning of the question (place 13), the meaning of the legal words (place 15)."
+     },
+     {
+      "label": "Sindh Building Control Ordinance, 1979, Section 6-A",
+      "key": "sbco-1979:s6-A",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 3), the meaning of the legal words (place 19). Another result also refers to it, or it refers to that result."
+     },
+     {
+      "label": "Sindh Building Control Ordinance, 1979, Section 3",
+      "key": "sbco-1979:s3",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 5), the meaning of the legal words (place 11)."
+     }
+    ]
+   },
+   "phase_2b": {
+    "status": "RELEVANT_EVIDENCE_FOUND",
+    "first_five": [
+     {
+      "label": "Sindh Building Control Ordinance, 1979, Section 6",
+      "key": "sbco-1979:s6",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 1), the meaning of the legal words (place 1)."
+     },
+     {
+      "label": "Cantonments Act, 1924, Section 178-AA",
+      "key": "cantonments-1924:s178-AA",
+      "expected": false,
+      "area": "CANTONMENTS",
+      "why": "Found by the meaning of the legal words (place 4), the words of the question (place 16), the legal words for the topic (place 24)."
+     },
+     {
+      "label": "Cantonments Act, 1924, Section 179",
+      "key": "cantonments-1924:s179",
+      "expected": true,
+      "area": "CANTONMENTS",
+      "why": "Found by the meaning of the legal words (place 12)."
+     },
+     {
+      "label": "Sindh Building Control Ordinance, 1979, Section 7-B",
+      "key": "sbco-1979:s7-B",
+      "expected": false,
+      "area": "SINDH",
+      "why": ""
+     },
+     {
+      "label": "Sindh Building Control Ordinance, 1979, Section 21-A",
+      "key": "sbco-1979:s21-A",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 26), the meaning of the legal words (place 39)."
+     }
+    ]
+   },
+   "assessment": {
+    "retrieval_status": "CANDIDATES_FOUND",
+    "evidence_assessment": "LIKELY_RELEVANT",
+    "jurisdiction_status": "USER_DECLARED",
+    "jurisdiction_matters": false,
+    "version_status": "CHANGES_KNOWN_TO_BE_MISSING",
+    "quotation_status": "WORDS_MATCH_THE_STORED_SOURCE",
+    "answer_generation_allowed": false,
+    "missing_facts": [
+     "Plot size and category",
+     "Kind of lease"
+    ],
+    "warnings": [
+     "Changes to a law among the top results may be missing.",
+     "Stored copies of a top result differ from each other.",
+     "The place in the question points to a special authority. This is not confirmed."
+    ],
+    "reason_codes": [
+     "STRONG_MATCH"
+    ]
+   },
+   "places": {
+    "cantonments-1924:s179": {
+     "before_reranker": 4,
+     "after": 3,
+     "added_up_from": {
+      "referred_to": 1.65,
+      "semantic": 1.44,
+      "lexical": 1.38,
+      "topic": 1.19
+     }
+    },
+    "cantonments-1924:s181": {
+     "before_reranker": 10,
+     "after": 10,
+     "added_up_from": {
+      "referred_to": 1.42,
+      "lexical_expansion": 1.27,
+      "topic": 1.19,
+      "lexical": 1.01
+     }
+    }
+   }
+  },
+  {
+   "id": "Q203",
+   "question": "Kya hamari katchi abadi regularize ho sakti hai?",
+   "expected": [
+    [
+     "katchi-abadis-1987:s19"
+    ]
+   ],
+   "phase_2a": {
+    "status": "RELEVANT_EVIDENCE_FOUND",
+    "first_five": [
+     {
+      "label": "Sindh Katchi Abadis Authority (Regularisation, Improvement and Development) Regulations, 1993, Regulation 5",
+      "key": "katchi-regulations-1993:reg5",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the meaning of the question (place 2), the words of the question (place 3), the legal words for the topic (place 3), the meaning of the legal words (place 4). Another result also refers to it, or it refers to that result."
+     },
+     {
+      "label": "Sindh Katchi Abadis Authority (Regularisation, Improvement and Development) Regulations, 1993, Regulation 21",
+      "key": "katchi-regulations-1993:reg21",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the meaning of the question (place 1), the meaning of the legal words (place 1), the words of the question (place 6), the legal words for the topic (place 7). Another result also refers to it, or it refers to that result."
+     },
+     {
+      "label": "Sindh Katchi Abadis Act, 1987, Section 20",
+      "key": "katchi-abadis-1987:s20",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 1), the words of the question (place 2), the meaning of the question (place 8), the meaning of the legal words (place 25)."
+     },
+     {
+      "label": "Sindh Katchi Abadis Authority (Regularisation, Improvement and Development) Regulations, 1993, Regulation 33",
+      "key": "katchi-regulations-1993:reg33",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the words of the question (place 5), the legal words for the topic (place 5), the meaning of the legal words (place 6), the meaning of the question (place 7)."
+     },
+     {
+      "label": "Sindh Katchi Abadis Authority (Regularisation, Improvement and Development) Regulations, 1993, SCHEDULE-A",
+      "key": "katchi-regulations-1993:schedule-a",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the meaning of the question (place 3), the meaning of the legal words (place 8), the words of the question (place 10), the legal words for the topic (place 14)."
+     }
+    ]
+   },
+   "phase_2b": {
+    "status": "RELEVANT_EVIDENCE_FOUND",
+    "first_five": [
+     {
+      "label": "Sindh Katchi Abadis Authority (Regularisation, Improvement and Development) Regulations, 1993, Regulation 21",
+      "key": "katchi-regulations-1993:reg21",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the meaning of the question (place 1), the meaning of the legal words (place 1), the meaning of the words from the general dictionary (place 2), the words of the question (place 6), legal words from the general dictionary (place 6), the legal words for the topic (place 7). Another result also refers to it, or it refers to that result."
+     },
+     {
+      "label": "Sindh Katchi Abadis Authority (Regularisation, Improvement and Development) Regulations, 1993, Regulation 5",
+      "key": "katchi-regulations-1993:reg5",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the meaning of the words from the general dictionary (place 1), the meaning of the question (place 2), the words of the question (place 3), legal words from the general dictionary (place 3), the legal words for the topic (place 3), the meaning of the legal words (place 4). Another result also refers to it, or it refers to that result."
+     },
+     {
+      "label": "Sindh Katchi Abadis Act, 1987, Section 20",
+      "key": "katchi-abadis-1987:s20",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the legal words for the topic (place 1), the words of the question (place 2), legal words from the general dictionary (place 2), the meaning of the question (place 8), the meaning of the words from the general dictionary (place 22), the meaning of the legal words (place 25)."
+     },
+     {
+      "label": "Sindh Katchi Abadis Authority (Regularisation, Improvement and Development) Regulations, 1993, SCHEDULE-A",
+      "key": "katchi-regulations-1993:schedule-a",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the meaning of the question (place 3), the meaning of the words from the general dictionary (place 3), the meaning of the legal words (place 8), the words of the question (place 10), legal words from the general dictionary (place 10), the legal words for the topic (place 14)."
+     },
+     {
+      "label": "Sindh Katchi Abadis Authority (Regularisation, Improvement and Development) Regulations, 1993, Regulation 33",
+      "key": "katchi-regulations-1993:reg33",
+      "expected": false,
+      "area": "SINDH",
+      "why": "Found by the words of the question (place 5), legal words from the general dictionary (place 5), the legal words for the topic (place 5), the meaning of the legal words (place 6), the meaning of the question (place 7), the meaning of the words from the general dictionary (place 8)."
+     }
+    ]
+   },
+   "assessment": {
+    "retrieval_status": "CANDIDATES_FOUND",
+    "evidence_assessment": "LIKELY_RELEVANT",
+    "jurisdiction_status": "UNKNOWN",
+    "jurisdiction_matters": true,
+    "version_status": "CHANGES_KNOWN_TO_BE_MISSING",
+    "quotation_status": "WORDS_MATCH_THE_STORED_SOURCE",
+    "answer_generation_allowed": false,
+    "missing_facts": [
+     "Which authority controls the property: SBCA, a cantonment board, DHA, KDA, MDA, LDA or another body?",
+     "Area and the authority in charge",
+     "Approved plan or none",
+     "Plot size and category",
+     "Exact area and the lessor on the lease",
+     "Kind of lease"
+    ],
+    "warnings": [
+     "Changes to a law among the top results may be missing."
+    ],
+    "reason_codes": [
+     "STRONG_MATCH",
+     "AUTHORITY_DECIDES_WHICH_LAW"
+    ]
+   },
+   "places": {
+    "katchi-abadis-1987:s19": {
+     "before_reranker": 8,
+     "after": 9,
+     "added_up_from": {
+      "semantic": 4.34,
+      "lexical_general": 1.96,
+      "lexical_expansion": 1.94,
+      "lexical": 1.55
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "fitted_on": "development questions as unseen, and half of the unsupported questions",
+ "wanted_precision_while_fitting": 0.85,
+ "mean": {
+  "model_best": -0.8417131578947369,
+  "model_first": -1.6856673684210526,
+  "lead": 1.3302494879736373,
+  "meaning": 0.8268247368421054,
+  "agreement": 2.373684210526316,
+  "topic": 0.7263157894736842
+ },
+ "spread": {
+  "model_best": 3.721235707305031,
+  "model_first": 3.9873089466012837,
+  "lead": 1.1101473870397982,
+  "meaning": 0.15086225071174408,
+  "agreement": 1.4769606444777716,
+  "topic": 0.4458488133062609
+ },
+ "weights": {
+  "model_best": 0.5863213396376759,
+  "model_first": 0.5916458333812944,
+  "lead": 0.10432729899292285,
+  "meaning": 0.050288436944046236,
+  "agreement": 0.1756997116078323,
+  "topic": 0.3478508746453096
+ },
+ "bias": 0.3048382080601419,
+ "likely": 0.5314745308471125,
+ "possible": 0.40355003546536544
+}

@@ -1,0 +1,48 @@
+{
+ "sample": {
+  "chunks": 1400,
+  "labelled": 874,
+  "tables": 72
+ },
+ "questions": 167,
+ "embedding_profile": "6f3684407f6a67b22165f403a6644ccae52e499e77e6ddc7f523ba27062998b9",
+ "note": "Ranks are within the sample, so they are higher than in a full search.",
+ "wordings": {
+  "2a": {
+   "instrument_hit5": 0.6407,
+   "provision_hit1": 0.1737,
+   "provision_hit5": 0.5389,
+   "recall10": 0.5958,
+   "mrr": 0.3039,
+   "seconds": 214.9,
+   "mrr_change_95": [
+    0.0,
+    0.0
+   ]
+  },
+  "text-only": {
+   "instrument_hit5": 0.6228,
+   "provision_hit1": 0.1677,
+   "provision_hit5": 0.4731,
+   "recall10": 0.5858,
+   "mrr": 0.3054,
+   "seconds": 173.9,
+   "mrr_change_95": [
+    -0.0371,
+    0.0388
+   ]
+  },
+  "2b-labelled": {
+   "instrument_hit5": 0.5868,
+   "provision_hit1": 0.1557,
+   "provision_hit5": 0.491,
+   "recall10": 0.6138,
+   "mrr": 0.2889,
+   "seconds": 258.7,
+   "mrr_change_95": [
+    -0.0338,
+    0.0036
+   ]
+  }
+ }
+}

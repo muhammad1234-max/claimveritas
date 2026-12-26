@@ -1,0 +1,48 @@
+{
+ "exact_hit1": 1.0,
+ "exact_questions": 32,
+ "citations_checked": 2542,
+ "citations_valid": 2542,
+ "speed_questions": 63,
+ "speed_note": "Another program used the processor during this run, so times are too high.",
+ "latency_ms": {
+  "total_ms": {
+   "median": 1435.3,
+   "p95": 1686.3
+  },
+  "analysis_ms": {
+   "median": 2.9,
+   "p95": 5.1
+  },
+  "channels_ms": {
+   "median": 110.1,
+   "p95": 143.9
+  },
+  "fusion_ms": {
+   "median": 44.0,
+   "p95": 56.8
+  },
+  "rerank_ms": {
+   "median": 1216.4,
+   "p95": 1453.3
+  },
+  "search_ms": {
+   "median": 1378.4,
+   "p95": 1596.4
+  },
+  "references_ms": {
+   "median": 8.7,
+   "p95": 22.1
+  },
+  "evidence_ms": {
+   "median": 52.8,
+   "p95": 103.6
+  }
+ },
+ "memory": {
+  "process_mb": 1609,
+  "process_peak_mb": 1610,
+  "free_mb": 928
+ },
+ "vector_file_mb": 62.4
+}

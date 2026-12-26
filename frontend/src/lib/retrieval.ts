@@ -1,7 +1,8 @@
 // Types of the local retrieval explorer. Its routes are not part of the public API contract.
 export type Mode = "exact" | "lexical" | "semantic" | "hybrid";
+export type System = "phase_2a" | "improved" | "signals" | "laws_in_parallel" | "planner";
 export type Settings = {
-  mode: Mode; top_k: number; lexical_limit: number; semantic_limit: number; rerank: boolean; references: boolean; reference_hops: number;
+  system: System; mode: Mode; top_k: number; lexical_limit: number; semantic_limit: number; rerank: boolean; references: boolean; reference_hops: number;
 };
 export type Segment = { start: number; end: number; pdf_page: number; text: string };
 export type Step = { relation: string; direction: string; source_id: string; target_id: string; reference_text: string; pdf_page: number; verification: string };
@@ -27,13 +28,25 @@ export type Package = {
   unresolved_references: { source_id: string; reference_text: string; resolution: string }[];
   coverage_status: { status: string; reasons: string[]; warnings: string[]; note: string };
   timing: Record<string, number>; disclaimer: string;
+  system: System; system_name: string; assessment: Assessment | null; research: Research | null;
+};
+export type Assessment = {
+  retrieval_status: string; evidence_assessment: string; jurisdiction_status: string; jurisdiction_matters: boolean; version_status: string;
+  quotation_status: string; answer_generation_allowed: false; missing_facts: string[]; warnings: string[]; reason_codes: string[];
+};
+export type Research = {
+  searched_words: Record<string, string[]>; dictionary: [string, string][];
+  jurisdiction: { status: string; authorities: string[]; candidates: string[]; places: string[]; cooperative_society: boolean; basis: string[] };
+  excluded_laws: { title: string; basis: string; source: string }[]; laws: { title: string; score: number }[];
+  plan: Record<string, unknown> | null;
+  candidates: { key: string; before_reranking: number; place: number; score: number; reranker: number | null; ranks: Record<string, number> }[];
 };
 export type Parent = {
   provision_id: string; text: string; shortened: boolean; start: number; pdf_page: number; end_page: number; hierarchy: string[]; text_status: string;
   clauses: string[]; chunks: { id: number; provision_id: string; start: number; end: number; tokens: number }[];
 };
 
-export const defaults: Settings = { mode: "hybrid", top_k: 10, lexical_limit: 50, semantic_limit: 50, rerank: false, references: true, reference_hops: 1 };
+export const defaults: Settings = { system: "improved", mode: "hybrid", top_k: 10, lexical_limit: 50, semantic_limit: 50, rerank: false, references: true, reference_hops: 1 };
 
 async function read<T>(response: Response): Promise<T> {
   const body = await response.json().catch(() => null);

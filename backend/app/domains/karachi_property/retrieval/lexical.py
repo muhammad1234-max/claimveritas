@@ -110,14 +110,12 @@ FROM corpus_chunks c JOIN corpus_dataset_documents d ON d.revision=c.revision AN
             flat(title, numpy.float32),
         )
 
-    def search(
-        self, words, limit, *, k1=1.2, b=0.75, title_weight=0.5, allowed=None
-    ) -> list[tuple[int, float]]:
-        """The best chunks for a set of stems. Ties go to the lower chunk id."""
+    def scores(self, words, *, k1=1.2, b=0.75, title_weight=0.5, allowed=None):
+        """The BM25 score of every chunk for a set of stems."""
         total = len(self.chunk_ids)
         scores = numpy.zeros(total, dtype=numpy.float64)
         if not total:
-            return []
+            return scores
         lengths = self.lengths + title_weight * self.title_lengths
         norm = k1 * (1 - b + b * lengths / max(lengths.mean(), 1e-9))
         for word in sorted(set(words)):
@@ -131,6 +129,11 @@ FROM corpus_chunks c JOIN corpus_dataset_documents d ON d.revision=c.revision AN
             scores[rows] += rarity * count * (k1 + 1) / (count + norm[rows])
         if allowed is not None:
             scores[~allowed] = 0
+        return scores
+
+    def search(self, words, limit, **settings) -> list[tuple[int, float]]:
+        """The best chunks for a set of stems. Ties go to the lower chunk id."""
+        scores = self.scores(words, **settings)
         order = numpy.argsort(-scores, kind="stable")[:limit]
         return [(int(self.chunk_ids[i]), float(scores[i])) for i in order if scores[i] > 0]
 

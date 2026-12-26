@@ -1,0 +1,3645 @@
+{
+ "classes": {
+  "URDU": "Urdu script",
+  "ROMAN_URDU": "Urdu in Latin letters",
+  "ABBREVIATION": "Short form of a body, tax or document",
+  "EVERYDAY_TERM": "One everyday word or fixed phrase",
+  "LEGAL_TERM": "One word or fixed phrase that the laws use themselves",
+  "WORD_PATTERN": "Words with a gap between them, matched by several questions or by none",
+  "BENCHMARK_SPECIFIC": "Words with a gap that fit exactly one development question"
+ },
+ "patterns": [
+  {
+   "concept": "landlord",
+   "pattern": "\\blandlord\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 9,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "landlord",
+   "pattern": "\\bma+lik[ -]?e?[ -]?maka+n",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "landlord",
+   "pattern": "\\bmaka+n ma+lik",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "landlord",
+   "pattern": "\\bmalik\\b(?=.*kir)",
+   "class": "WORD_PATTERN",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "landlord",
+   "pattern": "مالک مکان",
+   "class": "URDU",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "tenant",
+   "pattern": "\\btenan\\w*",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 7,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "tenant",
+   "pattern": "\\bkira[iy]a?e?y?e?[ -]?da+r\\w*",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "tenant",
+   "pattern": "کرایہ دار",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "tenant",
+   "pattern": "کرایے دار",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "rent",
+   "pattern": "\\brent(?:s|ed|ing|al)?\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 18,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "rent",
+   "pattern": "\\bkira[iy]a+\\b",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "rent",
+   "pattern": "\\bkiraye\\b",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "rent",
+   "pattern": "کرایہ",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "rent",
+   "pattern": "کرایے",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "rent increase",
+   "pattern": "(?:rais|increas|doubl|hik|barh|bharh|zyada).*(?:rent|kira)",
+   "class": "WORD_PATTERN",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "rent increase",
+   "pattern": "(?:rent|kira\\w*).*(?:rais|increas|doubl|hik|barh|bharh|zyada)",
+   "class": "WORD_PATTERN",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "rent increase",
+   "pattern": "کرایہ.*(?:بڑھ|اضاف)",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "eviction",
+   "pattern": "\\bevict\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 8,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "eviction",
+   "pattern": "\\beject\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "eviction",
+   "pattern": "\\bvacat\\w+",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "eviction",
+   "pattern": "\\bkhali\\b",
+   "class": "ROMAN_URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "eviction",
+   "pattern": "خالی",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "eviction",
+   "pattern": "نکال",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "eviction",
+   "pattern": "(?:throw|thrown|kick|kicked|put|remove[ds]?).{0,30}(?:out|rent|tenan|shop|flat|house)",
+   "class": "WORD_PATTERN",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "eviction",
+   "pattern": "(?:leave|quit).{0,25}(?:apartment|flat|house|home|shop|premises|friday|immediately|\\bby\\b)",
+   "class": "WORD_PATTERN",
+   "development_questions": 4,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "eviction",
+   "pattern": "landlord.{0,40}\\bleave\\b",
+   "class": "WORD_PATTERN",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "eviction",
+   "pattern": "change the locks",
+   "class": "ROMAN_URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "eviction",
+   "pattern": "\\bnika+l",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "rent default",
+   "pattern": "(?:late|behind|missed|arrear|default|month).{0,30}\\brent\\b",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "rent default",
+   "pattern": "\\brent\\b.{0,40}(?:late|behind|missed|arrear|default|refus)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "rent court",
+   "pattern": "\\brent controller",
+   "class": "LEGAL_TERM",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "rent court",
+   "pattern": "\\brent court",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "personal need",
+   "pattern": "(?:need|want|require).{0,40}(?:himself|his son|her son|own use|personal)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "personal need",
+   "pattern": "personal (?:use|need|requirement)",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "personal need",
+   "pattern": "zati zaroorat",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "utilities cut",
+   "pattern": "(?:cut|disconnect|stop|shut|band).{0,40}(?:water|electric|gas|bijli|pani)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "utilities cut",
+   "pattern": "(?:water|electric|gas|bijli|pani).{0,40}(?:cut|disconnect|stop|band)",
+   "class": "WORD_PATTERN",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "utilities cut",
+   "pattern": "بجلی",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "utilities cut",
+   "pattern": "پانی",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "deposit",
+   "pattern": "security deposit",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "deposit",
+   "pattern": "\\badvance\\b.{0,30}(?:rent|landlord|tenan)",
+   "class": "WORD_PATTERN",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "deposit",
+   "pattern": "\\bpagri\\b",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "repairs",
+   "pattern": "\\brepair\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "repairs",
+   "pattern": "\\bmarammat",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "repairs",
+   "pattern": "white ?wash",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "police information",
+   "pattern": "(?:police|thana|thane|thanay).*(?:tenan|kira|rent)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "police information",
+   "pattern": "(?:tenan|kira|rent).*(?:police|thana|thane|thanay)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "dispossession",
+   "pattern": "\\bqab[zj]a+\\w*",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "dispossession",
+   "pattern": "\\bkab[zj]a+\\w*",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "dispossession",
+   "pattern": "قبضہ",
+   "class": "URDU",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "dispossession",
+   "pattern": "قبضے",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "dispossession",
+   "pattern": "land grab",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "dispossession",
+   "pattern": "land mafia",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "dispossession",
+   "pattern": "(?:tak|occup|grab|encroach)\\w*.{0,30}(?:my|our|the) (?:\\w+ )?(?:plot|land|house|flat|property)",
+   "class": "WORD_PATTERN",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "dispossession",
+   "pattern": "taken possession",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "dispossession",
+   "pattern": "(?:my|our) .{0,30}(?:occupied|grabbed)",
+   "class": "WORD_PATTERN",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "dispossession",
+   "pattern": "dispossess\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "dispossession",
+   "pattern": "thrown out",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "dispossession",
+   "pattern": "refuses to leave",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "recover possession",
+   "pattern": "(?:back|wapis|wapas|recover|restore).{0,40}(?:possession|qabza|land|in\\b)",
+   "class": "WORD_PATTERN",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "recover possession",
+   "pattern": "(?:possession|qabza|land).{0,30}(?:back|wapis|wapas|restor)",
+   "class": "WORD_PATTERN",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "recover possession",
+   "pattern": "واپس",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "trespass",
+   "pattern": "trespass\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "trespass",
+   "pattern": "enter\\w* my (?:house|home|land)",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "trespass",
+   "pattern": "without permission",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "stay order",
+   "pattern": "\\bstay order",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "stay order",
+   "pattern": "\\binjunction",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "stay order",
+   "pattern": "stop (?:someone|him|them|her).{0,40}(?:build|sell|land)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "stay order",
+   "pattern": "while (?:the|my) case",
+   "class": "ROMAN_URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "public encroachment",
+   "pattern": "encroach\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "public encroachment",
+   "pattern": "(?:public|our).{0,15}(?:street|road|footpath|gali)",
+   "class": "WORD_PATTERN",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "public encroachment",
+   "pattern": "tajawuza+t",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "public encroachment",
+   "pattern": "تجاوزات",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "time limit",
+   "pattern": "how (?:long|soon|many (?:days|years))",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 6,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "time limit",
+   "pattern": "time limit",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "time limit",
+   "pattern": "limitation",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "time limit",
+   "pattern": "\\d+ years",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "time limit",
+   "pattern": "kitne din",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "adverse possession",
+   "pattern": "(?:lived|living|possession|occupied).{0,40}\\d+ years",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "inheritance",
+   "pattern": "\\binherit\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "inheritance",
+   "pattern": "\\bheirs?\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "inheritance",
+   "pattern": "\\bwirasa+t\\w*",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "inheritance",
+   "pattern": "\\bwarasa+t\\w*",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "inheritance",
+   "pattern": "\\bwaris\\w*",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "inheritance",
+   "pattern": "وراثت",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "inheritance",
+   "pattern": "ورثا",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "inheritance",
+   "pattern": "وارث",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "inheritance",
+   "pattern": "انتقال",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "inheritance",
+   "pattern": "(?:father|mother|dada|walid|husband|parents?|grandfather).{0,30}(?:died|death|dead)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "inheritance",
+   "pattern": "\\bdada\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "inheritance",
+   "pattern": "\\bsuccession\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "inheritance",
+   "pattern": "died",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "inheritance",
+   "pattern": "will\\b(?= (?:of|made))",
+   "class": "WORD_PATTERN",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "women's share",
+   "pattern": "(?:sister|daughter|woman|women|behn\\w*|beti\\w*|widow|بہن|بیٹی|بیٹیوں|خواتین).{0,60}(?:share|inherit|hiss|wira|haq|وراثت|حصہ|محروم|تقسیم)",
+   "class": "URDU",
+   "development_questions": 4,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "women's share",
+   "pattern": "(?:inherit|hiss|wira|share|وراثت).{0,60}(?:sister|daughter|woman|women|behn|beti|widow|بہن|بیٹ)",
+   "class": "URDU",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "succession certificate",
+   "pattern": "succession certificate",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "succession certificate",
+   "pattern": "letters? of administration",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "succession certificate",
+   "pattern": "\\bnadra\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "gift",
+   "pattern": "\\bgift\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "gift",
+   "pattern": "\\bhiba\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "gift",
+   "pattern": "\\btohf\\w*",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "gift",
+   "pattern": "ہبہ",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "gift",
+   "pattern": "تحفہ",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "partition",
+   "pattern": "partition",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "partition",
+   "pattern": "(?:divide|share).{0,30}(?:house|home|property)",
+   "class": "WORD_PATTERN",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "partition",
+   "pattern": "joint (?:house|property)",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "partition",
+   "pattern": "batwara",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "partition",
+   "pattern": "taqseem",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "partition",
+   "pattern": "won.?t sell or divide",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "registration",
+   "pattern": "\\bregistr[yi]\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "registration",
+   "pattern": "\\bregister\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 5,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "registration",
+   "pattern": "\\bsub-?registrar",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "registration",
+   "pattern": "\\brajistri",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "registration",
+   "pattern": "رجسٹر",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "sale",
+   "pattern": "\\bsale\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 8,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "sale",
+   "pattern": "\\bsell\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 10,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "sale",
+   "pattern": "\\bsold\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "sale",
+   "pattern": "\\bbuy\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 4,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "sale",
+   "pattern": "\\bbought\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "sale",
+   "pattern": "\\bpurchas\\w*",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "sale",
+   "pattern": "\\bkhar[ie]+d\\w*",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "sale",
+   "pattern": "\\bbech\\w*",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "sale",
+   "pattern": "\\bfarokht",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "sale",
+   "pattern": "فروخت",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "sale",
+   "pattern": "خرید",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "agreement to sell",
+   "pattern": "agreement to sell",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "agreement to sell",
+   "pattern": "sale agreement",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "agreement to sell",
+   "pattern": "token (?:money)?",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "agreement to sell",
+   "pattern": "\\bbayana",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "agreement to sell",
+   "pattern": "\\bbiana",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "agreement to sell",
+   "pattern": "\\bsauda\\b",
+   "class": "ROMAN_URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "agreement to sell",
+   "pattern": "refuses to sell",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "agreement to sell",
+   "pattern": "اسٹامپ",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "agreement to sell",
+   "pattern": "معاہد",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "sale deed",
+   "pattern": "sale deed",
+   "class": "LEGAL_TERM",
+   "development_questions": 5,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "sale deed",
+   "pattern": "\\bconveyance",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "sale deed",
+   "pattern": "title deed",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "sale deed",
+   "pattern": "\\bdeeds?\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 11,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "second buyer",
+   "pattern": "(?:sold|sell).{0,40}(?:someone else|another|twice)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "second buyer",
+   "pattern": "two deeds",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "power of attorney",
+   "pattern": "power[ -]of[ -]attorney",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "power of attorney",
+   "pattern": "\\bmukhta+r ?na+ma",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "power of attorney",
+   "pattern": "\\bgpa\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "power of attorney",
+   "pattern": "\\battorney\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "power of attorney",
+   "pattern": "مختار نامہ",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "stamp duty",
+   "pattern": "stamp duty",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "stamp duty",
+   "pattern": "stamp paper",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land record",
+   "pattern": "\\bmutation",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land record",
+   "pattern": "\\bfard\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land record",
+   "pattern": "\\bintiqa+l",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land record",
+   "pattern": "record of rights",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land record",
+   "pattern": "land record",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land record",
+   "pattern": "\\bpatwari",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land record",
+   "pattern": "\\bmukhtiarkar",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land record",
+   "pattern": "فرد",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land record",
+   "pattern": "میوٹیشن",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land record",
+   "pattern": "na+m (?:par|kaise)",
+   "class": "ROMAN_URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land record",
+   "pattern": "naam",
+   "class": "ROMAN_URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "title",
+   "pattern": "\\btitle\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "title",
+   "pattern": "\\bowner(?:ship)?\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 6,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "title",
+   "pattern": "\\bmilk[iy]*at",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "title",
+   "pattern": "\\bmalkiat",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "title",
+   "pattern": "ملکیت",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "title",
+   "pattern": "\\bi own\\b",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "title",
+   "pattern": "who owns",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "title",
+   "pattern": "\\bownership papers",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "benami",
+   "pattern": "\\bbenami",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "benami",
+   "pattern": "in (?:my|his|her) (?:brother|wife|son|father|sister)\\S* name",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "forgery",
+   "pattern": "\\bfake\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "forgery",
+   "pattern": "\\bforg\\w+",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "forgery",
+   "pattern": "\\bfraud\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "forgery",
+   "pattern": "\\bjaali",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "forgery",
+   "pattern": "\\bjali\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "forgery",
+   "pattern": "جعلی",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "minor's property",
+   "pattern": "\\bminor'?s?\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "minor's property",
+   "pattern": "(?:child|children).{0,30}(?:own|property|sold|sell)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "minor's property",
+   "pattern": "owned by a child",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "building approval",
+   "pattern": "\\bnaq?sh\\w*",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "building approval",
+   "pattern": "\\bnakshay?\\b",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "building approval",
+   "pattern": "building plan",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "building approval",
+   "pattern": "approved plan",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "building approval",
+   "pattern": "نقش",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "building approval",
+   "pattern": "(?:approv|permission|permit|manzoor|sanction|اجازت).{0,40}(?:build|construct|house|naqsh|plan|tameer)",
+   "class": "URDU",
+   "development_questions": 4,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "building approval",
+   "pattern": "(?:build|construct|tameer|تعمیر).{0,40}(?:approv|permission|permit|manzoor|sanction)",
+   "class": "URDU",
+   "development_questions": 6,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "construction",
+   "pattern": "\\bconstruct\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "construction",
+   "pattern": "\\bbuild(?:s|ing|ings)?\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 20,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "construction",
+   "pattern": "\\bbuilt\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "construction",
+   "pattern": "\\bta+me+r\\w*",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "construction",
+   "pattern": "تعمیر",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "construction",
+   "pattern": "\\bmanz[ie]l",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "construction",
+   "pattern": "\\bfloors?\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 4,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "construction",
+   "pattern": "\\bstor(?:e?y|eys|ies)\\b",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "construction",
+   "pattern": "\\bchath?at",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "illegal construction",
+   "pattern": "(?:illegal|without (?:approval|permission)|unauthori[sz]ed|bina|baghair).{0,40}(?:floor|build|construct|manzil|naqsh)",
+   "class": "WORD_PATTERN",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "illegal construction",
+   "pattern": "\\bdeviat\\w+",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "illegal construction",
+   "pattern": "\\bsealed\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "illegal construction",
+   "pattern": "\\bdemolish\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "illegal construction",
+   "pattern": "break it",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "illegal construction",
+   "pattern": "\\bgira",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "regularisation",
+   "pattern": "regulari[sz]\\w*",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "completion",
+   "pattern": "completion certificate",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "completion",
+   "pattern": "occupancy",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "completion",
+   "pattern": "completion plan",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "open space",
+   "pattern": "open space",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "open space",
+   "pattern": "set ?back",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "open space",
+   "pattern": "in front of a",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "open space",
+   "pattern": "\\bcos\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "basement",
+   "pattern": "\\bbasement",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "basement",
+   "pattern": "\\btehkhana",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "parking",
+   "pattern": "\\bparking",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "floor ratio",
+   "pattern": "floor area ratio",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "floor ratio",
+   "pattern": "\\bfar\\b(?! )",
+   "class": "WORD_PATTERN",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "floor ratio",
+   "pattern": "high density",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "floor ratio",
+   "pattern": "extra floors",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "dangerous building",
+   "pattern": "dangerous",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "dangerous building",
+   "pattern": "collaps\\w*",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "dangerous building",
+   "pattern": "cracked",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "dangerous building",
+   "pattern": "balcony fell",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land use",
+   "pattern": "land use",
+   "class": "LEGAL_TERM",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land use",
+   "pattern": "commerciali[sz]\\w*",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land use",
+   "pattern": "\\bconver(?:t|sion)",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land use",
+   "pattern": "کمرشل",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land use",
+   "pattern": "(?:shop|dukaan|duka+n|clinic|school|office).{0,40}(?:house|home|ghar|bungalow|residential)",
+   "class": "WORD_PATTERN",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land use",
+   "pattern": "(?:house|home|ghar|bungalow|residential).{0,40}(?:shop|dukaan|duka+n|clinic|school|office|commercial)",
+   "class": "WORD_PATTERN",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "master plan",
+   "pattern": "master plan",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "master plan",
+   "pattern": "development plan",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "plot division",
+   "pattern": "\\bmerg\\w+",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "plot division",
+   "pattern": "sub-?divi\\w+",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "plot division",
+   "pattern": "amalgamat\\w+",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "plot division",
+   "pattern": "plots?.{0,30}divided",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "amenity plot",
+   "pattern": "\\bpark\\b(?!ing)",
+   "class": "WORD_PATTERN",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "amenity plot",
+   "pattern": "amenity",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "amenity plot",
+   "pattern": "playground",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "builder",
+   "pattern": "\\bbuilders?\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 6,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "builder",
+   "pattern": "\\bdeveloper",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "builder",
+   "pattern": "\\bbooking",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "builder",
+   "pattern": "\\bbooked",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "builder",
+   "pattern": "housing project",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "builder",
+   "pattern": "\\bproject\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "late possession",
+   "pattern": "(?:flat|project|builder|apartment|possession).{0,40}(?:late|delay|nahi di|not given|band)",
+   "class": "WORD_PATTERN",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "late possession",
+   "pattern": "(?:possession|qabza|completion).{0,20}(?:late|delay|nahi|nai\\b)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "price increase",
+   "pattern": "(?:rais|increas).{0,20}price",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "price increase",
+   "pattern": "price.{0,20}(?:rais|increas)",
+   "class": "WORD_PATTERN",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "apartment maintenance",
+   "pattern": "maintenance",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "apartment maintenance",
+   "pattern": "\\blifts?\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "apartment maintenance",
+   "pattern": "common area",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "apartment maintenance",
+   "pattern": "residents'? (?:society|welfare)",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "apartment maintenance",
+   "pattern": "flat owners",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "consumer",
+   "pattern": "\\bconsumer",
+   "class": "LEGAL_TERM",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "consumer",
+   "pattern": "misleading",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "consumer",
+   "pattern": "false claim",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "consumer",
+   "pattern": "\\blied\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "consumer",
+   "pattern": "bad service",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "consumer",
+   "pattern": "real estate agent",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "consumer",
+   "pattern": "estate agent",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "consumer",
+   "pattern": "property agent",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "consumer",
+   "pattern": "property dealer",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "housing society",
+   "pattern": "housing societ",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "housing society",
+   "pattern": "co-?operative",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "housing society",
+   "pattern": "\\bsociety\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 10,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "housing society",
+   "pattern": "bye-?laws",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "DHA",
+   "pattern": "\\bdha\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 5,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "DHA",
+   "pattern": "\\bdefen[cs]e\\b",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "DHA",
+   "pattern": "ڈیفنس",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "cantonment",
+   "pattern": "\\bcantonment",
+   "class": "LEGAL_TERM",
+   "development_questions": 5,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "cantonment",
+   "pattern": "\\bcantt\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "cantonment",
+   "pattern": "\\bcbc\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "cantonment",
+   "pattern": "کنٹونمنٹ",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "katchi abadi",
+   "pattern": "katchi ?aba+d\\w*",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "katchi abadi",
+   "pattern": "کچی آبادی",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "goth",
+   "pattern": "\\bgoths?\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "goth",
+   "pattern": "\\bgoth-?abad",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "goth",
+   "pattern": "گوٹھ",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "heritage",
+   "pattern": "heritage",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "heritage",
+   "pattern": "\\bantiquit",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "railway land",
+   "pattern": "railway",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "capital gains",
+   "pattern": "capital gain",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "property tax",
+   "pattern": "property tax",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "property tax",
+   "pattern": "house tax",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "property tax",
+   "pattern": "\\b(?:saalana|salana) .{0,15}tax",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "mortgage",
+   "pattern": "\\bmortgag\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "mortgage",
+   "pattern": "\\bbank\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "mortgage",
+   "pattern": "\\bgirvi",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "mortgage",
+   "pattern": "equitable",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land acquisition",
+   "pattern": "acqui(?:re|red|sition)",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "land acquisition",
+   "pattern": "public purpose",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "cheque",
+   "pattern": "\\bche(?:que|ck)\\b.{0,30}bounc",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "cheque",
+   "pattern": "bounced",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "cheque",
+   "pattern": "dishonou?red",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "new owner of rented premises",
+   "pattern": "(?:rent|tenan|kira).{0,60}(?:\\bsold\\b|new (?:owner|landlord)|naya malik|\\bbik\\b)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "new owner of rented premises",
+   "pattern": "(?:\\bsold\\b|new (?:owner|landlord)|naya malik).{0,60}(?:rent|tenan|kira)",
+   "class": "WORD_PATTERN",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "enforcing an order",
+   "pattern": "(?:order|decree|decision|faisla).{0,40}(?:carried out|enforc|execut|obey|implement|amal)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "enforcing an order",
+   "pattern": "(?:enforc|execut|implement)\\w*.{0,30}(?:order|decree)",
+   "class": "WORD_PATTERN",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "part performance",
+   "pattern": "(?:paid|payment|took possession|possession).{0,60}(?:no|not|never|without|unregistered).{0,25}(?:deed|regist)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "property under litigation",
+   "pattern": "(?:case|suit|litigation|muqadma|stay).{0,30}(?:pending|going on|in court|chal raha)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "property under litigation",
+   "pattern": "under litigation",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "property under litigation",
+   "pattern": "disputed (?:plot|property|house|land)",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "property under litigation",
+   "pattern": "\\blis pendens",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "time to register",
+   "pattern": "(?:how (?:soon|long|many days)|deadline|within|time limit|kitne din).{0,60}regist",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "time to register",
+   "pattern": "regist\\w*.{0,40}(?:deadline|how (?:soon|long)|time limit|late)",
+   "class": "WORD_PATTERN",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "copy of a deed",
+   "pattern": "(?:lost|missing|copy|copies|duplicate|gum|naqal).{0,40}(?:deed|regist|document|papers)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "copy of a deed",
+   "pattern": "(?:deed|regist\\w*|papers|kaghaz\\w*).{0,25}(?:lost|missing|copy|copies|gum|naqal)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "rival deeds",
+   "pattern": "(?:two|both|another|second) (?:sale )?(?:deeds?|agreements?|registr)",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "rival deeds",
+   "pattern": "one registered",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "rival deeds",
+   "pattern": "unregistered",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "declaration of ownership",
+   "pattern": "\\bdeclar(?:ation|e|atory)\\b",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "declaration of ownership",
+   "pattern": "prove.{0,30}\\bown",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "seller was not the owner",
+   "pattern": "real owner",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "seller was not the owner",
+   "pattern": "actual owner",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "seller was not the owner",
+   "pattern": "not the (?:real |true )?owner",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "seller was not the owner",
+   "pattern": "asli malik",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "seller was not the owner",
+   "pattern": "name was on",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "late payment by the buyer",
+   "pattern": "buyer.{0,40}(?:late|not pa|default|fail|delay)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "late payment by the buyer",
+   "pattern": "(?:cancel|end|rescind).{0,30}agreement",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "fraud by the other side",
+   "pattern": "\\blied\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "fraud by the other side",
+   "pattern": "\\blying\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "fraud by the other side",
+   "pattern": "\\bcheat\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "fraud by the other side",
+   "pattern": "\\bfraud\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "fraud by the other side",
+   "pattern": "\\bdhok[ae]\\w*",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "fraud by the other side",
+   "pattern": "misl(?:ed|ead)",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "fraud by the other side",
+   "pattern": "jhoo?t",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "fraud by the other side",
+   "pattern": "دھوکہ",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "fraud by the other side",
+   "pattern": "فراڈ",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "witnesses",
+   "pattern": "\\bwitness\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "witnesses",
+   "pattern": "\\bgawah\\w*",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "witnesses",
+   "pattern": "گواہ",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "old case",
+   "pattern": "(?:lost|decided|dismissed).{0,40}(?:case|suit)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "old case",
+   "pattern": "case.{0,40}(?:again|dobara)",
+   "class": "WORD_PATTERN",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "old case",
+   "pattern": "file (?:it |the case )?again",
+   "class": "ROMAN_URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "which court",
+   "pattern": "which court",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "which court",
+   "pattern": "what court",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "which court",
+   "pattern": "civil court",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "which court",
+   "pattern": "kis adalat",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "which court",
+   "pattern": "kaunsi adalat",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "which court",
+   "pattern": "\\bjurisdiction\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "possession during the case",
+   "pattern": "(?:possession|qabza).{0,40}(?:before|during|while|until|interim).{0,30}(?:case|trial|suit)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "notice before a suit",
+   "pattern": "notice.{0,30}(?:suing|sue|suit|case|court)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "notice before a suit",
+   "pattern": "(?:suing|sue|suit).{0,40}notice",
+   "class": "WORD_PATTERN",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "utility connection",
+   "pattern": "(?:k-?electric|electric|gas|water|bijli|utility|meter).{0,50}(?:connection|meter|refus)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "utility connection",
+   "pattern": "\\bmeter\\b.{0,40}completion",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "society meeting",
+   "pattern": "(?:general|annual) (?:body )?meeting",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "society meeting",
+   "pattern": "\\bagm\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "society rules",
+   "pattern": "bye?-?laws? of (?:a|the|my|our) society",
+   "class": "ROMAN_URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "society rules",
+   "pattern": "society.{0,20}bye?-?law",
+   "class": "WORD_PATTERN",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "society dispute",
+   "pattern": "society.{0,60}(?:dispute|court|complain|someone else|cancel|refus)",
+   "class": "WORD_PATTERN",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "society dispute",
+   "pattern": "(?:dispute|court|complain).{0,60}society",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "society taken over",
+   "pattern": "(?:administrator|supersed|take over|cooperative housing authority)",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "bad service",
+   "pattern": "bad service",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "bad service",
+   "pattern": "poor service",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "bad service",
+   "pattern": "(?:faulty|defective).{0,20}service",
+   "class": "WORD_PATTERN",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "bad service",
+   "pattern": "\\bagent\\b.{0,30}(?:lied|chea)",
+   "class": "BENCHMARK_SPECIFIC",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": false
+  },
+  {
+   "concept": "consumer court",
+   "pattern": "consumer court",
+   "class": "LEGAL_TERM",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "school or clinic in a home",
+   "pattern": "\\bschool\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "school or clinic in a home",
+   "pattern": "\\bclinic\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "school or clinic in a home",
+   "pattern": "\\bhospital\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "school or clinic in a home",
+   "pattern": "\\btuition",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "school or clinic in a home",
+   "pattern": "\\bmadras",
+   "class": "LEGAL_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "shares without a will",
+   "pattern": "(?:christian|hindu|parsi|without (?:a )?will|no will|intestate)",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "appeal",
+   "pattern": "\\bappeal\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 4,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "appeal",
+   "pattern": "\\bapeel",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "penalty",
+   "pattern": "\\bpunish\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "penalty",
+   "pattern": "\\bpenalt\\w*",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "penalty",
+   "pattern": "\\bsa+za+\\b",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "penalty",
+   "pattern": "\\bjurm\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "penalty",
+   "pattern": "\\bcrime\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "penalty",
+   "pattern": "\\boffen[cs]e\\b",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "penalty",
+   "pattern": "\\bjurma+na",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "penalty",
+   "pattern": "سزا",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "penalty",
+   "pattern": "جرم",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "complaint",
+   "pattern": "\\bcomplain\\w*",
+   "class": "LEGAL_TERM",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "complaint",
+   "pattern": "\\bshikaya+t",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "complaint",
+   "pattern": "شکایت",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "plot",
+   "pattern": "\\bplots?\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 21,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "plot",
+   "pattern": "\\bzamee?n\\b",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "plot",
+   "pattern": "\\bjaidad",
+   "class": "ROMAN_URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "plot",
+   "pattern": "\\bjaayd\\w+",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "plot",
+   "pattern": "زمین",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "plot",
+   "pattern": "پلاٹ",
+   "class": "URDU",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "plot",
+   "pattern": "جائیداد",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "plot",
+   "pattern": "\\bland\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 10,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "plot",
+   "pattern": "\\bproperty\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 12,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "home",
+   "pattern": "\\bgha+r\\b",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 4,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "home",
+   "pattern": "\\bmaka+n\\b",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "home",
+   "pattern": "\\bhouse\\b",
+   "class": "LEGAL_TERM",
+   "development_questions": 27,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "home",
+   "pattern": "\\bflat\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 9,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "home",
+   "pattern": "\\bapartment",
+   "class": "LEGAL_TERM",
+   "development_questions": 2,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "home",
+   "pattern": "\\bshop\\b",
+   "class": "ABBREVIATION",
+   "development_questions": 3,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "home",
+   "pattern": "\\bduka+n",
+   "class": "EVERYDAY_TERM",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "home",
+   "pattern": "مکان",
+   "class": "URDU",
+   "development_questions": 4,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "home",
+   "pattern": "گھر",
+   "class": "URDU",
+   "development_questions": 1,
+   "possibly_overfitted": true,
+   "kept_in_cleaned_list": true
+  },
+  {
+   "concept": "home",
+   "pattern": "دکان",
+   "class": "URDU",
+   "development_questions": 0,
+   "possibly_overfitted": false,
+   "kept_in_cleaned_list": true
+  }
+ ],
+ "concepts": [
+  {
+   "concept": "landlord",
+   "law_words": "landlord",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "tenant",
+   "law_words": "tenant",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "rent",
+   "law_words": "rent premises",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "rent increase",
+   "law_words": "fair rent increase of rent ten percent per annum limit",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "eviction",
+   "law_words": "eviction of tenant evicted vacant possession of premises",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "rent default",
+   "law_words": "failed to pay rent arrears of rent deposit of rent Controller",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "rent court",
+   "law_words": "Controller application eviction",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "personal need",
+   "law_words": "requires the premises in good faith for his own occupation or use",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "utilities cut",
+   "law_words": "discontinue service such as electricity, gas or water amenities",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "deposit",
+   "law_words": "advance rent security deposit premium",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "repairs",
+   "law_words": "repairs of premises",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "police information",
+   "law_words": "information of temporary residents tenant police landlord property dealer",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "dispossession",
+   "law_words": "dispossess grab control or occupy property without lawful authority illegal possession",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "recover possession",
+   "law_words": "recovery of possession of immoveable property suit restoration of possession",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "trespass",
+   "law_words": "criminal trespass house-trespass",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "stay order",
+   "law_words": "temporary injunction perpetual injunction restrain",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "public encroachment",
+   "law_words": "encroachment on public property removal",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "time limit",
+   "law_words": "within days period of limitation",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "adverse possession",
+   "law_words": "possession of immoveable property dispossessed twelve years easement twenty years",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "inheritance",
+   "law_words": "succession heirs inheritance deceased",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "women's share",
+   "law_words": "depriving women from inheriting property Muslim Personal Law Shariat succession",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "succession certificate",
+   "law_words": "letters of administration succession certificate legal heirs",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "gift",
+   "law_words": "gift donor donee hiba",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "partition",
+   "law_words": "partition suit sale instead of division shareholders",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "registration",
+   "law_words": "registration of documents registered instrument compulsory",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "sale",
+   "law_words": "sale of immoveable property buyer seller",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "agreement to sell",
+   "law_words": "contract for sale specific performance",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "sale deed",
+   "law_words": "sale deed conveyance",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "second buyer",
+   "law_words": "subsequent transferee for value without notice priority of registered document",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "power of attorney",
+   "law_words": "power-of-attorney donee principal agent executed authenticated",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "stamp duty",
+   "law_words": "stamp duty chargeable instrument schedule",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "land record",
+   "law_words": "mutation record-of-rights entries land revenue",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "title",
+   "law_words": "title ownership of property declaration",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "benami",
+   "law_words": "benami transaction benamidar",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "forgery",
+   "law_words": "forgery forged document cancellation of instrument cheating",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "minor's property",
+   "law_words": "guardian of property of ward minor sale permission of the Court",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "building approval",
+   "law_words": "approval of plan of building no objection certificate Authority constructed",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "construction",
+   "law_words": "construction of building",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "illegal construction",
+   "law_words": "violation demolished sealing of the building penalty contravention",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "regularisation",
+   "law_words": "regularization of violation fee",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "completion",
+   "law_words": "completion of building completion plan occupancy certificate",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "open space",
+   "law_words": "compulsory open space building bulk standards front side rear",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "basement",
+   "law_words": "basement residential plots",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "parking",
+   "law_words": "parking space requirements floor area",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "floor ratio",
+   "law_words": "FAR floor area ratio high density zone plot ratio",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "dangerous building",
+   "law_words": "dangerous buildings likely to collapse repairs demolition",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "land use",
+   "law_words": "change of land use residential plot converted commercial education health",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "master plan",
+   "law_words": "master plan site development scheme",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "plot division",
+   "law_words": "sub-division and amalgamation of plots",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "amenity plot",
+   "law_words": "amenity plot conversion park",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "builder",
+   "law_words": "builder developer licence sale of building advertisement",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "late possession",
+   "law_words": "building not completed by the date extend the period interest buyer",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "price increase",
+   "law_words": "increase of sale price of building",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "apartment maintenance",
+   "law_words": "condominium maintenance society common area allottee",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "consumer",
+   "law_words": "misrepresentation deceptive false misleading representation services consumer",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "housing society",
+   "law_words": "co-operative society member Registrar",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "DHA",
+   "law_words": "DHA Defence Housing Authority Karachi",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "cantonment",
+   "law_words": "cantonment Board",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "katchi abadi",
+   "law_words": "katchi abadi regularization development",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "goth",
+   "law_words": "goth-abad housing scheme allotment",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "heritage",
+   "law_words": "protected heritage preservation",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "railway land",
+   "law_words": "railway land unauthorized occupation trespass",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "capital gains",
+   "law_words": "capital gains disposal of immovable property holding period",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "property tax",
+   "law_words": "tax on annual value of buildings and lands urban immovable property",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "mortgage",
+   "law_words": "mortgage mortgaged property",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "land acquisition",
+   "law_words": "acquisition of land compensation",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "cheque",
+   "law_words": "dishonestly issuing a cheque dishonoured",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "new owner of rented premises",
+   "law_words": "change of ownership of premises in possession of the tenant, new owner shall intimate",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "enforcing an order",
+   "law_words": "execution of orders and decrees",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "part performance",
+   "law_words": "part performance contract to transfer immoveable property transferee took possession",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "property under litigation",
+   "law_words": "transfer of property pending suit relating thereto",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "time to register",
+   "law_words": "time for presenting documents for registration four months from the date of execution",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "copy of a deed",
+   "law_words": "registering officer certified copies of entries inspection of books and indexes",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "rival deeds",
+   "law_words": "registered documents relating to land take effect against unregistered documents",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "declaration of ownership",
+   "law_words": "suit for declaration of status or right to property",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "seller was not the owner",
+   "law_words": "transfer by ostensible owner good faith reasonable care",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "late payment by the buyer",
+   "law_words": "failure to perform at fixed time contract in which time is essential voidable rescission",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "fraud by the other side",
+   "law_words": "fraud misrepresentation consent to a contract voidable",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "witnesses",
+   "law_words": "number of witnesses attesting proof of execution of document",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "old case",
+   "law_words": "res judicata matter directly and substantially in issue in a former suit",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "which court",
+   "law_words": "jurisdiction of civil courts to try all suits of a civil nature barred",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "possession during the case",
+   "law_words": "mode of recovery of possession as an interim relief during trial",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "notice before a suit",
+   "law_words": "notice for institution of suit against the Authority or its employees",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "utility connection",
+   "law_words": "provision of utility services electric gas water connection completion certificate",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "society meeting",
+   "law_words": "society shall call a general meeting of its members",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "society rules",
+   "law_words": "amendment of the bye-laws of a society resolution registered",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "society dispute",
+   "law_words": "disputes touching the business of a society shall be referred to the Registrar",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "society taken over",
+   "law_words": "society failed to perform its duties Authority administrator supersession of committee",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "bad service",
+   "law_words": "provider of services liable to a consumer for damages faulty or defective services",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "consumer court",
+   "law_words": "Consumer Court order claim filed defect refund compensation",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "school or clinic in a home",
+   "law_words": "residential plot within a residential neighbourhood used for education health purpose",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "shares without a will",
+   "law_words": "intestate has left widow and lineal descendants distribution of property",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "appeal",
+   "law_words": "appeal order within thirty days",
+   "words_stand_together_in_a_law": true
+  },
+  {
+   "concept": "penalty",
+   "law_words": "punished with imprisonment fine offence",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "complaint",
+   "law_words": "complaint application Authority",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "plot",
+   "law_words": "land plot immoveable property",
+   "words_stand_together_in_a_law": false
+  },
+  {
+   "concept": "home",
+   "law_words": "house building premises",
+   "words_stand_together_in_a_law": false
+  }
+ ],
+ "summary": {
+  "patterns": 391,
+  "by_class": {
+   "LEGAL_TERM": 160,
+   "EVERYDAY_TERM": 65,
+   "URDU": 53,
+   "BENCHMARK_SPECIFIC": 33,
+   "ROMAN_URDU": 31,
+   "WORD_PATTERN": 30,
+   "ABBREVIATION": 19
+  },
+  "fit_no_development_question": 154,
+  "fit_exactly_one": 151,
+  "kept_in_cleaned_list": 358,
+  "concepts_with_a_phrase_from_a_law": 58,
+  "concepts": 97
+ }
+}

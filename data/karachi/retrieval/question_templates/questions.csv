@@ -1,0 +1,2 @@
+﻿id,scenario,source_question,question,language,domain,jurisdiction,material_facts,missing_facts,instruments,evidence_groups,supporting,exceptions,amendments,coverage,sources,origin,contributor,reviewer_status,reviewed_at,part
+EX-001,example tenancy repairs,,"EXAMPLE ONLY, delete this row: the roof of my rented flat leaks, who pays?",en,tenancy,UNKNOWN,the flat is rented | the roof leaks,whether the flat is in a cantonment,srpo-1979,srpo-1979:s12,,,,SUPPORTED,,SYNTHETIC_AI,P000,DRAFT,,

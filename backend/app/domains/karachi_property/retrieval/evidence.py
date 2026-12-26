@@ -69,7 +69,7 @@ class ReferencePath(Strict):
 
 
 class RetrievalOrigin(Strict):
-    origin: str  # SEARCH, REFERENCE, DEFINITIONS_OF_SAME_LAW
+    origin: str  # SEARCH, REFERENCE, DEFINITIONS_OF_SAME_LAW, NEXT_TO_A_RESULT
     rank: int | None = None
     fused_rank: int | None = None
     score: float | None = None
@@ -370,7 +370,9 @@ SELECT p.id FROM corpus_provisions p JOIN corpus_dataset_documents d ON d.revisi
                 laws = dict.fromkeys(catalogue.units[n].instrument for n in seeds[:3])
                 known = self._definition_units(connection)
                 meanings = [known[x] for x in laws if x in known and known[x] not in used][:2]
-            units = [c.unit for c in kept] + [r.unit for r in related] + meanings
+            used = {c.unit for c in kept} | {r.unit for r in related} | set(meanings)
+            beside = self._beside(seeds[:3], getattr(config, "neighbours", 0), used)
+            units = [c.unit for c in kept] + [r.unit for r in related] + meanings + list(beside)
             copies = {
                 n: [m for m in catalogue.by_key[catalogue.units[n].key] if m != n] for n in units
             }
@@ -408,9 +410,20 @@ SELECT p.id FROM corpus_provisions p JOIN corpus_dataset_documents d ON d.revisi
             )
             for n in meanings
         ]  # fmt: skip
+        nearby = [
+            self._provision(
+                n, source, copies[n], counts,
+                RetrievalOrigin(
+                    origin="NEXT_TO_A_RESULT",
+                    why=f"It stands next to {catalogue.units[seed].key} in the same law. "
+                    "The search did not choose it.",
+                ),
+            )
+            for n, seed in beside.items()
+        ]  # fmt: skip
         defined += [linked[r.unit] for r in related if "DEFINES" in r.relations]
         limiting = [linked[r.unit] for r in related if r.relations & graph.LIMITING]
-        provisions = [*searched, *linked.values(), *defined]
+        provisions = [*searched, *linked.values(), *defined, *nearby]
         conflicts = [p.label for p in searched[:1] if p.copies_differ]
         by_unit = {p.provision_id: p for p in searched}
         status, reasons, missing = decide(
@@ -444,7 +457,8 @@ SELECT p.id FROM corpus_provisions p JOIN corpus_dataset_documents d ON d.revisi
             primary_provisions=[p for p in searched if p.role != "JUDGMENT"],
             related_provisions=[
                 p for p in linked.values() if p not in limiting and p not in defined
-            ],
+            ]
+            + nearby,
             definitions=list({p.provision_id: p for p in defined}.values()),
             exceptions=limiting,
             amendments=[self._change(r) for r in changes[:25]],
@@ -469,6 +483,21 @@ SELECT p.id FROM corpus_provisions p JOIN corpus_dataset_documents d ON d.revisi
             ),
             timing=timing,
         )
+
+    def _beside(self, seeds: list[int], reach: int, used: set[int]) -> dict[int, int]:
+        """Provisions printed just before and after the first results. Rows of the catalogue
+        follow the order of each document."""
+        found: dict[int, int] = {}
+        units, keys = self.catalogue.units, {self.catalogue.units[n].key for n in used}
+        for seed in seeds:
+            for step in sorted(range(-reach, reach + 1), key=abs):
+                n = seed + step
+                if not 0 <= n < len(units) or units[n].document != units[seed].document:
+                    continue
+                if n not in found and units[n].context and units[n].key not in keys:
+                    found[n] = seed
+                    keys.add(units[n].key)
+        return found
 
     def _targets(self, kept: list[Candidate], copies) -> list[str]:
         return [
@@ -702,6 +731,10 @@ CHANNELS = {
     "lexical_expansion": "the legal words for the topic",
     "semantic": "the meaning of the question",
     "semantic_expansion": "the meaning of the legal words",
+    "lexical_general": "legal words from the general dictionary",
+    "semantic_general": "the meaning of the words from the general dictionary",
+    "lexical_plan": "the words of the search plan",
+    "semantic_plan": "the meaning of the search plan",
 }
 
 

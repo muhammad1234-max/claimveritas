@@ -6,7 +6,8 @@ import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { setTimeout as wait } from "node:timers/promises";
 
 const base = process.env.FRONTEND_URL ?? "http://localhost:3000"; // The development server refuses its scripts to 127.0.0.1.
@@ -117,6 +118,34 @@ try {
   await search("What will my plot be worth next year?");
   assert.doesNotMatch(await text(), /Relevant evidence found/i);
 
+  // Phase 2B beside Phase 2A: separate statements, and never permission for a written answer.
+  await search("SBCA refused my building plan. Can I appeal?");
+  page = await text();
+  assert.match(page, /Improved search/);
+  assert.match(page, /WRITTEN ANSWER ALLOWED\s*No/i);
+  assert.match(page, /User declared/);
+  const reading = "[...document.querySelectorAll('details')].find(d => d.innerText.startsWith('How the question was read'))";
+  await run(`${reading}.open = true`);
+  assert.match(await run(`${reading}.innerText`), /First candidates before and after the reranker[\s\S]*Best laws|Best laws[\s\S]*First candidates/);
+  await fill("form label:nth-child(2) select", "phase_2a");
+  await search("Makan malik ghar khali karwana chahta hai");
+  page = await text();
+  assert.match(page, /Phase 2A baseline/);
+  assert.equal(await run("[...document.querySelectorAll('section')].filter(x => x.ariaLabel === 'What this result supports').length"), 1, "Only Phase 2B makes the new statements");
+  await run(`${reading}.open = true`);
+  assert.match(await run(`${reading}.innerText`), /Dictionary: .*landlord/i);
+  await shot("4-phase-2a-and-2b");
+  await run("document.querySelector('[aria-label=\"What this result supports\"]').scrollIntoView()");
+  await shot("5-statements");
+  for (const system of ["laws_in_parallel", "signals", "planner"]) {
+    await fill("form label:nth-child(3) select", system);
+    await search("Can my landlord raise the rent? " + system);
+    assert.match(await text(), /What|Evidence/);
+  }
+  assert.match(await text(), /plan/i);
+  await fill("form label:nth-child(3) select", "improved");
+  await fill("form label:nth-child(2) select", "");
+
   await size(375, 812);
   await wait(300);
   assert(await run("document.documentElement.scrollWidth <= innerWidth"), "No sideways scrolling on a phone");
@@ -129,6 +158,25 @@ try {
   }
   assert.equal((await fetch(base + "/api/v1/dev/retrieval/provisions/srpo-1979:s2~99")).status, 404);
   assert.deepEqual(problems, []);
+
+  // The offline form for collected questions.
+  await size(1000, 900);
+  const form = join(dirname(fileURLToPath(import.meta.url)), "../data/karachi/retrieval/question_templates/annotate.html");
+  await send("Page.navigate", { url: pathToFileURL(form).href });
+  await until(() => run("document.querySelector('[name=domain]')?.options.length > 10"), "the form");
+  const keep = async values => {
+    for (const [name, value] of Object.entries(values)) await fill(`[name=${name}]`, value);
+    await run("document.querySelector('#form').requestSubmit()");
+    return run("[document.querySelector('#count').textContent, document.querySelector('#problems').textContent]");
+  };
+  const row = { id: "T-001", question: "Call 0300-1234567 about my rent", scenario: "test", contributor: "P001", coverage: "SUPPORTED", evidence_groups: "srpo-1979:s15 | srpo-1979:s14" };
+  assert.deepEqual((await keep(row))[0], "0", "A phone number is refused");
+  assert.match((await keep(row))[1], /phone number/);
+  assert.deepEqual(await keep({ ...row, question: "Can I be told to leave my rented shop?" }), ["1", ""]);
+  const kept = await run("JSON.parse(localStorage.getItem('questions'))[0]");
+  assert.deepEqual(kept.evidence_groups, [["srpo-1979:s15", "srpo-1979:s14"]]);
+  await run("localStorage.clear()");
+  if (shots) { writeFileSync(join(shots, "kept-question.jsonl"), JSON.stringify(kept) + "\n"); await shot("6-form"); }
   console.log("Retrieval explorer browser checks passed.");
 } finally {
   socket?.close();

@@ -49,3 +49,46 @@ def test_the_same_question_gives_the_same_order(builder):
         for _ in range(2)
     ]
     assert found[0] == found[1]
+
+
+# Phase 2B with its frozen settings
+
+
+@pytest.fixture(scope="module")
+def research(builder):
+    from app.domains.karachi_property.retrieval import general, sufficiency
+
+    if not general.FROZEN.exists():
+        pytest.skip("The Phase 2B settings are not frozen")
+    retriever = general.open_general(builder.retriever.engine, reranker=True)
+    return sufficiency.ResearchBuilder(retriever)
+
+
+@pytest.mark.parametrize(
+    ("question", "expected"),
+    [
+        ("section 15 Sindh Rented Premises Ordinance", "srpo-1979:s15"),
+        ("KBTPR regulation 25-3.1", "kbtpr-2002:reg25-3.1"),
+        ("Makaan maalik kiraya kitna barha sakta hai", "srpo-1979:s9"),
+    ],
+)
+def test_the_frozen_search_finds_known_provisions(research, question, expected):
+    package, said = research.research(question)
+    shown = [*package.primary_provisions, *package.judicial_material]
+    assert expected in [p.citation_key for p in shown][:5]
+    assert all(p.citation.valid for p in shown)
+    assert said.answer_generation_allowed is False
+
+
+@pytest.mark.parametrize("question", ["Will I win my rent case?", "Best biryani near Clifton"])
+def test_the_frozen_search_claims_nothing_for_other_questions(research, question):
+    _package, said = research.research(question)
+    assert said.evidence_assessment not in {"LIKELY_RELEVANT", "NAMED_BY_THE_QUESTION"}
+
+
+def test_a_cantonment_question_shows_no_law_made_for_another_area(research):
+    package, _said = research.research("The cantonment board wants to demolish my wall")
+    laws = research.catalogue.instruments
+    shown = [p for p in package.primary_provisions if p.retrieval.rank]
+    territories = {laws[p.citation_key.split(":")[0]]["territory"] for p in shown}
+    assert territories and not territories & {"KARACHI_EXCEPT_CANTONMENTS", "KDA_AREA"}

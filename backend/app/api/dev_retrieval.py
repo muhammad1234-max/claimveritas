@@ -41,6 +41,7 @@ class SearchRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     query: str = Field(min_length=1, max_length=1000)
+    system: Literal["phase_2a", "improved", "signals", "laws_in_parallel", "planner"] = "phase_2a"
     mode: Literal["exact", "lexical", "semantic", "hybrid"] = "hybrid"
     top_k: int = Field(10, ge=1, le=20)
     lexical_limit: int = Field(50, ge=5, le=100)

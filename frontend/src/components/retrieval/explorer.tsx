@@ -1,12 +1,18 @@
 "use client";
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { defaults, openProvision, search, split, type Mode, type Package, type Parent, type Provision, type Settings } from "@/lib/retrieval";
+import { defaults, openProvision, search, split, type Mode, type Package, type Parent, type Provision, type Research, type Settings, type System } from "@/lib/retrieval";
 import styles from "./retrieval.module.css";
 
 const modes: [Mode, string][] = [["hybrid", "Words and meaning"], ["lexical", "Words only"], ["semantic", "Meaning only"], ["exact", "Exact section lookup"]];
+const systems: [System, string][] = [
+  ["improved", "Improved search"], ["phase_2a", "Phase 2A baseline"], ["signals", "Improved, no reranker"], ["laws_in_parallel", "Improved, best laws in parallel"],
+  ["planner", "Improved, with language model plan"],
+];
+const isSystem = (value: string): value is System => systems.some(([k]) => k === value);
 const channels: Record<string, string> = {
   lexical: "Words", phrase: "Quoted phrase", lexical_expansion: "Legal words", semantic: "Meaning", semantic_expansion: "Meaning of legal words",
+  lexical_general: "Dictionary words", semantic_general: "Meaning of dictionary words", lexical_plan: "Words of the plan", semantic_plan: "Meaning of the plan",
 };
 const sections: [keyof Package, string][] = [
   ["primary_provisions", "Provisions found by search"], ["judicial_material", "Court decisions found by search"],
@@ -18,7 +24,7 @@ type Result = { settings: Settings; data: Package };
 export function RetrievalExplorer() {
   const [query, setQuery] = useState("");
   const [settings, setSettings] = useState(defaults);
-  const [compareWith, setCompareWith] = useState<Mode | "">("");
+  const [compareWith, setCompareWith] = useState<Mode | System | "">("");
   const [results, setResults] = useState<Result[]>([]);
   const [status, setStatus] = useState<"idle" | "loading" | "done" | "error">("idle");
   const [message, setMessage] = useState("");
@@ -35,7 +41,7 @@ export function RetrievalExplorer() {
     setQuery(text);
     setStatus("loading");
     try {
-      const plans = [settings, ...(compareWith ? [{ ...settings, mode: compareWith, rerank: false }] : [])];
+      const plans = [settings, ...(compareWith ? [isSystem(compareWith) ? { ...settings, system: compareWith } : { ...settings, mode: compareWith, rerank: false }] : [])];
       const found: Result[] = [];
       for (const plan of plans) found.push({ settings: plan, data: await search(text, plan, controller.signal) });
       setResults(found);
@@ -58,13 +64,14 @@ export function RetrievalExplorer() {
         <textarea id="query" dir="auto" rows={2} maxLength={1000} value={query} onChange={e => setQuery(e.target.value)} />
         <div className={styles.row}>
           <Choice label="Search by" value={settings.mode} set={v => change({ mode: v as Mode })} options={modes} />
-          <Choice label="Compare with" value={compareWith} set={v => setCompareWith(v as Mode | "")} options={[["", "Nothing"], ...modes]} />
+          <Choice label="Compare with" value={compareWith} set={v => setCompareWith(v as Mode | System | "")} options={[["", "Nothing"], ...modes, ...systems]} />
+          <Choice label="System" value={settings.system} set={v => change({ system: v as System })} options={systems} />
           <Count label="Results" value={settings.top_k} min={1} max={20} set={v => change({ top_k: v })} />
           <Count label="Word candidates" value={settings.lexical_limit} min={5} max={100} set={v => change({ lexical_limit: v })} />
           <Count label="Meaning candidates" value={settings.semantic_limit} min={5} max={100} set={v => change({ semantic_limit: v })} />
         </div>
         <div className={styles.row}>
-          <Check label="Rerank" value={settings.rerank} set={v => change({ rerank: v })} />
+          <Check label="Rerank (baseline only)" value={settings.rerank} set={v => change({ rerank: v })} />
           <Check label="Follow references" value={settings.references} set={v => change({ references: v })} />
           <Check label="Two reference steps" value={settings.reference_hops === 2} set={v => change({ reference_hops: v ? 2 : 1 })} />
           <button type="submit" disabled={status === "loading" || !query.trim()}>{status === "loading" ? "Searching…" : "Search"}</button>
@@ -108,7 +115,7 @@ function Comparison({ results }: { results: Result[] }) {
     <div className={styles.scroll}>
       <table>
         <caption>Place of each provision in both searches</caption>
-        <thead><tr><th scope="col">Provision</th>{results.map((r, n) => <th scope="col" key={n}>{name(r.settings.mode)}</th>)}</tr></thead>
+        <thead><tr><th scope="col">Provision</th>{results.map((r, n) => <th scope="col" key={n}>{title(r)}</th>)}</tr></thead>
         <tbody>{keys.map(k => (
           <tr key={k}><th scope="row">{(lists[0].get(k) ?? lists[1].get(k))!.label}</th>{lists.map((m, n) => <td key={n}>{m.get(k)?.retrieval.rank ?? "not found"}</td>)}</tr>
         ))}</tbody>
@@ -116,22 +123,25 @@ function Comparison({ results }: { results: Result[] }) {
     </div>
   );
 }
-const name = (mode: Mode) => modes.find(([k]) => k === mode)![1];
+const title = ({ settings, data }: Result) => settings.mode === "hybrid" ? data.system_name : `${data.system_name}, ${modes.find(([k]) => k === settings.mode)![1].toLowerCase()}`;
 
-function Column({ result: { settings, data }, titled }: { result: Result; titled: boolean }) {
+function Column({ result, titled }: { result: Result; titled: boolean }) {
+  const { data } = result;
   const c = data.coverage_status;
   return (
     <div className={styles.column}>
-      {titled && <h3 className={styles.mode}>{name(settings.mode)}</h3>}
+      {titled && <h3 className={styles.mode}>{title(result)}</h3>}
+      {data.assessment && <Statements data={data} />}
+      {data.research && <Reading research={data.research} />}
       <div className={styles.coverage}>
-        <p><strong>{plain(c.status)}</strong></p>
+        {!data.assessment && <p><strong>{plain(c.status)}</strong></p>}
         <ul>{[...c.reasons, ...c.warnings].map(x => <li key={x}>{x}</li>)}</ul>
         {data.missing_information.length > 0 && <><p>Missing</p><ul>{data.missing_information.map(x => <li key={x}>{x}</li>)}</ul></>}
         <p className={styles.small}>{c.note} {data.disclaimer}</p>
       </div>
       {sections.map(([key, title]) => {
         const list = data[key] as Provision[];
-        return list.length > 0 && <section key={key}><h3>{title}</h3><ol className={styles.list}>{list.map(p => <Card key={p.provision_id} p={p} />)}</ol></section>;
+        return list.length > 0 && <section key={key}><h3>{title}</h3><ol className={styles.list}>{list.map(p => <Card key={p.provision_id} p={p} adds={data.system !== "phase_2a"} />)}</ol></section>;
       })}
       {data.amendments.length > 0 && (
         <details><summary>Recorded changes to these provisions ({data.amendments.length})</summary>
@@ -153,6 +163,46 @@ function Column({ result: { settings, data }, titled }: { result: Result; titled
   );
 }
 
+function Statements({ data }: { data: Package }) {
+  const a = data.assessment!;
+  const rows: [string, string][] = [
+    ["Search", a.retrieval_status], ["Evidence", a.evidence_assessment], ["Area", a.jurisdiction_status], ["Version", a.version_status], ["Quotation", a.quotation_status],
+  ];
+  return (
+    <section className={styles.coverage} aria-label="What this result supports">
+      <dl className={styles.facts}>{rows.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{plain(v)}</dd></div>)}<div><dt>Written answer allowed</dt><dd>{a.answer_generation_allowed ? "Yes" : "No"}</dd></div></dl>
+      {a.missing_facts.length > 0 && <><p>Facts that may change the result</p><ul>{a.missing_facts.map(x => <li key={x}>{x}</li>)}</ul></>}
+      <p className={styles.small}>Reasons: {a.reason_codes.map(plain).join(", ")}</p>
+    </section>
+  );
+}
+
+function Reading({ research: r }: { research: Research }) {
+  const area = r.jurisdiction;
+  return (
+    <details><summary>How the question was read</summary>
+      <dl className={styles.facts}>
+        {Object.entries(r.searched_words).map(([k, v]) => <div key={k}><dt>{plain(k)}</dt><dd dir="auto">{v.join(" | ")}</dd></div>)}
+        <div><dt>Area</dt><dd>{plain(area.status)}{area.authorities.length > 0 && `: ${area.authorities.join(", ")}`}{area.places.length > 0 && `. Place named: ${area.places.join(", ")}`}</dd></div>
+      </dl>
+      {r.dictionary.length > 0 && <p className={styles.small}>Dictionary: {r.dictionary.map(([a, b]) => `${a} = ${b}`).join("; ")}</p>}
+      {r.excluded_laws.length > 0 && <><p>Laws left out because of the area</p><ul>{r.excluded_laws.map(x => <li key={x.title}>{x.title}. {x.basis}</li>)}</ul></>}
+      <p>Best laws</p><ol>{r.laws.map(x => <li key={x.title}>{x.title} ({x.score})</li>)}</ol>
+      {r.plan && <><p>{r.plan.genuine_model_output ? "Plan of the language model" : "Test plan, not from a model"}</p><pre className={styles.json}>{JSON.stringify(r.plan, null, 1)}</pre></>}
+      <div className={styles.scroll}>
+        <table>
+          <caption>First candidates before and after the reranker</caption>
+          <thead><tr>{["Provision", "Before", "After", "Joined score", "Reranker", "Channels"].map(x => <th scope="col" key={x}>{x}</th>)}</tr></thead>
+          <tbody>{r.candidates.map(c => (
+            <tr key={c.key}><th scope="row"><code>{c.key}</code></th><td>{c.before_reranking}</td><td>{c.place}</td><td>{c.score}</td><td>{c.reranker ?? "not read"}</td>
+              <td>{Object.entries(c.ranks).map(([k, v]) => `${channels[k] ?? k} ${v}`).join(", ")}</td></tr>
+          ))}</tbody>
+        </table>
+      </div>
+    </details>
+  );
+}
+
 const plain = (value: string) => { const x = value.replaceAll("_", " ").toLowerCase(); return x[0].toUpperCase() + x.slice(1); };
 
 function badges(p: Provision): [string, string][] {
@@ -167,7 +217,7 @@ function badges(p: Provision): [string, string][] {
   return found;
 }
 
-function Card({ p }: { p: Provision }) {
+function Card({ p, adds }: { p: Provision; adds: boolean }) {
   const [parent, setParent] = useState<Parent | string | null>(null);
   const r = p.retrieval;
   async function open() {
@@ -195,7 +245,7 @@ function Card({ p }: { p: Provision }) {
           {Object.entries(r.channel_ranks).map(([k, v]) => <div key={k}><dt>{channels[k] ?? k}</dt><dd>place {v}, score {r.channel_scores[k]}</dd></div>)}
           {r.score !== null && <div><dt>Joined score</dt><dd>{r.score}</dd></div>}
           {r.rerank_score !== null && <div><dt>Reranker score</dt><dd>{r.rerank_score} (was place {r.fused_rank})</dd></div>}
-          {Object.entries(r.adjustments).map(([k, v]) => <div key={k}><dt>{plain(k)}</dt><dd>× {Number(v.toFixed(2))}</dd></div>)}
+          {Object.entries(r.adjustments).map(([k, v]) => <div key={k}><dt>{plain(k)}</dt><dd>{adds ? (v > 0 ? "+" : "") : "× "}{Number(v.toFixed(2))}</dd></div>)}
           {p.matching_chunk && <div><dt>Matching chunk</dt><dd>{p.matching_chunk.chunk_id}, {p.matching_chunk.tokens} tokens</dd></div>}
         </dl>
         {r.reference_paths.map((path, n) => (

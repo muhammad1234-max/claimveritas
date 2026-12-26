@@ -3,14 +3,41 @@
 from sqlalchemy import text
 from sqlalchemy.engine import Engine
 
-from .evidence import PackageBuilder
-from .search import RetrievalConfig, open_retriever, with_changes
+from . import vocabulary
+from .general import GeneralConfig, GeneralRetriever, open_general, recommended
+from .planner import open_planner
+from .search import RetrievalConfig, SearchResult, with_changes
+from .sufficiency import ResearchBuilder, assess
+
+# The systems that the page can put side by side.
+SYSTEMS = {
+    "phase_2a": "Phase 2A baseline",
+    "improved": "Improved search",
+    "signals": "Improved search without the reranker",
+    "laws_in_parallel": "Improved search with the best laws in parallel",
+    "planner": "Improved search with a language model plan",
+}
 
 
 class Explorer:
     def __init__(self, engine: Engine, base: RetrievalConfig | None = None, retriever=None):
-        self.builder = PackageBuilder(retriever or open_retriever(engine, reranker=True))
+        self.builder = ResearchBuilder(
+            retriever or open_general(engine, reranker=True, planner=open_planner())
+        )
         self.base = base or RetrievalConfig()
+
+    def configuration(self, system: str, changes: dict) -> RetrievalConfig:
+        """The page may change how much is read. It cannot change the weights."""
+        if system == "phase_2a":
+            return with_changes(self.base, changes)
+        kept = {k: v for k, v in changes.items() if k != "rerank"}
+        config = with_changes(recommended(), kept)
+        special = {
+            "signals": {"rerank": False},
+            "laws_in_parallel": {"hierarchy": "parallel"},
+            "planner": {"planner": True},
+        }
+        return with_changes(config, special.get(system, {}))
 
     def status(self) -> dict:
         retriever = self.builder.retriever
@@ -22,11 +49,28 @@ class Explorer:
             "reranking_model": retriever.reranker.name if retriever.reranker else None,
             "provisions": len(retriever.catalogue.units),
             "chunks": len(retriever.catalogue.chunk_ids),
+            "systems": SYSTEMS,
+            "planner": "ready" if getattr(retriever, "planner", None) else "off",
         }
 
     def search(self, query: str, changes: dict) -> dict:
-        package = self.builder.build(query, with_changes(self.base, changes))
-        return package.model_dump(mode="json")
+        changes = dict(changes)
+        system = changes.pop("system", "phase_2a")
+        config = self.configuration(system, changes)
+        found = self.builder.retriever.search(query, config)
+        package = self.builder.package(found)
+        assessment = research = None
+        if isinstance(config, GeneralConfig):
+            package, said = self.builder.join(found, package, assess(found, package))
+            assessment = said.model_dump(mode="json")
+            research = _research(self.builder.retriever, found)
+        return {
+            **package.model_dump(mode="json"),
+            "system": system,
+            "system_name": SYSTEMS[system],
+            "assessment": assessment,
+            "research": research,
+        }
 
     def inspect(self, provision_id: str) -> dict | None:
         """The parent text, clauses, chunks and notes of one provision that a search found."""
@@ -91,3 +135,39 @@ SELECT start_offset, end_offset, relation, label FROM corpus_notes WHERE revisio
                 for x in notes
             ],
         }
+
+
+def _research(retriever: GeneralRetriever, found: SearchResult) -> dict:
+    """How the search read the question and how the first candidates were put in order."""
+    facts, analysis = found.facts, found.analysis
+    rows = retriever.catalogue.instruments
+    return {
+        "searched_words": {name or "question": texts for name, texts in facts["variants"].items()},
+        "dictionary": [
+            list(pair)
+            for pair in vocabulary.look_up(
+                analysis.normalized, analysis.language, retriever.english
+            )
+        ],
+        "jurisdiction": facts["area"].as_dict(),
+        "excluded_laws": [
+            {"title": rows[x.instrument]["title"], "basis": x.basis, "source": x.source}
+            for x in facts["excluded"]
+        ],
+        "laws": [
+            {"title": rows[retriever.laws[n]]["title"], "score": round(score, 3)}
+            for n, score in facts.get("laws", [])[:10]
+        ],
+        "plan": facts["plan"].as_dict() if facts["plan"] else None,
+        "candidates": [
+            {
+                "key": c.key,
+                "before_reranking": c.fused_rank,
+                "place": c.rank,
+                "score": round(c.score, 3),
+                "reranker": c.rerank_score,
+                "ranks": c.ranks,
+            }
+            for c in found.candidates[:20]
+        ],
+    }

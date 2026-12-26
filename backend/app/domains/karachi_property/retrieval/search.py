@@ -129,6 +129,7 @@ class SearchResult:
     channels: dict[str, list[tuple[int, float]]]
     timing: dict[str, float]
     notices: list[str]
+    facts: dict = field(default_factory=dict)  # Filled by the Phase 2B search.
 
 
 class Catalogue:

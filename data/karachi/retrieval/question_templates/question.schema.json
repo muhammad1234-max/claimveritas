@@ -1,0 +1,197 @@
+{
+ "$defs": {
+  "Origin": {
+   "enum": [
+    "PERSON",
+    "PUBLIC_REWORDED",
+    "OWNER",
+    "SYNTHETIC_AI"
+   ],
+   "title": "Origin",
+   "type": "string"
+  },
+  "Part": {
+   "enum": [
+    "development",
+    "diagnostic",
+    "calibration",
+    "blind"
+   ],
+   "title": "Part",
+   "type": "string"
+  }
+ },
+ "additionalProperties": false,
+ "properties": {
+  "id": {
+   "pattern": "^[A-Z]{1,4}-?\\d{3,5}$",
+   "title": "Id",
+   "type": "string"
+  },
+  "scenario": {
+   "description": "One name for one situation",
+   "maxLength": 60,
+   "minLength": 1,
+   "title": "Scenario",
+   "type": "string"
+  },
+  "source_question": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "description": "The id it was reworded from",
+   "title": "Source Question"
+  },
+  "question": {
+   "maxLength": 1000,
+   "minLength": 3,
+   "title": "Question",
+   "type": "string"
+  },
+  "language": {
+   "title": "Language",
+   "type": "string"
+  },
+  "domain": {
+   "title": "Domain",
+   "type": "string"
+  },
+  "jurisdiction": {
+   "default": [
+    "UNKNOWN"
+   ],
+   "items": {
+    "type": "string"
+   },
+   "title": "Jurisdiction",
+   "type": "array"
+  },
+  "material_facts": {
+   "default": [],
+   "items": {
+    "type": "string"
+   },
+   "title": "Material Facts",
+   "type": "array"
+  },
+  "missing_facts": {
+   "default": [],
+   "items": {
+    "type": "string"
+   },
+   "title": "Missing Facts",
+   "type": "array"
+  },
+  "instruments": {
+   "default": [],
+   "items": {
+    "type": "string"
+   },
+   "title": "Instruments",
+   "type": "array"
+  },
+  "evidence_groups": {
+   "default": [],
+   "items": {
+    "items": {
+     "type": "string"
+    },
+    "type": "array"
+   },
+   "title": "Evidence Groups",
+   "type": "array"
+  },
+  "supporting": {
+   "default": [],
+   "items": {
+    "type": "string"
+   },
+   "title": "Supporting",
+   "type": "array"
+  },
+  "exceptions": {
+   "default": [],
+   "items": {
+    "type": "string"
+   },
+   "title": "Exceptions",
+   "type": "array"
+  },
+  "amendments": {
+   "default": [],
+   "items": {
+    "type": "string"
+   },
+   "title": "Amendments",
+   "type": "array"
+  },
+  "coverage": {
+   "default": "UNLABELLED",
+   "title": "Coverage",
+   "type": "string"
+  },
+  "sources": {
+   "default": [],
+   "items": {
+    "type": "string"
+   },
+   "title": "Sources",
+   "type": "array"
+  },
+  "origin": {
+   "$ref": "#/$defs/Origin"
+  },
+  "contributor": {
+   "description": "A code, never a name",
+   "pattern": "^[A-Za-z]+\\d{1,4}$",
+   "title": "Contributor",
+   "type": "string"
+  },
+  "reviewer_status": {
+   "default": "DRAFT",
+   "title": "Reviewer Status",
+   "type": "string"
+  },
+  "reviewed_at": {
+   "anyOf": [
+    {
+     "format": "date-time",
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Reviewed At"
+  },
+  "part": {
+   "anyOf": [
+    {
+     "$ref": "#/$defs/Part"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null
+  }
+ },
+ "required": [
+  "id",
+  "scenario",
+  "question",
+  "language",
+  "domain",
+  "origin",
+  "contributor"
+ ],
+ "title": "Question",
+ "type": "object"
+}

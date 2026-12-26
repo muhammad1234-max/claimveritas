@@ -89,3 +89,15 @@ def test_a_missing_index_gives_a_plain_message():
     answer = client(broken).get(f"{URL}/status")
     assert answer.status_code == 503 and "secret" not in answer.text
     assert "legal_index.py" in answer.json()["error"]["message"]
+
+
+def test_only_known_systems_can_be_chosen():
+    http = client()
+    for system in ("phase_2a", "improved", "signals", "laws_in_parallel", "planner"):
+        body = {"query": "rent", "system": system}
+        assert http.post(f"{URL}/search", json=body).json()["changes"]["system"] == system
+    assert http.post(f"{URL}/search", json={"query": "rent"}).json()["changes"]["system"] == (
+        "phase_2a"
+    )
+    for body in ({"system": "other"}, {"weights": []}, {"planner_key": "x"}):
+        assert http.post(f"{URL}/search", json={"query": "rent", **body}).status_code == 422

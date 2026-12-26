@@ -243,12 +243,13 @@ def identifiers(text: str) -> list[Identifier]:
     return found
 
 
-def analyse(query: str, titles: TitleBook) -> QueryAnalysis:
+def analyse(query: str, titles: TitleBook, listed=None) -> QueryAnalysis:
+    """`listed` replaces the topic list, for comparisons. Without it the full list is used."""
     normalized = simplify(query)
     about_amendments = bool(AMENDMENT.search(normalized))
     named = titles.find(normalized, about_amendments)
     units = identifiers(normalized)
-    concepts = [c for c in CONCEPTS if c.said.search(normalized)]
+    concepts = [c for c in (CONCEPTS if listed is None else listed) if c.said.search(normalized)]
     domains: dict[str, int] = {}
     for concept in concepts:
         for letter in concept.domains:

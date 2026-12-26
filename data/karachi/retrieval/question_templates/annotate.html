@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Property questions</title>
+<style>
+  :root { color-scheme: light dark; font: 16px/1.5 system-ui, sans-serif; }
+  body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; }
+  label { display: block; margin: 1rem 0 .25rem; font-weight: 600; }
+  small { display: block; font-weight: 400; opacity: .8; }
+  input, select, textarea { width: 100%; box-sizing: border-box; font: inherit; padding: .5rem; }
+  button { font: inherit; padding: .5rem 1rem; margin: 1rem .5rem 0 0; }
+  fieldset { margin: 1.5rem 0; }
+  #problems { color: #b3261e; white-space: pre-line; }
+  @media (prefers-color-scheme: dark) { #problems { color: #ffb4ab; } }
+  li button { margin: 0 0 0 .5rem; padding: 0 .5rem; }
+</style>
+</head>
+<body>
+<h1>Property questions</h1>
+<p>Write each question the way the person said it. Do not write names, CNIC numbers, phone numbers
+or exact addresses. Everything stays in this browser until you save the file.</p>
+<form id="form">
+  <fieldset><legend>Question</legend>
+    <label>Number <small>Such as H-001</small><input name="id" required pattern="[A-Z]{1,4}-?\d{3,5}"></label>
+    <label>Question<textarea name="question" rows="3" required maxlength="1000" dir="auto"></textarea></label>
+    <label>Language<select name="language"><option value="en">English</option><option value="roman-ur">Roman Urdu</option><option value="ur">Urdu</option><option value="mixed">Mixed</option></select></label>
+    <label>Subject<select name="domain"></select></label>
+    <label>Situation <small>One short name. Use the same name for questions about the same situation.</small><input name="scenario" required maxlength="60"></label>
+    <label>Where it came from<select name="origin"><option value="PERSON">A person outside the project</option><option value="PUBLIC_REWORDED">A public place, reworded</option><option value="OWNER">The project owner</option><option value="SYNTHETIC_AI">An AI</option></select></label>
+    <label>Contributor code <small>Such as P012. Never a name.</small><input name="contributor" required pattern="[A-Za-z]+\d{1,4}"></label>
+  </fieldset>
+  <fieldset><legend>Labels, for the reviewer</legend>
+    <label>Area<select name="jurisdiction"></select></label>
+    <label>Facts that matter <small>One on each line</small><textarea name="material_facts" rows="2"></textarea></label>
+    <label>Facts that are missing <small>One on each line</small><textarea name="missing_facts" rows="2"></textarea></label>
+    <label>Laws <small>One on each line, such as srpo-1979</small><textarea name="instruments" rows="2"></textarea></label>
+    <label>Provisions <small>One legal point on each line. Put "|" between provisions that can replace each other: tpa-1882:s54 | registration-sindh:s17</small><textarea name="evidence_groups" rows="3"></textarea></label>
+    <label>Helpful provisions <small>One on each line</small><textarea name="supporting" rows="2"></textarea></label>
+    <label>Exceptions <small>One on each line</small><textarea name="exceptions" rows="2"></textarea></label>
+    <label>Amendments <small>One on each line, such as srpo-1979-am-2001:s2</small><textarea name="amendments" rows="2"></textarea></label>
+    <label>Does the collection hold the law?<select name="coverage"><option value="UNLABELLED">Not decided</option><option value="SUPPORTED">Yes</option><option value="PARTLY_SUPPORTED">In part</option><option value="NOT_IN_CORPUS">No</option><option value="NEEDS_CLARIFICATION">The question is not clear enough</option></select></label>
+    <label>Sources <small>Web address with page, one on each line: https://...pdf#page=12</small><textarea name="sources" rows="2"></textarea></label>
+    <label>Review<select name="reviewer_status"><option value="DRAFT">Not reviewed</option><option value="REVIEWED">Reviewed</option><option value="REVIEWED_BY_LAWYER">Reviewed by a lawyer</option><option value="REJECTED">Rejected</option></select></label>
+  </fieldset>
+  <p id="problems" role="alert"></p>
+  <button type="submit">Keep question</button>
+  <button type="button" id="save">Save file</button>
+</form>
+<h2>Kept questions: <span id="count">0</span></h2>
+<ol id="list"></ol>
+<script>
+const DOMAINS = ["tenancy","sale_and_transfer","building","zoning_and_land_use","title_and_records","inheritance_and_gifts","disputes_and_possession","builders_and_apartments","consumer","cooperative_societies","cantonments_and_special_areas","taxes_and_duties","mortgage_and_finance","land_acquisition_heritage_environment","outside_the_corpus"];
+const AREAS = ["UNKNOWN","SBCA_AREA","CANTONMENTS","CLIFTON_CANTONMENT","DHA_KARACHI","DHA_CITY","KDA_AREA","MDA_AREA","LDA_AREA","RAILWAY_LAND","PORT_LAND","FEDERAL_LAND","NOT_KARACHI"];
+const LISTS = ["material_facts","missing_facts","instruments","supporting","exceptions","amendments","sources"];
+const PRIVATE = [[/\b\d{5}[- ]?\d{7}[- ]?\d\b/,"a CNIC number"],[/(?:\+?92|\b0)[- ]?3\d{2}[- ]?\d{3}[- ]?\d{4}\b/,"a phone number"],[/[\w.+-]+@[\w-]+\.\w+/,"an e-mail address"],[/\b(?:house|flat|plot|shop|makan|ghar|bungalow)\s*(?:no\.?|number|#|num)\s*[A-Z]?-?\d+|\b(?:plot|flat|house|shop)\s+[A-Z]{1,3}-\d+/i,"an exact address"]];
+const form = document.getElementById("form"), problems = document.getElementById("problems");
+const words = s => s.replaceAll("_", " ").replace(/^./, c => c.toUpperCase());
+for (const [name, values] of [["domain", DOMAINS], ["jurisdiction", AREAS]])
+  for (const v of values) form.elements[name].add(new Option(words(name === "domain" ? v : v.toLowerCase()), v));
+let rows = [];
+try { rows = JSON.parse(localStorage.getItem("questions") || "[]"); } catch { rows = []; }
+const lines = v => v.split("\n").map(x => x.trim()).filter(Boolean);
+function show() {
+  document.getElementById("count").textContent = rows.length;
+  document.getElementById("list").replaceChildren(...rows.map((r, n) => {
+    const item = document.createElement("li"), edit = document.createElement("button");
+    item.textContent = `${r.id}: ${r.question}`; edit.textContent = "Edit"; edit.type = "button";
+    edit.onclick = () => { fill(r); rows.splice(n, 1); keep(); };
+    item.append(edit); return item;
+  }));
+}
+function keep() { localStorage.setItem("questions", JSON.stringify(rows)); show(); }
+function fill(r) {
+  for (const [k, v] of Object.entries(r)) {
+    if (!form.elements[k]) continue;
+    form.elements[k].value = k === "evidence_groups" ? v.map(g => g.join(" | ")).join("\n")
+      : k === "jurisdiction" ? v[0] : Array.isArray(v) ? v.join("\n") : v;
+  }
+  form.elements.id.focus();
+}
+form.onsubmit = event => {
+  event.preventDefault();
+  const r = Object.fromEntries([...new FormData(form)].map(([k, v]) => [k, v.trim()]));
+  for (const k of LISTS) r[k] = lines(r[k]);
+  r.jurisdiction = [r.jurisdiction];
+  r.evidence_groups = lines(r.evidence_groups).map(l => l.split("|").map(x => x.trim()).filter(Boolean));
+  if (r.reviewer_status.startsWith("REVIEWED")) r.reviewed_at = new Date().toISOString();
+  const found = PRIVATE.filter(([p]) => p.test([r.question, r.scenario, ...r.material_facts].join("\n"))).map(x => `Take out ${x[1]}.`);
+  if (rows.some(x => x.id === r.id)) found.push("This number is already used.");
+  if (["SUPPORTED", "PARTLY_SUPPORTED"].includes(r.coverage) && !r.evidence_groups.length) found.push("Add at least one provision, or choose another answer for the collection.");
+  if (["NOT_IN_CORPUS", "NEEDS_CLARIFICATION"].includes(r.coverage) && r.evidence_groups.length) found.push("Remove the provisions, or choose another answer for the collection.");
+  problems.textContent = found.join("\n");
+  if (found.length) return;
+  rows.push(r); keep(); const who = r.contributor; form.reset(); form.elements.contributor.value = who; form.elements.id.focus();
+};
+document.getElementById("save").onclick = () => {
+  if (!rows.length) { problems.textContent = "Keep at least one question first."; return; }
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([rows.map(r => JSON.stringify(r)).join("\n") + "\n"], {type: "application/x-ndjson"}));
+  link.download = "questions.jsonl"; link.click(); URL.revokeObjectURL(link.href);
+};
+show();
+</script>
+</body>
+</html>

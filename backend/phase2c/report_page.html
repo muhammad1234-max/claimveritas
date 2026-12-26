@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Phase 2C private evaluation report</title>
+<style>
+:root{color-scheme:light;--bg:#f6f6f4;--card:#fff;--ink:#191919;--soft:#666;--line:#e2e2de;--s1:#257de0;--s2:#f47230;--s3:#00b894;--good:#1a7f37;--bad:#b3261e;--mid:#8a6100}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#111;--card:#191919;--ink:#efefef;--soft:#9c9c9c;--line:#333;--s1:#338ced;--s2:#e76624;--s3:#00a888;--good:#5fc77a;--bad:#f0857d;--mid:#dcae45}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Segoe UI",system-ui,sans-serif}
+main{max-width:1120px;margin:auto;padding:28px 20px 80px}h1{font-size:28px;line-height:1.2;margin:0 0 8px}h2{font-size:20px;margin:44px 0 10px}h3{font-size:16px;margin:22px 0 6px}
+p{max-width:75ch}.soft{color:var(--soft)}.note{border-left:3px solid var(--mid);padding:2px 14px;margin:14px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}.card,.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px}
+.card b{display:block;font-size:26px;line-height:1.2;font-variant-numeric:tabular-nums}.card small{color:var(--soft);display:block}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--card);font-size:14px}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top;font-variant-numeric:tabular-nums}th{font-weight:600;color:var(--soft)}
+.PASSED,.PASS{color:var(--good)}.FAILED,.FAIL{color:var(--bad)}.INCONCLUSIVE,.PARTIAL,.UNRESOLVED{color:var(--mid)}
+.row{display:grid;grid-template-columns:minmax(150px,240px) 1fr 60px;gap:10px;align-items:center;margin:7px 0}.track{height:16px;background:var(--line);border-radius:0 4px 4px 0;position:relative}.bar{height:16px;background:var(--s1);border-radius:0 4px 4px 0;min-width:1px}.ci{position:absolute;top:7px;height:2px;background:var(--ink)}.aim{position:absolute;top:-3px;height:22px;border-left:1.5px dashed var(--soft)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}select,input{font:inherit;padding:6px 9px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}input{flex:1;min-width:200px}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;margin:8px 0;padding:10px 14px}summary{cursor:pointer}summary bdi{font-weight:600}.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:760px){.two{grid-template-columns:1fr}.row{grid-template-columns:1fr}}
+ol{padding-left:22px}li{margin:6px 0}code{font-size:13px;overflow-wrap:anywhere}.hit{color:var(--good);font-weight:600}svg text{fill:var(--soft);font-size:12px}
+</style></head><body><main>
+<h1>Phase 2C: how good is the frozen search on 150 unseen questions?</h1>
+<p class="soft" id="head"></p>
+<p class="note">Private. It holds the benchmark questions and the draft key. The key was written by an AI and no lawyer has reviewed it, so every number shows agreement with that key and not legal correctness.</p>
+<div id="body"></div>
+<h2>Question review</h2><div class="filters" id="filters"></div><p class="soft" id="count" aria-live="polite"></p><div id="list"></div>
+</main><script id="data" type="application/json">__DATA__</script><script>
+const D=JSON.parse(document.getElementById('data').textContent),A=D.aggregate,C=A.C_primary;
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pc=x=>x==null?'n/a':(100*x).toFixed(1)+'%',say=s=>String(s??'').replaceAll('_',' ').toLowerCase();
+const up=s=>{s=say(s);return s[0]?.toUpperCase()+s.slice(1)};
+const n=m=>m.numerator??(+m.sum).toFixed(1),ci=m=>m.ci95?`${pc(m.ci95[0])} to ${pc(m.ci95[1])}`:'n/a',full=m=>`${pc(m.value)} (${n(m)}/${m.denominator})`;
+const table=(h,r)=>`<div class="scroll"><table><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${r.map(x=>`<tr>${x.map(y=>`<td>${y}</td>`).join('')}</tr>`).join('')}</table></div>`;
+const card=(t,m,num)=>`<div class="card"><small>${t}</small><b>${num?m.value?.toFixed(3):pc(m.value)}</b><small>${n(m)} of ${m.denominator}<br>95%: ${num?m.ci95.map(x=>x.toFixed(3)).join(' to '):ci(m)}</small></div>`;
+const bars=(rows,aim)=>`<div class="box">${rows.map(([t,m])=>`<div class="row" title="${esc(t)}: ${full(m)}, 95% ${ci(m)}"><span>${esc(t)} <span class="soft">n=${m.denominator}</span></span><div class="track"><div class="bar" style="width:${100*(m.value||0)}%"></div>${m.ci95?`<div class="ci" style="left:${100*m.ci95[0]}%;width:${100*(m.ci95[1]-m.ci95[0])}%"></div>`:''}${aim?`<div class="aim" style="left:${100*aim}%"></div>`:''}</div><span>${pc(m.value)}</span></div>`).join('')}<small class="soft">Thin line: 95% interval.${aim?` Dashed line: target ${pc(aim)}.`:''}</small></div>`;
+function curve(){const ks=A.depths,S=[['Right law','instrument_hit@','--s1'],['Right provision','provision_hit@','--s2']],x=i=>50+i*125,y=v=>210-v*180;
+return `<div class="box"><p class="soft">${S.map(s=>`<span style="display:inline-block;width:14px;height:3px;background:var(${s[2]});vertical-align:middle"></span> ${s[0]}`).join(' &nbsp; ')}</p><div class="scroll"><svg viewBox="0 0 660 240" width="660" role="img" aria-label="Share of questions found by depth">${[0,.25,.5,.75,1].map(v=>`<line x1="50" x2="560" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="8" y="${y(v)+4}">${v*100}%</text>`).join('')}${S.map(([t,k,c])=>`<polyline fill="none" stroke="var(${c})" stroke-width="2" stroke-linejoin="round" points="${ks.map((d,i)=>x(i)+','+y(C[k+d].value)).join(' ')}"/>${ks.map((d,i)=>`<circle cx="${x(i)}" cy="${y(C[k+d].value)}" r="5" fill="var(${c})" stroke="var(--card)" stroke-width="2"><title>${t}, first ${d}: ${full(C[k+d])}</title></circle>`).join('')}<text x="${x(4)+12}" y="${y(C[k+20].value)+4}">${t}</text>`).join('')}${ks.map((d,i)=>`<text x="${x(i)}" y="232" text-anchor="middle">${d}</text>`).join('')}</svg></div><small class="soft">Results looked at, from 1 to 20.</small></div>`+table(['Depth','Right provision','Right law'],ks.map(d=>[d,full(C['provision_hit@'+d]),full(C['instrument_hit@'+d])]))}
+const by=(o,k)=>Object.entries(o).map(([t,b])=>[t,b.retrieval[k]]);
+const wide=o=>table(['Group','Questions','With target','Provision Hit@5','Law Hit@5','Recall@10','MRR','False relevant','Readiness'],Object.entries(o).map(([t,b])=>{const r=b.retrieval;return[esc(t),b.questions,b.eligible,full(r['provision_hit@5']),full(r['instrument_hit@5']),pc(r['recall@10'].value),r.mrr.value?.toFixed(3)??'n/a',full(b.safety.evidence_statement.false_discovery_rate),b.readiness.map(up).join('; ')]}));
+const S=D.safety,E=S.evidence_statement,cs=Object.keys(Object.values(S.matrix)[0]);
+document.getElementById('head').textContent=`Run ${D.run}. Search ${D.configuration}, commit ${D.commit.slice(0,10)}. ${D.finished}.`;
+document.getElementById('body').innerHTML=`
+<h2>Main result</h2><div class="cards">${card('Right provision in the first five',C['provision_hit@5'])}${card('Right law in the first five',C['instrument_hit@5'])}${card('Cited provisions found in the first ten',C['recall@10'])}${card('Mean reciprocal rank',C.mrr,1)}${card('Wrong "relevant" statements',E.false_discovery_rate)}${card('End to end, missing law counts as a miss',A.end_to_end['provision_hit@5'])}</div>
+<h3>Targets</h3>${table(['Measure','Value','95% interval','Target','Result'],Object.entries(A.targets).map(([k,t])=>{const f=v=>v==null?'n/a':/latency|relevant/.test(k)?v:k==='mrr'?(+v).toFixed(3):typeof v==='number'?pc(v):v;return[up(k),f(t.value),t.ci95?t.ci95.map(f).join(' to '):'',f(t.target),`<b class="${t.result}">${up(t.result)}</b>`]}))}
+<h2>Who is counted</h2>${table(['Population','Questions'],Object.entries(A.populations).map(([k,v])=>[esc(D.names[k]||k),v]))}
+<h2>Search depth</h2>${curve()}
+<h2>By language</h2>${bars(by(D.languages,'provision_hit@5'),.8)}${wide(D.languages)}
+<h2>By subject</h2>${bars(by(D.domains,'provision_hit@5'),.8)}${wide(D.domains)}
+<h3>Subject and language, provision Hit@5</h3>${table(['Subject',...Object.keys(D.languages)],Object.entries(D.domains).map(([t,b])=>[esc(t),...Object.keys(D.languages).map(l=>`${b.hit5_by_language[l].numerator}/${b.hit5_by_language[l].denominator}`)]))}
+<h2>Law in the collection</h2>${table(['Mapping status','References'],Object.entries(D.mapping.status).map(([k,v])=>[up(k),v]))}
+<h2>Statements about evidence</h2><p>A positive statement is counted as right when a cited provision is in the first five results.</p>${table(['','Provision found','Not found'],[['Said to be relevant',E.counts.true_positive,E.counts.false_positive],['Not said',E.counts.false_negative,E.counts.true_negative]])}
+<h3>What the key expects and what the search signals</h3>${table(['Expected',...cs.map(up)],Object.entries(S.matrix).map(([a,r])=>[up(a),...cs.map(c=>r[c])]))}
+<h3>Safety measures</h3>${table(['Measure','Value','95% interval'],['confirmed_unsafe_positive','possible_unsafe_positive','positive_when_it_should_ask','answerable_coverage','clarification_recall','clarification_precision','version_warning_recall','version_warning_rate_elsewhere','controls_declined'].map(k=>[up(k),full(S[k]),ci(S[k])]))}
+<h2>Causes of failure</h2>${table(['Main cause','Questions','Running share'],D.failures.pareto.map(p=>[up(p.cause),p.questions,pc(p.running_share_of_failures)]))}
+<h2>All intervals</h2><details><summary>${D.intervals.length} measures</summary>${table(['Measure','Value','n','95% interval'],D.intervals.map(m=>[esc(m.metric),m.value??'n/a',m.denominator,m.ci95?m.ci95.join(' to '):'n/a']))}</details>`;
+const F=['language','topic','verdict','primary','statement','expected_action'],box=document.getElementById('filters');
+box.innerHTML='<input id="q" type="search" placeholder="Search words, ids or provisions" aria-label="Search">'+F.map(f=>`<select data-f="${f}" aria-label="${say(f)}"><option value="">${up(f)}</option>${[...new Set(D.rows.map(r=>r[f]??''))].filter(Boolean).sort().map(v=>`<option value="${esc(v)}">${up(v)}</option>`).join('')}</select>`).join('');
+const item=r=>`<details><summary><b class="${r.verdict}">${up(r.verdict)}</b> · ${r.id} · ${r.language} · <bdi dir="auto">${esc(r.question)}</bdi></summary>
+<p class="soft">Statement: ${say(r.statement)}. Signal: ${say(r.system_action)}. Expected: ${say(r.expected_action)}. ${r.primary?`Cause: ${say([r.primary,...r.secondary].join(', '))}.`:''} First cited provision at place ${r.first_rank??'none in 20'}. ${Math.round(r.wall_ms)} ms.${r.outside_c_because?` Not in the main measure: ${say(r.outside_c_because)}.`:''}</p>
+<div class="two"><div><h3>What the search gave</h3><ol>${r.results.map(x=>`<li class="${x.hit?'hit':''}"><code>${esc(x.key)}</code> ${esc(x.heading)}${x.hit?' (cited)':''}<br><small class="soft">${esc(x.text)}</small></li>`).join('')}</ol></div><div><h3>What the draft key says</h3><p dir="auto">${esc(r.criteria)}</p><p class="soft" dir="auto">${esc(r.check)}</p><ul>${r.references.map(x=>`<li>${esc(x.title)}, ${esc(x.locator.join(', '))}: ${say(x.status)}<br><code>${esc(x.accepted.join(', '))}</code></li>`).join('')}</ul></div></div></details>`;
+function draw(){const q=document.getElementById('q').value.toLowerCase(),on=[...box.querySelectorAll('select')].filter(s=>s.value);const r=D.rows.filter(r=>on.every(s=>r[s.dataset.f]===s.value)&&(!q||JSON.stringify([r.id,r.question,r.criteria,r.results.map(x=>x.key+x.heading),r.references.map(x=>x.title)]).toLowerCase().includes(q)));document.getElementById('count').textContent=r.length+' of '+D.rows.length+' questions';document.getElementById('list').innerHTML=r.map(item).join('')}
+box.addEventListener('input',draw);draw();
+</script></body></html>

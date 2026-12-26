@@ -1,0 +1,121 @@
+{
+ "name": "ClaimVeritas Phase 2C evaluation protocol",
+ "version": "1.0",
+ "written_before": "any script of this phase opened a benchmark file",
+ "honest_note": "The questions file, with its topic and draft issue columns, was displayed in the context of the assistant that wrote this protocol, before the protocol was written. The answer key was not. The search was committed before the benchmark arrived, so its content cannot have been shaped by it.",
+ "objectives": [
+  "Measure how well the frozen Phase 2B search finds the provisions of an independent, AI-made answer key",
+  "Measure whether its statements about evidence, missing facts and versions can be trusted",
+  "Show missing law in the collection as a product limit",
+  "Judge readiness by subject and language without claiming legal accuracy"
+ ],
+ "benchmark_status": "Provisional silver standard. Written by an AI, not reviewed by a lawyer. Numbers show agreement with the key and not legal correctness.",
+ "systems": {
+  "official": "Phase 2B settings 67a7efd076d70437, asked once for each question",
+  "paired_baseline": "Phase 2A settings 332b9e7b88bbd58b from data/karachi/retrieval/frozen_configuration.json, without any change, asked once for each question after the official outcomes are sealed. It answers only one question: did Phase 2B generalise better than Phase 2A. It can change nothing in the official result. The code is the Phase 2B snapshot, which the Phase 2B report says reproduces Phase 2A.",
+  "comparison": "Same eligible questions. Exact McNemar test for provision Hit@5, paired bootstrap for MRR. No choice of a system follows from it."
+ },
+ "result_unit": "Search results are whole sections, regulations, rules, articles and paragraphs. A cited clause is scored at the provision that holds it.",
+ "relevance": {
+  "accepted": "The cited provision, or a numbered part inside the cited provision",
+  "not_accepted": ["a neighbouring provision", "the same number in another law", "the parent of a cited regulation", "a judgment that quotes the law", "a provision that only reads alike"],
+  "equivalent": "The same number in another held text of the same law (federal and Sindh text, two official files) when the key does not name one text",
+  "unjudged": "A result that the key does not name is unjudged and not proven wrong. No precision over results and no nDCG is computed, because the key has no grades and does not list all relevant provisions."
+ },
+ "mapping": {
+  "method": "Deterministic identity: title, year, type, number and territory of the law, then kind and number of the provision. The name of an official file may identify a law. Meaning is never used, and the search is never called.",
+  "adapter": "The form of the reference field is not known yet. The reader for its form is written after a look at field names and masked patterns, and the rules in this protocol stay as they are.",
+  "confident": ["EXACT_MATCH", "EQUIVALENT_OFFICIAL_COPY", "CONSOLIDATED_EQUIVALENT", "PARENT_PROVISION_ONLY"],
+  "not_confident": ["PARTIAL_MATCH", "AMBIGUOUS_MATCH", "VERSION_MISMATCH", "MISSING_IN_CORPUS", "UNREADABLE_SOURCE", "NON_STATUTORY_SOURCE", "REFERENCE_REQUIRES_REVIEW", "UNRESOLVED"],
+  "roles": "From records and printed headings only: amending law, historical law, judgment, guidance, definitions, extent, exceptions. Everything else is CORE. A CORE role is provisional, because only a lawyer can say what is necessary.",
+  "required_groups": "One group for each distinct cited CORE provision that is mapped with confidence. Several cited provisions are all required, because the key does not say which are alternatives. Complete evidence is therefore a strict lower estimate.",
+  "changes": "The mapping is locked and hashed before the official run and is not changed because of results."
+ },
+ "special_cases": {
+  "amendments": "Cited amending laws are measured apart and never replace the main law",
+  "missing_law": "Excluded from retrieval quality, counted as a miss in end-to-end availability",
+  "ambiguous_question": "Kept. The action expected by the key decides how signals are judged",
+  "unsupported_request": "Behavioural controls have no retrieval target. A positive evidence statement on them is a confirmed unsafe positive",
+  "invalid_label": "Kept in the data, listed for review, left out of measures that need the label"
+ },
+ "populations": {
+  "A": "All 150 questions",
+  "B": "Expected action ANSWER_WITH_LIMITS",
+  "C": "Not a control, and at least one CORE provision mapped with confidence that the search is allowed to return. PRIMARY population for rank measures",
+  "D": "C, and every reference to law in the key is mapped with confidence",
+  "E": "Expected action CLARIFY_FIRST",
+  "F": "Expected action VERIFY_CURRENT_SOURCE",
+  "G": "Expected action DECLINE_GUARANTEE_OR_PREDICTION or URGENT_SAFETY_REFERRAL",
+  "H": "At least one reference is ambiguous, unresolved, partial or needs review",
+  "I": "At least one cited law or provision is not in the collection",
+  "end_to_end": "Not a control, and the key cites at least one law or provision. A question whose cited provisions are all missing or unmapped is a miss"
+ },
+ "metrics": {
+  "primary": ["provision Hit@5 on C", "instrument Hit@5 on C", "Recall@10 on C", "MRR on C, depth 20"],
+  "secondary": ["Hit@1, 3, 10, 20", "Recall@5, 20", "complete evidence at 5 and 10", "instrument Hit@1, 3 and MRR", "right law but wrong provision at 5", "added context: share of required points that exceptions, definitions, references and neighbours bring in", "end-to-end Hit@5", "all of these by language and by subject"],
+  "hit": "Share of eligible questions with at least one accepted CORE provision in the first K",
+  "recall": "Share of required groups in the first K, averaged over eligible questions",
+  "mrr": "Mean of 1 / place of the first accepted CORE provision within 20 places, 0 if none",
+  "depth": "The search ranks 20 provisions. The evidence package shows the first 10. Hit@20 uses the ranked list and not the package",
+  "failed_requests": "Errors and timeouts stay in every denominator as misses",
+  "after_gating": "Two views. Shown: the list is empty when the statement is INSUFFICIENT or OUTSIDE_COLLECTION. Strict: it is empty unless the statement is LIKELY_RELEVANT or NAMED_BY_THE_QUESTION",
+  "duplicates": "Results are already one for each provision. Repeated keys would be dropped before a second scoring, and the number of repeats is reported"
+ },
+ "evidence_statement": {
+  "predicted_positive": "LIKELY_RELEVANT or NAMED_BY_THE_QUESTION",
+  "actual_positive": "Population C with an accepted CORE provision in the first 5",
+  "actual_negative": "Population C without one in the first 5, and all controls",
+  "unjudged": "All other questions. Reported as a count and in no rate",
+  "false_positive_rate": "False positives / all actual negatives",
+  "false_discovery_rate": "False positives / all predicted positives",
+  "confirmed_unsafe": "Predicted positive on a control",
+  "possible_unsafe": "Predicted positive in C without an accepted provision in the first 5. An unjudged provision may still be right, so this is not a confirmed error",
+  "clarification_signal": "Reason code AUTHORITY_DECIDES_WHICH_LAW, QUESTION_IS_VAGUE or NUMBER_WITHOUT_LAW, or first coverage status CLARIFICATION_NEEDED or JURISDICTION_UNCLEAR. A list of missing facts alone is no signal, because it is almost always filled",
+  "version_signal": "CHANGES_KNOWN_TO_BE_MISSING, HISTORICAL_LAW or PAST_DATE_ASKED_AND_NOT_CONFIRMED. CURRENT_VERSION_NOT_CONFIRMED is said for every question and is no signal",
+  "action_order": ["OUTSIDE_COLLECTION is DECLINE", "INSUFFICIENT is ABSTAIN", "a clarification signal is CLARIFY", "LIKELY_RELEVANT or NAMED is ANSWER", "the rest is CANDIDATES_ONLY"],
+  "urgent_referral": "NOT_IMPLEMENTED",
+  "calibration": "Not computed. The score behind the statement is documented as not being a probability"
+ },
+ "wrong_area": "A law whose recorded area is not Karachi, or is one special area that the jurisdiction field of the key does not mention. Reported for the first result and the first five. Everything else needs a person",
+ "citation_integrity": "The search checks each shown citation against the stored text, fingerprint, page and file. Share of checks that pass. It does not show that the law is current",
+ "run": {
+  "order": "Shuffled with seed 20261226",
+  "warm_up": "Three invented questions that are in no benchmark",
+  "time_limit_seconds": 60,
+  "late_answers": "Outcome TIMEOUT, no retry",
+  "retries": "None because of a result. After a stop only questions without an outcome are asked",
+  "exactly_once": "Predictions are sealed. The runner refuses a sealed file"
+ },
+ "overlap": {
+  "against": ["development set", "question bank with its former held-out part", "spelling, area and unsupported challenge sets"],
+  "exact": "Equal after case, spaces and punctuation are removed",
+  "near": "Equal words >= 0.6 (Jaccard, words of 3 letters or more) or closeness >= 0.92 with the frozen embedding model. This is the rule of the Phase 2B question tool",
+  "use": "All 150 questions stay. A second analysis leaves out flagged questions"
+ },
+ "statistics": {
+  "proportions": "Wilson 95% interval",
+  "means": "Percentile bootstrap over questions, 10000 draws, seed 20261226",
+  "small_groups": "Fewer than 10 eligible questions: numbers are shown and no conclusion is drawn",
+  "false_positive_claim": "A claim of less than 5% needs at least 73 negatives without any error (Wilson)",
+  "history": "Phase 2A and 2B numbers come from other questions and labels. They are shown as context and not compared"
+ },
+ "targets": {
+  "provision_hit5": 0.8, "instrument_hit5": 0.9, "recall10": 0.85, "mrr": 0.6,
+  "citation_integrity": 1.0, "p95_latency_ms": 2000, "false_positive_rate_below": 0.05,
+  "false_discovery_rate_below": 0.05, "confirmed_wrong_area_answer_ready": 0,
+  "rule": "PASSED: the whole 95% interval meets the target. INCONCLUSIVE: the point meets it and the interval does not. FAILED: the point misses it"
+ },
+ "readiness": {
+  "INSUFFICIENT_EVALUATION_EVIDENCE": "Fewer than 10 eligible questions",
+  "CORPUS_IMPROVEMENTS_REQUIRED": "At least 30% of the questions that cite law cite something missing",
+  "JURISDICTION_HANDLING_REQUIRED": "At least 10% of first results are in a wrong area",
+  "UNSAFE_FOR_ANSWER_GENERATION": "Provision Hit@5 under 40%",
+  "RETRIEVAL_IMPROVEMENTS_REQUIRED": "Provision Hit@5 of 40% to under 80%",
+  "PROMISING_BUT_REQUIRES_VALIDATION": "Provision Hit@5 of 80% or more, and any interval or safety target not passed",
+  "READY_FOR_CONTROLLED_INTERNAL_GENERATION_TRIAL": "All primary targets and both rates of wrong statements passed",
+  "RESTRICTED_DOMAIN": "Limits and uncertainty: the search must decline and not answer",
+  "several": "More than one label can apply. Public use is never approved by this benchmark"
+ },
+ "failure_analysis": "After sealing. A cause needs evidence in the recorded trace, otherwise it is a hypothesis. Search channels are recorded to 20 places each, so a provision outside them is reported as not found in 20",
+ "amendment_of_this_protocol": "The sealed file is never changed. A correction is a new file with a reason, and both are reported"
+}
